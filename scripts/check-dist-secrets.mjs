@@ -23,7 +23,7 @@ import { pathToFileURL } from 'node:url'
 import { checkMatchers } from './sw-matchers.mjs'
 
 const DIST = 'dist'
-const BASE_PATH = '/haunted-walk/'
+const BASE_PATH = '/'
 
 // The production CSP contract, mirrored from vite.config.ts. check:dist fails
 // if dist/index.html ships any directive whose value differs from this.
