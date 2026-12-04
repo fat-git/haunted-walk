@@ -1,0 +1,14 @@
+# Cloudflare Pages project configuration.
+# Connect this repo to Cloudflare Pages (GitHub integration) and set:
+#   Build command:  npm run build
+#   Build output:   dist
+#   Production branch: main
+#
+# Alternatively deploy manually with: npx wrangler pages deploy dist
+# (requires CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID).
+name = "haunted-walk"
+compatibility_date = "2026-12-04"
+
+[pages]
+build_command = "npm run build"
+build_output = "dist"

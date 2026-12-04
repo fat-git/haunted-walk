@@ -9,8 +9,8 @@
 
 import vm from 'node:vm'
 
-const ORIGIN = 'https://fat-git.github.io'
-const BASE = '/haunted-walk/'
+const ORIGIN = 'https://chickennuggets.win'
+const BASE = '/'
 
 // [description, url, cache expected to claim it (or null for no runtime cache)]
 export const MATCHER_CASES = [
@@ -31,7 +31,7 @@ export const MATCHER_CASES = [
   ['cross-origin tour.json', `https://example.com${BASE}tours/x/tour.json`, null],
   ['cross-origin image', `https://example.com${BASE}tours/x/a.jpg`, null],
   ['app asset', `${ORIGIN}${BASE}assets/index-abc.js`, null],
-  ['path outside base', `${ORIGIN}/other/tours/x/tour.json`, null],
+  ['path outside base', `${ORIGIN}_other/x.json`, null],
 ]
 
 /** Run sw.js in a sandbox with a recording Workbox stub; return its runtime routes. */
