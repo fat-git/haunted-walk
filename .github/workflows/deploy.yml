@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Deploy to Cloudflare Pages
 
 on:
   push:
@@ -10,7 +10,7 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
-# Least privilege by default: only the deploy job needs pages/id-token.
+# Least privilege by default: only the deploy job needs to publish.
 permissions:
   contents: read
 
@@ -42,16 +42,10 @@ jobs:
       - name: Check build output (CSP, base path, no key-shaped strings)
         run: npm run check:dist
 
-      - name: Configure Pages
-        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5.0.0
+      - name: Upload build artifact
+        uses: actions/upload-artifact@4b841a5e2975d6daadf9f93f199ac72209ed83b0 # v4.6.2
         with:
-          # Creates the Pages site on first run instead of failing until
-          # someone flips the source by hand.
-          enablement: true
-
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
-        with:
+          name: dist
           path: dist
 
   deploy:
@@ -63,12 +57,26 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+
+      - name: Install
+        run: npm ci
+
+      - name: Download build artifact
+        uses: actions/download-artifact@612925da7a14389a6b10130b77e148f621ad1b1a # v4.4.3
+        with:
+          name: dist
+          path: dist
+
+      - name: Deploy to Cloudflare Pages
+        run: npx wrangler@latest pages deploy dist --project-name=haunted-walk
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

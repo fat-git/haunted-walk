@@ -3,11 +3,12 @@ import { defineConfig, type Plugin } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 /**
- * GitHub Pages serves this project repo from a subpath. The Vite `base`, the
- * generated service-worker scope, the manifest `start_url` and every in-app URL
- * must all agree on this exact value, or the installed PWA 404s on reload.
+ * Cloudflare Pages serves this site from the root of its custom domain. The
+ * Vite `base`, the generated service-worker scope, the manifest `start_url`
+ * and every in-app URL must all agree on this exact value, or the installed
+ * PWA 404s on reload.
  */
-const BASE_PATH = '/haunted-walk/'
+const BASE_PATH = '/'
 
 /**
  * The first city in the shipped registry is the pilot/default city. Its
@@ -124,8 +125,8 @@ export default defineConfig({
           'tours/new-orleans-fq/tour.json',
           'tours/new-orleans-fq/route.geojson',
         ],
-        navigateFallback: `${BASE_PATH}index.html`,
-        navigateFallbackAllowlist: [/^\/haunted-walk\//],
+        navigateFallback: '/index.html',
+        navigateFallbackAllowlist: [/^\//],
         cleanupOutdatedCaches: true,
         clientsClaim: true,
         runtimeCaching: [
@@ -134,8 +135,7 @@ export default defineConfig({
             // city is opened, then served from cache so that city loads
             // offline afterwards. Only opened cities are ever stored.
             urlPattern: ({ url }: { url: URL }) =>
-              url.origin === 'https://fat-git.github.io' &&
-              url.pathname.startsWith('/haunted-walk/') &&
+              url.origin === 'https://chickennuggets.win' &&
               url.pathname.includes('/tours/') &&
               (url.pathname.endsWith('.json') || url.pathname.endsWith('.geojson')),
             handler: 'CacheFirst',
@@ -151,8 +151,7 @@ export default defineConfig({
           {
             // Stop images: same-origin and within the app base only.
             urlPattern: ({ url }: { url: URL }) =>
-              url.origin === 'https://fat-git.github.io' &&
-              url.pathname.startsWith('/haunted-walk/') &&
+              url.origin === 'https://chickennuggets.win' &&
               url.pathname.includes('/tours/') &&
               /\.(jpg|jpeg|png|webp)$/i.test(url.pathname),
             handler: 'CacheFirst',

@@ -11,7 +11,7 @@ import {
   parseCspDirectives,
 } from './check-dist-secrets.mjs'
 
-const BASE_PATH = '/haunted-walk/'
+const BASE_PATH = '/'
 
 // Assemble the 40-char leak value at runtime so the test source never
 // contains a gitleaks-matchable 40-char base64 shape.
@@ -208,8 +208,8 @@ describe('checkManifest — deployment contract', () => {
 // and the three self-contained runtime-cache matchers.
 const SW_WRAP = (body) => `define(["./workbox-x"],function(e){"use strict";${body}})`
 const SW_MATCHERS =
-  `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/haunted-walk/tours/")&&(a.pathname.endsWith(".json")||a.pathname.endsWith(".geojson")),new e.NetworkFirst({cacheName:"tour-data"}),"GET"),` +
-  `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/haunted-walk/tours/")&&/\\.(jpg|jpeg|png|webp)$/i.test(a.pathname),new e.CacheFirst({cacheName:"tour-images"}),"GET"),` +
+  `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&(a.pathname.endsWith(".json")||a.pathname.endsWith(".geojson")),new e.NetworkFirst({cacheName:"tour-data"}),"GET"),` +
+  `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&/\\.(jpg|jpeg|png|webp)$/i.test(a.pathname),new e.CacheFirst({cacheName:"tour-images"}),"GET"),` +
   `e.registerRoute(({url:a})=>"tile.openstreetmap.org"===a.hostname||a.hostname.endsWith(".tile.openstreetmap.org"),new e.CacheFirst({cacheName:"osm-tiles"}),"GET")`
 const VALID_SW = SW_WRAP(
   `e.clientsClaim(),e.precacheAndRoute([{url:"index.html",revision:"1"},{url:"tours/nola/tour.json",revision:"1"},{url:"tours/nola/route.geojson",revision:"1"}]),${SW_MATCHERS}`,
@@ -265,7 +265,7 @@ describe('checkServiceWorker', () => {
 
   it('fails when a runtime-cache matcher references outer scope', () => {
     const failures = checkServiceWorker(
-      VALID_SW.replaceAll('"/haunted-walk/tours/"', 'BASE_PATH+"tours/"'),
+      VALID_SW.replaceAll('"/tours/"', 'BASE_PATH+"tours/"'),
     )
     expect(failures.some((f) => f.includes('BASE_PATH is not defined'))).toBe(true)
   })
