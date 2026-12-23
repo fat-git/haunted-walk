@@ -54,6 +54,12 @@
       "name": "San Antonio Ghosts",
       "defaultTour": "san-antonio-ghosts",
       "description": "A self-guided walking ghost tour through the legends and lost landmarks of San Antonio's historic downtown."
+    },
+    {
+      "id": "washington-dc-georgetown",
+      "name": "Georgetown Ghosts",
+      "defaultTour": "washington-dc-georgetown-ghosts",
+      "description": "A self-guided walking tour of Georgetown's documented history and the ghost legends attached to it, staying on public sidewalks and out of secured federal property."
     }
   ]
 }
