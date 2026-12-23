@@ -43,7 +43,7 @@ jobs:
         run: npm run check:dist
 
       - name: Upload build artifact
-        uses: actions/upload-artifact@4b841a5e2975d6daadf9f93f199ac72209ed83b0 # v4.6.2
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: dist
           path: dist
@@ -70,7 +70,7 @@ jobs:
         run: npm ci
 
       - name: Download build artifact
-        uses: actions/download-artifact@612925da7a14389a6b10130b77e148f621ad1b1a # v4.4.3
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           name: dist
           path: dist
