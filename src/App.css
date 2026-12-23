@@ -1564,22 +1564,20 @@ h1 {
   flex-direction: column;
   gap: 0.1rem;
   min-width: 0;
-  flex: 1;
+  flex: 1 1 0;
 }
 
+/* Stop names and addresses in the stops sheet wrap instead of truncating,
+   matching the start screen's stop list (FAT-207). */
 .stops-current-details strong {
   font-size: 0.9rem;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  overflow-wrap: anywhere;
 }
 
 .stops-current-details span {
   font-size: 0.75rem;
   color: var(--ink-faint);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  overflow-wrap: anywhere;
 }
 
 .stops-current-badge {
