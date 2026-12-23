@@ -1030,8 +1030,9 @@ h1 {
 
 .stop-list-item {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.5rem 0.75rem;
   padding: 0.5rem 0.75rem;
   background: var(--bg-quiet);
   border-radius: 0.5rem;
@@ -1061,29 +1062,34 @@ h1 {
   display: flex;
   flex-direction: column;
   gap: 0.1rem;
+  /* Take all remaining space next to the index badge so the stop name is
+     never squeezed down to a single character by the actions (FAT-207). */
+  flex: 1 1 0;
   min-width: 0;
 }
 
+/* Stop names and addresses wrap instead of truncating: the name is the
+   primary content of the row and must always be readable. */
 .stop-details strong {
   font-size: 0.9rem;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  overflow-wrap: anywhere;
 }
 
 .stop-details span {
   font-size: 0.75rem;
   color: var(--ink-faint);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  overflow-wrap: anywhere;
 }
 
+/* On narrow (phone) screens the actions drop to their own line, indented to
+   align with the stop name, so they never compete with it for width. */
 .stop-directions {
   display: flex;
-  flex-shrink: 0;
-  gap: 0.5rem;
-  margin-left: auto;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  flex: 1 0 100%;
+  padding-left: 2.5rem;
   font-size: 0.72rem;
 }
 
@@ -1304,6 +1310,18 @@ h1 {
 
   .safety-notice {
     max-width: 32rem;
+  }
+
+  /* Wide screens: actions sit inline at the end of the stop row again. */
+  .stop-list-item {
+    flex-wrap: nowrap;
+  }
+
+  .stop-directions {
+    flex: 0 0 auto;
+    flex-wrap: nowrap;
+    padding-left: 0;
+    margin-left: auto;
   }
 }
 
