@@ -22,6 +22,14 @@ export function GpsOnboarding({
 }: GpsOnboardingProps) {
   const dialogRef = useRef<HTMLDialogElement>(null)
   const choseRef = useRef(false)
+  // The parent's handler changes identity on most renders. Read it through a
+  // ref so a re-render while the explainer is open doesn't close and reopen
+  // the dialog; that queued a native "close" event that was taken as a
+  // decline and started the tour without asking (found in FAT-214).
+  const onStartWithoutGpsRef = useRef(onStartWithoutGps)
+  useEffect(() => {
+    onStartWithoutGpsRef.current = onStartWithoutGps
+  }, [onStartWithoutGps])
 
   useEffect(() => {
     if (!isOpen) return
@@ -36,7 +44,7 @@ export function GpsOnboarding({
     // Covers Escape and any other native close path: declining the explainer
     // still starts the tour, with manual playback instead of auto-narration.
     const handleClose = () => {
-      if (!choseRef.current) onStartWithoutGps()
+      if (!choseRef.current) onStartWithoutGpsRef.current()
     }
     dialog.addEventListener('close', handleClose)
 
@@ -44,7 +52,7 @@ export function GpsOnboarding({
       dialog.removeEventListener('close', handleClose)
       dialog.close()
     }
-  }, [isOpen, onStartWithoutGps])
+  }, [isOpen])
 
   const handleEnableLocation = () => {
     choseRef.current = true

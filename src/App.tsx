@@ -99,7 +99,6 @@ function TourApp({
     isOffRoute,
     routeLoaded,
     routeError,
-    route,
     narration,
     safetyNoticeSeen,
     userPosition,
@@ -144,21 +143,54 @@ function TourApp({
 
   const [stopsOpen, setStopsOpen] = useState(false)
   const [endTourConfirming, setEndTourConfirming] = useState(false)
+  // FAT-214: the start screen comes first, with nothing to dismiss. A
+  // first-time walker sees the safety notice only after tapping Start Tour
+  // (or a stop's "Start here"); this holds which start they asked for while
+  // the notice is open. null = no start pending.
+  const [pendingStart, setPendingStart] = useState<{ stopIndex: number | null } | null>(
+    null,
+  )
 
-  const handleStartTour = () => {
+  // Begin onboarding (GPS explainer next) from a real tap. Unlocking audio
+  // here keeps narration able to play on geofence entry without a second tap.
+  const beginStart = (stopIndex: number | null) => {
     setEndTourConfirming(false)
     unlockAudio()
-    startTour()
+    if (stopIndex === null) {
+      startTour()
+    } else {
+      startTourAtStop(stopIndex)
+    }
   }
 
-  // A per-stop "Start here" tap is a real user gesture: unlock audio on the
-  // same path as Start Tour, then walk the usual onboarding (safety notice,
+  const requestStart = (stopIndex: number | null) => {
+    // A start-screen narration sample may still be speaking; the tour's own
+    // narration takes over from here.
+    if (speechSupported && speechSynthesis.speaking) speechSynthesis.cancel()
+    if (!safetyNoticeSeen) {
+      setPendingStart({ stopIndex })
+      return
+    }
+    beginStart(stopIndex)
+  }
+
+  const handleStartTour = () => requestStart(null)
+
+  // A per-stop "Start here" tap walks the same onboarding (safety notice,
   // GPS explainer) before activating at the chosen stop.
-  const handleStartAtStop = (index: number) => {
-    setEndTourConfirming(false)
-    unlockAudio()
-    startTourAtStop(index)
+  const handleStartAtStop = (index: number) => requestStart(index)
+
+  // Safety notice "Start Tour": remember it was read, then continue the
+  // start the walker asked for. "Not now" just closes it; the notice opens
+  // again on the next Start until it has been accepted.
+  const handleSafetyAccepted = () => {
+    const stopIndex = pendingStart?.stopIndex ?? null
+    setPendingStart(null)
+    dismissSafetyNotice()
+    beginStart(stopIndex)
   }
+
+  const handleSafetyCancelled = useCallback(() => setPendingStart(null), [])
 
   // Jumping mid-tour is also a user gesture; unlock so narration for the new
   // stop can play on geofence entry without a second tap.
@@ -190,7 +222,7 @@ function TourApp({
     stopTour()
   }
 
-  const showSafetyNotice = !safetyNoticeSeen && (phase === 'idle' || phase === 'ready')
+  const showSafetyNotice = pendingStart !== null && phase === 'idle'
 
   return (
     <div className="app">
@@ -198,8 +230,8 @@ function TourApp({
         {/* Safety Notice Modal */}
         <SafetyNotice
           isOpen={showSafetyNotice}
-          onDismiss={dismissSafetyNotice}
-          onStartTour={handleStartTour}
+          onDismiss={handleSafetyCancelled}
+          onStartTour={handleSafetyAccepted}
         />
 
         {/* GPS permission onboarding, before any browser prompt */}
@@ -210,7 +242,7 @@ function TourApp({
         />
 
         {/* Start Screen */}
-        {phase === 'idle' && !showSafetyNotice && (
+        {phase === 'idle' && (
           <StartScreen
             tour={tour}
             city={city}
@@ -221,7 +253,6 @@ function TourApp({
             wakeLockSupported={wakeLock.isSupported}
             speechSupported={speechSupported}
             fallbackMessage={fallbackMessage}
-            route={route}
           />
         )}
 
