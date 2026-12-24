@@ -231,6 +231,51 @@ export function checkServiceWorker(sw) {
   return failures
 }
 
+const SITE_ORIGIN = 'https://chickennuggets.win'
+
+/**
+ * FAT-213: every crawlable page (start page and each /tours/<id>/ page) must
+ * carry absolute share-image URLs, its own canonical URL, real text in #root,
+ * and the same CSP as the app. Returns failure messages.
+ */
+export function checkSeoPage(html, path) {
+  const failures = []
+  const where = path === '/' ? 'start page' : path
+  for (const name of ['og:image', 'twitter:image']) {
+    const attr = name.startsWith('og:') ? 'property' : 'name'
+    const match = new RegExp(`<meta ${attr}="${name}" content="([^"]*)"`).exec(html)
+    if (!match) failures.push(`${where}: missing ${name}`)
+    else if (!match[1].startsWith(`${SITE_ORIGIN}/`))
+      failures.push(`${where}: ${name} is not an absolute ${SITE_ORIGIN} URL`)
+  }
+  if (!html.includes(`<link rel="canonical" href="${SITE_ORIGIN}${path}" />`)) {
+    failures.push(`${where}: canonical URL is not ${SITE_ORIGIN}${path}`)
+  }
+  if (!/<div id="root"><main class="prerender">[\s\S]*?<h1>/.test(html)) {
+    failures.push(`${where}: #root has no pre-rendered text`)
+  }
+  if (html.includes('<!--seo:')) failures.push(`${where}: unfilled seo placeholder`)
+  for (const message of checkCSP(html)) failures.push(`${where}: ${message}`)
+  return failures
+}
+
+/** Sitemap must list the start page and exactly the given city ids. */
+export function checkSitemap(xml, cityIds) {
+  const failures = []
+  const locs = [...xml.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => m[1])
+  const expected = [
+    `${SITE_ORIGIN}/`,
+    ...cityIds.map((id) => `${SITE_ORIGIN}/tours/${id}/`),
+  ]
+  for (const url of expected) {
+    if (!locs.includes(url)) failures.push(`sitemap.xml is missing ${url}`)
+  }
+  if (locs.length !== expected.length) {
+    failures.push(`sitemap.xml lists ${locs.length} URLs, expected ${expected.length}`)
+  }
+  return failures
+}
+
 function walk(dir) {
   const files = []
   for (const entry of readdirSync(dir)) {
@@ -277,9 +322,50 @@ function main() {
         `check-dist: dist/index.html does not reference assets from ${BASE_PATH}`,
       )
     }
-    for (const message of checkCSP(html)) {
+    for (const message of checkSeoPage(html, '/')) {
       failures.push(`check-dist: ${message}`)
     }
+  }
+
+  const registryPath = join(DIST, 'tours', 'index.json')
+  let cityIds = []
+  if (!existsSync(registryPath)) {
+    failures.push('check-dist: dist/tours/index.json is missing')
+  } else {
+    cityIds = JSON.parse(readFileSync(registryPath, 'utf8')).cities.map((city) => city.id)
+  }
+  for (const id of cityIds) {
+    const pagePath = join(DIST, 'tours', id, 'index.html')
+    if (!existsSync(pagePath)) {
+      failures.push(`check-dist: ${relative(DIST, pagePath)} is missing`)
+      continue
+    }
+    for (const message of checkSeoPage(readFileSync(pagePath, 'utf8'), `/tours/${id}/`)) {
+      failures.push(`check-dist: ${message}`)
+    }
+    if (!existsSync(join(DIST, 'og', `${id}.jpg`))) {
+      failures.push(`check-dist: og/${id}.jpg share image is missing`)
+    }
+  }
+  if (!existsSync(join(DIST, 'og', 'site.jpg'))) {
+    failures.push('check-dist: og/site.jpg share image is missing')
+  }
+
+  const sitemapPath = join(DIST, 'sitemap.xml')
+  if (!existsSync(sitemapPath)) {
+    failures.push('check-dist: dist/sitemap.xml is missing')
+  } else {
+    for (const message of checkSitemap(readFileSync(sitemapPath, 'utf8'), cityIds)) {
+      failures.push(`check-dist: ${message}`)
+    }
+  }
+
+  const robotsPath = join(DIST, 'robots.txt')
+  if (
+    !existsSync(robotsPath) ||
+    !readFileSync(robotsPath, 'utf8').includes(`Sitemap: ${SITE_ORIGIN}/sitemap.xml`)
+  ) {
+    failures.push('check-dist: dist/robots.txt is missing or has no Sitemap line')
   }
 
   const manifestPath = join(DIST, 'manifest.webmanifest')

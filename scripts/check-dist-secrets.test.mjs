@@ -2,12 +2,14 @@ import { describe, expect, it } from 'vitest'
 import { spawnSync } from 'child_process'
 import { mkdtempSync, writeFileSync, rmSync, mkdirSync } from 'node:fs'
 import { tmpdir } from 'node:os'
-import { join, resolve } from 'node:path'
+import { dirname, join, resolve } from 'node:path'
 import {
   scanSecrets,
   checkCSP,
   checkManifest,
   checkServiceWorker,
+  checkSeoPage,
+  checkSitemap,
   parseCspDirectives,
 } from './check-dist-secrets.mjs'
 
@@ -271,6 +273,44 @@ describe('checkServiceWorker', () => {
   })
 })
 
+const ORIGIN = 'https://chickennuggets.win'
+
+function seoPage(path, extraHead = '') {
+  const csp = `<meta http-equiv="Content-Security-Policy" content="${VALID_CSP}">`
+  return `<html><head>${csp}${extraHead}
+    <link rel="canonical" href="${ORIGIN}${path}" />
+    <meta property="og:image" content="${ORIGIN}/og/x.jpg" />
+    <meta name="twitter:image" content="${ORIGIN}/og/x.jpg" />
+  </head><body><div id="root"><main class="prerender"><h1>Hi</h1></main></div></body></html>`
+}
+
+describe('checkSeoPage', () => {
+  it('passes a complete page', () => {
+    expect(checkSeoPage(seoPage('/tours/alpha/'), '/tours/alpha/')).toEqual([])
+  })
+
+  it('flags a relative og:image, wrong canonical and empty root', () => {
+    const html = seoPage('/')
+      .replace(
+        `content="${ORIGIN}/og/x.jpg" />\n    <meta name`,
+        'content="/og-image.png" />\n    <meta name',
+      )
+      .replace('<main class="prerender"><h1>Hi</h1></main>', '')
+    const failures = checkSeoPage(html, '/tours/alpha/')
+    expect(failures.some((f) => f.includes('og:image is not an absolute'))).toBe(true)
+    expect(failures.some((f) => f.includes('canonical URL'))).toBe(true)
+    expect(failures.some((f) => f.includes('no pre-rendered text'))).toBe(true)
+  })
+})
+
+describe('checkSitemap', () => {
+  it('requires the start page and every city', () => {
+    const xml = `<loc>${ORIGIN}/</loc><loc>${ORIGIN}/tours/alpha/</loc>`
+    expect(checkSitemap(xml, ['alpha'])).toEqual([])
+    expect(checkSitemap(xml, ['alpha', 'beta']).length).toBeGreaterThan(0)
+  })
+})
+
 describe('check:dist CLI end-to-end', () => {
   const SCRIPT = resolve(__dirname, 'check-dist-secrets.mjs')
 
@@ -278,6 +318,7 @@ describe('check:dist CLI end-to-end', () => {
     const dir = mkdtempSync(join(tmpdir(), 'check-dist-'))
     mkdirSync(join(dir, 'dist'), { recursive: true })
     for (const [name, content] of Object.entries(files)) {
+      mkdirSync(dirname(join(dir, 'dist', name)), { recursive: true })
       writeFileSync(join(dir, 'dist', name), content)
     }
     const result = spawnSync(process.execPath, [SCRIPT], {
@@ -288,15 +329,23 @@ describe('check:dist CLI end-to-end', () => {
   }
 
   it('exits 0 on a clean dist', () => {
-    const csp = `<meta http-equiv="Content-Security-Policy" content="${VALID_CSP}">`
     const { dir, status, output } = runWithDist({
-      'index.html': `<html><head>${csp}<link rel="stylesheet" href="${BASE_PATH}assets/index.css"></head><body></body></html>`,
+      'index.html': seoPage(
+        '/',
+        `<link rel="stylesheet" href="${BASE_PATH}assets/index.css">`,
+      ),
       'manifest.webmanifest': JSON.stringify({
         id: BASE_PATH,
         start_url: BASE_PATH,
         scope: BASE_PATH,
       }),
       'sw.js': VALID_SW,
+      'tours/index.json': JSON.stringify({ cities: [{ id: 'alpha' }] }),
+      'tours/alpha/index.html': seoPage('/tours/alpha/'),
+      'og/site.jpg': 'jpg',
+      'og/alpha.jpg': 'jpg',
+      'sitemap.xml': `<urlset><url><loc>${ORIGIN}/</loc></url><url><loc>${ORIGIN}/tours/alpha/</loc></url></urlset>`,
+      'robots.txt': `User-agent: *\nAllow: /\nSitemap: ${ORIGIN}/sitemap.xml\n`,
     })
     rmSync(dir, { recursive: true, force: true })
     expect(status).toBe(0)

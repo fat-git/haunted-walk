@@ -11,6 +11,7 @@
 import { describe, expect, it, vi, beforeEach, afterEach } from 'vitest'
 import {
   loadTour,
+  cityIdFromLocation,
   cityIdFromSearchParams,
   readSelectedCity,
   type LoadTourResult,
@@ -173,5 +174,25 @@ describe('cityIdFromSearchParams', () => {
     expect(cityIdFromSearchParams('')).toBeNull()
     expect(cityIdFromSearchParams('?other=1')).toBeNull()
     expect(cityIdFromSearchParams('?city=')).toBeNull()
+  })
+})
+
+describe('cityIdFromLocation', () => {
+  it('reads a pre-rendered city page path', () => {
+    expect(cityIdFromLocation('/tours/salem-ma/', '')).toBe('salem-ma')
+    expect(cityIdFromLocation('/tours/salem-ma', '')).toBe('salem-ma')
+    expect(cityIdFromLocation('/tours/salem-ma/index.html', '')).toBe('salem-ma')
+  })
+
+  it('keeps ?city= links working and lets them win', () => {
+    expect(cityIdFromLocation('/', '?city=beta-city')).toBe('beta-city')
+    expect(cityIdFromLocation('/tours/salem-ma/', '?city=beta-city')).toBe('beta-city')
+  })
+
+  it('ignores other paths, including tour data files', () => {
+    expect(cityIdFromLocation('/', '')).toBeNull()
+    expect(cityIdFromLocation('/tours/salem-ma/tour.json', '')).toBeNull()
+    expect(cityIdFromLocation('/tours/', '')).toBeNull()
+    expect(cityIdFromLocation('/other/salem-ma/', '')).toBeNull()
   })
 })

@@ -56,6 +56,18 @@ export function cityIdFromSearchParams(search: string): string | null {
   }
 }
 
+/**
+ * Read the city from the current URL. `?city=<id>` wins (existing share
+ * links); otherwise a pre-rendered city page path `/tours/<id>/` (FAT-213)
+ * selects that city. Returns null for any other path.
+ */
+export function cityIdFromLocation(pathname: string, search: string): string | null {
+  const fromQuery = cityIdFromSearchParams(search)
+  if (fromQuery) return fromQuery
+  const match = /^\/tours\/([a-z0-9-]+)\/?(?:index\.html)?$/.exec(pathname)
+  return match ? match[1] : null
+}
+
 export interface LoadTourResult {
   tour: Tour
   city: CityEntry

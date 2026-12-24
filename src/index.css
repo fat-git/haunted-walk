@@ -68,3 +68,30 @@ ul {
   padding: 0;
   list-style: none;
 }
+
+/*
+ * FAT-213: pre-rendered page text inside #root (crawlers, link previews and
+ * no-JS visitors). React replaces it on load.
+ */
+.prerender {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+  line-height: 1.5;
+}
+
+.prerender a {
+  color: inherit;
+}
+
+.prerender blockquote {
+  margin: 1rem 0;
+  padding-left: 1rem;
+  border-left: 3px solid currentColor;
+  opacity: 0.85;
+}
+
+.prerender-credit {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
