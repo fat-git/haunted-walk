@@ -1949,3 +1949,165 @@ h1 {
   border-left: 2px solid var(--accent-dim);
   padding-left: 0.75rem;
 }
+
+/* FAT-215: sharing, completion card, next city, install prompt */
+.share-control {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  width: 100%;
+}
+
+.share-status {
+  margin: 0;
+  min-height: 1.2em;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.share-status:empty {
+  min-height: 0;
+}
+
+.share-link-field {
+  width: 100%;
+  max-width: 22rem;
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+}
+
+.stops-bar .share-control {
+  width: auto;
+  align-items: flex-end;
+}
+
+/* The status line under "Share this stop" takes its own row in the bar. */
+.stops-bar .share-status:not(:empty) {
+  max-width: 14rem;
+  text-align: right;
+}
+
+.visually-hidden-copy {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.completion-share,
+.next-city {
+  width: 100%;
+  max-width: 22rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.completion-share h3,
+.next-city h3 {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.completion-card {
+  width: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.completion-card-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+
+.completion-card-actions:empty {
+  display: none;
+}
+
+.next-city {
+  padding: 1rem;
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+
+.next-city p {
+  margin: 0;
+}
+
+.next-city-name {
+  font-size: 1.2rem;
+}
+
+.next-city-hook {
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.next-city-stats {
+  font-size: 0.85rem;
+  color: var(--ink-faint);
+}
+
+.install-prompt {
+  position: fixed;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  z-index: 1500;
+  max-width: 28rem;
+  margin: 0 auto;
+  padding: 1rem;
+  background: var(--bg-raised);
+  border: 1px solid var(--accent);
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.install-prompt-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.install-prompt-text,
+.install-prompt-steps {
+  margin: 0 0 0.75rem;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.install-prompt-steps {
+  padding-left: 1.25rem;
+}
+
+.install-prompt-steps strong {
+  color: var(--ink);
+}
+
+.install-prompt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}

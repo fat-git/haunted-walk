@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useState, useSyncExternalStore } from 'react'
 import { TourHeader } from './components/TourHeader'
 import { Map } from './components/Map'
 import { NavigationPanel } from './components/NavigationPanel'
@@ -10,6 +10,21 @@ import { StartScreen } from './components/StartScreen'
 import { CompletedScreen } from './components/CompletedScreen'
 import { StopsSheet } from './components/StopsSheet'
 import { EndTourControl } from './components/EndTourControl'
+import { ShareButton } from './components/ShareButton'
+import { InstallPrompt } from './components/InstallPrompt'
+import { cityShareUrl, stopShareText } from './lib/share'
+import {
+  clearCapturedPrompt,
+  getCapturedPrompt,
+  installMode,
+  installPromptUsed,
+  isStandalone,
+  markInstallPrompt,
+  shouldShowInstallPrompt,
+  subscribeInstallPrompt,
+  wasInstalled,
+} from './lib/installPrompt'
+import type { TourPhase } from './hooks/useTour'
 import { useTour } from './hooks/useTour'
 import { NarrationEngine } from './lib/narration'
 import { cityIdFromLocation, loadTour, type LoadTourResult } from './lib/loadTour'
@@ -70,6 +85,89 @@ function LoadingScreen() {
         </p>
       </footer>
     </div>
+  )
+}
+
+/**
+ * FAT-215: the one-time "Add to Home Screen" prompt. It opens once the
+ * walker has moved on from the first stop of this tour run (or finished
+ * the tour), if this browser can install the app and it has never been
+ * shown before on this device.
+ */
+function InstallPromptHost({
+  phase,
+  currentStopIndex,
+}: {
+  phase: TourPhase
+  currentStopIndex: number
+}) {
+  const nativePrompt = useSyncExternalStore(
+    subscribeInstallPrompt,
+    getCapturedPrompt,
+    () => null,
+  )
+  const [state, setState] = useState<'waiting' | 'open' | 'closed'>(() =>
+    installPromptUsed() ? 'closed' : 'waiting',
+  )
+  // Stop index the current tour run started at; null when not touring.
+  const [firstStopIndex, setFirstStopIndex] = useState<number | null>(null)
+
+  const touring = phase === 'active' || phase === 'paused'
+  if (touring && firstStopIndex === null) setFirstStopIndex(currentStopIndex)
+  if (phase === 'idle' && firstStopIndex !== null) setFirstStopIndex(null)
+
+  const stopsFinished =
+    phase === 'completed' ||
+    (touring && firstStopIndex !== null && currentStopIndex !== firstStopIndex)
+      ? 1
+      : 0
+
+  const mode = installMode({
+    standalone: isStandalone() || wasInstalled(),
+    hasNativePrompt: nativePrompt !== null,
+    userAgent: typeof navigator === 'undefined' ? '' : navigator.userAgent,
+    maxTouchPoints: typeof navigator === 'undefined' ? 0 : navigator.maxTouchPoints,
+  })
+
+  if (
+    state === 'waiting' &&
+    shouldShowInstallPrompt({ mode, stopsFinished, alreadyUsed: false })
+  ) {
+    setState('open')
+  }
+
+  // Record it as soon as it is seen: it never shows again on this device,
+  // even if the walker never taps either button.
+  useEffect(() => {
+    if (state === 'open') markInstallPrompt('shown')
+  }, [state])
+
+  const handleInstall = async () => {
+    const prompt = getCapturedPrompt()
+    setState('closed')
+    if (!prompt) return
+    clearCapturedPrompt()
+    try {
+      await prompt.prompt()
+      const choice = await prompt.userChoice
+      markInstallPrompt(choice.outcome === 'accepted' ? 'installed' : 'dismissed')
+    } catch {
+      markInstallPrompt('dismissed')
+    }
+  }
+
+  const handleDismiss = () => {
+    markInstallPrompt('dismissed')
+    setState('closed')
+  }
+
+  return (
+    <InstallPrompt
+      open={state === 'open'}
+      mode={mode}
+      onInstall={handleInstall}
+      onDismiss={handleDismiss}
+    />
   )
 }
 
@@ -222,6 +320,14 @@ function TourApp({
     stopTour()
   }
 
+  // FAT-215: "Try another city" from the completion screen goes back to
+  // the start screen with that city selected.
+  const handleTryCity = (cityId: string) => {
+    stopTour()
+    onCityChange(cityId)
+    window.scrollTo?.({ top: 0 })
+  }
+
   const showSafetyNotice = pendingStart !== null && phase === 'idle'
 
   return (
@@ -273,6 +379,23 @@ function TourApp({
                 onCancel={() => setEndTourConfirming(false)}
                 onConfirm={handleEndTour}
               />
+              {currentStop && (
+                <ShareButton
+                  key={currentStop.id}
+                  label="Share this stop"
+                  className="btn btn-secondary share-stop-btn"
+                  payload={{
+                    title: `Haunted Walk: ${city.name}`,
+                    text: stopShareText(
+                      currentStop.name,
+                      currentStopIndex + 1,
+                      tour.stops.length,
+                      tour.name,
+                    ),
+                    url: cityShareUrl(city.id),
+                  }}
+                />
+              )}
               <button
                 className="btn btn-secondary stops-toggle"
                 onClick={() => setStopsOpen(true)}
@@ -356,11 +479,16 @@ function TourApp({
         {phase === 'completed' && (
           <CompletedScreen
             tour={tour}
+            city={city}
+            cities={cities}
             onRestart={handleRestart}
+            onTryCity={handleTryCity}
             progress={progress}
             rank={rank}
           />
         )}
+
+        <InstallPromptHost phase={phase} currentStopIndex={currentStopIndex} />
 
         {/* In-tour stop list for jumping to any stop */}
         <StopsSheet
