@@ -9,6 +9,7 @@ import { GpsOnboarding } from './components/GpsOnboarding'
 import { StartScreen } from './components/StartScreen'
 import { CompletedScreen } from './components/CompletedScreen'
 import { StopsSheet } from './components/StopsSheet'
+import { EndTourControl } from './components/EndTourControl'
 import { useTour } from './hooks/useTour'
 import { NarrationEngine } from './lib/narration'
 import { cityIdFromSearchParams, loadTour, type LoadTourResult } from './lib/loadTour'
@@ -142,8 +143,10 @@ function TourApp({
   } = useTour(tour)
 
   const [stopsOpen, setStopsOpen] = useState(false)
+  const [endTourConfirming, setEndTourConfirming] = useState(false)
 
   const handleStartTour = () => {
+    setEndTourConfirming(false)
     unlockAudio()
     startTour()
   }
@@ -152,6 +155,7 @@ function TourApp({
   // same path as Start Tour, then walk the usual onboarding (safety notice,
   // GPS explainer) before activating at the chosen stop.
   const handleStartAtStop = (index: number) => {
+    setEndTourConfirming(false)
     unlockAudio()
     startTourAtStop(index)
   }
@@ -174,6 +178,15 @@ function TourApp({
   }
 
   const handleRestart = () => {
+    stopTour()
+  }
+
+  // FAT-210: confirmed "End tour" returns to the city picker mid-walk.
+  // stopTour() stops narration and the extra story, clears the GPS watch,
+  // releases the wake lock, and sets the phase back to idle.
+  const handleEndTour = () => {
+    setEndTourConfirming(false)
+    setStopsOpen(false)
     stopTour()
   }
 
@@ -223,6 +236,12 @@ function TourApp({
             />
 
             <div className="stops-bar">
+              <EndTourControl
+                confirming={endTourConfirming}
+                onRequestEnd={() => setEndTourConfirming(true)}
+                onCancel={() => setEndTourConfirming(false)}
+                onConfirm={handleEndTour}
+              />
               <button
                 className="btn btn-secondary stops-toggle"
                 onClick={() => setStopsOpen(true)}
