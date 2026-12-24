@@ -143,17 +143,51 @@ export function StartScreen({
   return (
     <div className="start-screen">
       <header className="start-masthead">
-        <p className="eyebrow">Self-guided ghost walks</p>
-        <h1>Haunted Walk</h1>
-        <p className="lede">
-          Walk real streets after dark while your phone tells the history and the ghost
-          stories at each stop.
-        </p>
-        <ul className="trust-line" aria-label="About this app">
-          {TRUST_POINTS.map((point) => (
-            <li key={point}>{point}</li>
-          ))}
-        </ul>
+        {/* FAT-223: on phones and tablets the selected city's photo fills the
+            first screen behind the title, and the featured panel's copy of the
+            photo is hidden (CSS), so each layout shows one described image.
+            Wide screens hide this one and keep the side-by-side feature. */}
+        <div className="hero-media">
+          <img
+            src={imageUrl(city.id, city.card.image.src)}
+            alt={city.card.image.alt}
+            width={960}
+            height={540}
+            fetchPriority="high"
+            decoding="async"
+          />
+        </div>
+        <div className="hero-copy">
+          <p className="eyebrow">Self-guided ghost walks</p>
+          <h1>Haunted Walk</h1>
+          <p className="lede">
+            Walk real streets after dark while your phone tells the history and the ghost
+            stories at each stop.
+          </p>
+          <div className="hero-actions">
+            <p className="hero-tour">
+              <span className="hero-tour-city">{city.name}</span>
+              <span className="hero-tour-stats">{formatCardStats(city.card)}</span>
+            </p>
+            <button
+              className="btn btn-primary btn-hero"
+              onClick={onStartTour}
+              type="button"
+            >
+              Start the walk
+            </button>
+            {cities.length > 1 && (
+              <a className="hero-more" href="#city-cards-heading">
+                Or pick from {cities.length} cities
+              </a>
+            )}
+          </div>
+          <ul className="trust-line" aria-label="About this app">
+            {TRUST_POINTS.map((point) => (
+              <li key={point}>{point}</li>
+            ))}
+          </ul>
+        </div>
       </header>
 
       {fallbackMessage && (
