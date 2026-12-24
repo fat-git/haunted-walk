@@ -1,6 +1,19 @@
+import { mkdirSync, writeFileSync } from 'node:fs'
+import { join, resolve } from 'node:path'
 import react from '@vitejs/plugin-react'
-import { defineConfig, type Plugin } from 'vite'
+import { defineConfig, type Plugin, type ResolvedConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import {
+  buildSitemap,
+  cityHead,
+  cityPagePath,
+  cityRoot,
+  fillTemplate,
+  loadCityData,
+  sharePhotoCredit,
+  startHead,
+  startRoot,
+} from './scripts/seo-pages.mjs'
 
 /**
  * Cloudflare Pages serves this site from the root of its custom domain. The
@@ -64,11 +77,53 @@ function cspMetaPlugin(): Plugin {
   }
 }
 
+/**
+ * FAT-213: static, crawlable HTML. The start page gets meta tags and city text
+ * from the tour data; after the build, every city gets its own pre-rendered
+ * copy of the app shell at /tours/<city-id>/index.html, plus sitemap.xml.
+ * See scripts/seo-pages.mjs. No inline scripts or styles are added, so the
+ * CSP is unchanged.
+ */
+function seoPagesPlugin(): Plugin {
+  let config: ResolvedConfig
+  let template: string | null = null
+  return {
+    name: 'haunted-walk:seo-pages',
+    configResolved(resolved) {
+      config = resolved
+    },
+    transformIndexHtml: {
+      order: 'post',
+      handler(html) {
+        template = html
+        const cityData = loadCityData(config.publicDir)
+        return fillTemplate(html, startHead(cityData), startRoot(cityData))
+      },
+    },
+    closeBundle() {
+      if (config.command !== 'build' || !template) return
+      const outDir = resolve(config.root, config.build.outDir)
+      const cityData = loadCityData(config.publicDir)
+      for (const data of cityData) {
+        const dir = join(outDir, cityPagePath(data.city.id))
+        mkdirSync(dir, { recursive: true })
+        const credit = sharePhotoCredit(data.city.id, data.tour)
+        writeFileSync(
+          join(dir, 'index.html'),
+          fillTemplate(template, cityHead(data), cityRoot(data, credit)),
+        )
+      }
+      writeFileSync(join(outDir, 'sitemap.xml'), buildSitemap(cityData))
+    },
+  }
+}
+
 export default defineConfig({
   base: BASE_PATH,
   plugins: [
     react(),
     cspMetaPlugin(),
+    seoPagesPlugin(),
     VitePWA({
       registerType: 'autoUpdate',
       // Registration is explicit in src/main.tsx so the scope is obvious and
@@ -125,6 +180,10 @@ export default defineConfig({
           'tours/new-orleans-fq/tour.json',
           'tours/new-orleans-fq/route.geojson',
         ],
+        // Pre-rendered city pages (FAT-213) are for crawlers and link
+        // previews; once the service worker is installed, the app shell
+        // below serves those URLs and reads the city from the path.
+        globIgnores: ['tours/**/index.html'],
         navigateFallback: '/index.html',
         navigateFallbackAllowlist: [/^\//],
         cleanupOutdatedCaches: true,

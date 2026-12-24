@@ -12,7 +12,7 @@ import { StopsSheet } from './components/StopsSheet'
 import { EndTourControl } from './components/EndTourControl'
 import { useTour } from './hooks/useTour'
 import { NarrationEngine } from './lib/narration'
-import { cityIdFromSearchParams, loadTour, type LoadTourResult } from './lib/loadTour'
+import { cityIdFromLocation, loadTour, type LoadTourResult } from './lib/loadTour'
 import type { Tour, CityRegistry, CityEntry } from './types/tour'
 import './App.css'
 
@@ -370,10 +370,10 @@ function App() {
     setLoadError(null)
   }, [])
 
-  // Load tour data on mount, honoring a `?city=<id>` deep link. Setters run in
+  // Load tour data on mount, honoring a `?city=<id>` or `/tours/<id>/` deep link. Setters run in
   // `.then`/`.catch` callbacks, not directly in the effect body.
   useEffect(() => {
-    loadTour(cityIdFromSearchParams(window.location.search))
+    loadTour(cityIdFromLocation(window.location.pathname, window.location.search))
       .then(setResult)
       .catch((err) => setLoadError(err instanceof Error ? err.message : String(err)))
   }, [setResult])

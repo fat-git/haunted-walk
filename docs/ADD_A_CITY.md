@@ -336,6 +336,26 @@ To prove a failure locally, temporarily delete a stop's `sources` or its `lat`
 and `lon`, run `npm run build`, and confirm it stops before Vite builds. Restore
 the data afterwards.
 
+## 5a. Share image and city page
+
+The build pre-renders a crawlable page for every registry city at `/tours/<city-id>/`
+(title, description, walk length, stop list, story excerpt, OG tags) and lists it in
+`sitemap.xml` automatically; see `scripts/seo-pages.mjs`. `npm run check:dist` fails if a
+city has no page or no share image.
+
+The 1200x630 share image (`public/og/<city-id>.jpg`) is committed, not built in CI. After
+adding a city or changing its route, regenerate the images with any local Playwright
+install and commit `public/og/`:
+
+```sh
+PLAYWRIGHT_MODULE=/path/to/node_modules/playwright/index.js node scripts/generate-share-images.mjs
+```
+
+A city without a photo entry in `SHARE_PHOTOS` gets its walking route drawn as the image
+(credited to OpenStreetMap contributors). To use a tour photo instead, add an entry that
+points at an existing, freely licensed image from that city's `tour.json`; the credit is
+read from that entry.
+
 ## 6. Deploy and verify
 
 Merge through the normal PR gate. After the Pages deploy, run the post-deploy
