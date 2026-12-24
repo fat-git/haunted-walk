@@ -30,6 +30,9 @@ export function SafetyNotice({ isOpen, onDismiss, onStartTour }: SafetyNoticePro
     previousActiveElement.current = document.activeElement as HTMLElement
     dialog.showModal()
     dialog.focus()
+    // Open at the top: the autofocused button would otherwise scroll a tall
+    // dialog on a small phone past its title (FAT-211 F3, 320x568).
+    dialog.scrollTop = 0
 
     const handleClose = () => {
       onDismiss()

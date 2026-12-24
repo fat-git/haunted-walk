@@ -40,6 +40,9 @@ export function GpsOnboarding({
     choseRef.current = false
     dialog.showModal()
     dialog.focus()
+    // Open at the top: the autofocused button would otherwise scroll a tall
+    // dialog on a small phone past its title (FAT-211 F3, 320x568).
+    dialog.scrollTop = 0
 
     // Covers Escape and any other native close path: declining the explainer
     // still starts the tour, with manual playback instead of auto-narration.
