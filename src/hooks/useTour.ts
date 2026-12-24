@@ -331,15 +331,21 @@ export function useTour(tour: Tour): TourState & TourControls {
     initializeNarrationRef.current = initializeNarration
   }, [initializeNarration])
 
-  // Start GPS and wake lock when tour becomes active
+  // Start GPS and wake lock when tour becomes active.
+  // Depend on the stable callbacks, not the `gps`/`wakeLock` objects: those
+  // are rebuilt every render, and release() sets state, so depending on them
+  // re-ran this effect after every render on the start screen (an endless
+  // render loop, found in FAT-214).
+  const { stop: stopGps } = gps
+  const { request: requestWakeLock, release: releaseWakeLock } = wakeLock
   useEffect(() => {
     if (phase === 'active') {
-      wakeLock.request()
+      requestWakeLock()
     } else if (phase === 'idle' || phase === 'completed') {
-      gps.stop()
-      wakeLock.release()
+      stopGps()
+      releaseWakeLock()
     }
-  }, [phase, gps, wakeLock])
+  }, [phase, stopGps, requestWakeLock, releaseWakeLock])
 
   // Process GPS updates for geofence detection
   useEffect(() => {

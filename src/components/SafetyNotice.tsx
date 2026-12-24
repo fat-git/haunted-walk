@@ -1,5 +1,10 @@
 /**
- * Safety notice modal shown on first launch.
+ * Safety notice modal shown the first time a walker taps Start Tour (FAT-214:
+ * no longer on page load, so the start screen comes first).
+ *
+ * "Start Tour" accepts it and continues to the GPS explainer; "Not Now",
+ * Escape, or closing the dialog cancels the start and returns to the start
+ * screen without marking the notice as read.
  *
  * Warns about traffic, screen attention, and recommends groups at night.
  */
@@ -34,6 +39,9 @@ export function SafetyNotice({ isOpen, onDismiss, onStartTour }: SafetyNoticePro
     return () => {
       dialog.removeEventListener('close', handleClose)
       dialog.close()
+      // Back to the button that opened it (still there after "Not Now").
+      const opener = previousActiveElement.current
+      if (opener?.isConnected) opener.focus()
     }
   }, [isOpen, onDismiss])
 
@@ -90,10 +98,7 @@ export function SafetyNotice({ isOpen, onDismiss, onStartTour }: SafetyNoticePro
           </button>
           <button
             className="btn btn-primary"
-            onClick={() => {
-              onDismiss()
-              onStartTour()
-            }}
+            onClick={onStartTour}
             type="button"
             autoFocus
           >

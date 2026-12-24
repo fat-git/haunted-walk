@@ -11,6 +11,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { extname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { validateCityRegistry, validateRoute, validateTour } from './tour-schema.mjs'
+import { walkStats } from './seo-pages.mjs'
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const TOURS_DIR = join(ROOT, 'public', 'tours')
@@ -88,6 +89,38 @@ export function validateStopImages(stop, cityDir, errors) {
   })
 }
 
+/**
+ * Start-screen city card (FAT-214): the photo file exists (same rules as stop
+ * images) and the stop count, distance and minutes match what the tour and
+ * committed route say, so a card can never advertise a stale walk.
+ */
+export function checkCityCard(city, cityDir, tour, route, errors) {
+  const card = city?.card
+  if (!card || typeof card !== 'object') return
+  const label = `public/tours/index.json: cities "${city.id}".card`
+  const imageErrors = []
+  if (card.image) validateStopImages({ images: [card.image] }, cityDir, imageErrors)
+  errors.push(
+    ...imageErrors.map((error) => `${label}.${error.replace('images[0]', 'image')}`),
+  )
+
+  if (!tour || !Array.isArray(tour.stops)) return
+  const stats = walkStats(tour, route)
+  const expected = {
+    stops: tour.stops.length,
+    distanceKm: stats.distanceKm,
+    distanceMi: stats.distanceMi,
+    minutes: stats.minutes,
+  }
+  for (const [key, value] of Object.entries(expected)) {
+    if (value !== null && card[key] !== value) {
+      errors.push(
+        `${label}.${key}: is ${JSON.stringify(card[key])} but the tour and route give ${value}`,
+      )
+    }
+  }
+}
+
 function main() {
   const errors = []
   const summary = []
@@ -151,6 +184,8 @@ function main() {
     if (route !== undefined) {
       errors.push(...prefix(validateRoute(route, { cityId: city.id, tour }), routeLabel))
     }
+
+    checkCityCard(city, cityDir, tour, route, errors)
 
     if (tour !== undefined && Array.isArray(tour.stops)) {
       summary.push(`${city.id}: ${tour.stops.length} stops`)

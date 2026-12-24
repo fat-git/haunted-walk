@@ -208,7 +208,8 @@ export default defineConfig({
             },
           },
           {
-            // Stop images: same-origin and within the app base only.
+            // Stop images and the start-screen city card photos (FAT-214):
+            // same-origin and within the app base only.
             urlPattern: ({ url }: { url: URL }) =>
               url.origin === 'https://chickennuggets.win' &&
               url.pathname.includes('/tours/') &&
@@ -217,7 +218,7 @@ export default defineConfig({
             options: {
               cacheName: 'tour-images',
               expiration: {
-                maxEntries: 50,
+                maxEntries: 80,
                 maxAgeSeconds: 60 * 60 * 24 * 30,
               },
               cacheableResponse: { statuses: [0, 200] },

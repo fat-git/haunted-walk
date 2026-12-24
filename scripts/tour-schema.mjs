@@ -57,7 +57,18 @@ export const MAX_RANKS = 8
 
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 
-const CITY_KEYS = ['id', 'name', 'defaultTour', 'description']
+const CITY_KEYS = ['id', 'name', 'defaultTour', 'description', 'card']
+export const CARD_KEYS = [
+  'hook',
+  'afterDark',
+  'stops',
+  'distanceKm',
+  'distanceMi',
+  'minutes',
+  'image',
+]
+/** The one-line hook on a start-screen city card (FAT-214). */
+export const MAX_CARD_HOOK_CHARS = 90
 const REGISTRY_KEYS = ['schemaVersion', 'cities']
 const TOUR_KEYS = [
   'schemaVersion',
@@ -702,9 +713,45 @@ export function validateCityRegistry(registry) {
     if (!isNonEmptyString(city.description)) {
       errors.push(`${path}.description: must be a non-empty description`)
     }
+    errors.push(...validateCityCard(city.card, `${path}.card`))
   })
 
   return errors
+}
+
+/**
+ * The start-screen city card (FAT-214): a hook, the walk numbers, and one
+ * freely licensed photo. The numbers must match the tour and route; the build
+ * checks that in validate-tours.mjs, which can read both files.
+ */
+export function validateCityCard(card, path = 'card') {
+  const errors = []
+  if (!isPlainObject(card)) {
+    return [`${path}: must be an object with a hook, walk numbers and an image`]
+  }
+  checkAllowedKeys(card, CARD_KEYS, path, errors)
+  if (!isNonEmptyString(card.hook)) {
+    errors.push(`${path}.hook: must be a non-empty one-line hook`)
+  } else if (card.hook.length > MAX_CARD_HOOK_CHARS) {
+    errors.push(`${path}.hook: must be at most ${MAX_CARD_HOOK_CHARS} characters`)
+  }
+  if (card.afterDark !== undefined && typeof card.afterDark !== 'boolean') {
+    errors.push(`${path}.afterDark: must be true or false when present`)
+  }
+  if (!Number.isInteger(card.stops) || card.stops < 1) {
+    errors.push(`${path}.stops: must be a positive integer`)
+  }
+  for (const key of ['distanceKm', 'distanceMi', 'minutes']) {
+    if (typeof card[key] !== 'number' || !Number.isFinite(card[key]) || card[key] <= 0) {
+      errors.push(`${path}.${key}: must be a positive number`)
+    }
+  }
+  if (card.image === undefined) {
+    errors.push(`${path}.image: is required`)
+  } else {
+    errors.push(...validateImages([card.image], `${path}.image`))
+  }
+  return errors.map((error) => error.replace(`${path}.image[0]`, `${path}.image`))
 }
 
 export function validateRoute(route, options = {}) {

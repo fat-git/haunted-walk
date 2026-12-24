@@ -43,9 +43,45 @@ data/osm/<city-id>.json
 - `id` is the directory name under `public/tours/`.
 - `defaultTour` is the `id` of the tour in that directory's `tour.json`.
 - Adding a city is exactly one new object in this array. Do not add a code path.
+- Every city also needs a `card` for the start screen (see below).
 
 A directory with no registry line fails the validator, and a registry line with
 no directory fails the validator. That keeps the two in step.
+
+### The start-screen card (`card`)
+
+The start screen shows every city as a card (FAT-214), so each registry line
+carries one:
+
+```json
+"card": {
+  "hook": "Room 441 at the Congress Plaza, and the alley Chicagoans call Death Alley.",
+  "afterDark": true,
+  "stops": 7,
+  "distanceKm": 2.4,
+  "distanceMi": 1.5,
+  "minutes": 40,
+  "image": {
+    "src": "card.jpg",
+    "alt": "What is visible in the photo",
+    "credit": "Photographer as named on Commons",
+    "license": "CC-BY-SA-4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:..."
+  }
+}
+```
+
+- `hook`: one line, at most 90 characters. Keep legends framed as legends, and
+  do not promise ghosts on a history-only tour.
+- `afterDark`: set it only when the tour describes itself as an evening walk.
+- `stops`, `distanceKm`, `distanceMi`, `minutes`: copy them from the tour and
+  route. Compute the route first (step 4). The validator recomputes them, using
+  the same formula as the in-app estimate and the city page, and prints the
+  correct value for any number that doesn't match.
+- `image`: one photo of a stop on the walk. It follows the same license,
+  credit and size rules as stop images (see Images below). Save it as
+  `public/tours/<city-id>/card.jpg`, 960×540, under 150 KB. The start screen
+  credits it under the city's photo and in the "Photo credits" list.
 
 ## 3. Write `tour.json`
 

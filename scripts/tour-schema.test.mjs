@@ -5,6 +5,8 @@ import { describe, expect, it } from 'vitest'
 import {
   calculateNarrationSeconds,
   LEGEND_LABELS,
+  MAX_CARD_HOOK_CHARS,
+  validateCityCard,
   validateCityRegistry,
   validateImages,
   validateProgress,
@@ -473,5 +475,61 @@ describe('tour progress config', () => {
         tourOptions,
       ).some((e) => e.includes('same length')),
     ).toBe(true)
+  })
+})
+
+describe('city card (FAT-214)', () => {
+  const withCard = (card) => {
+    const copy = clone(registry)
+    copy.cities[0].card = card
+    return validateCityRegistry(copy)
+  }
+
+  it('every shipped city has a valid card', () => {
+    for (const shipped of registry.cities) {
+      expect(validateCityCard(shipped.card, shipped.id)).toEqual([])
+    }
+  })
+
+  it('requires a card on every city', () => {
+    expect(withCard(undefined).join('\n')).toContain('cities[0].card: must be an object')
+  })
+
+  it('rejects a missing or overlong hook', () => {
+    const card = clone(city.card)
+    card.hook = ''
+    expect(withCard(card).join('\n')).toContain('.card.hook: must be a non-empty')
+    card.hook = 'x'.repeat(MAX_CARD_HOOK_CHARS + 1)
+    expect(withCard(card).join('\n')).toContain(
+      `.card.hook: must be at most ${MAX_CARD_HOOK_CHARS} characters`,
+    )
+  })
+
+  it('rejects bad walk numbers and a non-boolean afterDark', () => {
+    const card = clone(city.card)
+    card.stops = 0
+    card.minutes = -5
+    card.afterDark = 'yes'
+    const errors = withCard(card).join('\n')
+    expect(errors).toContain('.card.stops: must be a positive integer')
+    expect(errors).toContain('.card.minutes: must be a positive number')
+    expect(errors).toContain('.card.afterDark: must be true or false')
+  })
+
+  it('applies the stop-image license and attribution rules to the photo', () => {
+    const card = clone(city.card)
+    card.image.license = 'CC-BY-NC-4.0'
+    card.image.sourceUrl = 'https://example.com/photo.jpg'
+    const errors = withCard(card).join('\n')
+    expect(errors).toContain('.card.image.license: must be one of')
+    expect(errors).toContain('.card.image.sourceUrl: must be an https URL')
+    delete card.image
+    expect(withCard(card).join('\n')).toContain('.card.image: is required')
+  })
+
+  it('rejects unknown card keys', () => {
+    const card = clone(city.card)
+    card.rating = 5
+    expect(withCard(card).join('\n')).toContain('rating')
   })
 })

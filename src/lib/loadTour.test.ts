@@ -16,7 +16,7 @@ import {
   readSelectedCity,
   type LoadTourResult,
 } from './loadTour'
-import type { CityRegistry, Tour } from '../types/tour'
+import type { CityCard, CityRegistry, Tour } from '../types/tour'
 
 const ALPHA_TOUR: Tour = {
   schemaVersion: 1,
@@ -36,6 +36,21 @@ const BETA_TOUR: Tour = {
   stops: [],
 } as Tour
 
+const TEST_CARD: CityCard = {
+  hook: 'A test hook.',
+  stops: 1,
+  distanceKm: 1,
+  distanceMi: 0.6,
+  minutes: 10,
+  image: {
+    src: 'card.jpg',
+    alt: 'A test photo.',
+    credit: 'Tester',
+    license: 'CC0',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Test.jpg',
+  },
+}
+
 const REGISTRY: CityRegistry = {
   schemaVersion: 1,
   cities: [
@@ -44,12 +59,14 @@ const REGISTRY: CityRegistry = {
       name: 'Alpha City',
       defaultTour: 'alpha-tour',
       description: 'First city',
+      card: TEST_CARD,
     },
     {
       id: 'beta-city',
       name: 'Beta City',
       defaultTour: 'beta-tour',
       description: 'Second city',
+      card: TEST_CARD,
     },
   ],
 }
@@ -129,6 +146,7 @@ describe('loadTour city selection', () => {
           name: 'Alpha City',
           defaultTour: 'does-not-exist',
           description: 'x',
+          card: TEST_CARD,
         },
       ],
     }

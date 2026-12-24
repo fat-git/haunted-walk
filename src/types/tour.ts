@@ -111,11 +111,31 @@ export interface Tour {
 /** Backwards-compatible name for the tour file as a whole. */
 export type TourMetadata = Tour
 
+/**
+ * Start-screen city card (FAT-214). The walk numbers are copied from the tour
+ * and route so the start screen can show every city without loading them all;
+ * the build (`validate-tours.mjs`) fails if they drift.
+ */
+export interface CityCard {
+  /** One line that sells the walk; at most 90 characters. */
+  hook: string
+  /** The tour describes itself as an evening walk. */
+  afterDark?: boolean
+  stops: number
+  distanceKm: number
+  distanceMi: number
+  /** Walking plus narration, rounded to 5 minutes (same as the in-app estimate). */
+  minutes: number
+  /** One freely licensed photo; `src` is relative to the city's tour folder. */
+  image: Image
+}
+
 export interface CityEntry {
   id: string
   name: string
   defaultTour: string
   description: string
+  card: CityCard
 }
 
 export interface CityRegistry {

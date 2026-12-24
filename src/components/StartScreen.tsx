@@ -9,10 +9,16 @@
  * FAT-49: a voice picker and Speed control so the walker can soften the
  * delivery before the walk. Both persist in localStorage; both are hidden
  * when the device exposes no voices (keep the FAT-43 behavior).
+ *
+ * FAT-214: the screen sells the tour before asking for anything. It opens
+ * with a trust line, the selected city (photo, hook, walk numbers, a spoken
+ * sample of stop 1 and Start Tour), then a card for every city. Nothing on
+ * this screen asks for a permission; the safety notice and GPS explainer
+ * come after Start Tour.
  */
 
-import { useEffect, useState } from 'react'
-import type { Tour, CityEntry, RouteFile } from '../types/tour'
+import { useEffect, useRef, useState } from 'react'
+import type { Tour, CityEntry } from '../types/tour'
 import { appleMapsDirectionsUrl, googleMapsDirectionsUrl } from '../lib/mapsLinks'
 import {
   DEFAULT_NARRATION_CONFIG,
@@ -29,7 +35,10 @@ import {
   type AudioCheckResult,
   type VoiceOption,
 } from '../lib/narration'
-import { estimateTourMinutes } from '../lib/tourEstimate'
+import { imageUrl } from '../lib/tourPaths'
+import { CityCards, PhotoCredit } from './CityCards'
+import { TRUST_POINTS, formatCardStats } from '../lib/cityCard'
+import { SamplePlayer } from './SamplePlayer'
 
 interface StartScreenProps {
   tour: Tour
@@ -41,8 +50,6 @@ interface StartScreenProps {
   wakeLockSupported: boolean
   speechSupported: boolean
   fallbackMessage: string | null
-  /** The committed precomputed route for the selected city, when loaded. */
-  route?: RouteFile | null
 }
 
 export function StartScreen({
@@ -55,7 +62,6 @@ export function StartScreen({
   wakeLockSupported,
   speechSupported,
   fallbackMessage,
-  route,
 }: StartScreenProps) {
   const [audioCheck, setAudioCheck] = useState<AudioCheckResult | null>(null)
   const [checkingAudio, setCheckingAudio] = useState(false)
@@ -92,10 +98,24 @@ export function StartScreen({
     }
   }, [speechSupported])
 
-  // Data-driven estimate: committed route maneuver time + narration at 150 wpm,
-  // rounded to the nearest 5 minutes. Falls back to stops x 8 min when the
-  // route has not loaded yet. Computed per city from the selected city's data.
-  const estimateMinutes = route == null ? null : estimateTourMinutes(tour, route)
+  // Choosing a card loads that city; once it has loaded, move focus (and the
+  // view) to the selected-city panel so the walker sees what they picked.
+  const featuredHeadingRef = useRef<HTMLHeadingElement>(null)
+  const focusFeaturedOnLoad = useRef(false)
+  useEffect(() => {
+    if (!focusFeaturedOnLoad.current) return
+    focusFeaturedOnLoad.current = false
+    featuredHeadingRef.current?.focus()
+  }, [city.id])
+
+  const handleSelectCity = (cityId: string) => {
+    if (cityId === city.id) {
+      featuredHeadingRef.current?.focus()
+      return
+    }
+    focusFeaturedOnLoad.current = true
+    onCityChange(cityId)
+  }
 
   const handleTestAudio = async () => {
     setCheckingAudio(true)
@@ -122,23 +142,19 @@ export function StartScreen({
 
   return (
     <div className="start-screen">
-      {cities.length > 1 && (
-        <div className="city-picker" role="region" aria-label="Choose a city">
-          <label htmlFor="city-picker">City</label>
-          <select
-            id="city-picker"
-            value={city.id}
-            onChange={(event) => onCityChange(event.target.value)}
-            aria-label="Choose city"
-          >
-            {cities.map((candidate) => (
-              <option key={candidate.id} value={candidate.id}>
-                {candidate.name}
-              </option>
-            ))}
-          </select>
-        </div>
-      )}
+      <header className="start-masthead">
+        <p className="eyebrow">Self-guided ghost walks</p>
+        <h1>Haunted Walk</h1>
+        <p className="lede">
+          Walk real streets after dark while your phone tells the history and the ghost
+          stories at each stop.
+        </p>
+        <ul className="trust-line" aria-label="About this app">
+          {TRUST_POINTS.map((point) => (
+            <li key={point}>{point}</li>
+          ))}
+        </ul>
+      </header>
 
       {fallbackMessage && (
         <p className="fallback-banner" role="status" aria-live="polite">
@@ -146,22 +162,58 @@ export function StartScreen({
         </p>
       )}
 
-      <header className="tour-header">
-        <h2>{tour.name}</h2>
-        <p className="tour-description">{tour.description}</p>
-        <div className="tour-stats">
-          <span>{tour.stops.length} stops</span>
-          <span>·</span>
-          <span>
-            {estimateMinutes != null
-              ? `~${estimateMinutes} min`
-              : `~${Math.round(tour.stops.length * 8)} min walk`}
-          </span>
+      <section className="featured-city" aria-labelledby="featured-city-name">
+        <figure className="featured-photo">
+          <img
+            src={imageUrl(city.id, city.card.image.src)}
+            alt={city.card.image.alt}
+            width={960}
+            height={540}
+            fetchPriority="high"
+            decoding="async"
+          />
+          <figcaption className="photo-credit">
+            <PhotoCredit city={city} />
+          </figcaption>
+        </figure>
+
+        <div className="featured-body">
+          <header className="tour-header">
+            <p className="eyebrow">{city.name}</p>
+            <h2 id="featured-city-name" ref={featuredHeadingRef} tabIndex={-1}>
+              {tour.name}
+            </h2>
+            <p className="featured-hook">{city.card.hook}</p>
+            <p className="tour-stats">
+              <span>{formatCardStats(city.card)}</span>
+              {city.card.afterDark && (
+                <span className="city-card-tag after-dark">Best after dark</span>
+              )}
+            </p>
+            <p className="tour-description">{tour.description}</p>
+          </header>
+
+          <SamplePlayer key={tour.id} tour={tour} speechSupported={speechSupported} />
+
+          <button
+            className="btn btn-primary btn-start"
+            onClick={onStartTour}
+            type="button"
+          >
+            Start Tour
+          </button>
+          <p className="start-hint">
+            Next: a short safety note, then you choose whether to share your location.
+          </p>
         </div>
-      </header>
+      </section>
+
+      {cities.length > 1 && (
+        <CityCards cities={cities} selectedCityId={city.id} onSelect={handleSelectCity} />
+      )}
 
       <div className="start-preview">
-        <h3>Stops on this tour</h3>
+        <h3>Stops on this tour ({tour.stops.length})</h3>
         <ul className="stop-list">
           {tour.stops.map((stop, index) => (
             <li key={stop.id} className="stop-list-item">
@@ -201,149 +253,111 @@ export function StartScreen({
         </ul>
       </div>
 
-      <div className="feature-badges" role="list" aria-label="Tour features">
-        <div className="feature-badge" role="listitem">
-          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-            <path
-              d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"
-              fill="currentColor"
-            />
-          </svg>
-          <span>GPS-guided</span>
-        </div>
-        <div className="feature-badge" role="listitem">
-          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-            <path
-              d="M12 14c1.66 0 2.99-1.34 2.99-3L15 5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5.3-3c0 3-2.54 5.1-5.3 5.1S6.7 14 6.7 11H5c0 3.41 2.72 6.23 6 6.72V21h2v-3.28c3.28-.48 6-3.3 6-6.72h-1.7z"
-              fill="currentColor"
-            />
-          </svg>
-          <span>Auto-narration</span>
-        </div>
-        <div className="feature-badge" role="listitem">
-          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-            <path
-              d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"
-              fill="currentColor"
-            />
-          </svg>
-          <span>Wake Lock</span>
-        </div>
-        <div className="feature-badge" role="listitem">
-          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-            <path
-              d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"
-              fill="currentColor"
-            />
-          </svg>
-          <span>Offline-first</span>
-        </div>
-      </div>
-
-      <div className="capability-status" role="status" aria-live="polite">
-        <div className={`capability ${speechSupported ? 'supported' : 'unsupported'}`}>
-          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
-            {speechSupported ? (
-              <path
-                d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"
-                fill="currentColor"
-              />
-            ) : (
-              <path
-                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"
-                fill="currentColor"
-              />
-            )}
-          </svg>
-          <span>{speechSupported ? 'Speech ready' : 'Speech unsupported'}</span>
-        </div>
-        <div className={`capability ${wakeLockSupported ? 'supported' : 'unsupported'}`}>
-          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
-            {wakeLockSupported ? (
-              <path
-                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"
-                fill="currentColor"
-              />
-            ) : (
-              <path
-                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"
-                fill="currentColor"
-              />
-            )}
-          </svg>
-          <span>{wakeLockSupported ? 'Wake Lock ready' : 'Wake Lock unsupported'}</span>
-        </div>
-      </div>
-
-      <button className="btn btn-primary btn-start" onClick={onStartTour} type="button">
-        Start Tour
-      </button>
-
-      <div className="audio-check">
-        <button
-          className="btn btn-secondary audio-check-button"
-          onClick={handleTestAudio}
-          disabled={!speechSupported || checkingAudio}
-          type="button"
-        >
-          {checkingAudio ? 'Testing audio…' : 'Test audio'}
-        </button>
-        {audioCheck && (
-          <p className="audio-check-result" role="status" aria-live="polite">
-            {formatAudioCheck(audioCheck)}
-          </p>
-        )}
-        {!speechSupported && (
-          <p className="audio-check-hint">
-            This browser cannot speak. Narration needs Safari (iOS) or Chrome (Android).
-          </p>
-        )}
-      </div>
-
-      {voiceOptions !== null && voiceOptions.length > 0 && (
-        <div className="voice-settings">
-          <label className="voice-settings-label" htmlFor="voice-picker">
-            Voice
-          </label>
-          <select
-            id="voice-picker"
-            className="voice-picker"
-            value={selectedVoiceURI}
-            onChange={handleVoiceChange}
-          >
-            {voiceOptions.map((option) => (
-              <option key={option.voice.voiceURI} value={option.voice.voiceURI}>
-                {option.name}
-              </option>
-            ))}
-          </select>
-
-          <div className="voice-settings-row">
-            <span className="voice-settings-label" id="speed-label">
-              Speed
-            </span>
-            <div className="speed-control" role="group" aria-labelledby="speed-label">
-              {SPEED_OPTIONS.map((option) => (
-                <button
-                  key={option}
-                  type="button"
-                  className={`speed-option${speed === option ? ' active' : ''}`}
-                  aria-pressed={speed === option}
-                  onClick={() => handleSpeedChange(option)}
-                >
-                  {option.toFixed(1)}×
-                </button>
-              ))}
-            </div>
+      <details className="audio-settings">
+        <summary>Voice, speed and sound check</summary>
+        <div className="capability-status" role="status" aria-live="polite">
+          <div className={`capability ${speechSupported ? 'supported' : 'unsupported'}`}>
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+              {speechSupported ? (
+                <path
+                  d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"
+                  fill="currentColor"
+                />
+              ) : (
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"
+                  fill="currentColor"
+                />
+              )}
+            </svg>
+            <span>{speechSupported ? 'Speech ready' : 'Speech unsupported'}</span>
           </div>
-
-          <p className="voice-settings-hint">
-            Tip: iPhone — Settings › Accessibility › Spoken Content › Voices has
-            higher-quality voices you can download. Android — check Settings ›
-            Text-to-speech.
-          </p>
+          <div
+            className={`capability ${wakeLockSupported ? 'supported' : 'unsupported'}`}
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+              {wakeLockSupported ? (
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"
+                  fill="currentColor"
+                />
+              ) : (
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"
+                  fill="currentColor"
+                />
+              )}
+            </svg>
+            <span>{wakeLockSupported ? 'Wake Lock ready' : 'Wake Lock unsupported'}</span>
+          </div>
         </div>
-      )}
+
+        <div className="audio-check">
+          <button
+            className="btn btn-secondary audio-check-button"
+            onClick={handleTestAudio}
+            disabled={!speechSupported || checkingAudio}
+            type="button"
+          >
+            {checkingAudio ? 'Testing audio…' : 'Test audio'}
+          </button>
+          {audioCheck && (
+            <p className="audio-check-result" role="status" aria-live="polite">
+              {formatAudioCheck(audioCheck)}
+            </p>
+          )}
+          {!speechSupported && (
+            <p className="audio-check-hint">
+              This browser cannot speak. Narration needs Safari (iOS) or Chrome (Android).
+            </p>
+          )}
+        </div>
+
+        {voiceOptions !== null && voiceOptions.length > 0 && (
+          <div className="voice-settings">
+            <label className="voice-settings-label" htmlFor="voice-picker">
+              Voice
+            </label>
+            <select
+              id="voice-picker"
+              className="voice-picker"
+              value={selectedVoiceURI}
+              onChange={handleVoiceChange}
+            >
+              {voiceOptions.map((option) => (
+                <option key={option.voice.voiceURI} value={option.voice.voiceURI}>
+                  {option.name}
+                </option>
+              ))}
+            </select>
+
+            <div className="voice-settings-row">
+              <span className="voice-settings-label" id="speed-label">
+                Speed
+              </span>
+              <div className="speed-control" role="group" aria-labelledby="speed-label">
+                {SPEED_OPTIONS.map((option) => (
+                  <button
+                    key={option}
+                    type="button"
+                    className={`speed-option${speed === option ? ' active' : ''}`}
+                    aria-pressed={speed === option}
+                    onClick={() => handleSpeedChange(option)}
+                  >
+                    {option.toFixed(1)}×
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <p className="voice-settings-hint">
+              Tip: iPhone — Settings › Accessibility › Spoken Content › Voices has
+              higher-quality voices you can download. Android — check Settings ›
+              Text-to-speech.
+            </p>
+          </div>
+        )}
+      </details>
 
       <p className="footer-note">
         Map data ©{' '}
@@ -352,6 +366,18 @@ export function StartScreen({
         </a>{' '}
         contributors
       </p>
+      {cities.length > 1 && (
+        <details className="photo-credits">
+          <summary>Photo credits</summary>
+          <ul>
+            {cities.map((candidate) => (
+              <li key={candidate.id}>
+                <PhotoCredit city={candidate} withCity />
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
     </div>
   )
 }

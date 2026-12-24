@@ -66,7 +66,9 @@ export function useWakeLock(): WakeLockState & WakeLockControls {
         // Ignore release errors
       }
     }
-    setState((s) => ({ ...s, isActive: false }))
+    // Keep the same state object when nothing changed, so a release while
+    // already inactive does not trigger a re-render.
+    setState((s) => (s.isActive ? { ...s, isActive: false } : s))
   }, [])
 
   // Re-acquire on visibility change (when tab becomes visible again)
