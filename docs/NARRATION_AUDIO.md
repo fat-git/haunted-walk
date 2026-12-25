@@ -10,7 +10,7 @@ Web Speech voice.
 
 | Field    | Value                                                                                               |
 | -------- | --------------------------------------------------------------------------------------------------- |
-| Narrator | _pending board choice on FAT-227_ (render script default: `am_michael`)                             |
+| Narrator | Kokoro `am_michael` (US male), speed 0.92, chosen by the board on FAT-227 (2026-12-25)              |
 | Model    | Kokoro-82M (`kokoro-v1.0.onnx`, `voices-v1.0.bin`) via `kokoro-onnx`                                |
 | Licence  | Apache-2.0: commercial use and redistribution allowed, including of generated audio                 |
 | Source   | https://huggingface.co/hexgrad/Kokoro-82M, ONNX export: https://github.com/thewh1teagle/kokoro-onnx |
