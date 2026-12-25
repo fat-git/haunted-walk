@@ -24,6 +24,69 @@
         "https://en.wikipedia.org/wiki/Congress_Plaza_Hotel",
         "https://www.architecture.org/news/historic-chicago/5-haunted-places-in-chicago/",
         "https://cornerstonemansion.com/unlocking-room-441-s-secrets-congress-plaza-hauntings/"
+      ],
+      "funFacts": [
+        {
+          "text": "The hotel opened in 1893 as the Auditorium Annex, designed by Clinton J. Warren, and was linked to the Auditorium Building by a marble-lined underground passage called Peacock Alley.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Congress_Plaza_Hotel"
+        },
+        {
+          "text": "Presidents from Grover Cleveland through Franklin Roosevelt stayed here, and Theodore Roosevelt spoke from his balcony to a crowd in Grant Park during the 1912 Republican convention.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Congress_Plaza_Hotel"
+        },
+        {
+          "text": "Room 441 sits in the South Tower, built during the 1902 to 1907 expansions, so stories placing the room in the 1890s cannot be true.",
+          "kind": "fact",
+          "sourceUrl": "https://cornerstonemansion.com/unlocking-room-441-s-secrets-congress-plaza-hauntings/"
+        },
+        {
+          "text": "Legend says a shadowy woman stands by the bed in Room 441 and pulls at the covers; no documented death explains her, and the hotel does not sell it as a special room.",
+          "kind": "legend",
+          "sourceUrl": "https://cornerstonemansion.com/unlocking-room-441-s-secrets-congress-plaza-hauntings/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What was the Congress Plaza Hotel named when it opened in 1893?",
+          "options": [
+            "The Congress Hotel",
+            "Auditorium Annex",
+            "The Palmer Annex",
+            "Peacock Hotel"
+          ],
+          "answerIndex": 1,
+          "explanation": "It opened as the Auditorium Annex, built to house visitors to the 1893 World’s Columbian Exposition."
+        },
+        {
+          "question": "According to legend, which room is said to be the hotel’s most haunted?",
+          "options": ["Room 441", "Room 1408", "The Gold Room", "Room 1912"],
+          "answerIndex": 0,
+          "explanation": "Legend points to Room 441, where guests report a shadowy woman at the foot of the bed — a legend, not documented fact."
+        }
+      ],
+      "extraStory": {
+        "text": "The Congress Plaza Hotel opened in 1893 as the Auditorium Annex, built to house visitors to the World’s Columbian Exposition and linked to the Auditorium Building across Michigan Avenue by a marble-lined underground passage called Peacock Alley. Presidents from Grover Cleveland through Franklin Roosevelt stayed here, and Theodore Roosevelt spoke from his balcony to a crowd in Grant Park in 1912. The hotel is frequently claimed to be one of the most haunted buildings in Chicago. Legend says Room 441 is its most active room, where a shadowy woman pulls at the covers; no documented death explains her, and the room sits in a tower built years after the stories are often set. Keep the history and the haunting in separate pockets: the presidents are documented, the woman in Room 441 is a legend."
+      },
+      "challenge": "From the sidewalk, find the hotel’s Michigan Avenue entrance and count the window rows up to the fourth floor, where legend places Room 441.",
+      "lookFor": "Look for the porte-cochère and Grant Park entrance on the Michigan Avenue facade, and the rows of windows above the sidewalk.",
+      "discuss": "Why do you think hotels keep famous ghost legends alive even when no record supports them?",
+      "images": [
+        {
+          "src": "images/congress-plaza-hotel-1.jpg",
+          "alt": "The Congress Plaza Hotel’s stone facade and entrance along South Michigan Avenue, with rows of windows above the sidewalk.",
+          "credit": "Ken Lund",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Congress_Plaza_Hotel,_Chicago,_Illinois_(9181731878).jpg"
+        },
+        {
+          "src": "images/congress-plaza-hotel-2.jpg",
+          "alt": "The Congress Plaza Hotel exterior on Michigan Avenue, seen from across the street.",
+          "credit": "ajay_suresh",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Congress_Plaza_Hotel_-_Chicago_(51575327714).jpg"
+        }
       ]
     },
     {
@@ -40,7 +103,75 @@
       },
       "geofenceRadiusM": 30,
       "narration": "The Auditorium Building rises beside you, a ten-story stone tower with a seventeen-story corner tower. Built between 1887 and 1889, it was designed by Adler & Sullivan, the partnership of Dankmar Adler and Louis Sullivan, with a young Frank Lloyd Wright on the drafting team. Chicago businessman Ferdinand Peck formed the Chicago Auditorium Association to create a permanent opera house after the success of the 1885 Grand Opera Festival, which drew 115,000 attendees. The building combined a 4,200-seat theatre, a 400-room hotel, and offices — a mixed-use skyscraper before the term existed. President Benjamin Harrison dedicated it on December 9, 1889, and opera star Adelina Patti sang Home Sweet Home at the opening. The theatre hosted Enrico Caruso, Amelita Galli-Curci, and Nellie Melba, among others. The hotel closed in 1941, briefly served as a servicemen's center during World War II, and was taken over by Roosevelt University in 1946, which converted the offices and hotel into classrooms. The Auditorium Theatre still operates today. The building is a National Historic Landmark and a Chicago Landmark. From here, walk north about four hundred metres on Michigan Avenue to the Palmer House Hilton.",
-      "sources": ["https://en.wikipedia.org/wiki/Auditorium_Building"]
+      "sources": ["https://en.wikipedia.org/wiki/Auditorium_Building"],
+      "funFacts": [
+        {
+          "text": "Adler & Sullivan built it between 1887 and 1889, and a young Frank Lloyd Wright, who joined the firm that year, helped work on the design.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Auditorium_Building"
+        },
+        {
+          "text": "President Benjamin Harrison dedicated the building on December 9, 1889, with about 5,000 people inside and 10,000 outside, and Adelina Patti sang Home Sweet Home.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Auditorium_Building"
+        },
+        {
+          "text": "The 4,200-seat theatre presented up to 38 operas a year and hosted Enrico Caruso, Amelita Galli-Curci and Nellie Melba.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Auditorium_Building"
+        },
+        {
+          "text": "Roosevelt University bought most of the building in 1946 for $400,000, after the hotel closed in 1941 and its rooms served as a World War II servicemen’s center.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Auditorium_Building"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which famous architect worked on the Auditorium Building as a young member of Adler & Sullivan’s team?",
+          "options": [
+            "Louis Sullivan",
+            "Frank Lloyd Wright",
+            "Daniel Burnham",
+            "Mies van der Rohe"
+          ],
+          "answerIndex": 1,
+          "explanation": "Frank Lloyd Wright joined Adler & Sullivan while the building was being designed and helped work on it."
+        },
+        {
+          "question": "What did the Auditorium Building combine when it opened?",
+          "options": [
+            "A theatre, hotel and offices",
+            "A library and museum",
+            "A bank and shops",
+            "A church and school"
+          ],
+          "answerIndex": 0,
+          "explanation": "It was a mixed-use skyscraper before the term existed: a 4,200-seat theatre, a 400-room hotel, and office suites."
+        }
+      ],
+      "extraStory": {
+        "text": "The Auditorium Building was designed by Dankmar Adler and Louis Sullivan and built between 1887 and 1889, with a young Frank Lloyd Wright helping on the design. Chicago businessman Ferdinand Peck formed a syndicate to build a permanent opera house after the 1885 Grand Opera Festival drew 115,000 attendees, and the result combined a 4,200-seat theatre, a 400-room hotel and offices. President Benjamin Harrison dedicated it on December 9, 1889, and Adelina Patti sang Home Sweet Home. The theatre presented dozens of operas a year and hosted stars like Enrico Caruso and Nellie Melba. The hotel closed in 1941, the building served briefly as a World War II servicemen’s center, and Roosevelt University took over in 1946, turning offices and hotel rooms into classrooms. The Auditorium Theatre still operates today, and the building is both a National Historic Landmark and a Chicago Landmark."
+      },
+      "challenge": "From the sidewalk, find the great arched entrance and count the stories of the corner tower above it.",
+      "lookFor": "Look for the great rounded arch of the Michigan Avenue entrance and the seventeen-story corner tower rising above it.",
+      "discuss": "A theatre, a hotel and offices in one 1889 building — what does that tell you about how Chicago saw its future?",
+      "images": [
+        {
+          "src": "images/auditorium-building-1.jpg",
+          "alt": "The Auditorium Building’s stone facade and arched Michigan Avenue entrance, seen from the sidewalk.",
+          "credit": "Warren LeMay",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auditorium_Building,_Michigan_Avenue,_Chicago,_IL.jpg"
+        },
+        {
+          "src": "images/auditorium-building-2.jpg",
+          "alt": "A closer view of the Auditorium Building’s Romanesque facade and tower on Michigan Avenue in November 2023.",
+          "credit": "Warren LeMay",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auditorium_Building,_Michigan_Avenue,_Chicago,_IL;_Nov._2023_(54190470597).jpg"
+        }
+      ]
     },
     {
       "id": "palmer-house",
@@ -56,7 +187,70 @@
       },
       "geofenceRadiusM": 30,
       "narration": "The Palmer House Hilton is the third hotel of this name on this site, and it claims to be the longest continuously operating hotel in North America. Potter Palmer built the first Palmer House in 1870 at State and Quincy as a wedding present for his bride, Bertha Honoré. It burned one year later in the Great Chicago Fire of October 9, 1871. The second Palmer House, designed by John M. Van Osdel, opened in 1875 and was advertised as the World's Only Fire Proof Hotel. It hosted Mark Twain, Oscar Wilde, Sarah Bernhardt, and five U.S. presidents. An 1895 meeting here founded the Big Ten Conference. The current 25-story building, designed by Holabird & Roche, opened in 1925 with 2,268 rooms, briefly the world's largest hotel. Conrad Hilton bought it in 1945 for $20 million. The hotel's Empire Room presented Frank Sinatra, Ella Fitzgerald, Louis Armstrong, Judy Garland, and countless others. The chocolate brownie was invented here for the 1893 World's Columbian Exposition. The hotel closed in 2020 during the COVID-19 pandemic, faced foreclosure, and reopened in June 2021 after upgrades. The Palmer House is a Chicago Landmark. From here, walk northeast about four hundred metres on Monroe and Washington Streets to the Chicago Cultural Center.",
-      "sources": ["https://en.wikipedia.org/wiki/The_Palmer_House_Hilton"]
+      "sources": ["https://en.wikipedia.org/wiki/The_Palmer_House_Hilton"],
+      "funFacts": [
+        {
+          "text": "The first Palmer House, opened in 1870, was a wedding present from Potter Palmer to his bride Bertha Honoré; it burned in the Great Chicago Fire on October 9, 1871.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Palmer_House_Hilton"
+        },
+        {
+          "text": "The second Palmer House advertised itself as the World’s Only Fire Proof Hotel, and its barber shop floor was tiled with silver dollars in a diamond pattern.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Palmer_House_Hilton"
+        },
+        {
+          "text": "The chocolate brownie was invented here for the 1893 World’s Columbian Exposition, and an 1895 meeting of Midwestern university faculty here founded the Big Ten Conference.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Palmer_House_Hilton"
+        },
+        {
+          "text": "In the 19th century the hotel was the city’s first with elevators, and the first hotel with electric light bulbs and telephones in guest rooms.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Palmer_House_Hilton"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Who was the first Palmer House built for?",
+          "options": [
+            "A world’s fair",
+            "A wedding present",
+            "A railroad depot",
+            "An opera festival"
+          ],
+          "answerIndex": 1,
+          "explanation": "Potter Palmer built the first Palmer House in 1870 as a wedding present for his bride, Bertha Honoré."
+        },
+        {
+          "question": "What dessert was invented at the Palmer House for the 1893 World’s Columbian Exposition?",
+          "options": ["The brownie", "The sundae", "Frango mints", "The Twinkie"],
+          "answerIndex": 0,
+          "explanation": "The chocolate brownie was invented here for the 1893 World’s Columbian Exposition."
+        }
+      ],
+      "extraStory": {
+        "text": "There have been three Palmer House hotels on this site. Potter Palmer built the first in 1870 as a wedding present for Bertha Honoré; it burned in the Great Chicago Fire on October 9, 1871. The second, designed by John M. Van Osdel, opened in 1875 and advertised itself as the World’s Only Fire Proof Hotel, hosting Mark Twain, Oscar Wilde and Sarah Bernhardt. In 1895 a meeting here founded the Big Ten Conference, and the chocolate brownie was invented for the 1893 World’s Columbian Exposition. The current 25-story building by Holabird & Roche opened in 1925 with 2,268 rooms, briefly the largest hotel in the world, and Conrad Hilton bought it in 1945 for $20 million. The Empire Room presented Frank Sinatra, Ella Fitzgerald and Louis Armstrong. The hotel closed in 2020 and reopened in 2021 after upgrades."
+      },
+      "challenge": "Find the peacock doors at the Monroe Street entrance and count the peacocks in the ironwork.",
+      "lookFor": "Look for the gold peacock doors at the Monroe Street entrance and the 25-story brick tower above.",
+      "discuss": "A hotel rebuilt twice on the same block: what does that stubbornness say about Chicago after the Great Fire?",
+      "images": [
+        {
+          "src": "images/palmer-house-1.jpg",
+          "alt": "The Palmer House hotel’s tall facade seen from Monroe Street at Wabash Avenue.",
+          "credit": "Vincent Desjardins",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicago_(ILL)_East_Monroe_St_South_Wabash_Ave_%22_Palmer_House_%22_1875_(4826604932).jpg"
+        },
+        {
+          "src": "images/palmer-house-2.jpg",
+          "alt": "The fire-ravaged ruins of the first Palmer House after the Great Chicago Fire of 1871.",
+          "credit": "C. R. Clark",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Ruins_of_Palmer_House_(NBY_1447).jpg"
+        }
+      ]
     },
     {
       "id": "chicago-cultural-center",
@@ -72,7 +266,70 @@
       },
       "geofenceRadiusM": 30,
       "narration": "Opened in 1897 as the Chicago Public Library's central building and a Grand Army of the Republic memorial hall, this neoclassical landmark became the nation's first free municipal cultural center in 1978. The building has two stained-glass domes. The larger, in Preston Bradley Hall, is a 38-foot Tiffany glass dome designed by J. A. Holzer using glass and turtleback jewels from Kokomo Opalescent Glass Works — the Cultural Center states it is the largest Tiffany dome in the world, with over 60,000 individual pieces. The Grand Army of the Republic rotunda in the north wing holds a second dome in Renaissance pattern by Healy and Millet. The Washington Street entrance features a three-story vaulted lobby of white Carrara marble with mosaics, and a staircase inspired by Venice's Bridge of Sighs. A 2021–2022 renovation by Harboe Architects, funded by a $15 million grant of services, restored the art glass dome, recreated lost light fixtures, cleaned marble, and replaced a 1940s cement-and-copper cover on the G.A.R. dome with transparent glazing, returning natural light. The building is a National Historic Landmark and a Chicago Landmark. From here, walk east about two hundred metres on Washington Street to Marshall Field's.",
-      "sources": ["https://en.wikipedia.org/wiki/Chicago_Cultural_Center"]
+      "sources": ["https://en.wikipedia.org/wiki/Chicago_Cultural_Center"],
+      "funFacts": [
+        {
+          "text": "The building opened in 1897 as the Chicago Public Library’s central building and a Grand Army of the Republic memorial hall, designed by Shepley, Rutan and Coolidge.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Chicago_Cultural_Center"
+        },
+        {
+          "text": "Preston Bradley Hall holds a 38-foot Tiffany glass dome designed by J. A. Holzer with glass and turtleback jewels from the Kokomo Opalescent Glass Works.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Chicago_Cultural_Center"
+        },
+        {
+          "text": "A 2021-2022 renovation removed the 1940s cement-and-copper cover from the G.A.R. dome, so natural light shines through it for the first time in decades.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Chicago_Cultural_Center"
+        },
+        {
+          "text": "Kerry James Marshall’s 2017 mural Rush More, honoring women who shaped Chicago’s culture, hangs on the building’s west facade.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Chicago_Cultural_Center"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What two institutions was this building built to house in 1897?",
+          "options": [
+            "A library and a G.A.R. memorial",
+            "A museum and a bank",
+            "A city hall and courts",
+            "A theatre and a school"
+          ],
+          "answerIndex": 0,
+          "explanation": "It opened as the Chicago Public Library’s central building and a Grand Army of the Republic memorial hall."
+        },
+        {
+          "question": "How many stained-glass domes does the Cultural Center have?",
+          "options": ["One", "Two", "Three", "Four"],
+          "answerIndex": 1,
+          "explanation": "Two: the 38-foot Tiffany dome in Preston Bradley Hall, and the Renaissance-pattern dome by Healy and Millet in the G.A.R. rotunda."
+        }
+      ],
+      "extraStory": {
+        "text": "The Chicago Cultural Center opened in 1897 as the city’s central library and a Grand Army of the Republic memorial, designed by Shepley, Rutan and Coolidge. In 1978 it became the nation’s first free municipal cultural center. The Washington Street lobby is a three-story vaulted hall of white Carrara marble with a staircase inspired by Venice’s Bridge of Sighs. Preston Bradley Hall holds a 38-foot Tiffany glass dome designed by J. A. Holzer with glass from the Kokomo Opalescent Glass Works, and the north wing’s G.A.R. rotunda holds a second dome by Healy and Millet. A 2021-2022 restoration by Harboe Architects cleaned the marble, recreated lost light fixtures and replaced a 1940s cement-and-copper cover on the G.A.R. dome with transparent glazing, so daylight shines through the dome again. Kerry James Marshall’s mural Rush More, honoring Chicago women, hangs on the west facade."
+      },
+      "challenge": "From the Washington Street sidewalk, walk toward the Wabash Avenue end and spot the Rush More mural on the west facade.",
+      "lookFor": "Look for the Washington Street entrance’s arched portal, bronze-framed doors, and the white marble lobby visible through the doorway.",
+      "discuss": "Why would a city turn a grand old library into a free cultural center instead of building something new?",
+      "images": [
+        {
+          "src": "images/chicago-cultural-center-1.jpg",
+          "alt": "The Chicago Cultural Center’s neoclassical facade and dome seen from Michigan Avenue.",
+          "credit": "Warren LeMay",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicago_Cultural_Center_(Former_Chicago_Public_Library_Central_Building),_Michigan_Avenue,_Chicago,_IL.jpg"
+        },
+        {
+          "src": "images/chicago-cultural-center-2.jpg",
+          "alt": "A closer view of the Chicago Cultural Center’s Michigan Avenue facade, with its arched entrance and ornamental stonework.",
+          "credit": "Warren LeMay",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicago_Cultural_Center_(Former_Chicago_Public_Library_Central_Building),_Michigan_Avenue,_Chicago,_IL_-_52890823172.jpg"
+        }
+      ]
     },
     {
       "id": "marshall-fields",
@@ -88,7 +345,70 @@
       },
       "geofenceRadiusM": 30,
       "narration": "The Marshall Field and Company Building occupies the full city block bounded by Washington, State, Wabash, and Randolph. Potter Palmer founded the store in 1852; Marshall Field joined in 1865 and built it into a retail landmark. The Great Chicago Fire of 1871 destroyed the store, but employees saved enough merchandise to reopen in weeks. The current flagship, designed by Daniel Burnham's firm D.H. Burnham & Company, rose in stages from 1892 to 1914 to encompass the entire block. In 1892, Harry Gordon Selfridge took over the retail store and pioneered the modern department store concept. The iconic Great Clock at State and Washington was installed in 1897. In 1907, a Louis Comfort Tiffany-designed Favrile glass ceiling — the first and largest of its kind, with over 1.6 million pieces — was installed in the south building. The store's Frango mints, originally from Seattle's Frederick & Nelson, were produced in the State Street candy kitchen and became a Chicago tradition. The 1913 Illinois Senate investigation revealed female clerks earned as little as $2.75 a week; the company could have doubled wages but refused. Marshall Field's became Macy's in 2006 but retains its historic nameplates and the Tiffany ceiling. The building is a National Historic Landmark and a Chicago Landmark. From here, walk north about one hundred sixty metres on State Street to the Chicago Theatre.",
-      "sources": ["https://en.wikipedia.org/wiki/Marshall_Field%27s"]
+      "sources": ["https://en.wikipedia.org/wiki/Marshall_Field%27s"],
+      "funFacts": [
+        {
+          "text": "The first of the Great Clocks was installed at the corner of State and Washington Streets on November 26, 1897.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marshall_Field's"
+        },
+        {
+          "text": "Harry Gordon Selfridge led the store as it pioneered modern department-store service, then left to found Selfridges in London.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marshall_Field's"
+        },
+        {
+          "text": "The 1907 Louis Comfort Tiffany Favrile glass ceiling in the south building was the first and largest of its kind, with over 1.6 million pieces.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marshall_Field's"
+        },
+        {
+          "text": "A 1913 Illinois Senate investigation found that female clerks earned as little as $2.75 a week.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marshall_Field's"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What year was the Great Clock installed at State and Washington?",
+          "options": ["1852", "1871", "1897", "1914"],
+          "answerIndex": 2,
+          "explanation": "The first of the Great Clocks was installed at the State and Washington corner on November 26, 1897."
+        },
+        {
+          "question": "Which famous sweet became a Chicago tradition at the State Street candy kitchen?",
+          "options": [
+            "Frango mints",
+            "Chocolate brownies",
+            "Salt water taffy",
+            "Popcorn balls"
+          ],
+          "answerIndex": 0,
+          "explanation": "Frango mints came from Seattle’s Frederick & Nelson and were made in the State Street candy kitchen."
+        }
+      ],
+      "extraStory": {
+        "text": "Marshall Field’s grew from a store Potter Palmer founded in 1852 into the block-filling landmark you see today, built by Daniel Burnham’s firm in stages from 1892 to 1914. When the Great Fire destroyed the store in 1871, employees hauled enough merchandise out on wagons to reopen within weeks. Harry Gordon Selfridge led the retail store as it pioneered modern department-store service, then left to found Selfridges in London. The Great Clock went up at State and Washington in 1897, and in 1907 a Louis Comfort Tiffany Favrile glass ceiling — the first and largest of its kind — was installed in the south building. Frango mints, a Seattle tradition, became a Chicago one in the State Street candy kitchen. In 2006 the store became Macy’s, but the nameplates, the clock and the Tiffany ceiling remain."
+      },
+      "challenge": "Stand under the Great Clock and read the corner nameplates that still carry the Marshall Field’s name.",
+      "lookFor": "Look up at the Great Clock at the State and Washington corner — the same corner Chicagoans have met under since 1897.",
+      "discuss": "Macy’s kept the Marshall Field’s nameplates and clock. Which matters more to a city: the brand or the building?",
+      "images": [
+        {
+          "src": "images/marshall-fields-1.jpg",
+          "alt": "The Great Clock at the corner of State and Washington Streets on the Marshall Field’s building.",
+          "credit": "Ken Lund",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marshall_Field_and_Company_Building,_Chicago,_Illinois_(9179423451)_(clock).jpg"
+        },
+        {
+          "src": "images/marshall-fields-2.jpg",
+          "alt": "A 1905 street view of the Marshall Field and Company building with horse carts at the intersection.",
+          "credit": "Chicago Daily News",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marshall_Field_Building_in_1905.jpg"
+        }
+      ]
     },
     {
       "id": "chicago-theatre",
@@ -104,7 +424,65 @@
       },
       "geofenceRadiusM": 30,
       "narration": "The Chicago Theatre's vertical CHICAGO sign and marquee are an unofficial emblem of the city. Opened October 26, 1921, as the Balaban and Katz Chicago Theatre, it was the flagship for a chain of 28 city theatres and over 100 more across the Midwest. Built for $4 million, the Neo-Baroque French Revival movie palace seated 3,880 and was promoted as the Wonder Theatre of the World. Mounted police were needed for crowd control at the opening week. The theatre pioneered air conditioning to entice patrons with a plush environment. Jesse Crawford played the Mighty Wurlitzer theatre organ, and live jazz became a mainstay through the 1920s and 1930s. Ronald Reagan announced his engagement to Jane Wyman here. Business declined in the 1970s; the theatre closed in 1985 after showing American Ninja and Teen Wolf. A preservation group renovated it in 1986, reopening with Frank Sinatra. The original marquee was donated to the Smithsonian in 2004. The coat of arms of Balaban and Katz — two horses holding film ribbons — sits inside a Tiffany stained glass window in the triumphal arch. The theatre is a National Register of Historic Places site and a Chicago Landmark. From here, walk north-west about one hundred metres on Randolph Street to Death Alley.",
-      "sources": ["https://en.wikipedia.org/wiki/Chicago_Theatre"]
+      "sources": ["https://en.wikipedia.org/wiki/Chicago_Theatre"],
+      "funFacts": [
+        {
+          "text": "Opened on October 26, 1921, the 3,880-seat theatre was promoted as the Wonder Theatre of the World, and mounted police worked the opening-week crowds.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Chicago_Theatre"
+        },
+        {
+          "text": "The theatre was among the first in the nation with air conditioning, luring movie patrons with a plush, cool environment.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Chicago_Theatre"
+        },
+        {
+          "text": "Ronald Reagan announced his engagement to Jane Wyman at the theatre, and the original marquee was donated to the Smithsonian in 2004.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Chicago_Theatre"
+        },
+        {
+          "text": "Inside the State Street arch, a circular Tiffany window holds the Balaban and Katz coat of arms: two horses holding ribbons of 35mm film.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Chicago_Theatre"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "How much did it cost to build the Chicago Theatre in 1921?",
+          "options": ["$1 million", "$4 million", "$11.5 million", "$28 million"],
+          "answerIndex": 1,
+          "explanation": "The Rapp brothers’ flagship cost $4 million to build — about $72 million in today’s dollars."
+        },
+        {
+          "question": "Which actor announced his engagement to Jane Wyman at the Chicago Theatre?",
+          "options": ["Frank Sinatra", "Ronald Reagan", "Bob Hope", "Jimmy Durante"],
+          "answerIndex": 1,
+          "explanation": "Ronald Reagan announced his engagement to Jane Wyman at the theatre."
+        }
+      ],
+      "extraStory": {
+        "text": "The Chicago Theatre opened on October 26, 1921, as the flagship of the Balaban and Katz chain — 28 city theatres and more than 100 across the Midwest. Designed by Cornelius and George Rapp for $4 million, the 3,880-seat movie palace was promoted as the Wonder Theatre of the World, and mounted police worked the opening-week crowds, as the poet Carl Sandburg reported for the Chicago Tribune. It was among the first theatres in the nation with air conditioning, and its Mighty Wurlitzer was played by Jesse Crawford, who helped choose its sounds. Live jazz became a mainstay from 1922 onward. Business faded in the 1970s, and after its last films — American Ninja and Teen Wolf — it closed in 1985, was renovated, and reopened in 1986 with Frank Sinatra. The original marquee went to the Smithsonian in 2004."
+      },
+      "challenge": "Under the marquee, find the plaque the city dedicated for Roger Ebert Day in 2005.",
+      "lookFor": "Look for the Y-shaped municipal device emblem in the marquee ironwork and the vertical CHICAGO sign above State Street.",
+      "discuss": "The theatre nearly closed forever in the 1980s. What does a city lose when its oldest showplaces go dark?",
+      "images": [
+        {
+          "src": "images/chicago-theatre-1.jpg",
+          "alt": "The Chicago Theatre’s vertical CHICAGO sign and lit marquee above the State Street sidewalk.",
+          "credit": "ajay_suresh",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicago_Theatre_-_Marquee_(51574892458).jpg"
+        },
+        {
+          "src": "images/chicago-theatre-2.jpg",
+          "alt": "The Chicago Theatre at night, its glowing marquee reflected over State Street traffic.",
+          "credit": "Daniel Schwen",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicago_Theatre_2.jpg"
+        }
+      ]
     },
     {
       "id": "death-alley",
@@ -119,12 +497,71 @@
         "description": "Public sidewalk at Couch Place (Death Alley) off West Randolph Street, behind the former Iroquois/Nederlander Theatre, where the 1903 fire claimed hundreds of lives."
       },
       "geofenceRadiusM": 30,
-      "narration": "Death Alley, also known as Couch Place, runs behind the Nederlander Theatre (formerly the Iroquois Theatre) on West Randolph Street. On December 30, 1903, the Iroquois Theatre fire broke out during a packed vaudeville matinee, killing an estimated 600 people and injuring hundreds more. The blaze started from a faulty spotlight and raced through scenery and curtains; within minutes the auditorium was engulfed. Many patrons died in the crush toward the few exits, and the alley behind the theater became a makeshift morgue, its brick walls and pavement crowded with bodies. The tragedy shocked the nation and led to new fire safety codes for theaters across the country. Legend holds that the souls of the victims still wander Couch Place, and visitors have reported unexplained whispers, shadowy figures, and sudden drops in temperature. The alley retains its name from the tragic events, and it remains a somber reminder of Chicago's theater history. From here, the tour concludes.",
+      "narration": "Death Alley, also known as Couch Place, runs behind the Nederlander Theatre on West Randolph Street, which stands on the site of the Iroquois Theatre. On December 30, 1903, the Iroquois caught fire during a packed holiday matinee of the musical Mr. Bluebeard, with the comedian Eddie Foy in the cast, and the audience was full of women and children. The blaze started from a faulty spotlight and raced through scenery and curtains; the asbestos fire curtain snagged on a light reflector and never sealed the stage from the house. Many exits were locked behind iron gates meant to keep cheap-ticket patrons from moving to better seats, and stairways jammed. Within minutes the auditorium was engulfed. Many patrons died in the crush toward the few exits, and the alley behind the theater became a makeshift morgue, its brick walls and pavement crowded with bodies; the Chicago Tribune called it the Alley of Death and Mutilation. Five hundred seventy-five people died that day, and dozens more in the weeks after. The tragedy shocked the nation and led to new fire safety codes for theaters across the country, including doors that swing outward. Legend holds that the souls of the victims still wander Couch Place, and visitors have reported unexplained whispers, shadowy figures, and sudden drops in temperature. The alley retains its name from the tragic events, and it remains a somber reminder of Chicago’s theater history. From here, the tour concludes.",
       "legendLabel": "Legend",
       "sources": [
         "https://www.hauntedplaces.org/item/death-alley/",
         "https://www.atlasobscura.com/places/couch-place-the-alley-of-death",
-        "https://www.wickedcoolplaces.com/places/couch-place-chicago-alley-of-death"
+        "https://www.wickedcoolplaces.com/places/couch-place-chicago-alley-of-death",
+        "https://en.wikipedia.org/wiki/Iroquois_Theatre_fire"
+      ],
+      "funFacts": [
+        {
+          "text": "The December 30, 1903 matinee featured the Drury Lane musical Mr. Bluebeard, with the comedian Eddie Foy performing as Sister Anne.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Iroquois_Theatre_fire"
+        },
+        {
+          "text": "The asbestos fire curtain snagged on a light reflector during the blaze, and many exits were locked or hidden behind iron gates.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Iroquois_Theatre_fire"
+        },
+        {
+          "text": "The Chicago Tribune called the passage the Alley of Death and Mutilation after the fire, and the shorter name Death Alley stuck.",
+          "kind": "fact",
+          "sourceUrl": "https://www.wickedcoolplaces.com/places/couch-place-chicago-alley-of-death"
+        },
+        {
+          "text": "Legend says the alley is haunted by those who perished in the 1903 fire, and visitors report a heavy atmosphere between its brick walls.",
+          "kind": "legend",
+          "sourceUrl": "https://www.wickedcoolplaces.com/places/couch-place-chicago-alley-of-death"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What was playing at the Iroquois Theatre when the 1903 fire broke out?",
+          "options": ["Mr. Bluebeard", "The Merry Widow", "Hamlet", "A Christmas Carol"],
+          "answerIndex": 0,
+          "explanation": "The holiday matinee was the Drury Lane musical Mr. Bluebeard, with Eddie Foy in the cast."
+        },
+        {
+          "question": "How many people died on the day of the Iroquois Theatre fire?",
+          "options": ["About 60", "About 200", "About 575", "About 2,000"],
+          "answerIndex": 2,
+          "explanation": "575 people were killed on the day of the fire, and at least 30 more died of injuries in the weeks after."
+        }
+      ],
+      "extraStory": {
+        "text": "On December 30, 1903, the Iroquois Theatre was packed for a holiday matinee of Mr. Bluebeard, with Eddie Foy in the cast. An arc light set a muslin curtain on fire, the asbestos curtain snagged on a light reflector, and locked exits and iron gates choked the escape routes. Five hundred seventy-five people died that day, with dozens more in the weeks after, and the icy alley behind the theatre became a makeshift morgue. The fire rewrote safety law across the country — outward-opening doors, clear exit routes, and panic hardware all trace back to this block. The theatre site later became the Oriental, now the Nederlander, and the alley keeps its name, Death Alley. Legend adds whispers, shadowy figures and cold spots to the narrow passage; the history needs no decoration."
+      },
+      "challenge": "From the sidewalk at the mouth of Couch Place, look down the narrow passage toward the theatre’s stage door.",
+      "lookFor": "Look for the narrow brick passage of Couch Place behind the Nederlander Theatre, a public way just off Randolph Street.",
+      "discuss": "Every exit door that now pushes open owes something to this block. What should a city owe the memory of a disaster?",
+      "images": [
+        {
+          "src": "images/death-alley-1.jpg",
+          "alt": "The Nederlander Theatre’s facade and marquee on Randolph Street, on the site of the 1903 Iroquois Theatre.",
+          "credit": "ajay_suresh",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nederlander_Theatre_-_Chicago_(51574653991).jpg"
+        },
+        {
+          "src": "images/death-alley-2.jpg",
+          "alt": "A panorama of the Iroquois Theatre’s burned shell in the hours after the December 1903 fire.",
+          "credit": "Henry Albert Ericson",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_the_Iroquois_Theatre,_after_the_fire.jpg"
+        }
       ]
     }
   ]
