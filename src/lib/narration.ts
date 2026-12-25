@@ -49,7 +49,8 @@ export interface NarrationProblem {
  * - voicesTimeoutMs: getVoices() must never hang waiting for voiceschanged.
  * - maxSpeakChunkLength: Chrome/Android stops utterances around 15 s, so
  *   long sentences are split for speaking only.
- * - sentencePauseMs: spoken pause between sentences (FAT-49) — the next
+ * - sentencePauseMs: base spoken pause between sentences (FAT-49, FAT-221
+ *   lengthened it and adds DRAMATIC_PAUSES on top) — the next
  *   speak() call is delayed by this much so the read breathes instead of
  *   machine-gunning sentences back to back.
  */
@@ -58,7 +59,21 @@ export const NARRATION_TIMING = {
   cancelSpeakDelayMs: 60,
   voicesTimeoutMs: 1500,
   maxSpeakChunkLength: 180,
-  sentencePauseMs: 250,
+  sentencePauseMs: 450,
+} as const
+
+/**
+ * Extra silence (ms) layered on the base sentence pause (FAT-221). Ghost
+ * stories land on their beats: a trailing ellipsis or dash is suspense, a
+ * question wants a moment to sink in, and a short sentence after a long
+ * build-up is usually the reveal, so the walker gets a held breath first.
+ */
+export const DRAMATIC_PAUSES = {
+  suspenseMs: 500,
+  questionMs: 300,
+  beforeRevealMs: 350,
+  /** A sentence this short (characters) counts as a reveal beat. */
+  revealMaxLength: 40,
 } as const
 
 /** Default narration configuration (FAT-49 delivery + FAT-43 plumbing). */
@@ -69,8 +84,8 @@ export const DEFAULT_NARRATION_CONFIG: {
   lang: string
   sentencePauseMs: number
 } = {
-  rate: 0.92,
-  pitch: 1,
+  rate: 0.85,
+  pitch: 0.95,
   volume: 1,
   lang: 'en-US',
   sentencePauseMs: NARRATION_TIMING.sentencePauseMs,
@@ -168,6 +183,29 @@ export function splitIntoSentences(text: string): NarrationSentence[] {
   // Trailing text without a terminator is the final sentence.
   push(text.length)
   return sentences
+}
+
+/**
+ * Silence to leave after `current` before speaking `next` (FAT-221).
+ *
+ * Pure. `basePauseMs` is the configured sentence pause; 0 disables all
+ * pauses (tests and the walkthrough use that). Extras stack: a suspenseful
+ * question before a one-line reveal gets every beat.
+ */
+export function pauseBetween(
+  current: string,
+  next: string | undefined,
+  basePauseMs: number,
+): number {
+  if (basePauseMs <= 0) return 0
+  let pause = basePauseMs
+  const end = current.trimEnd().replace(/["'”’)\]]+$/, '')
+  if (/(\.\.\.|…|—|–)$/.test(end)) pause += DRAMATIC_PAUSES.suspenseMs
+  else if (end.endsWith('?')) pause += DRAMATIC_PAUSES.questionMs
+  if (next !== undefined && next.trim().length <= DRAMATIC_PAUSES.revealMaxLength) {
+    pause += DRAMATIC_PAUSES.beforeRevealMs
+  }
+  return pause
 }
 
 /**
@@ -336,7 +374,7 @@ export const VOICE_PREFERENCE_KEY = 'haunted-walk.voiceURI'
 export const SPEECH_RATE_KEY = 'haunted-walk.speechRate'
 
 /** Narration speed choices: slower reads less robotic (FAT-49). */
-export const SPEED_OPTIONS = [0.8, 0.9, 1.0, 1.1] as const
+export const SPEED_OPTIONS = [0.75, 0.85, 1.0, 1.1] as const
 
 function storageGet(key: string): string | null {
   try {
@@ -461,7 +499,7 @@ export function runAudioCheck(
       'Audio check. If you can hear this, narration will work.',
     )
     utterance.rate = loadSpeechRate()
-    utterance.pitch = 1
+    utterance.pitch = DEFAULT_NARRATION_CONFIG.pitch
     utterance.volume = 1
     utterance.lang = voice?.lang ?? DEFAULT_NARRATION_CONFIG.lang
     if (voice) utterance.voice = voice
@@ -746,7 +784,7 @@ export class NarrationEngine {
   /**
    * Delay the next sentence by a short spoken pause (FAT-49). The
    * sentence-per-sentence machine-gun read is what makes TTS feel robotic;
-   * a ~250 ms gap lets the delivery breathe. The generation token cancels
+   * a pause (base plus FAT-221 dramatic beats) lets the delivery breathe. The generation token cancels
    * a pending pause if the walker stops, skips, or pauses meanwhile.
    */
   private scheduleSentencePause(pauseMs: number): void {
@@ -819,8 +857,14 @@ export class NarrationEngine {
       this.onSentenceChange?.(this.state.currentSentenceIndex)
       if (this.state.currentSentenceIndex < this.state.sentences.length) {
         // Between sentences: brief pause instead of an immediate speak (FAT-49).
-        if (this.config.sentencePauseMs > 0) {
-          this.scheduleSentencePause(this.config.sentencePauseMs)
+        const index = this.state.currentSentenceIndex
+        const pauseMs = pauseBetween(
+          this.state.sentences[index - 1].text,
+          this.state.sentences[index].text,
+          this.config.sentencePauseMs,
+        )
+        if (pauseMs > 0) {
+          this.scheduleSentencePause(pauseMs)
         } else {
           this.speakCurrentSentence()
         }

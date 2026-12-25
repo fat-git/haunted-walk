@@ -378,16 +378,17 @@ export function StartScreen({
                     aria-pressed={speed === option}
                     onClick={() => handleSpeedChange(option)}
                   >
-                    {option.toFixed(1)}×
+                    {option}×
                   </button>
                 ))}
               </div>
             </div>
 
             <p className="voice-settings-hint">
-              Tip: iPhone — Settings › Accessibility › Spoken Content › Voices has
-              higher-quality voices you can download. Android — check Settings ›
-              Text-to-speech.
+              Tip: the best-sounding voices are iPhone “Ava (Premium)” or “Siri” (download
+              free in Settings › Accessibility › Spoken Content › Voices), Android “Google
+              US English” (Settings › Text-to-speech), and on a computer any voice marked
+              Natural or Online. A slower speed suits the stories.
             </p>
           </div>
         )}
