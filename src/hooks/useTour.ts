@@ -26,6 +26,7 @@ import {
   type NarrationProblem,
 } from '../lib/narration'
 import {
+  cacheCityData,
   downloadCityAudio,
   getNarratorAudioElement,
   loadCityNarratorAudio,
@@ -211,6 +212,17 @@ export function useTour(tour: Tour): TourState & TourControls {
     downloadCityAudio(audio, { signal: controller.signal }).catch(() => {})
     return () => controller.abort()
   }, [tourStarted, narratorAvailable, tour.city])
+
+  // FAT-249: the start screen says a started tour keeps working offline. The
+  // audio download above also caches the city's data, but it does not run
+  // for the device voice or with Save-Data on, so cache the data files on
+  // start in every case. A repeat fetch is a service-worker cache hit.
+  useEffect(() => {
+    if (!tourStarted) return
+    const controller = new AbortController()
+    cacheCityData(tour.city, { signal: controller.signal }).catch(() => {})
+    return () => controller.abort()
+  }, [tourStarted, tour.city])
 
   /** Recorded audio for a stop track, unless the walker chose a device voice. */
   const narrationAudioFor = useCallback(
