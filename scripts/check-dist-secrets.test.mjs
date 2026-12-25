@@ -9,6 +9,7 @@ import {
   checkManifest,
   checkServiceWorker,
   checkRetireScript,
+  checkOfflineRedirects,
   checkSeoPage,
   checkSitemap,
   parseCspDirectives,
@@ -427,5 +428,31 @@ describe('check:dist CLI end-to-end', () => {
     expect(output).toContain('FAIL:')
     expect(output).toContain('CSP img-src is')
     expect(output).toContain('https://evil.example.com')
+  })
+})
+
+describe('checkOfflineRedirects (FAT-240)', () => {
+  const rules = [
+    '/tours/gone /?city=gone 302',
+    '/tours/gone/* /?city=gone 302',
+    '/og/gone.jpg /og/site.jpg 302',
+  ].join('\n')
+  const emptyDist = mkdtempSync(join(tmpdir(), 'offline-redirects-'))
+
+  it('passes when every rule is present', () => {
+    expect(checkOfflineRedirects(rules, ['gone'], emptyDist)).toEqual([])
+    expect(checkOfflineRedirects('', [], emptyDist)).toEqual([])
+  })
+
+  it('fails when a rule is missing', () => {
+    const failures = checkOfflineRedirects(rules.split('\n')[0], ['gone'], emptyDist)
+    expect(failures.some((f) => f.includes('/tours/gone/* /?city=gone 302'))).toBe(true)
+  })
+
+  it('fails when an offline city still ships files', () => {
+    mkdirSync(join(emptyDist, 'tours', 'gone'), { recursive: true })
+    const failures = checkOfflineRedirects(rules, ['gone'], emptyDist)
+    expect(failures.some((f) => f.includes('still has files'))).toBe(true)
+    rmSync(emptyDist, { recursive: true, force: true })
   })
 })
