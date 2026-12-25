@@ -1,0 +1,1007 @@
+{
+  "city": "nashville-downtown",
+  "stops": {
+    "tennessee-state-capitol": {
+      "osm": "way/249147622"
+    },
+    "hermitage-hotel": {
+      "osm": "way/465282548"
+    },
+    "downtown-presbyterian-church": {
+      "osm": "way/267404662"
+    },
+    "ryman-auditorium": {
+      "osm": "way/130905906"
+    },
+    "tootsies-orchid-lounge": {
+      "osm": "way/464661786"
+    },
+    "bridgestone-arena": {
+      "osm": "way/130905914"
+    },
+    "frist-art-museum": {
+      "osm": "way/130905893"
+    },
+    "union-station": {
+      "osm": "way/130905896"
+    }
+  },
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-25T19:53:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "way",
+      "id": 130905893,
+      "bounds": {
+        "minlat": 36.1572125,
+        "minlon": -86.7841555,
+        "maxlat": 36.1580203,
+        "maxlon": -86.7831196
+      },
+      "nodes": [
+        1440836304,
+        9238217896,
+        7749827675,
+        7749827667,
+        1440836446,
+        7749827647,
+        7749827652,
+        7749827657,
+        7749827669,
+        7749827677,
+        7749827649,
+        7749827654,
+        7749827659,
+        1440836060,
+        1440836515,
+        1440836028,
+        1440836051,
+        7749827651,
+        7749827656,
+        7749827660,
+        7749827679,
+        7749827672,
+        7749827666,
+        7749827674,
+        7749827664,
+        1440836304
+      ],
+      "geometry": [
+        {
+          "lat": 36.1577034,
+          "lon": -86.7841555
+        },
+        {
+          "lat": 36.1576176,
+          "lon": -86.7841003
+        },
+        {
+          "lat": 36.1572616,
+          "lon": -86.7838712
+        },
+        {
+          "lat": 36.1572643,
+          "lon": -86.7838648
+        },
+        {
+          "lat": 36.1572125,
+          "lon": -86.7838315
+        },
+        {
+          "lat": 36.1572437,
+          "lon": -86.7837571
+        },
+        {
+          "lat": 36.1572291,
+          "lon": -86.7837477
+        },
+        {
+          "lat": 36.1572598,
+          "lon": -86.7836745
+        },
+        {
+          "lat": 36.1572452,
+          "lon": -86.7836651
+        },
+        {
+          "lat": 36.1573156,
+          "lon": -86.7834973
+        },
+        {
+          "lat": 36.157333,
+          "lon": -86.7835085
+        },
+        {
+          "lat": 36.1573633,
+          "lon": -86.7834361
+        },
+        {
+          "lat": 36.1573732,
+          "lon": -86.7834425
+        },
+        {
+          "lat": 36.1574772,
+          "lon": -86.7831946
+        },
+        {
+          "lat": 36.1575324,
+          "lon": -86.7832301
+        },
+        {
+          "lat": 36.1575787,
+          "lon": -86.7831196
+        },
+        {
+          "lat": 36.1580203,
+          "lon": -86.7834037
+        },
+        {
+          "lat": 36.1579961,
+          "lon": -86.7834614
+        },
+        {
+          "lat": 36.1580104,
+          "lon": -86.7834706
+        },
+        {
+          "lat": 36.1579644,
+          "lon": -86.7835802
+        },
+        {
+          "lat": 36.157949,
+          "lon": -86.7835702
+        },
+        {
+          "lat": 36.1577751,
+          "lon": -86.783985
+        },
+        {
+          "lat": 36.1577869,
+          "lon": -86.7839926
+        },
+        {
+          "lat": 36.1577408,
+          "lon": -86.7841027
+        },
+        {
+          "lat": 36.1577288,
+          "lon": -86.7840949
+        },
+        {
+          "lat": 36.1577034,
+          "lon": -86.7841555
+        }
+      ],
+      "tags": {
+        "addr:city": "Nashville",
+        "addr:housenumber": "919",
+        "addr:postcode": "37203",
+        "addr:state": "TN",
+        "addr:street": "Broadway",
+        "building": "yes",
+        "email": "mail@FristArtMuseum.org",
+        "fee": "yes",
+        "museum": "art",
+        "name": "Frist Art Museum",
+        "opening_hours:url": "https://fristartmuseum.org/location-hours-admission/",
+        "phone": "+1 615 244 3340",
+        "tourism": "museum",
+        "website": "https://fristartmuseum.org/",
+        "wheelchair": "yes",
+        "wikidata": "Q5504731",
+        "wikipedia": "en:Frist Art Museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 130905896,
+      "bounds": {
+        "minlat": 36.1568531,
+        "minlon": -86.7851706,
+        "maxlat": 36.1575299,
+        "maxlon": -86.7842883
+      },
+      "nodes": [
+        1440836473,
+        1440836480,
+        1440836169,
+        1440836488,
+        1440836260,
+        1440836452,
+        1440836026,
+        1440836179,
+        1440836465,
+        1440835995,
+        1440836193,
+        1440836491,
+        1440836224,
+        1440836191,
+        1440836413,
+        1440836145,
+        1440836285,
+        1440836212,
+        1440836351,
+        1440836473
+      ],
+      "geometry": [
+        {
+          "lat": 36.1573014,
+          "lon": -86.7851706
+        },
+        {
+          "lat": 36.1573627,
+          "lon": -86.7850259
+        },
+        {
+          "lat": 36.1574607,
+          "lon": -86.7850896
+        },
+        {
+          "lat": 36.1575299,
+          "lon": -86.7849264
+        },
+        {
+          "lat": 36.1574305,
+          "lon": -86.7848618
+        },
+        {
+          "lat": 36.1574913,
+          "lon": -86.7847181
+        },
+        {
+          "lat": 36.1573047,
+          "lon": -86.7845968
+        },
+        {
+          "lat": 36.1573309,
+          "lon": -86.784535
+        },
+        {
+          "lat": 36.1574227,
+          "lon": -86.7845946
+        },
+        {
+          "lat": 36.1574631,
+          "lon": -86.7844993
+        },
+        {
+          "lat": 36.1571386,
+          "lon": -86.7842883
+        },
+        {
+          "lat": 36.1570997,
+          "lon": -86.7843802
+        },
+        {
+          "lat": 36.1569972,
+          "lon": -86.7846221
+        },
+        {
+          "lat": 36.1569674,
+          "lon": -86.7846028
+        },
+        {
+          "lat": 36.1569277,
+          "lon": -86.7846966
+        },
+        {
+          "lat": 36.1569659,
+          "lon": -86.7847215
+        },
+        {
+          "lat": 36.1568531,
+          "lon": -86.7849877
+        },
+        {
+          "lat": 36.1569171,
+          "lon": -86.7850293
+        },
+        {
+          "lat": 36.1569532,
+          "lon": -86.7849443
+        },
+        {
+          "lat": 36.1573014,
+          "lon": -86.7851706
+        }
+      ],
+      "tags": {
+        "building": "yes",
+        "layer": "1",
+        "name": "Union Station Hotel, Autograph Collection",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 130905906,
+      "bounds": {
+        "minlat": 36.1610054,
+        "minlon": -86.7788318,
+        "maxlat": 36.1614893,
+        "maxlon": -86.7781591
+      },
+      "nodes": [
+        1440836103,
+        1440836504,
+        4597407703,
+        4597406719,
+        1440836172,
+        1440836175,
+        1440836103
+      ],
+      "geometry": [
+        {
+          "lat": 36.1612798,
+          "lon": -86.7788318
+        },
+        {
+          "lat": 36.1614893,
+          "lon": -86.7783368
+        },
+        {
+          "lat": 36.16144,
+          "lon": -86.7783091
+        },
+        {
+          "lat": 36.1612903,
+          "lon": -86.7782066
+        },
+        {
+          "lat": 36.1612147,
+          "lon": -86.7781591
+        },
+        {
+          "lat": 36.1610054,
+          "lon": -86.7786536
+        },
+        {
+          "lat": 36.1612798,
+          "lon": -86.7788318
+        }
+      ],
+      "tags": {
+        "addr:housenumber": "#116",
+        "addr:postcode": "37219",
+        "addr:state": "TN",
+        "addr:street": "5th Avenue North",
+        "amenity": "theatre",
+        "boundary": "protected_area",
+        "building": "yes",
+        "check_date": "2026-06-10",
+        "ele": "138",
+        "gnis:feature_id": "1324724",
+        "heritage": "2",
+        "heritage:operator": "nrhp",
+        "name": "Ryman Auditorium",
+        "nrhp:criteria": "A",
+        "nrhp:inscription_date": "5/6/1971",
+        "nrhp:nhl": "yes",
+        "protection_title": "protected_site",
+        "ref:nrhp": "71000819",
+        "source": "USGS Geonames",
+        "wikidata": "Q931449",
+        "wikipedia": "en:Ryman Auditorium"
+      }
+    },
+    {
+      "type": "way",
+      "id": 130905914,
+      "bounds": {
+        "minlat": 36.1582682,
+        "minlon": -86.7796144,
+        "maxlat": 36.1601435,
+        "maxlon": -86.7772701
+      },
+      "nodes": [
+        1440836135,
+        1440836156,
+        1440836000,
+        1440836123,
+        1440836125,
+        1440836343,
+        1440836271,
+        1440836301,
+        1440836066,
+        1440836116,
+        1440836313,
+        7447461487,
+        7447408506,
+        1440836177,
+        1440836074,
+        10295022622,
+        1440836335,
+        1440835972,
+        1440836303,
+        1440836114,
+        1440836273,
+        1440836109,
+        1440836395,
+        7447461486,
+        1440836360,
+        1440836101,
+        1440836316,
+        1440836396,
+        1440836454,
+        1440836349,
+        10295022621,
+        1440835983,
+        1440836118,
+        1440836120,
+        1440836127,
+        1440836108,
+        1440836112,
+        1440836458,
+        1440836244,
+        1440836462,
+        1440836046,
+        1440836404,
+        1440836390,
+        1440836045,
+        1440836190,
+        1440836194,
+        1440836135
+      ],
+      "geometry": [
+        {
+          "lat": 36.1597776,
+          "lon": -86.7796144
+        },
+        {
+          "lat": 36.1601349,
+          "lon": -86.7787587
+        },
+        {
+          "lat": 36.1600742,
+          "lon": -86.778748
+        },
+        {
+          "lat": 36.1600868,
+          "lon": -86.7787078
+        },
+        {
+          "lat": 36.1601175,
+          "lon": -86.7786863
+        },
+        {
+          "lat": 36.1601366,
+          "lon": -86.7786568
+        },
+        {
+          "lat": 36.1601435,
+          "lon": -86.77863
+        },
+        {
+          "lat": 36.1601388,
+          "lon": -86.7785978
+        },
+        {
+          "lat": 36.1601236,
+          "lon": -86.7785656
+        },
+        {
+          "lat": 36.1600976,
+          "lon": -86.7785495
+        },
+        {
+          "lat": 36.1600612,
+          "lon": -86.7785469
+        },
+        {
+          "lat": 36.1600513,
+          "lon": -86.7785526
+        },
+        {
+          "lat": 36.1600344,
+          "lon": -86.7785624
+        },
+        {
+          "lat": 36.1600288,
+          "lon": -86.7785656
+        },
+        {
+          "lat": 36.1600006,
+          "lon": -86.7786032
+        },
+        {
+          "lat": 36.1599385,
+          "lon": -86.778594
+        },
+        {
+          "lat": 36.1598923,
+          "lon": -86.7785871
+        },
+        {
+          "lat": 36.1598941,
+          "lon": -86.7784664
+        },
+        {
+          "lat": 36.1598793,
+          "lon": -86.7783671
+        },
+        {
+          "lat": 36.1598404,
+          "lon": -86.7782518
+        },
+        {
+          "lat": 36.1597728,
+          "lon": -86.7781097
+        },
+        {
+          "lat": 36.1596736,
+          "lon": -86.7779997
+        },
+        {
+          "lat": 36.1595541,
+          "lon": -86.7779031
+        },
+        {
+          "lat": 36.1594494,
+          "lon": -86.7778491
+        },
+        {
+          "lat": 36.1593878,
+          "lon": -86.7778173
+        },
+        {
+          "lat": 36.1585384,
+          "lon": -86.7772701
+        },
+        {
+          "lat": 36.1584804,
+          "lon": -86.7774042
+        },
+        {
+          "lat": 36.1584392,
+          "lon": -86.7776108
+        },
+        {
+          "lat": 36.1584349,
+          "lon": -86.7776885
+        },
+        {
+          "lat": 36.1585085,
+          "lon": -86.7777127
+        },
+        {
+          "lat": 36.1584992,
+          "lon": -86.7777881
+        },
+        {
+          "lat": 36.1584912,
+          "lon": -86.7778522
+        },
+        {
+          "lat": 36.1585622,
+          "lon": -86.7778736
+        },
+        {
+          "lat": 36.1585432,
+          "lon": -86.7779648
+        },
+        {
+          "lat": 36.1584912,
+          "lon": -86.7780346
+        },
+        {
+          "lat": 36.1584392,
+          "lon": -86.778107
+        },
+        {
+          "lat": 36.1583938,
+          "lon": -86.7781982
+        },
+        {
+          "lat": 36.1583678,
+          "lon": -86.7783323
+        },
+        {
+          "lat": 36.1583656,
+          "lon": -86.7784476
+        },
+        {
+          "lat": 36.1583656,
+          "lon": -86.7784932
+        },
+        {
+          "lat": 36.1582682,
+          "lon": -86.7787158
+        },
+        {
+          "lat": 36.158632,
+          "lon": -86.7789814
+        },
+        {
+          "lat": 36.158606,
+          "lon": -86.7790082
+        },
+        {
+          "lat": 36.1587402,
+          "lon": -86.7790565
+        },
+        {
+          "lat": 36.1592227,
+          "lon": -86.7793622
+        },
+        {
+          "lat": 36.159221,
+          "lon": -86.7792442
+        },
+        {
+          "lat": 36.1597776,
+          "lon": -86.7796144
+        }
+      ],
+      "tags": {
+        "addr:city": "Nashville",
+        "addr:housenumber": "501",
+        "addr:state": "TN",
+        "addr:street": "Broadway",
+        "building": "stadium",
+        "layer": "1",
+        "leisure": "stadium",
+        "name": "Bridgestone Arena",
+        "sport": "ice_hockey",
+        "start_date": "1996",
+        "website": "https://www.bridgestonearena.com/",
+        "wikidata": "Q302869",
+        "wikipedia": "en:Bridgestone Arena"
+      }
+    },
+    {
+      "type": "way",
+      "id": 249147622,
+      "bounds": {
+        "minlat": 36.1654148,
+        "minlon": -86.784664,
+        "maxlat": 36.1662438,
+        "maxlon": -86.7838141
+      },
+      "nodes": [
+        2558107175,
+        2558107183,
+        2558107176,
+        4643322876,
+        2558107178,
+        4602734627,
+        2558107118,
+        2558107112,
+        2558107103,
+        5652132941,
+        2558107098,
+        2558107108,
+        2558107107,
+        2558107148,
+        2558107161,
+        2558107175
+      ],
+      "geometry": [
+        {
+          "lat": 36.1660674,
+          "lon": -86.784664
+        },
+        {
+          "lat": 36.1662438,
+          "lon": -86.784253
+        },
+        {
+          "lat": 36.1660803,
+          "lon": -86.7841375
+        },
+        {
+          "lat": 36.1660622,
+          "lon": -86.7841277
+        },
+        {
+          "lat": 36.1660791,
+          "lon": -86.7840897
+        },
+        {
+          "lat": 36.1659359,
+          "lon": -86.7839946
+        },
+        {
+          "lat": 36.1657932,
+          "lon": -86.7839002
+        },
+        {
+          "lat": 36.1657764,
+          "lon": -86.7839404
+        },
+        {
+          "lat": 36.1655943,
+          "lon": -86.7838141
+        },
+        {
+          "lat": 36.1654945,
+          "lon": -86.7840399
+        },
+        {
+          "lat": 36.1654148,
+          "lon": -86.7842297
+        },
+        {
+          "lat": 36.165599,
+          "lon": -86.7843484
+        },
+        {
+          "lat": 36.1655848,
+          "lon": -86.7843834
+        },
+        {
+          "lat": 36.1658648,
+          "lon": -86.7845754
+        },
+        {
+          "lat": 36.1658815,
+          "lon": -86.7845383
+        },
+        {
+          "lat": 36.1660674,
+          "lon": -86.784664
+        }
+      ],
+      "tags": {
+        "3dr:type": "flat",
+        "addr:city": "Nashville",
+        "addr:housenumber": "600",
+        "addr:postcode": "37243",
+        "addr:state": "TN",
+        "addr:street": "Dr. Martin L. King, Jr. Boulevard",
+        "boundary": "protected_area",
+        "building": "yes",
+        "building:colour": "beige",
+        "building:levels": "3",
+        "building:material": "plaster",
+        "building:part": "yes",
+        "contact:website": "https://www.capitol.tn.gov",
+        "ele": "170",
+        "gnis:feature_id": "1324788",
+        "height": "2.5",
+        "heritage": "2",
+        "heritage:operator": "nrhp",
+        "layer": "1",
+        "name": "Tennessee State Capitol",
+        "name:en": "Tennessee State Capitol",
+        "nrhp:criteria": "A;C",
+        "nrhp:inscription_date": "7/8/1970",
+        "nrhp:nhl": "yes",
+        "protection_title": "protected_site",
+        "ref:nrhp": "70000894",
+        "roof:colour": "beige",
+        "roof:material": "concrete",
+        "source": "USGS Geonames",
+        "wikidata": "Q2570396"
+      }
+    },
+    {
+      "type": "way",
+      "id": 267404662,
+      "bounds": {
+        "minlat": 36.1628327,
+        "minlon": -86.7800312,
+        "maxlat": 36.1632481,
+        "maxlon": -86.7795849
+      },
+      "nodes": [
+        2728618955,
+        4597407601,
+        2728618956,
+        2728618958,
+        2728618959,
+        2728618955
+      ],
+      "geometry": [
+        {
+          "lat": 36.1628327,
+          "lon": -86.7798268
+        },
+        {
+          "lat": 36.1628462,
+          "lon": -86.7797951
+        },
+        {
+          "lat": 36.1629358,
+          "lon": -86.7795849
+        },
+        {
+          "lat": 36.1632481,
+          "lon": -86.7797892
+        },
+        {
+          "lat": 36.1631449,
+          "lon": -86.7800312
+        },
+        {
+          "lat": 36.1628327,
+          "lon": -86.7798268
+        }
+      ],
+      "tags": {
+        "addr:housenumber": "154",
+        "addr:street": "5th Avenue North",
+        "amenity": "place_of_worship",
+        "boundary": "protected_area",
+        "building": "yes",
+        "check_date": "2024-12-31",
+        "denomination": "protestant",
+        "ele": "7",
+        "heritage": "2",
+        "heritage:operator": "nrhp",
+        "name": "Downtown Presbyterian Church",
+        "nrhp:criteria": "A;C",
+        "nrhp:inscription_date": "7/8/1970",
+        "nrhp:nhl": "yes",
+        "protection_title": "protected_site",
+        "ref:nrhp": "70000608",
+        "religion": "christian",
+        "website": "https://www.dpchurch.com/",
+        "wikidata": "Q5303550",
+        "wikipedia": "en:Downtown Presbyterian Church (Nashville)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 464661786,
+      "bounds": {
+        "minlat": 36.1607366,
+        "minlon": -86.7784434,
+        "maxlat": 36.1610859,
+        "maxlon": -86.7781544
+      },
+      "nodes": [
+        4597429056,
+        12433825477,
+        4597429124,
+        4597429114,
+        4597429051,
+        4597429107,
+        4597429056
+      ],
+      "geometry": [
+        {
+          "lat": 36.1610859,
+          "lon": -86.7783626
+        },
+        {
+          "lat": 36.161051,
+          "lon": -86.7784434
+        },
+        {
+          "lat": 36.1610063,
+          "lon": -86.7784138
+        },
+        {
+          "lat": 36.1607366,
+          "lon": -86.7782352
+        },
+        {
+          "lat": 36.1607715,
+          "lon": -86.7781544
+        },
+        {
+          "lat": 36.161041,
+          "lon": -86.7783329
+        },
+        {
+          "lat": 36.1610859,
+          "lon": -86.7783626
+        }
+      ],
+      "tags": {
+        "addr:city": "Nashville",
+        "addr:housenumber": "422",
+        "addr:postcode": "37203",
+        "addr:state": "TN",
+        "addr:street": "Broadway",
+        "amenity": "bar",
+        "building": "retail",
+        "check_date": "2026-06-02",
+        "check_date:opening_hours": "2026-06-02",
+        "contact:facebook": "tootsies.net",
+        "contact:instagram": "tootsies_orchid_lounge",
+        "contact:twitter": "tootsiesnet",
+        "name": "Tootsies Orchid Lounge",
+        "opening_hours": "Mo-Su 09:30-03:00",
+        "source": "Bing",
+        "website": "https://www.tootsies.net/",
+        "website:menu": "https://www.tootsies.net/nashville-menu",
+        "wheelchair": "no",
+        "wikidata": "Q16255553"
+      }
+    },
+    {
+      "type": "way",
+      "id": 465282548,
+      "bounds": {
+        "minlat": 36.1634659,
+        "minlon": -86.7827462,
+        "maxlat": 36.1638964,
+        "maxlon": -86.7821729
+      },
+      "nodes": [
+        1961320494,
+        4602702643,
+        4602702598,
+        7158203257,
+        4602702267,
+        4602702270,
+        4602702287,
+        4602702606,
+        7158203281,
+        4602702278,
+        1961320494
+      ],
+      "geometry": [
+        {
+          "lat": 36.1637214,
+          "lon": -86.7827462
+        },
+        {
+          "lat": 36.1638964,
+          "lon": -86.7823419
+        },
+        {
+          "lat": 36.1636419,
+          "lon": -86.7821729
+        },
+        {
+          "lat": 36.1636348,
+          "lon": -86.782188
+        },
+        {
+          "lat": 36.1635844,
+          "lon": -86.7823049
+        },
+        {
+          "lat": 36.1637252,
+          "lon": -86.7823984
+        },
+        {
+          "lat": 36.1636635,
+          "lon": -86.7825408
+        },
+        {
+          "lat": 36.1635224,
+          "lon": -86.7824471
+        },
+        {
+          "lat": 36.1634693,
+          "lon": -86.7825703
+        },
+        {
+          "lat": 36.1634659,
+          "lon": -86.7825765
+        },
+        {
+          "lat": 36.1637214,
+          "lon": -86.7827462
+        }
+      ],
+      "tags": {
+        "addr:city": "Nashville",
+        "addr:housenumber": "231",
+        "addr:postcode": "37219",
+        "addr:state": "TN",
+        "addr:street": "6th Avenue North",
+        "boundary": "protected_area",
+        "building": "yes",
+        "building:levels": "11",
+        "height": "39",
+        "heritage": "2",
+        "heritage:operator": "nrhp",
+        "name": "Hermitage Hotel",
+        "nrhp:criteria": "A;C",
+        "nrhp:inscription_date": "8/21/20",
+        "nrhp:nhl": "yes",
+        "protection_title": "protected_site",
+        "ref:nrhp": "100005652",
+        "source": "Bing",
+        "tourism": "hotel",
+        "wikidata": "Q2589991"
+      }
+    }
+  ]
+}

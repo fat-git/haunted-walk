@@ -59,6 +59,24 @@ Before the Chief of Staff merges, a PR needs:
   stated in the PR, and nothing that would break the `$0`-cost or no-keys-in-the-browser
   constraints.
 
+**Tour content PRs also need a claims review** (FAT-245). Any PR that changes
+`public/tours/*/tour.json` or `public/tours/index.json` must fill in the **Claims check**
+table in the PR template:
+
+- One row per historical claim, reported sighting, date, name or address the PR adds or
+  changes, with the source URL it rests on.
+- **Every row is checked by someone other than the author.** The reviewer opens the
+  source, reads it, and confirms it says what the tour says. They put their name in
+  "Checked by" and `supported` in "Result". A claim the source does not support is cut
+  from the tour, and its row says `cut`. "Pending" or a blank is not done.
+- The author never signs off their own claims, even for a one-word fix.
+
+The `claims review` CI check fails a tour PR whose table is missing, incomplete, or
+signed off by the author. It cannot see whether the reviewer really opened the source;
+the named sign-off is the reviewer's word that they did, and QA checks a sample. The
+reviewer also checks each stop's landmark mapping and any override in
+`data/osm/landmarks/<city>.json` on a map (docs/ADD_A_CITY.md, step 4c).
+
 The Chief of Staff then reviews and merges. Address review comments on the branch; don't
 open a replacement PR.
 
@@ -98,9 +116,13 @@ to be rotated, and deleting the commit is not enough.
 - Tour data goes in `public/tours/<city>/` and conforms to the documented schema. The
   validator runs in CI — adding a city must not require a code change.
 - **Narration content must be verifiable.** Every historical claim and reported sighting
-  needs a source recorded with the stop data. Do not invent history, do not invent a
+  needs a source recorded with the stop data, checked by a second person (section 4). Do not invent history, do not invent a
   street address, and do not pad a stop to reach a word count. Fabricated local history
   in a product sold as a tour of a real city is the most expensive mistake available here,
   and the one least likely to be caught by a test.
+- The validator catches some of it (FAT-245): a stop more than its geofence radius + 30 m
+  from the named OSM landmark, the same sentence in two stops, and two stops with one
+  address all fail the build. A weekly job (`Source links`) fails on dead source links
+  and lists blocked ones for a person to check. None of this replaces the claims review.
 - Keep accessibility and the mobile-first target in mind: this is used one-handed, on a
   phone, outdoors, in the dark.

@@ -1,0 +1,416 @@
+{
+  "city": "new-orleans-fq",
+  "stops": {
+    "st-louis-cemetery-no-1": {
+      "osm": "way/27936018"
+    },
+    "marie-laveau-house-site": {
+      "osm": "node/3362581193"
+    },
+    "lalaurie-mansion": {
+      "osm": "node/6277331995"
+    },
+    "lafittes-blacksmith-shop": {
+      "osm": "node/3362581429"
+    },
+    "andrew-jackson-hotel": {
+      "osm": "way/329382191"
+    },
+    "pirates-alley": {
+      "osm": "way/12697654"
+    },
+    "napoleon-house": {
+      "osm": "node/331325950"
+    },
+    "french-opera-house-site": {
+      "osm": "way/915693225"
+    },
+    "rising-sun-hotel-site": {
+      "osm": "node/3716153001"
+    },
+    "old-absinthe-house": {
+      "osm": "node/3716152426"
+    }
+  },
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-25T19:53:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 331325950,
+      "lat": 29.9558596,
+      "lon": -90.0650706,
+      "tags": {
+        "addr:housenumber": "500",
+        "addr:state": "LA",
+        "addr:street": "Chartres Street",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "bar": "yes",
+        "check_date": "2024-12-20",
+        "cuisine": "cajun",
+        "level": "0",
+        "name": "Napoleon House",
+        "opening_hours": "Mo-Su 11:00-22:00",
+        "website": "https://www.napoleonhouse.com/",
+        "wikidata": "Q337779",
+        "wikipedia": "en:Napoleon House"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3362581193,
+      "lat": 29.9609227,
+      "lon": -90.0671533,
+      "tags": {
+        "addr:housenumber": "1020",
+        "addr:street": "Saint Ann Street"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3362581429,
+      "lat": 29.9610508,
+      "lon": -90.0635754,
+      "tags": {
+        "addr:housenumber": "941",
+        "addr:street": "Bourbon Street",
+        "amenity": "bar",
+        "name": "Lafitte’s Blacksmith Shop",
+        "opening_hours": "Mo-Su 10:00-02:00",
+        "phone": "+15045939761",
+        "wheelchair": "limited",
+        "wikidata": "Q6471693",
+        "wikipedia": "en:Lafitte's Blacksmith Shop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3716152426,
+      "lat": 29.9553574,
+      "lon": -90.0684677,
+      "tags": {
+        "addr:housenumber": "240",
+        "addr:postcode": "70112",
+        "addr:street": "Bourbon Street",
+        "amenity": "bar",
+        "indoor_seating": "yes",
+        "name": "Old Absinthe House",
+        "outdoor_seating": "no",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3716153001,
+      "lat": 29.9549056,
+      "lon": -90.0655314,
+      "tags": {
+        "addr:housenumber": "535",
+        "addr:street": "Conti Street"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6277331995,
+      "lat": 29.9618773,
+      "lon": -90.0612083,
+      "tags": {
+        "addr:housenumber": "1140",
+        "addr:postcode": "70116",
+        "addr:street": "Royal Street",
+        "name": "Lalaurie Mansion",
+        "tourism": "attraction",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 12697654,
+      "bounds": {
+        "minlat": 29.9576675,
+        "minlon": -90.0644993,
+        "maxlat": 29.9582969,
+        "maxlon": -90.0635588
+      },
+      "nodes": [
+        116001874,
+        4717364290,
+        116001877,
+        4738967032,
+        11463234306,
+        116001880
+      ],
+      "geometry": [
+        {
+          "lat": 29.9576675,
+          "lon": -90.0635588
+        },
+        {
+          "lat": 29.9576977,
+          "lon": -90.063604
+        },
+        {
+          "lat": 29.9579949,
+          "lon": -90.0640482
+        },
+        {
+          "lat": 29.9582639,
+          "lon": -90.0644472
+        },
+        {
+          "lat": 29.9582837,
+          "lon": -90.0644784
+        },
+        {
+          "lat": 29.9582969,
+          "lon": -90.0644993
+        }
+      ],
+      "tags": {
+        "foot": "yes",
+        "highway": "pedestrian",
+        "name": "Pirate Alley",
+        "surface": "paving_stones",
+        "tiger:cfcc": "A41",
+        "tiger:county": "Orleans, LA",
+        "tiger:name_base": "Pirate",
+        "tiger:name_type": "Aly",
+        "tiger:zip_left": "70116",
+        "tiger:zip_right": "70116"
+      }
+    },
+    {
+      "type": "way",
+      "id": 27936018,
+      "bounds": {
+        "minlat": 29.9588249,
+        "minlon": -90.0721991,
+        "maxlat": 29.9600026,
+        "maxlon": -90.0708084
+      },
+      "nodes": [
+        4726573489,
+        10647738885,
+        4726573094,
+        4726558791,
+        4726478492,
+        4726478493,
+        4726478494,
+        4726573489
+      ],
+      "geometry": [
+        {
+          "lat": 29.9594012,
+          "lon": -90.0721991
+        },
+        {
+          "lat": 29.9597773,
+          "lon": -90.0718609
+        },
+        {
+          "lat": 29.9600026,
+          "lon": -90.0716583
+        },
+        {
+          "lat": 29.959429,
+          "lon": -90.0708084
+        },
+        {
+          "lat": 29.9591328,
+          "lon": -90.0710747
+        },
+        {
+          "lat": 29.9588249,
+          "lon": -90.0713547
+        },
+        {
+          "lat": 29.9590908,
+          "lon": -90.0717443
+        },
+        {
+          "lat": 29.9594012,
+          "lon": -90.0721991
+        }
+      ],
+      "tags": {
+        "addr:housenumber": "425",
+        "addr:street": "Basin Street",
+        "barrier": "wall",
+        "heritage": "2",
+        "heritage:operator": "nrhp",
+        "historic": "cemetery",
+        "landuse": "cemetery",
+        "name": "Saint Louis Cemetery Number One",
+        "opening_hours": "Mo-Sa 09:00-15:30; Su,PH 09:00-12:30; Dec 25 off; easter-47 days off; Nov Th[4] off",
+        "operator": "New Orleans Catholic Cemeteries",
+        "ref:nrhp": "75000855",
+        "start_date": "1789",
+        "url": "http://nolacatholiccemeteries.org",
+        "website": "https://nolacatholiccemeteries.org/cemeteries/st-louis-cemetery-1",
+        "wikidata": "Q167251",
+        "wikipedia": "en:Saint Louis Cemetery"
+      }
+    },
+    {
+      "type": "way",
+      "id": 329382191,
+      "bounds": {
+        "minlat": 29.960016,
+        "minlon": -90.063248,
+        "maxlat": 29.9602604,
+        "maxlon": -90.0629259
+      },
+      "nodes": [
+        3362582308,
+        3362582232,
+        3362582244,
+        3362582235,
+        3362582355,
+        3362581712,
+        3362582331,
+        3362582341,
+        3362581723,
+        3362581760,
+        3362582308
+      ],
+      "geometry": [
+        {
+          "lat": 29.9600992,
+          "lon": -90.0629259
+        },
+        {
+          "lat": 29.960016,
+          "lon": -90.063001
+        },
+        {
+          "lat": 29.9600297,
+          "lon": -90.063021
+        },
+        {
+          "lat": 29.9600174,
+          "lon": -90.0630322
+        },
+        {
+          "lat": 29.9601652,
+          "lon": -90.063248
+        },
+        {
+          "lat": 29.9602066,
+          "lon": -90.0632106
+        },
+        {
+          "lat": 29.9601338,
+          "lon": -90.0631044
+        },
+        {
+          "lat": 29.9601458,
+          "lon": -90.0630935
+        },
+        {
+          "lat": 29.9602183,
+          "lon": -90.0631993
+        },
+        {
+          "lat": 29.9602604,
+          "lon": -90.0631612
+        },
+        {
+          "lat": 29.9600992,
+          "lon": -90.0629259
+        }
+      ],
+      "tags": {
+        "building": "hotel",
+        "check_date": "2025-04-12",
+        "height": "17.6",
+        "name": "Andrew Jackson Hotel",
+        "source:height": "microsoft/BuildingFootprints",
+        "tourism": "hotel",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "way",
+      "id": 915693225,
+      "bounds": {
+        "minlat": 29.9574149,
+        "minlon": -90.0671053,
+        "maxlat": 29.9581443,
+        "maxlon": -90.0664723
+      },
+      "nodes": [
+        8505719184,
+        8505719185,
+        8505719186,
+        8505719187,
+        8505719188,
+        8505719189,
+        4119407322,
+        4119407321,
+        8505719190,
+        8505719184
+      ],
+      "geometry": [
+        {
+          "lat": 29.9580665,
+          "lon": -90.0671053
+        },
+        {
+          "lat": 29.9581443,
+          "lon": -90.0670345
+        },
+        {
+          "lat": 29.9580933,
+          "lon": -90.0669599
+        },
+        {
+          "lat": 29.9581325,
+          "lon": -90.0669242
+        },
+        {
+          "lat": 29.9578235,
+          "lon": -90.0664723
+        },
+        {
+          "lat": 29.9574149,
+          "lon": -90.0668446
+        },
+        {
+          "lat": 29.9575063,
+          "lon": -90.0669834
+        },
+        {
+          "lat": 29.9576974,
+          "lon": -90.0668148
+        },
+        {
+          "lat": 29.957802,
+          "lon": -90.0667183
+        },
+        {
+          "lat": 29.9580665,
+          "lon": -90.0671053
+        }
+      ],
+      "tags": {
+        "addr:city": "New Orleans",
+        "addr:housenumber": "541",
+        "addr:postcode": "70130",
+        "addr:state": "LA",
+        "addr:street": "Bourbon Street",
+        "brand": "Four Points by Sheraton",
+        "brand:wikidata": "Q1439966",
+        "building": "yes",
+        "name": "Four Points By Sheraton French Quarter",
+        "short_name": "Four Points",
+        "tourism": "hotel",
+        "wikidata": "Q111394410"
+      }
+    }
+  ]
+}
