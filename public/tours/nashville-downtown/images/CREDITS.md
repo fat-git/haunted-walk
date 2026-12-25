@@ -1,0 +1,29 @@
+# Image credits — Historic Downtown Nashville tour
+
+This directory holds the stop images used by `public/tours/nashville-downtown/tour.json`.
+Every image is hosted on Wikimedia Commons under a free license (public domain,
+CC-BY 2.0 or CC-BY-SA 2.0/3.0/4.0), was taken from a public street or sidewalk (or is a
+historic public-domain view), and shows the stop it is paired with. Credits and licenses
+are copied from each file's Commons page; sourceUrl links to that page. Images were
+downscaled to at most 800 px on the long side and re-encoded as JPEG.
+
+| Stop                         | File                                      | Size   | License      | Credit                                           | Source                                                                                                                                      |
+| ---------------------------- | ----------------------------------------- | ------ | ------------ | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Tennessee State Capitol      | images/tennessee-state-capitol-1.jpg      | 110 KB | CC-BY-SA-2.0 | Warren LeMay                                     | https://commons.wikimedia.org/wiki/File:Tennessee_State_Capitol,_Charlotte_Avenue,_Nashville,_TN_-_54385055916.jpg                          |
+| Tennessee State Capitol      | images/tennessee-state-capitol-2.jpg      | 119 KB | PD           | H. P. Whinnery (artist); A. Little, Philadelphia | https://commons.wikimedia.org/wiki/File:Capitol_of_Tennessee_at_Nashville_-_A._Little,_Phila._;_sketched_by_H.P._Whinnery._LCCN94513990.jpg |
+| The Hermitage Hotel          | images/hermitage-hotel-1.jpg              | 116 KB | CC-BY-SA-2.0 | Warren LeMay                                     | https://commons.wikimedia.org/wiki/File:The_Hermitage_Hotel,_6th_Avenue_and_Union_Street,_Nashville,_TN_(54384172342).jpg                   |
+| The Hermitage Hotel          | images/hermitage-hotel-2.jpg              | 118 KB | CC-BY-SA-2.0 | Adam Jones                                       | https://commons.wikimedia.org/wiki/File:Facade_of_Hermitage_Hotel_-_Nashville_-_Tennessee_-_USA_(10234071866).jpg                           |
+| Downtown Presbyterian Church | images/downtown-presbyterian-church-1.jpg | 92 KB  | CC-BY-SA-3.0 | Andrew Jameson                                   | https://commons.wikimedia.org/wiki/File:FirstPresbyterianChurchNashville.jpg                                                                |
+| Downtown Presbyterian Church | images/downtown-presbyterian-church-2.jpg | 64 KB  | CC-BY-2.0    | Army.Arch (Flickr)                               | https://commons.wikimedia.org/wiki/File:Downtown_Presby_1860s_Nashville.jpg                                                                 |
+| Ryman Auditorium             | images/ryman-auditorium-1.jpg             | 91 KB  | CC-BY-SA-4.0 | Daniel Schwen                                    | https://commons.wikimedia.org/wiki/File:Ryman_Auditorium.jpg                                                                                |
+| Ryman Auditorium             | images/ryman-auditorium-2.jpg             | 91 KB  | CC-BY-SA-3.0 | Rainer Halama                                    | https://commons.wikimedia.org/wiki/File:1982-06-03-Tennessee_Davidson_County_139_Rymann_Auditorium-78.jpg                                   |
+| Tootsie's Orchid Lounge      | images/tootsies-orchid-lounge-1.jpg       | 111 KB | CC-BY-2.0    | Kathleen Conklin                                 | https://commons.wikimedia.org/wiki/File:Tootsies_Orchid_Lounge_-_Nashville.jpg                                                              |
+| Tootsie's Orchid Lounge      | images/tootsies-orchid-lounge-2.jpg       | 105 KB | CC-BY-SA-4.0 | Michael Rivera                                   | https://commons.wikimedia.org/wiki/File:Tootsies_and_Second_Fiddle,_Broad_St.,_Nashville.JPG                                                |
+| Bridgestone Arena            | images/bridgestone-arena-1.jpg            | 95 KB  | CC-BY-SA-4.0 | Michael Rivera                                   | https://commons.wikimedia.org/wiki/File:Bridgestone_Arena_(Northeast_corner).JPG                                                            |
+| Bridgestone Arena            | images/bridgestone-arena-2.jpg            | 48 KB  | CC-BY-SA-4.0 | Michael Rivera                                   | https://commons.wikimedia.org/wiki/File:Bridgestone_Arena_(North_face)_1.JPG                                                                |
+| Frist Art Museum             | images/frist-art-museum-1.jpg             | 70 KB  | CC-BY-SA-4.0 | Ɱ                                                | https://commons.wikimedia.org/wiki/File:Frist_Art_Museum.jpg                                                                                |
+| Frist Art Museum             | images/frist-art-museum-2.jpg             | 96 KB  | CC-BY-2.0    | Kathleen Conklin                                 | https://commons.wikimedia.org/wiki/File:Frist_Center_for_the_Visual_Arts.jpg                                                                |
+| Union Station                | images/union-station-1.jpg                | 73 KB  | PD           | Detroit Publishing Co.                           | https://commons.wikimedia.org/wiki/File:Detroit_Publishing_-_Union_Station,_Nashville,_Tenn..jpg                                            |
+| Union Station                | images/union-station-2.jpg                | 119 KB | CC-BY-SA-2.0 | Warren LeMay                                     | https://commons.wikimedia.org/wiki/File:Nashville_Union_Station,_Broadway_and_10th_Avenue,_Nashville,_TN_(54383408397).jpg                  |
+
+Total image size: ~1518 KB (per-file limit: 150 KB).

@@ -19,7 +19,59 @@
       },
       "geofenceRadiusM": 30,
       "narration": "You are standing on Capitol Hill, the high point of downtown Nashville, looking at the Tennessee State Capitol. The building was designed by Philadelphia architect William Strickland and constructed between 1845 and 1859, using skilled artisans along with convict and enslaved labor. It is one of the oldest working statehouses in the country, and Tennessee's legislature has met here continuously since 1853. Strickland died before the building was finished and is entombed in its east wall, alongside Samuel Morgan, who chaired the building commission. On the grounds, a tomb holds President James K. Polk and his wife Sarah. During the Civil War, Union troops occupied the capitol, using it as a camp, hospital, and lookout, and they called the earthworks around it Fort Andrew Johnson. The building is Greek Revival, one of just a handful of state capitols without a dome, and it was the tallest building in the Southeast when completed. It was listed on the National Register of Historic Places in 1970 and named a National Historic Landmark in 1971. We are viewing the capitol from the public sidewalk and plaza on Dr. Martin Luther King Jr. Boulevard; the building and its grounds are a working seat of state government. This stop recounts the documented history of the site.",
-      "sources": ["https://en.wikipedia.org/wiki/Tennessee_State_Capitol"]
+      "sources": ["https://en.wikipedia.org/wiki/Tennessee_State_Capitol"],
+      "funFacts": [
+        {
+          "text": "The tower's round cupola is modeled on the Choragic Monument of Lysicrates in Athens, built to honor a choral leader, a fitting nod for a state capital later known as Music City.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tennessee_State_Capitol"
+        },
+        {
+          "text": "The roof trusses are wrought iron, one of the first uses of structural iron in an American building. In 2003 it was named a National Historic Civil Engineering Landmark.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tennessee_State_Capitol"
+        },
+        {
+          "text": "Graffiti left by Union soldiers who occupied the capitol during the Civil War still survives in the tower.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tennessee_State_Capitol"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Who is entombed in the capitol's own walls?",
+          "options": [
+            "Andrew Jackson",
+            "William Strickland",
+            "James K. Polk",
+            "Sam Davis"
+          ],
+          "answerIndex": 1,
+          "explanation": "Architect William Strickland died in 1854, before the building was finished, and was buried in a vault in the east facade he had designed as his tomb."
+        }
+      ],
+      "extraStory": {
+        "text": "The cornerstone was laid on Independence Day, July 4, 1845, after a procession from the city square. Building the capitol took fourteen years. Cholera epidemics in the summers of 1849 and 1850 nearly stopped the work, and in 1849 the workforce of 233 people included 112 prisoners. William Strickland died in 1854 and was buried in the east facade, and his son Francis took over as architect. The last stone, in the lower terrace, was laid on March 19, 1859. The final cost was $879,981.48, more than three times Strickland's first estimate. In 2025 the General Assembly passed a resolution honoring fifteen enslaved craftsmen who helped build the capitol."
+      },
+      "challenge": "Count the stone columns across the portico facing Dr. Martin Luther King Jr. Boulevard.",
+      "lookFor": "Look up at the round cupola on the tower, ringed with columns and topped by a cast-iron finial. The American and Tennessee flags fly there permanently.",
+      "discuss": "Prisoners and enslaved people helped build this capitol. How should a building like this tell the story of the people who built it?",
+      "images": [
+        {
+          "src": "images/tennessee-state-capitol-1.jpg",
+          "alt": "The Tennessee State Capitol's columned portico and round cupola tower under a blue sky, seen from the grounds.",
+          "credit": "Warren LeMay",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tennessee_State_Capitol,_Charlotte_Avenue,_Nashville,_TN_-_54385055916.jpg"
+        },
+        {
+          "src": "images/tennessee-state-capitol-2.jpg",
+          "alt": "1880 engraving of the capitol on its hilltop, with terraced paths, gardens and an equestrian statue on the grounds.",
+          "credit": "H. P. Whinnery (artist); A. Little, Philadelphia",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitol_of_Tennessee_at_Nashville_-_A._Little,_Phila._;_sketched_by_H.P._Whinnery._LCCN94513990.jpg"
+        }
+      ]
     },
     {
       "id": "hermitage-hotel",
@@ -35,7 +87,59 @@
       },
       "geofenceRadiusM": 30,
       "narration": "You are standing on the public sidewalk at the corner of Union Street and Sixth Avenue North, in front of the Hermitage Hotel. The hotel was commissioned by 250 Nashville residents in 1908 and opened on September 17, 1910, as the city's third skyscraper. It was designed in the Beaux-Arts style and remains the only surviving example of that style in a commercial building in Tennessee. In 1920, when Tennessee became the 36th state to ratify the 19th Amendment, granting women the right to vote, the Hermitage served as the headquarters for both pro- and anti-suffrage forces, and President Taft had earlier banqueted here in 1911. The hotel closed in 1977, was saved from demolition by local preservationists and Mayor Richard Fulton, and reopened in 1981 after a full renovation. It was listed on the National Register of Historic Places in 1975 and designated a National Historic Landmark in 2020 for its role in the suffrage victory. We are viewing the Beaux-Arts facade from the public sidewalk; the lobby and grand staircase are inside, open to guests. This stop recounts the documented history of the building.",
-      "sources": ["https://en.wikipedia.org/wiki/Hermitage_Hotel"]
+      "sources": ["https://en.wikipedia.org/wiki/Hermitage_Hotel"],
+      "funFacts": [
+        {
+          "text": "When it opened in 1910, the hotel advertised its rooms as \"fireproof, noise proof, and dust proof, rooms $2.00 and up.\"",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Hermitage_Hotel"
+        },
+        {
+          "text": "The hotel is named for The Hermitage, Andrew Jackson's estate near Nashville.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Hermitage_Hotel"
+        },
+        {
+          "text": "The Country Music Association was formed in meetings at the Hermitage during a disc jockeys' convention in the late 1950s.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Hermitage_Hotel"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "In 1920 the Hermitage was headquarters for both sides of which fight?",
+          "options": [
+            "Women's right to vote",
+            "Prohibition",
+            "The Scopes Trial",
+            "Tennessee statehood"
+          ],
+          "answerIndex": 0,
+          "explanation": "Pro- and anti-suffrage forces both worked from the hotel when Tennessee became the 36th state to ratify the 19th Amendment."
+        }
+      ],
+      "extraStory": {
+        "text": "The Francis Craig Orchestra was the house band from 1925 to 1945, playing in the main dining room and the Grille Room downstairs. Craig and his musicians were part of the very first day of live broadcasting on radio station WSM in October 1925, the station that soon created the Grand Ole Opry. Craig also introduced a newcomer named Dinah Shore. In 1947, on the eve of his retirement, his song \"Near You\" became America's top-selling record. It was released on an independent label, and its success helped push the major record companies to set up a stronger presence in Nashville."
+      },
+      "challenge": "From the corner of Union Street and Sixth Avenue, count the tall arched windows along the hotel's second level.",
+      "lookFor": "Look for the pale Beaux-Arts facade with its ornamental details, and the arched openings of the old Loggia, now the Veranda, above the street.",
+      "discuss": "Rival suffrage campaigns both set up here in 1920. Why might opposing sides choose the same hotel?",
+      "images": [
+        {
+          "src": "images/hermitage-hotel-1.jpg",
+          "alt": "The Hermitage Hotel's cream-colored Beaux-Arts facade with tall arched windows, seen from the corner of Sixth Avenue and Union Street.",
+          "credit": "Warren LeMay",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hermitage_Hotel,_6th_Avenue_and_Union_Street,_Nashville,_TN_(54384172342).jpg"
+        },
+        {
+          "src": "images/hermitage-hotel-2.jpg",
+          "alt": "Looking up at the hotel's carved stone arches, an American flag and the Hermitage Hotel sign over the entrance.",
+          "credit": "Adam Jones",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Facade_of_Hermitage_Hotel_-_Nashville_-_Tennessee_-_USA_(10234071866).jpg"
+        }
+      ]
     },
     {
       "id": "downtown-presbyterian-church",
@@ -53,6 +157,58 @@
       "narration": "You are standing on the public sidewalk at the corner of Fifth Avenue North and Church Street, in front of Downtown Presbyterian Church. The congregation began worshiping on this site in 1816, and the present sanctuary \u2014 the third on the lot \u2014 was completed in 1849 after a fire destroyed its predecessor. It was designed by William Strickland, the same architect who created the Tennessee State Capitol, in the Egyptian Revival style, with lotus columns and a winged sun disk above the entrance. President Andrew Jackson was a member when it was still First Presbyterian Church, and he was presented with a ceremonial sword on these steps after the Battle of New Orleans. Governor James K. Polk was inaugurated in the second sanctuary. During the Civil War, Federal forces seized the building and used it as Union Hospital No. 8, with 206 beds. The church was listed on the National Register of Historic Places in 1970 and designated a National Historic Landmark in 1993. We are viewing the Egyptian Revival facade from the public sidewalk; this is an active church. This stop tells the documented history of the building.",
       "sources": [
         "https://en.wikipedia.org/wiki/Downtown_Presbyterian_Church_(Nashville)"
+      ],
+      "funFacts": [
+        {
+          "text": "It is one of the few examples of Egyptian Revival architecture in the United States, and may be the best surviving church in the style.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Downtown_Presbyterian_Church_(Nashville)"
+        },
+        {
+          "text": "Its twin towers echo those of St. Stephen's Church in Philadelphia, the city Strickland lived in before he moved to Nashville.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Downtown_Presbyterian_Church_(Nashville)"
+        },
+        {
+          "text": "The church took the name Downtown Presbyterian in 1955, after First Presbyterian moved out of downtown.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Downtown_Presbyterian_Church_(Nashville)"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which architectural style is this church?",
+          "options": [
+            "Gothic Revival",
+            "Egyptian Revival",
+            "Greek Revival",
+            "Romanesque Revival"
+          ],
+          "answerIndex": 1,
+          "explanation": "Strickland gave it Egyptian Revival details, including lotus columns and a winged sun disk, at a time when reports from Egypt filled western publications."
+        }
+      ],
+      "extraStory": {
+        "text": "Fire shaped this corner. The congregation began worshiping here in 1816. Its first building burned in 1832, and a second sanctuary went up that same year. When fire destroyed that one in 1848, William Strickland designed the present building, at a time when archaeological reports from Egypt were appearing in western publications. Inside are Egyptian-style stained glass windows and painted Egyptian scenes. During the Civil War, Federal forces seized the church as Union Hospital No. 8, with 206 beds. Later, it sheltered Nashville residents during floods in the 1920s and soldiers during the Second World War. Today an artist-run gallery in its former library has hosted more than one hundred exhibitions."
+      },
+      "challenge": "Spot the winged sun disk above the entrance, then find the lotus-topped columns beneath it.",
+      "lookFor": "Look for the twin towers, the lotus columns at the entrance and the winged sun disk, an ancient Egyptian symbol, above the doorway.",
+      "discuss": "Why might an 1840s American church borrow its look from ancient Egypt?",
+      "images": [
+        {
+          "src": "images/downtown-presbyterian-church-1.jpg",
+          "alt": "The church's two tall brick towers and columned entrance on a Nashville street corner, with trees in front.",
+          "credit": "Andrew Jameson",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:FirstPresbyterianChurchNashville.jpg"
+        },
+        {
+          "src": "images/downtown-presbyterian-church-2.jpg",
+          "alt": "Black-and-white photo from about the 1860s of the twin-towered church, with its long side wall and front steps.",
+          "credit": "Army.Arch (Flickr)",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Presby_1860s_Nashville.jpg"
+        }
       ]
     },
     {
@@ -69,7 +225,64 @@
       },
       "geofenceRadiusM": 30,
       "narration": "You are standing on the public sidewalk outside the Ryman Auditorium at 116 Rep. John Lewis Way North. The building opened in 1892 as the Union Gospel Tabernacle, constructed over seven years at the urging of riverboat captain and saloon owner Thomas Ryman after his conversion at a revival. Architect Hugh Cathcart Thompson designed it, and when Ryman died in 1904, his memorial service was held here and the hall was renamed in his honor. From 1943 to 1974, the Ryman was the home of the Grand Ole Opry, the country-music radio broadcast that made Nashville Music City. Performers including Hank Williams, Patsy Cline, Johnny Cash, and Elvis all appeared on this stage. After the Opry moved to Opryland in 1974, the Ryman sat vacant for nearly twenty years before preservationists and performers revived it; Emmylou Harris's 1991 acoustic concerts helped spark the restoration. It was listed on the National Register of Historic Places in 1971 and designated a National Historic Landmark in 2001. We are viewing the historic facade from the public sidewalk; the Ryman is an active concert venue. This stop recounts the documented history of the building.",
-      "sources": ["https://en.wikipedia.org/wiki/Ryman_Auditorium"]
+      "sources": ["https://en.wikipedia.org/wiki/Ryman_Auditorium"],
+      "funFacts": [
+        {
+          "text": "Thomas Ryman went to an 1885 tent revival intending to heckle the preacher Samuel Porter Jones. Instead he was converted and pledged to build this tabernacle.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ryman_Auditorium"
+        },
+        {
+          "text": "The first event to sell out the Ryman was a 1913 lecture by Helen Keller and Anne Sullivan Macy.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ryman_Auditorium"
+        },
+        {
+          "text": "When the Opry moved out in 1974, a large circle was cut from the Ryman stage and set into the center of the new Opry House stage.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ryman_Auditorium"
+        },
+        {
+          "text": "Manager Lula C. Naff, who booked the hall for decades, won a 1939 lawsuit that struck down the law creating Nashville's Board of Censors.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ryman_Auditorium"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What was the Ryman's original name?",
+          "options": [
+            "Grand Ole Opry House",
+            "Union Gospel Tabernacle",
+            "Music City Hall",
+            "Nashville Auditorium"
+          ],
+          "answerIndex": 1,
+          "explanation": "It opened in 1892 as the Union Gospel Tabernacle and was renamed for Thomas Ryman at his memorial service in 1904."
+        }
+      ],
+      "extraStory": {
+        "text": "The Ryman was built as a house of worship, not a theater, so it had no true backstage. There was one dressing room for the men, and women had to make do with an inadequate ladies' restroom. Performers waited in the wings, in narrow hallways and in the alley behind the south wall, and many crossed that alley to Tootsie's Orchid Lounge and other bars on Lower Broadway. When the Opry left in 1974, its owners planned to tear the Ryman down and reuse its materials for a chapel at the Opryland theme park. The architecture critic Ada Louise Huxtable mocked the plan in The New York Times: \"Gentlemen, for shame.\" Public opposition helped save the building."
+      },
+      "challenge": "Count the tall arched windows you can see along the Ryman's red brick wall.",
+      "lookFor": "Look for the red brick walls, the rows of tall arched windows and the large arched window high in the gable, all built for a house of worship in 1892.",
+      "discuss": "In the 1970s the Ryman was nearly torn down for parts. What makes an old building worth saving?",
+      "images": [
+        {
+          "src": "images/ryman-auditorium-1.jpg",
+          "alt": "The red brick Ryman Auditorium with rows of tall arched windows and a steep gabled roof, seen from the street corner.",
+          "credit": "Daniel Schwen",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryman_Auditorium.jpg"
+        },
+        {
+          "src": "images/ryman-auditorium-2.jpg",
+          "alt": "The Ryman in 1982, during its empty years, with parked cars and old downtown storefronts around it.",
+          "credit": "Rainer Halama",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1982-06-03-Tennessee_Davidson_County_139_Rymann_Auditorium-78.jpg"
+        }
+      ]
     },
     {
       "id": "tootsies-orchid-lounge",
@@ -84,8 +297,60 @@
         "description": "Public sidewalk on Broadway behind the Ryman Auditorium, beside the purple facade of the lounge."
       },
       "geofenceRadiusM": 30,
-      "narration": "You are standing on the public sidewalk of Lower Broadway, behind the Ryman Auditorium, at the purple facade of Tootsie's Orchid Lounge. Hattie Louise Tootsie Bess bought the bar \u2014 then called Mom's \u2014 in 1960, and it acquired its name when a painter unexpectedly made the exterior purple. For decades, it has been the unofficial backstage living room of the Grand Ole Opry: when the Opry was at the Ryman just across the alley, performers crossed over between sets to play and sing here. Willie Nelson, Patsy Cline, Kris Kristofferson, Waylon Jennings, and countless other country musicians were early regulars, and the bar's walls are papered with photos of the stars who passed through. The Opry left the Ryman in 1974, but Tootsie's survived the neighborhood's decline and rode the 1990s Broadway renaissance, remaining a songwriter's haven and honky-tonk. We are viewing the bar from the public sidewalk of Broadway; it is an active music venue open to the public. This stop tells the documented history of the lounge.",
-      "sources": ["https://en.wikipedia.org/wiki/Tootsie%27s_Orchid_Lounge"]
+      "narration": "You are standing on the public sidewalk of Lower Broadway, behind the Ryman Auditorium, at the purple facade of Tootsie's Orchid Lounge. Hattie Louise Tootsie Bess bought the bar \u2014 then called Mom's \u2014 in 1960, and it acquired its name when a painter unexpectedly made the exterior purple. For decades, it has been the unofficial backstage living room of the Grand Ole Opry: when the Opry was at the Ryman just across the alley, performers crossed over between sets to play and sing here. Willie Nelson, Patsy Cline, Kris Kristofferson, Waylon Jennings, and countless other country musicians were early regulars, and the bar's walls are papered with photos of the stars who passed through. The Opry left the Ryman in 1974, but Tootsie's survived the neighborhood's decline and rode the 1990s Broadway renaissance, remaining a songwriter's haven and honky-tonk. Canadian-born singer Terri Clark started singing here in 1987 before becoming an international country star, and in 2010 the lounge marked its fiftieth anniversary with a concert at the Ryman. We are viewing the bar from the public sidewalk of Broadway; it is an active music venue open to the public. This stop tells the documented history of the lounge.",
+      "sources": ["https://en.wikipedia.org/wiki/Tootsie%27s_Orchid_Lounge"],
+      "funFacts": [
+        {
+          "text": "According to the bar's website, Willie Nelson got his first songwriting job after singing at Tootsie's.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tootsie%27s_Orchid_Lounge"
+        },
+        {
+          "text": "Tootsie's has three stages that host live local talent every night.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tootsie%27s_Orchid_Lounge"
+        },
+        {
+          "text": "The walls are covered with photos and memorabilia of country artists, including Hank Williams Sr., Patsy Cline and Willie Nelson.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tootsie%27s_Orchid_Lounge"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "How did Tootsie's get its purple color?",
+          "options": [
+            "A painter surprised the owner",
+            "It matched the Opry's logo",
+            "A city rule required it",
+            "Customers voted for it"
+          ],
+          "answerIndex": 0,
+          "explanation": "When the bar was still called Mom's, a painter unexpectedly made the exterior purple, and it became Tootsie's Orchid Lounge."
+        }
+      ],
+      "extraStory": {
+        "text": "Hattie Louise \"Tootsie\" Bess bought this bar, then called Mom's, in 1960. At her funeral in 1978, Nashville luminaries Tom T. Hall, Roy Acuff and Faron Young were among the mourners, and the Opry star Connie Smith sang some of Tootsie's favorite hymns. Tootsie was buried in an orchid gown, with an orchid placed in her orchid-colored casket, so she could take her favorite flower to heaven. Her lounge outlasted the decades when Lower Broadway was lined with pawn shops and adult businesses. In 1995 a documentary, Tootsie's Orchid Lounge: Where the Music Began, collected stories of the bar's early days from Willie Nelson and others."
+      },
+      "challenge": "Count the arched windows on the upper floor of the purple facade.",
+      "lookFor": "Look for the purple facade, the arched upper-floor windows and the neon signs. The Ryman Auditorium stands just behind this block.",
+      "discuss": "Opry performers slipped across the alley between sets. How might one small bar shape a whole music scene?",
+      "images": [
+        {
+          "src": "images/tootsies-orchid-lounge-1.jpg",
+          "alt": "The purple two-story facade of Tootsie's Orchid Lounge, with arched windows, neon signs and a van parked out front.",
+          "credit": "Kathleen Conklin",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tootsies_Orchid_Lounge_-_Nashville.jpg"
+        },
+        {
+          "src": "images/tootsies-orchid-lounge-2.jpg",
+          "alt": "Lower Broadway sidewalk crowd outside the purple Tootsie's building and the brick Second Fiddle bar next door.",
+          "credit": "Michael Rivera",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tootsies_and_Second_Fiddle,_Broad_St.,_Nashville.JPG"
+        }
+      ]
     },
     {
       "id": "bridgestone-arena",
@@ -100,8 +365,60 @@
         "description": "Public sidewalk on Broadway beside Bridgestone Arena at Fifth Avenue."
       },
       "geofenceRadiusM": 30,
-      "narration": "You are standing on the public sidewalk of Broadway at Fifth Avenue, in front of Bridgestone Arena. The arena opened in 1996 as the Nashville Arena and was designed in physical homage to the nearby Ryman Auditorium, with its angled corner on Broadway. It became the home of the Nashville Predators of the National Hockey League in 1998 and has hosted the Country Music Association Awards since 2006, the 2016 NHL All-Star Game, and countless concerts and events. The building has been known by several names \u2014 Nashville Arena, Gaylord Entertainment Center, Sommet Center, and Bridgestone Arena \u2014 and the 2010 Nashville flood sent water into the event level. The arena seats more than 17,000 for hockey and has hosted NCAA tournament games, WWE events, and major touring concerts. We are viewing the arena from the public sidewalk of Broadway; it is an active sports and entertainment venue. This stop recounts the documented history of the arena.",
-      "sources": ["https://en.wikipedia.org/wiki/Bridgestone_Arena"]
+      "narration": "You are standing on the public sidewalk of Broadway at Fifth Avenue, in front of Bridgestone Arena. The arena opened in 1996 as the Nashville Arena and was designed in physical homage to the nearby Ryman Auditorium, with its angled corner on Broadway. It became the home of the Nashville Predators of the National Hockey League in 1998 and has hosted the Country Music Association Awards since 2006, the 2016 NHL All-Star Game, and countless concerts and events. The building has been known by several names \u2014 Nashville Arena, Gaylord Entertainment Center, Sommet Center, and Bridgestone Arena \u2014 and the 2010 Nashville flood sent water into the event level. The arena seats more than 17,000 for hockey and has hosted NCAA tournament games, WWE events, and major touring concerts. It was designed by HOK Sport, now Populous, with the Nashville firm Hart Freeland Roberts. In 2017 it hosted games of the Stanley Cup Final, and that year it was named the loudest arena in sports. We are viewing the arena from the public sidewalk of Broadway; it is an active sports and entertainment venue. This stop recounts the documented history of the arena.",
+      "sources": ["https://en.wikipedia.org/wiki/Bridgestone_Arena"],
+      "funFacts": [
+        {
+          "text": "The arena seats 17,159 for hockey and up to 20,000 for center-stage concerts.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bridgestone_Arena"
+        },
+        {
+          "text": "Comedian Nate Bargatze set the arena's attendance record on April 15, 2023, with 19,365 fans.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bridgestone_Arena"
+        },
+        {
+          "text": "With a stage and curtains hiding the upper deck, the arena can shrink into the 5,145-seat Music City Theater.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Bridgestone_Arena"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which of these has NOT been a name of this arena?",
+          "options": [
+            "Nashville Arena",
+            "Sommet Center",
+            "Gaylord Entertainment Center",
+            "Music City Coliseum"
+          ],
+          "answerIndex": 3,
+          "explanation": "The arena opened as Nashville Arena and has also been the Gaylord Entertainment Center and the Sommet Center before becoming Bridgestone Arena."
+        }
+      ],
+      "extraStory": {
+        "text": "Hockey is only part of this arena's story. In 1997 it hosted the United States Figure Skating Championships, and from 1997 to 2001 it was home to the Nashville Kats of the Arena Football League, who returned from 2005 to 2007. Professional Bull Riders events came here in 2002, and since 2022 the arena has been home to the Nashville Stampede bull riding team. It hosted the NHL entry draft in 2003 and again in 2023, and the NCAA Women's Final Four in 2014. Every spring since 2025, the Music City Rodeo has filled the arena floor, with each day's rodeo followed by a concert from a country star."
+      },
+      "challenge": "Find the Bridgestone Arena name on the building. How many names has this arena had since 1996?",
+      "lookFor": "Look for the glass facade on the Broadway corner and the arena's sweeping curved roof above it.",
+      "discuss": "The arena was angled to honor the Ryman, a hall built about a century earlier. Should new buildings echo their historic neighbors?",
+      "images": [
+        {
+          "src": "images/bridgestone-arena-1.jpg",
+          "alt": "Bridgestone Arena's glass corner entrance with a Predators banner, beneath its large curved overhanging roof.",
+          "credit": "Michael Rivera",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridgestone_Arena_(Northeast_corner).JPG"
+        },
+        {
+          "src": "images/bridgestone-arena-2.jpg",
+          "alt": "The arena's curved roof and low facade along a wide downtown street, with a tall radio tower rising behind it.",
+          "credit": "Michael Rivera",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridgestone_Arena_(North_face)_1.JPG"
+        }
+      ]
     },
     {
       "id": "frist-art-museum",
@@ -116,8 +433,60 @@
         "description": "Public sidewalk on Broadway beside the Frist Art Museum."
       },
       "geofenceRadiusM": 30,
-      "narration": "You are standing on the public sidewalk of Broadway in front of the Frist Art Museum, housed in Nashville's historic former main post office. The white marble Art Deco building was constructed in 1933 to 1934 to the designs of Marr and Holman Architects, its location near Union Station chosen for convenient mail distribution by train. When a new main post office opened near the airport in 1986, the old facility became a downtown branch, and in 1999 the City of Nashville acquired the building to create an art center. The Frist Center for the Visual Arts opened in April 2001 and was renamed the Frist Art Museum in 2018. The building is listed on the National Register of Historic Places as part of the Marr and Holman Buildings in Downtown Nashville. Today it presents rotating visual-art exhibitions and has no permanent collection, and a post office branch still operates in the basement. We are viewing the Art Deco facade from the public sidewalk of Broadway; the galleries are inside. This stop recounts the documented history of the building.",
-      "sources": ["https://en.wikipedia.org/wiki/Frist_Art_Museum"]
+      "narration": "You are standing on the public sidewalk of Broadway in front of the Frist Art Museum, housed in Nashville's historic former main post office. The white marble Art Deco building was constructed in 1933 to 1934 to the designs of Marr and Holman Architects, its location near Union Station chosen for convenient mail distribution by train. When a new main post office opened near the airport in 1986, the old facility became a downtown branch, and in 1999 the City of Nashville acquired the building to create an art center. The Frist Center for the Visual Arts opened in April 2001 and was renamed the Frist Art Museum in 2018. The building is listed on the National Register of Historic Places as part of the Marr and Holman Buildings in Downtown Nashville. Today it presents rotating visual-art exhibitions and has no permanent collection, and a post office branch still operates in the basement. The city still owns the building and leases it to the museum for one dollar a year under a 99-year lease. We are viewing the Art Deco facade from the public sidewalk of Broadway; the galleries are inside. This stop recounts the documented history of the building.",
+      "sources": ["https://en.wikipedia.org/wiki/Frist_Art_Museum"],
+      "funFacts": [
+        {
+          "text": "The post office cost $1.5 million to build in 1933 and 1934. In 1999 the city bought it from the U.S. Postal Service for $4.4 million.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Frist_Art_Museum"
+        },
+        {
+          "text": "The Frist is a non-collecting museum: it has no permanent collection and shows changing and traveling exhibitions instead.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Frist_Art_Museum"
+        },
+        {
+          "text": "The post office branch still has its own separate entrance on the western end of the building.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Frist_Art_Museum"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What was this building built to be?",
+          "options": [
+            "A train station",
+            "Nashville's main post office",
+            "A bank",
+            "City hall"
+          ],
+          "answerIndex": 1,
+          "explanation": "It was built in 1933 and 1934 as the main post office, placed near Union Station because most mail then moved by train."
+        }
+      ],
+      "extraStory": {
+        "text": "By the 1980s, downtown was no longer a good place to sort the city's mail, and a new main post office opened near the airport in 1986. In the early 1990s, Thomas F. Frist Jr. and his family, through the Frist Foundation, picked the old building as the site for a downtown art museum. The foundation set up a partnership with the U.S. Postal Service and the city. The city put $15 million toward the renovation, and the Frist Foundation and family gave $25 million for the renovation and an endowment. The art center opened in April 2001 with about 24,000 square feet of galleries, and since 2018 it has been called the Frist Art Museum."
+      },
+      "challenge": "Look along to the western end of the building and spot the separate entrance still used by the post office.",
+      "lookFor": "Look for the white marble facade and its tall, narrow window bays, a 1930s blend of Art Deco and Stripped Classicism.",
+      "discuss": "A post office became an art museum. What other old public buildings could find a second life?",
+      "images": [
+        {
+          "src": "images/frist-art-museum-1.jpg",
+          "alt": "The long white marble Frist Art Museum along Broadway, with trees and banners in front under a blue sky.",
+          "credit": "\u2c6e",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frist_Art_Museum.jpg"
+        },
+        {
+          "src": "images/frist-art-museum-2.jpg",
+          "alt": "Corner of the white Art Deco former post office with tall window bays, a large exhibition banner and a street lamp.",
+          "credit": "Kathleen Conklin",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frist_Center_for_the_Visual_Arts.jpg"
+        }
+      ]
     },
     {
       "id": "union-station",
@@ -132,8 +501,60 @@
         "description": "Public sidewalk on Broadway beside the Union Station facade."
       },
       "geofenceRadiusM": 30,
-      "narration": "You are standing on the public sidewalk of Broadway at 1001 Broadway, in front of Union Station, now a hotel. The station was designed by Richard Montfort for the Louisville and Nashville Railroad and opened in 1900, with a striking Romanesque Revival tower that made it a Nashville landmark. At its peak during World War II, it was the shipping-out point for tens of thousands of troops and hosted a USO canteen. The last passenger train left in 1979, and after years of vacancy the building reopened as the Union Station Hotel in 1986. It was designated a National Historic Landmark in 1975, a status later withdrawn in 2003 after fire damage demolished its great trainshed, and it remains listed on the National Register of Historic Places. We are viewing the Romanesque Revival facade from the public sidewalk of Broadway; it is an active hotel. This stop tells the documented history of the station.",
-      "sources": ["https://en.wikipedia.org/wiki/Union_Station_(Nashville)"]
+      "narration": "You are standing on the public sidewalk of Broadway at 1001 Broadway, in front of Union Station, now a hotel. The station was designed by Richard Montfort for the Louisville and Nashville Railroad and opened in 1900, with a striking Romanesque Revival tower that made it a Nashville landmark. At its peak during World War II, it was the shipping-out point for tens of thousands of troops and hosted a USO canteen. The last passenger train left in 1979, and after years of vacancy the building reopened as the Union Station Hotel in 1986. It was designated a National Historic Landmark in 1975, a status later withdrawn in 2003 after fire damage demolished its great trainshed, and it remains listed on the National Register of Historic Places. A bronze statue of Mercury, the Roman messenger god, once crowned the tower until a 1952 tornado toppled it; a replacement figure now stands in its place. Inside, bas-relief sculptures depict historic modes of transportation. We are viewing the Romanesque Revival facade from the public sidewalk of Broadway; it is an active hotel. This stop tells the documented history of the station.",
+      "sources": ["https://en.wikipedia.org/wiki/Union_Station_(Nashville)"],
+      "funFacts": [
+        {
+          "text": "The tower once held an early mechanical digital clock. It was replaced with an analog clock when its French silk drive belts became unavailable during World War I.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Union_Station_(Nashville)"
+        },
+        {
+          "text": "A passageway once linked the station to the post office next door, now the Frist Art Museum, and carried mail to and from trains for more than three decades.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Union_Station_(Nashville)"
+        },
+        {
+          "text": "The station's lobby was once home to alligator pools.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Union_Station_(Nashville)"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What happened to the station's huge trainshed?",
+          "options": [
+            "It became a farmers' market",
+            "Fire damaged it and it was torn down",
+            "It was moved to a museum",
+            "It still shelters trains"
+          ],
+          "answerIndex": 1,
+          "explanation": "A 1996 fire damaged the trainshed, and it was demolished in late 2000 after years without a workable preservation plan."
+        }
+      ],
+      "extraStory": {
+        "text": "By the end of the 1960s, only six trains a day stopped here, down from sixteen in the late 1940s. Amtrak's Floridian made the last call on October 9, 1979, ending more than 120 years of intercity passenger rail in Nashville. After that, pigeons took over much of the building, and the federal government spent years looking for a new use. Nashville residents kept rejecting any plan that would not keep the main terminal. Preservationists held a workshop called S.O.S., for Save Our Station, and the Junior League gathered memories from 112 people for an oral history of the station. In 1986 the terminal reopened as a hotel."
+      },
+      "challenge": "Find the clock on the tower, then spot the figure of Mercury on its peak.",
+      "lookFor": "Look for the castle-like towers and turrets of rough stone, and the tall clock tower topped by a figure of Mercury, the Roman messenger god.",
+      "discuss": "Nashville kept turning down plans that would not save the old terminal. Why do some buildings matter so much to a city?",
+      "images": [
+        {
+          "src": "images/union-station-1.jpg",
+          "alt": "Black-and-white photo from about 1900 of Union Station's tall clock tower and turrets beside a wide, empty street.",
+          "credit": "Detroit Publishing Co.",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detroit_Publishing_-_Union_Station,_Nashville,_Tenn..jpg"
+        },
+        {
+          "src": "images/union-station-2.jpg",
+          "alt": "Close view of Union Station's rough-cut stone walls, steep slate roof gables and the base of its clock tower.",
+          "credit": "Warren LeMay",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nashville_Union_Station,_Broadway_and_10th_Avenue,_Nashville,_TN_(54383408397).jpg"
+        }
+      ]
     }
   ]
 }
