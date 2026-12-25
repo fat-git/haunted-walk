@@ -18,6 +18,7 @@ import {
   NARRATOR_VOICE_URI,
   chooseAudioFormat,
   cityAudioUrls,
+  cityDataUrls,
   prefersNarrator,
   stopAudioSource,
   type CityNarratorAudio,
@@ -287,6 +288,12 @@ describe('FAT-227 narrator helpers', () => {
       '/tours/test-city/audio/stop-a/extra-1.m4a',
     ])
     expect(cityAudioUrls(city)).toHaveLength(5)
+    expect(cityDataUrls('test-city')).toEqual([
+      '/tours/index.json',
+      '/tours/test-city/tour.json',
+      '/tours/test-city/route.geojson',
+      '/tours/test-city/audio/manifest.json',
+    ])
   })
 
   it('returns null when the recording does not cover the text', () => {

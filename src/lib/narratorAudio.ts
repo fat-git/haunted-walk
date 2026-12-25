@@ -10,7 +10,13 @@
 
 import type { TourStop } from '../types/tour'
 import { loadVoicePreference, splitIntoSentences } from './narration'
-import { audioManifestUrl, audioSentenceUrl } from './tourPaths'
+import {
+  audioManifestUrl,
+  audioSentenceUrl,
+  registryUrl,
+  routeUrl,
+  tourUrl,
+} from './tourPaths'
 import { withBase } from './url'
 
 /** Voice-picker value for the pre-recorded narrator (stored like a voiceURI). */
@@ -139,6 +145,16 @@ export function stopAudioSource(
   return { urls, title: stop.name, album }
 }
 
+/**
+ * The city's data files (FAT-255). On a first visit these are fetched before
+ * the service worker controls the page, so they are not cached yet; fetching
+ * them again once the tour has started stores them (CacheFirst tour-data), so
+ * the tour can be reopened fully offline, not just keep playing.
+ */
+export function cityDataUrls(cityId: string): string[] {
+  return [registryUrl(), tourUrl(cityId), routeUrl(cityId), audioManifestUrl(cityId)]
+}
+
 /** Every file of a city in the chosen format (for offline download). */
 export function cityAudioUrls(audio: CityNarratorAudio): string[] {
   const urls: string[] = []
@@ -166,7 +182,7 @@ export async function downloadCityAudio(
   } = {},
   fetchImpl: typeof fetch = fetch,
 ): Promise<number> {
-  const urls = cityAudioUrls(audio)
+  const urls = [...cityDataUrls(audio.cityId), ...cityAudioUrls(audio)]
   let done = 0
   for (const url of urls) {
     if (options.signal?.aborted) break
