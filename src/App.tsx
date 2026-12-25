@@ -177,12 +177,14 @@ function TourApp({
   cities,
   onCityChange,
   fallbackMessage,
+  offlineCity,
 }: {
   tour: Tour
   city: CityEntry
   cities: CityEntry[]
   onCityChange: (cityId: string) => void
   fallbackMessage: string | null
+  offlineCity: boolean
 }) {
   const speechSupported = NarrationEngine.isSupported()
 
@@ -359,6 +361,7 @@ function TourApp({
             wakeLockSupported={wakeLock.isSupported}
             speechSupported={speechSupported}
             fallbackMessage={fallbackMessage}
+            offlineCity={offlineCity}
           />
         )}
 
@@ -520,14 +523,33 @@ function App() {
   const [registry, setRegistry] = useState<CityRegistry | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
   const [fallbackMessage, setFallbackMessage] = useState<string | null>(null)
+  const [offlineCity, setOfflineCity] = useState(false)
+  const [offlineNotice, setOfflineNotice] = useState(0)
 
   const setResult = useCallback((result: LoadTourResult) => {
     setTour(result.tour)
     setCity(result.city)
     setRegistry(result.registry)
     setFallbackMessage(result.fallbackMessage)
+    setOfflineCity(result.offlineCity)
     setLoadError(null)
+    if (result.offlineCity) {
+      // FAT-240: an old link (/tours/<id>/ or ?city=<id>) to an offline city
+      // must not survive a reload or be shared on; send the walker to the
+      // picker at the site root.
+      window.history.replaceState(null, '', import.meta.env.BASE_URL)
+      setOfflineNotice((count) => count + 1)
+    }
   }, [])
+
+  // FAT-240: bring the "temporarily offline" notice and the city picker
+  // right below it into view, so the walker can choose a city that is open.
+  useEffect(() => {
+    if (offlineNotice === 0) return
+    document
+      .getElementById('offline-city-notice')
+      ?.scrollIntoView?.({ block: 'start', behavior: 'smooth' })
+  }, [offlineNotice])
 
   // Load tour data on mount, honoring a `?city=<id>` or `/tours/<id>/` deep link. Setters run in
   // `.then`/`.catch` callbacks, not directly in the effect body.
@@ -561,6 +583,7 @@ function App() {
       cities={registry.cities}
       onCityChange={handleCityChange}
       fallbackMessage={fallbackMessage}
+      offlineCity={offlineCity}
     />
   )
 }

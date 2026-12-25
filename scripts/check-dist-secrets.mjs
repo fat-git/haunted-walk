@@ -21,6 +21,7 @@ import { readdirSync, readFileSync, statSync, existsSync } from 'node:fs'
 import { join, relative } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { checkMatchers } from './sw-matchers.mjs'
+import { RETIRED_CACHES, RETIRE_SCRIPT } from './sw-caches.mjs'
 
 const DIST = 'dist'
 const BASE_PATH = '/'
@@ -230,6 +231,33 @@ export function checkServiceWorker(sw) {
   for (const problem of checkMatchers(sw)) {
     failures.push(`service worker matcher: ${problem}`)
   }
+  // FAT-240: a returning visitor's old worker must be replaced on the next
+  // load, and the new one must delete the retired tour-data caches.
+  if (!sw.includes('skipWaiting')) {
+    failures.push('service worker does not skip waiting; old workers would linger')
+  }
+  if (!sw.includes(`importScripts("${RETIRE_SCRIPT}")`)) {
+    failures.push(`service worker does not import ${RETIRE_SCRIPT}`)
+  }
+  for (const name of RETIRED_CACHES) {
+    if (sw.includes(`cacheName:"${name}"`)) {
+      failures.push(`service worker still writes to the retired "${name}" cache`)
+    }
+  }
+  return failures
+}
+
+/** The retire script must delete every retired cache name (FAT-240). */
+export function checkRetireScript(source) {
+  const failures = []
+  if (!source.includes('caches.delete')) {
+    failures.push(`${RETIRE_SCRIPT} does not delete any cache`)
+  }
+  for (const name of RETIRED_CACHES) {
+    if (!source.includes(`'${name}'`)) {
+      failures.push(`${RETIRE_SCRIPT} does not delete the retired "${name}" cache`)
+    }
+  }
   return failures
 }
 
@@ -386,6 +414,15 @@ function main() {
   } else {
     const sw = readFileSync(serviceWorker, 'utf8')
     for (const message of checkServiceWorker(sw)) {
+      failures.push(`check-dist: ${message}`)
+    }
+  }
+
+  const retireScript = join(DIST, RETIRE_SCRIPT)
+  if (!existsSync(retireScript)) {
+    failures.push(`check-dist: dist/${RETIRE_SCRIPT} is missing`)
+  } else {
+    for (const message of checkRetireScript(readFileSync(retireScript, 'utf8'))) {
       failures.push(`check-dist: ${message}`)
     }
   }

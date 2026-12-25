@@ -399,3 +399,24 @@ checks in [RUNBOOK.md](RUNBOOK.md): for every city in the registry,
 `/haunted-walk/tours/<id>/tour.json` and `/haunted-walk/tours/<id>/route.geojson`
 must be HTTP 200 and each `route.geojson` must report `metadata.status: "computed"`,
 plus `sw.js` and the manifest must be HTTP 200.
+
+## Taking a city offline (FAT-240)
+
+If a shipped tour turns out to be wrong, pull it rather than patch it live:
+
+1. Move `public/tours/<city>/` (and `public/og/<city>.jpg`) out of `public/`,
+   e.g. to `archive/offline-tours/<city>/`. Nothing outside `public/` ships.
+2. Remove its entry from `cities` in `public/tours/index.json` and add its id to
+   the `offline` list there. Old links (`/tours/<city>/`, `?city=<city>`) and a
+   remembered choice then show "This tour is temporarily offline while we
+   re-check it" and the city picker. The validator rejects an id that is both
+   live and offline.
+3. Regenerate the share images (section 5a) so `og/site.jpg` drops the city.
+4. If visitors may hold the bad data in the service-worker cache, bump the
+   runtime cache names in `scripts/sw-caches.mjs`, add the old names to
+   `RETIRED_CACHES` and to `public/sw-retire-caches.js`, which deletes them when
+   the new worker activates. The app never opens a city missing from the
+   current registry, even if its data is still cached.
+
+Bringing it back is the reverse: restore the directory and registry entry,
+remove the id from `offline`, and regenerate the share images.

@@ -59,9 +59,13 @@ function buttons(node: ReactNode): ReactElement<ButtonProps>[] {
 }
 
 describe('CityCards (FAT-214)', () => {
-  it('ships a card for all 10 cities', () => {
-    expect(CITIES).toHaveLength(10)
-    expect(render().match(/class="city-card( selected)?"/g)).toHaveLength(10)
+  it('ships a card for each of the 6 live cities and none for an offline one', () => {
+    expect(CITIES).toHaveLength(6)
+    expect(render().match(/class="city-card( selected)?"/g)).toHaveLength(6)
+    // FAT-240: these four are offline until their tours are rebuilt.
+    for (const id of ['salem-ma', 'savannah-ga', 'charleston-sc', 'san-antonio']) {
+      expect(CITIES.some((city) => city.id === id)).toBe(false)
+    }
   })
 
   it('shows each city with its photo, hook, stop count, length and time', () => {
