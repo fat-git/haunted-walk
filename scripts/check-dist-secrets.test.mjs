@@ -215,6 +215,7 @@ const SW_WRAP = (body) => `define(["./workbox-x"],function(e){"use strict";${bod
 const SW_MATCHERS =
   `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&(a.pathname.endsWith(".json")||a.pathname.endsWith(".geojson")),new e.NetworkFirst({cacheName:"tour-data-v2"}),"GET"),` +
   `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&/\\.(jpg|jpeg|png|webp)$/i.test(a.pathname),new e.CacheFirst({cacheName:"tour-images-v2"}),"GET"),` +
+  `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&/\\.(webm|m4a)$/i.test(a.pathname),new e.CacheFirst({cacheName:"tour-audio-v1"}),"GET"),` +
   `e.registerRoute(({url:a})=>"tile.openstreetmap.org"===a.hostname||a.hostname.endsWith(".tile.openstreetmap.org"),new e.CacheFirst({cacheName:"osm-tiles"}),"GET")`
 const VALID_SW = `importScripts("sw-retire-caches.js"),${SW_WRAP(
   `self.skipWaiting(),e.clientsClaim(),e.precacheAndRoute([{url:"index.html",revision:"1"},{url:"tours/nola/tour.json",revision:"1"},{url:"tours/nola/route.geojson",revision:"1"}]),${SW_MATCHERS}`,

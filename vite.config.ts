@@ -17,6 +17,7 @@ import {
 import {
   OSM_TILES_CACHE,
   RETIRE_SCRIPT,
+  TOUR_AUDIO_CACHE,
   TOUR_DATA_CACHE,
   TOUR_IMAGES_CACHE,
 } from './scripts/sw-caches.mjs'
@@ -262,7 +263,7 @@ export default defineConfig({
               /\.(webm|m4a)$/i.test(url.pathname),
             handler: 'CacheFirst',
             options: {
-              cacheName: 'tour-audio',
+              cacheName: TOUR_AUDIO_CACHE,
               rangeRequests: true,
               expiration: {
                 maxEntries: 1500,

@@ -8,7 +8,12 @@
  */
 
 import vm from 'node:vm'
-import { OSM_TILES_CACHE, TOUR_DATA_CACHE, TOUR_IMAGES_CACHE } from './sw-caches.mjs'
+import {
+  OSM_TILES_CACHE,
+  TOUR_AUDIO_CACHE,
+  TOUR_DATA_CACHE,
+  TOUR_IMAGES_CACHE,
+} from './sw-caches.mjs'
 
 const ORIGIN = 'https://chickennuggets.win'
 const BASE = '/'
@@ -32,6 +37,22 @@ export const MATCHER_CASES = [
     `${ORIGIN}${BASE}tours/second-city/images/stop-1.webp`,
     TOUR_IMAGES_CACHE,
   ],
+  [
+    'narration audio (webm)',
+    `${ORIGIN}${BASE}tours/second-city/audio/stop-1/0.webm`,
+    TOUR_AUDIO_CACHE,
+  ],
+  [
+    'narration audio (m4a)',
+    `${ORIGIN}${BASE}tours/second-city/audio/stop-1/extra-2.m4a`,
+    TOUR_AUDIO_CACHE,
+  ],
+  [
+    'narration manifest',
+    `${ORIGIN}${BASE}tours/second-city/audio/manifest.json`,
+    TOUR_DATA_CACHE,
+  ],
+  ['cross-origin audio', `https://example.com${BASE}tours/x/audio/s/0.webm`, null],
   ['OSM tile', 'https://a.tile.openstreetmap.org/16/12/34.png', OSM_TILES_CACHE],
   ['cross-origin tour.json', `https://example.com${BASE}tours/x/tour.json`, null],
   ['cross-origin image', `https://example.com${BASE}tours/x/a.jpg`, null],
