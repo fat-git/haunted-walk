@@ -13,3 +13,14 @@ export const OSM_TILES_CACHE = 'osm-tiles'
 export const TOUR_AUDIO_CACHE = 'tour-audio-v1'
 export const RETIRED_CACHES = ['tour-data', 'tour-images']
 export const RETIRE_SCRIPT = 'sw-retire-caches.js'
+
+/**
+ * FAT-217: the only navigations the service worker answers with the app shell
+ * (index.html). Workbox tests these against pathname + search. Any other path
+ * goes to the network, so it gets the real 404 page (dist/404.html) instead of
+ * the start screen. Keep in step with cityIdFromLocation in src/lib/loadTour.ts.
+ */
+export const APP_NAVIGATION_ALLOWLIST = [
+  /^\/(?:index\.html)?(?:\?.*)?$/,
+  /^\/tours\/[a-z0-9-]+\/?(?:index\.html)?(?:\?.*)?$/,
+]

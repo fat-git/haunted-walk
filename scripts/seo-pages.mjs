@@ -261,6 +261,52 @@ export function cityRoot({ city, tour, route }, credit = null) {
     </main>`
 }
 
+/**
+ * FAT-217: the site-wide "not found" page, written to dist/404.html. Once that
+ * file exists, Cloudflare Pages answers every URL with no matching file (for
+ * example /tours/nowhere-city/) with this page and a real 404 status, instead
+ * of the start page with 200. It is noindex and has no canonical URL.
+ */
+export const NOT_FOUND_PATH = '/404.html'
+
+export function notFoundHead() {
+  return [
+    `<title>Page not found | ${SITE_NAME}</title>`,
+    `<meta name="robots" content="noindex" />`,
+    `<meta name="description" content="There is no ${SITE_NAME} page or city tour at this address." />`,
+  ].join('\n    ')
+}
+
+export function notFoundRoot(cityData) {
+  const items = cityData
+    .map(
+      ({ city }) =>
+        `<li><a href="${cityPagePath(city.id)}">${escapeHtml(city.name)}</a></li>`,
+    )
+    .join('\n        ')
+  return `<main class="prerender">
+      <p><a href="/">${SITE_NAME}</a></p>
+      <h1>Page not found</h1>
+      <p>There is no page or city tour at this address. The link may be mistyped, or the page may have moved.</p>
+      <h2>Choose a city</h2>
+      <ul>
+        ${items}
+      </ul>
+      <p><a href="/">Go to the start page</a></p>
+    </main>`
+}
+
+/**
+ * The 404 page is static: drop the app's module script and preloads so React
+ * does not boot and replace the "not found" text with the start screen. The
+ * stylesheet and CSP meta stay.
+ */
+export function stripAppScripts(html) {
+  return html
+    .replace(/[ \t]*<script\b[^>]*>[\s\S]*?<\/script>\n?/g, '')
+    .replace(/[ \t]*<link rel="modulepreload"[^>]*>\n?/g, '')
+}
+
 /** Fill the two placeholders in a built index.html. */
 export function fillTemplate(template, head, root) {
   if (!template.includes(HEAD_PLACEHOLDER) || !template.includes(ROOT_PLACEHOLDER)) {

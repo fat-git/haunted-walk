@@ -12,8 +12,10 @@ import {
   checkOfflineRedirects,
   checkSeoPage,
   checkSitemap,
+  checkNotFoundPage,
   parseCspDirectives,
 } from './check-dist-secrets.mjs'
+import { APP_NAVIGATION_ALLOWLIST } from './sw-caches.mjs'
 
 const BASE_PATH = '/'
 
@@ -210,6 +212,9 @@ describe('checkManifest — deployment contract', () => {
   })
 })
 
+const ALLOWLIST_SOURCE = `[${APP_NAVIGATION_ALLOWLIST.map(String).join(',')}]`
+const NAVIGATION_ROUTE = `e.registerRoute(new e.NavigationRoute(e.createHandlerBoundToURL("/index.html"),{allowlist:${ALLOWLIST_SOURCE}}))`
+
 // Mirrors the shape of a built Workbox sw.js: precache manifest, clientsClaim,
 // and the three self-contained runtime-cache matchers.
 const SW_WRAP = (body) => `define(["./workbox-x"],function(e){"use strict";${body}})`
@@ -217,7 +222,8 @@ const SW_MATCHERS =
   `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&(a.pathname.endsWith(".json")||a.pathname.endsWith(".geojson")),new e.NetworkFirst({cacheName:"tour-data-v2"}),"GET"),` +
   `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&/\\.(jpg|jpeg|png|webp)$/i.test(a.pathname),new e.CacheFirst({cacheName:"tour-images-v2"}),"GET"),` +
   `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&/\\.(webm|m4a)$/i.test(a.pathname),new e.CacheFirst({cacheName:"tour-audio-v1"}),"GET"),` +
-  `e.registerRoute(({url:a})=>"tile.openstreetmap.org"===a.hostname||a.hostname.endsWith(".tile.openstreetmap.org"),new e.CacheFirst({cacheName:"osm-tiles"}),"GET")`
+  `e.registerRoute(({url:a})=>"tile.openstreetmap.org"===a.hostname||a.hostname.endsWith(".tile.openstreetmap.org"),new e.CacheFirst({cacheName:"osm-tiles"}),"GET"),` +
+  NAVIGATION_ROUTE
 const VALID_SW = `importScripts("sw-retire-caches.js"),${SW_WRAP(
   `self.skipWaiting(),e.clientsClaim(),e.precacheAndRoute([{url:"index.html",revision:"1"},{url:"tours/nola/tour.json",revision:"1"},{url:"tours/nola/route.geojson",revision:"1"}]),${SW_MATCHERS}`,
 )}`
@@ -244,6 +250,30 @@ describe('checkServiceWorker', () => {
     expect(failures.some((f) => f.includes('does not import sw-retire-caches.js'))).toBe(
       true,
     )
+  })
+
+  it('fails when the app shell answers every path (FAT-217)', () => {
+    const failures = checkServiceWorker(VALID_SW.replace(ALLOWLIST_SOURCE, '[/^\\//]'))
+    expect(failures).toContain(
+      'service worker: navigation to /nowhere gets the app shell instead of the 404 page',
+    )
+  })
+
+  it('fails when a real app route loses the app shell (FAT-217)', () => {
+    const failures = checkServiceWorker(VALID_SW.replace(ALLOWLIST_SOURCE, '[/^\\/$/]'))
+    expect(failures).toContain(
+      'service worker: navigation to /?city=new-orleans-fq does not get the app shell',
+    )
+    expect(failures).toContain(
+      'service worker: navigation to /tours/new-orleans-fq/ does not get the app shell',
+    )
+  })
+
+  it('fails without a navigation allowlist (FAT-217)', () => {
+    const failures = checkServiceWorker(
+      VALID_SW.replace(`{allowlist:${ALLOWLIST_SOURCE}}`, '{}'),
+    )
+    expect(failures.some((f) => f.includes('no allowlist'))).toBe(true)
   })
 
   it('fails when a runtime cache still uses a retired name (FAT-240)', () => {
@@ -347,6 +377,35 @@ describe('checkSeoPage', () => {
   })
 })
 
+describe('checkNotFoundPage (FAT-217)', () => {
+  const csp = `<meta http-equiv="Content-Security-Policy" content="${VALID_CSP}">`
+  const page = `<html><head>${csp}<title>Page not found</title>
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="/assets/index.css"></head>
+    <body><div id="root"><main class="prerender"><h1>Page not found</h1><p><a href="/">Start</a></p></main></div></body></html>`
+
+  it('passes a static noindex page', () => {
+    expect(checkNotFoundPage(page)).toEqual([])
+  })
+
+  it('flags the app script, a canonical URL and a missing noindex', () => {
+    const html = page
+      .replace(
+        '<meta name="robots" content="noindex" />',
+        '<link rel="canonical" href="/" />',
+      )
+      .replace('</body>', '<script type="module" src="/assets/index.js"></script></body>')
+    const failures = checkNotFoundPage(html)
+    expect(failures).toContain('404.html: missing robots noindex')
+    expect(failures).toContain('404.html: must not have a canonical URL')
+    expect(failures).toContain('404.html: must not load the app script')
+  })
+
+  it('flags a missing CSP', () => {
+    expect(checkNotFoundPage(page.replace(csp, '')).length).toBeGreaterThan(0)
+  })
+})
+
 describe('checkSitemap', () => {
   it('requires the start page and every city', () => {
     const xml = `<loc>${ORIGIN}/</loc><loc>${ORIGIN}/tours/alpha/</loc>`
@@ -391,6 +450,7 @@ describe('check:dist CLI end-to-end', () => {
       'og/alpha.jpg': 'jpg',
       'sitemap.xml': `<urlset><url><loc>${ORIGIN}/</loc></url><url><loc>${ORIGIN}/tours/alpha/</loc></url></urlset>`,
       'robots.txt': `User-agent: *\nAllow: /\nSitemap: ${ORIGIN}/sitemap.xml\n`,
+      '404.html': `<html><head><meta http-equiv="Content-Security-Policy" content="${VALID_CSP}"><meta name="robots" content="noindex" /></head><body><div id="root"><main class="prerender"><h1>Page not found</h1><a href="/">Start</a></main></div></body></html>`,
     })
     rmSync(dir, { recursive: true, force: true })
     expect(status).toBe(0)

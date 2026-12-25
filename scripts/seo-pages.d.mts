@@ -23,4 +23,8 @@ export function sharePhotoCredit(
   tour: CityPageData['tour'],
 ): ShareImageCredit | null
 export function fillTemplate(template: string, head: string, root: string): string
+export const NOT_FOUND_PATH: string
+export function notFoundHead(): string
+export function notFoundRoot(cityData: CityPageData[]): string
+export function stripAppScripts(html: string): string
 export function buildSitemap(cityData: CityPageData[], lastmod?: string): string

@@ -10,12 +10,17 @@ import {
   cityRoot,
   fillTemplate,
   loadCityData,
+  NOT_FOUND_PATH,
+  notFoundHead,
+  notFoundRoot,
   sharePhotoCredit,
   startHead,
   startRoot,
+  stripAppScripts,
 } from './scripts/seo-pages.mjs'
 import { buildRedirectsFile } from './scripts/offline-redirects.mjs'
 import {
+  APP_NAVIGATION_ALLOWLIST,
   OSM_TILES_CACHE,
   RETIRE_SCRIPT,
   TOUR_AUDIO_CACHE,
@@ -132,6 +137,12 @@ function seoPagesPlugin(): Plugin {
         )
       }
       writeFileSync(join(outDir, 'sitemap.xml'), buildSitemap(cityData))
+      // FAT-217: with a top-level 404.html, Cloudflare Pages returns a real
+      // 404 for unknown paths instead of the start page with 200.
+      writeFileSync(
+        join(outDir, NOT_FOUND_PATH.slice(1)),
+        stripAppScripts(fillTemplate(template, notFoundHead(), notFoundRoot(cityData))),
+      )
       // FAT-240: redirect every URL of an offline city (see the script).
       const registry = JSON.parse(
         readFileSync(join(config.publicDir, 'tours', 'index.json'), 'utf8'),
@@ -211,9 +222,12 @@ export default defineConfig({
         // Pre-rendered city pages (FAT-213) are for crawlers and link
         // previews; once the service worker is installed, the app shell
         // below serves those URLs and reads the city from the path.
-        globIgnores: ['tours/**/index.html'],
+        // The 404 page (FAT-217) is only ever served by Cloudflare Pages.
+        globIgnores: ['tours/**/index.html', '404.html'],
         navigateFallback: '/index.html',
-        navigateFallbackAllowlist: [/^\//],
+        // FAT-217: only real app routes get the app shell; any other path
+        // goes to the network and gets the 404 page.
+        navigateFallbackAllowlist: APP_NAVIGATION_ALLOWLIST,
         cleanupOutdatedCaches: true,
         // autoUpdate already makes a new worker skip waiting; state it so a
         // returning visitor's old worker is replaced on the next load.
