@@ -6,7 +6,7 @@ on your phone, it shows the route, walks you to the next stop, and when you get 
 
 **Pilot city:** New Orleans French Quarter.
 
-**Live site:** https://chickennuggets.win/
+**Live site:** https://hauntedsidewalks.com/
 
 > Status (2026-11-15): the pilot is live. The French Quarter tour has 10
 > narrated stops with a computed, committed walking route (4.1 km, ~53 min),
@@ -37,14 +37,14 @@ on your phone, it shows the route, walks you to the next stop, and when you get 
 The hard constraint is **$0 recurring cost and no API keys in the browser**. Every
 technology choice below follows from it:
 
-| Concern            | Choice                                               | Why                                                      |
-| ------------------ | ---------------------------------------------------- | -------------------------------------------------------- |
-| Hosting            | Cloudflare Pages at the root of `chickennuggets.win` | Free; no subpath, custom domain served at root           |
-| Map                | Leaflet + OpenStreetMap tiles                        | No key, no account; attribution required and included    |
-| Walking directions | GeoJSON precomputed at build time and committed      | No live routing API, so no key and no per-request cost   |
-| Narration          | Browser `speechSynthesis`                            | No TTS vendor; chunked by sentence to survive iOS Safari |
-| Screen             | Screen Wake Lock API                                 | The phone must not sleep mid-tour                        |
-| Build              | React + TypeScript + Vite → static `dist/`           | Static output is all Pages can serve                     |
+| Concern            | Choice                                                 | Why                                                      |
+| ------------------ | ------------------------------------------------------ | -------------------------------------------------------- |
+| Hosting            | Cloudflare Pages at the root of `hauntedsidewalks.com` | Free; no subpath, custom domain served at root           |
+| Map                | Leaflet + OpenStreetMap tiles                          | No key, no account; attribution required and included    |
+| Walking directions | GeoJSON precomputed at build time and committed        | No live routing API, so no key and no per-request cost   |
+| Narration          | Browser `speechSynthesis`                              | No TTS vendor; chunked by sentence to survive iOS Safari |
+| Screen             | Screen Wake Lock API                                   | The phone must not sleep mid-tour                        |
+| Build              | React + TypeScript + Vite → static `dist/`             | Static output is all Pages can serve                     |
 
 Because the app has no keys by design, **any key-shaped string in the bundle is a bug**,
 and that is something CI can test for.
