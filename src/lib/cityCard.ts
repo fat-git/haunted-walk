@@ -4,12 +4,16 @@
 
 import type { CityCard } from '../types/tour'
 
-/** Free, no account, works offline, no tracking: all true of the app. */
+/**
+ * Free, no account, works offline, no ad tracking: all true of the app.
+ * "No tracking" was dropped in FAT-248 when Cloudflare Web Analytics (cookieless,
+ * aggregate page-view counts) was enabled. Keep these claims literally true.
+ */
 export const TRUST_POINTS = [
   'Free',
   'No account',
   'Works offline',
-  'No tracking',
+  'No ad tracking',
 ] as const
 
 /** "9 stops · 1.5 mi (2.4 km) · about 40 min" */
