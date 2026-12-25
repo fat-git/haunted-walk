@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "id": "barbary-coast-ghosts",
+  "city": "san-francisco",
+  "name": "Barbary Coast Ghosts & Buried Ships",
+  "description": "A self-guided walk through Gold Rush San Francisco's buried ships, vanished buildings, vigilante gallows and Barbary Coast legends, on the flat old shoreline below Telegraph Hill.",
+  "stops": [
+    {
+      "id": "portsmouth-square",
+      "name": "Portsmouth Square",
+      "lat": 37.79485,
+      "lon": -122.4054,
+      "address": "733 Kearny St, San Francisco, CA 94108",
+      "viewpoint": {
+        "lat": 37.794773,
+        "lon": -122.404763,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of Kearny Street just south of Merchant Street, looking west across Kearny to the square, which is fenced off during its renovation."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Welcome to the ghosts of Gold Rush San Francisco. On this walk the ghosts are mostly buried ships, vanished buildings and the stories people still tell about them; whenever a story is a legend, we will say so. You are looking across Kearny Street at Portsmouth Square, the city's first public square. It began as the Plaza of Yerba Buena, a gathering place by 1833 and an official plaza in 1835. On July 9, 1846, Captain John Berrien Montgomery of the USS Portsmouth landed with a party of seventeen men and raised the American flag near the Mexican adobe custom house here, and the plaza took the ship's name. In 1847 California's first public school was built at its southwest corner. On May 11, 1848, Sam Brannan showed gold to a crowd, and the news of the gold fields spread. The plaza had a darker night, too. In June 1851 the first Committee of Vigilance tried a man named John Jenkins for stealing a safe. At about two in the morning, by the committee's own sentence and without any court, he was hanged in the Plaza. From the 1880s Chinese San Franciscans made this square their own, and it is still called the living room of Chinatown. The square is closed for a renovation that the city expects to run through mid-2028, so take it in from across Kearny. Our route stays on the flat old shoreline below Nob Hill and Telegraph Hill, so there is no steep climb ahead.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Portsmouth_Square",
+        "https://sfmuseum.org/hist1/vigil51.html",
+        "https://sfrecpark.org/1166/Portsmouth-Square-Improvement-Project"
+      ],
+      "images": [
+        {
+          "src": "images/portsmouth-square-1.jpg",
+          "alt": "Portsmouth Square plaza with red-pillared pavilions, benches and trees, a tall modern tower rising behind it",
+          "credit": "Supercarwaar",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portsmouth_Square,_San_Francisco.jpg",
+          "caption": "Portsmouth Square before the 2026 rebuild"
+        },
+        {
+          "src": "images/portsmouth-square-2.jpg",
+          "alt": "Early photograph of Portsmouth Square in 1851, with wooden Gold Rush buildings and ships crowding the cove beyond",
+          "credit": "Unknown author",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SanFrancisco1851a.jpg",
+          "caption": "Portsmouth Square during the Gold Rush, 1851"
+        }
+      ],
+      "funFacts": [
+        {
+          "text": "Captain John B. Montgomery and 17 men from the USS Portsmouth raised the American flag here on July 9, 1846.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portsmouth_Square"
+        },
+        {
+          "text": "California's first public school was built at the square's southwest corner in 1847.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Portsmouth_Square"
+        },
+        {
+          "text": "The 1851 Committee of Vigilance hanged John Jenkins in the Plaza at about 2 a.m., the same night it tried him.",
+          "kind": "fact",
+          "sourceUrl": "https://sfmuseum.org/hist1/vigil51.html"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which ship gave Portsmouth Square its name?",
+          "options": ["USS Portsmouth", "Niantic", "Arkansas", "USS Constitution"],
+          "answerIndex": 0,
+          "explanation": "The square is named for the USS Portsmouth, whose captain, John B. Montgomery, raised the American flag here in 1846."
+        },
+        {
+          "question": "What did Sam Brannan show a crowd here on May 11, 1848?",
+          "options": ["A treaty", "Gold", "A newspaper", "A map of the bay"],
+          "answerIndex": 1,
+          "explanation": "Brannan showed gold to a crowd, announcing the California gold discovery."
+        }
+      ],
+      "extraStory": {
+        "text": "Portsmouth Square has been rebuilt before. Between 1961 and 1963 the city dug a four-level garage for about 500 cars beneath it, over strong public opposition. The Robert Louis Stevenson memorial, put up in 1897 and topped with a bronze galleon, stood in the square's central circle. Chinese American San Franciscans adopted the square in the 1880s and called it Fa Yuhn Gok, the garden corner. Major construction began in 2026, and the city expects the renovated park to reopen in mid-2028. When it reopens, the plaza where Montgomery raised the flag and Brannan showed his gold will begin another chapter as the living room of Chinatown."
+      },
+      "challenge": "Find the street sign for Walter U. Lum Place or Merchant Street, two short lanes that meet Kearny beside the square.",
+      "lookFor": "Look across Kearny at the square, now behind construction fencing, and picture the adobe custom house that once stood on the plaza.",
+      "discuss": "The vigilantes said they were restoring order. What is lost when a crowd, not a court, decides who is guilty?"
+    },
+    {
+      "id": "international-hotel",
+      "name": "International Hotel (I-Hotel) Site",
+      "lat": 37.7961,
+      "lon": -122.4049,
+      "address": "848 Kearny St, San Francisco, CA 94108",
+      "viewpoint": {
+        "lat": 37.795831,
+        "lon": -122.404973,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of Kearny Street between Washington and Jackson, in front of the I-Hotel Manilatown Center."
+      },
+      "geofenceRadiusM": 25,
+      "narration": "Walk north on Kearny Street and stop in front of the brick building with the mural high on its face. This block holds one of San Francisco's most painful modern ghost stories, and it is entirely true. An International Hotel stood at 848 Kearny Street from 1873. By the twentieth century it was the heart of Manilatown, the Filipino American neighborhood on this edge of Chinatown. Many tenants were older men called manongs, laborers who had come to the United States in the 1920s and 1930s looking for work. In 1968 the real-estate company that owned the hotel sent eviction notices, planning to demolish it and build a parking garage. Tenants, students and neighbors fought back for nine years in the courts and on the street. In the early morning of August 4, 1977, about 3,000 protesters linked arms around the hotel, and some 400 riot police moved in. Within six hours the last 55 tenants had been carried out or walked out. In all, 197 people lost their homes. The hotel was demolished in 1981, and more than two decades passed before a new International Hotel was completed on the site in 2005, with 105 apartments for seniors and the Manilatown Center on the ground floor. Stay on the sidewalk; people live here.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/International_Hotel_(San_Francisco)",
+        "https://foundsf.org/The_Battle_for_the_International_Hotel"
+      ],
+      "images": [
+        {
+          "src": "images/international-hotel-1.jpg",
+          "alt": "Looking up at the tan brick facade of the new International Hotel, with a large colorful mural set high on the wall",
+          "credit": "Dmillard10",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:International_Hotel_Facade.jpg",
+          "caption": "The rebuilt International Hotel on Kearny Street"
+        }
+      ],
+      "funFacts": [
+        {
+          "text": "About 3,000 protesters surrounded the I-Hotel on August 4, 1977, and some 400 riot police carried out the eviction.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/International_Hotel_(San_Francisco)"
+        },
+        {
+          "text": "In all, 197 tenants were evicted; within six hours on August 4, 1977, the last 55 were gone.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/International_Hotel_(San_Francisco)"
+        },
+        {
+          "text": "The new International Hotel, completed on August 26, 2005, has 105 apartments for seniors.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/International_Hotel_(San_Francisco)"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What was the Filipino American neighborhood around this block called?",
+          "options": ["Manilatown", "Little Manila Bay", "Barbary Coast", "Sydney Town"],
+          "answerIndex": 0,
+          "explanation": "The I-Hotel was the center of Manilatown, a district of about ten blocks along Kearny Street."
+        },
+        {
+          "question": "In what year were the last tenants evicted?",
+          "options": ["1968", "1973", "1977", "1981"],
+          "answerIndex": 2,
+          "explanation": "The eviction came before dawn on August 4, 1977, after a nine-year fight that began in 1968."
+        }
+      ],
+      "extraStory": {
+        "text": "The elderly tenants of the I-Hotel were known as manongs. Many were retired farmworkers and seamen living on Social Security, and the hotel was both home and community for them. The fight to keep it began in 1968, when Milton Meyer and Company sent the first eviction notices, and it ran for nine years on the streets and in the courtrooms. UC Berkeley students and activists joined the residents, and supporters of many backgrounds came to the protests. After the eviction and the demolition of 1981, the block waited more than two decades for the new International Hotel, which opened in 2005 with apartments for seniors."
+      },
+      "challenge": "Spot the large mural high on the facade and count how many faces you can make out from the sidewalk.",
+      "lookFor": "Look for the Manilatown Center signage at street level and the mural that looks down on Kearny Street.",
+      "discuss": "Who should get to decide what happens to a building when the people living in it want to stay?"
+    },
+    {
+      "id": "sentinel-building",
+      "name": "Sentinel Building (Columbus Tower)",
+      "lat": 37.79656,
+      "lon": -122.40503,
+      "address": "916 Kearny St, San Francisco, CA 94133",
+      "viewpoint": {
+        "lat": 37.796323,
+        "lon": -122.404775,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk at the corner of Columbus Avenue and Jackson Street, facing the narrow prow of the copper-green tower."
+      },
+      "geofenceRadiusM": 25,
+      "narration": "Cross to the corner of Columbus Avenue and Jackson Street and look at the narrow copper-green tower where Kearny and Columbus split. This is the Sentinel Building, also called Columbus Tower. Work began before the 1906 earthquake, which damaged the site and slowed construction, and the building was finished in 1907. Its developer was Abe Ruef, the political boss nicknamed the Curly Boss. Ruef picked an unknown musician, Eugene Schmitz, to run for mayor in 1901, wrote his speeches and ran his campaigns. At first Ruef's headquarters were on the top floor of this tower. Then came the graft prosecutions. In 1907 Ruef pleaded guilty and testified against the mayor, and Schmitz was convicted and removed from office. In December 1908 a jury found Ruef guilty of bribery, and he received the maximum sentence of fourteen years in San Quentin. He entered the prison in 1911 and was released in 1915, after serving just over four and a half years. The building's later lives were brighter. A small nightclub called the hungry i opened in the basement around 1950. The Kingston Trio owned the tower in the 1960s, and in 1972 Francis Ford Coppola's American Zoetrope moved in. The building became San Francisco Landmark No. 33 in 1970. No legend needed here: the man who built it really did go from this tower to a prison cell.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Columbus_Tower_(San_Francisco)",
+        "https://en.wikipedia.org/wiki/Abe_Ruef"
+      ],
+      "images": [
+        {
+          "src": "images/sentinel-building-1.jpg",
+          "alt": "The copper-green flatiron Sentinel Building with its domed cupola, seen from the street at Kearny and Columbus",
+          "credit": "Dllu",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Columbus_Tower,_916_Kearny_St,_San_Francisco.jpg",
+          "caption": "The Sentinel Building, finished in 1907"
+        }
+      ],
+      "funFacts": [
+        {
+          "text": "Abe Ruef, the boss behind Mayor Eugene Schmitz, developed this building and first kept his headquarters on its top floor.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Columbus_Tower_(San_Francisco)"
+        },
+        {
+          "text": "Ruef received the maximum sentence for bribery, 14 years in San Quentin, and served just over four and a half years.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Abe_Ruef"
+        },
+        {
+          "text": "Francis Ford Coppola's American Zoetrope moved into the building in 1972.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Columbus_Tower_(San_Francisco)"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What was the developer Abe Ruef convicted of?",
+          "options": ["Arson", "Bribery", "Shanghaiing", "Counterfeiting"],
+          "answerIndex": 1,
+          "explanation": "A jury found Ruef guilty of bribery in December 1908."
+        },
+        {
+          "question": "Which film company moved into the building in 1972?",
+          "options": ["American Zoetrope", "Pixar", "Lucasfilm", "Paramount"],
+          "answerIndex": 0,
+          "explanation": "Francis Ford Coppola's American Zoetrope moved in in 1972, and much of the building is still its home."
+        }
+      ],
+      "extraStory": {
+        "text": "Before Coppola, the basement had already made history. Around 1950 an 83-seat club called the hungry i opened down there, and in 1951 Enrico Banducci bought it. The club moved to the International Hotel, the block you just passed, in 1954, and became one of the most influential rooms in American stand-up comedy. In 1958 new owners renamed the building Columbus Tower, and the Kingston Trio later owned it, building a recording studio in the basement. Coppola bought the tower from the trio and restored the old Sentinel Building name. Today the ground floor holds Cafe Zoetrope, open since 1999, so the tower that once housed a political boss now pours wine for visitors."
+      },
+      "challenge": "Find the Transamerica Pyramid rising behind the Sentinel Building's dome and line the two up in one view.",
+      "lookFor": "Look for the green copper skin, the rounded cupola at the prow and the Cafe Zoetrope sign at street level.",
+      "discuss": "Ruef built a landmark and went to prison. Should a building carry the reputation of the person who built it?"
+    },
+    {
+      "id": "hotaling-building",
+      "name": "Hotaling Building",
+      "lat": 37.79632,
+      "lon": -122.40275,
+      "address": "451 Jackson St, San Francisco, CA 94111",
+      "viewpoint": {
+        "lat": 37.796466,
+        "lon": -122.402849,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the south side of Jackson Street at the corner of Hotaling Place, in front of the Hotaling Building."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Walk east down Jackson Street, a gentle downhill, and cross Montgomery. You are now in the Jackson Square Historic District, a few blocks that date to the Gold Rush and hold several buildings that survived the 1906 earthquake and fire. The handsome Italianate building on the corner of Hotaling Place, with cast iron and iron shutters, is the Hotaling Building, built in 1866 by Anson Parsons Hotaling. His company, A. P. Hotaling and Co., imported Kentucky whiskey and sold its own bourbon blends, and the plaque here calls the building the largest liquor repository on the West Coast. In April 1906 fire swept through much of the city, churches included. The Hotaling buildings survived. Local legend says the whiskey saved itself. The record is more practical: a fire hose about a mile long was laid from Fisherman's Wharf over Telegraph Hill, credited on the plaque to the U.S. Navy, and Hotaling's workers moved thousands of barrels to an empty lot nearby. The survival inspired a famous bit of doggerel by Charles K. Field: If, as they say, God spanked the town for being over-frisky, why did He burn the churches down and save Hotaling's whiskey? The city named it San Francisco Landmark No. 12 in 1969, and the district joined the National Register of Historic Places in 1971. Look for the plaque on the wall that tells the story in verse.",
+      "legendLabel": "Local legend",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hotaling_Building",
+        "https://en.wikipedia.org/wiki/Jackson_Square_Historic_District",
+        "https://commons.wikimedia.org/wiki/File:Hotaling_plaque.jpg"
+      ],
+      "images": [
+        {
+          "src": "images/hotaling-building-1.jpg",
+          "alt": "Corner of the cream-colored Italianate Hotaling Building with ornate window hoods and cast-iron pilasters, a Hotaling street sign on a lamp post",
+          "credit": "Brendan Riley",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HotalingComplex.jpg",
+          "caption": "The Hotaling Building at Hotaling Place"
+        },
+        {
+          "src": "images/hotaling-building-2.jpg",
+          "alt": "Bronze plaque on Jackson Street quoting the rhyme about God sparing Hotaling's whiskey in the 1906 fire",
+          "credit": "Scenography",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotaling_plaque.jpg",
+          "caption": "The Hotaling plaque"
+        }
+      ],
+      "funFacts": [
+        {
+          "text": "Charles K. Field asked why God would 'burn His churches down and spare Hotaling's whiskey' after the 1906 fire.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Hotaling_Building"
+        },
+        {
+          "text": "A fire hose about a mile long, run from Fisherman's Wharf over Telegraph Hill, is credited with helping save the building in 1906.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Hotaling_Building"
+        },
+        {
+          "text": "Local legend says the whiskey itself saved the warehouse; the Jackson Square article notes only that it may have helped.",
+          "kind": "legend",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Jackson_Square_Historic_District"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What was stored in the Hotaling warehouses?",
+          "options": ["Gold dust", "Whiskey", "Gunpowder", "Tea"],
+          "answerIndex": 1,
+          "explanation": "A. P. Hotaling and Co. imported Kentucky whiskey and made its own bourbon blends."
+        },
+        {
+          "question": "When did the Jackson Square Historic District join the National Register of Historic Places?",
+          "options": ["1906", "1952", "1969", "1971"],
+          "answerIndex": 3,
+          "explanation": "The district was listed on November 18, 1971. The Hotaling Building itself became a city landmark in 1969."
+        }
+      ],
+      "extraStory": {
+        "text": "Hotaling Place, the little lane beside this building, is sometimes called San Francisco's oldest alley, and it once ran down to the shoreline of Yerba Buena Cove. In 1906, as the fire advanced, crews were blowing up buildings to make firebreaks. Hotaling's employees moved somewhere between 3,000 and 5,000 barrels to an empty lot where the new customhouse was being built, and the warehouse stock became one of the few supplies of liquor in the city to survive the disaster. Hotaling and Co. left the building in 1943. In 1952 Dorothy and Harry Lawenda bought it for Kneedler-Fauchere, their wholesale interior design firm. The plaque you can read on the wall was dedicated in 1992 by the Yerba Buena chapter of E Clampus Vitus."
+      },
+      "challenge": "Find the plaque and read the four-line rhyme about Hotaling's whiskey out loud.",
+      "lookFor": "Look for the iron shutters, the cast-iron pilasters and the END HOTALING street sign on the corner lamp post.",
+      "discuss": "Why do people prefer the story that the whiskey saved itself to the story of a mile-long fire hose?"
+    },
+    {
+      "id": "terrific-street",
+      "name": "Terrific Street (Barbary Coast)",
+      "lat": 37.79701,
+      "lon": -122.40451,
+      "address": "555 Pacific Ave, San Francisco, CA 94133",
+      "viewpoint": {
+        "lat": 37.79715,
+        "lon": -122.404514,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the south side of Pacific Avenue between Kearny and Montgomery, in front of 555 Pacific."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Walk north on Montgomery one block and turn left onto Pacific Avenue. This block was the heart of the Barbary Coast, San Francisco's notorious red-light district from the Gold Rush until 1917. Sailors began calling it the Barbary Coast in the 1860s, borrowing the name of the North African coast known for pirates. The district covered about nine blocks, centered on three blocks of what was then Pacific Street. This was a place of concert saloons, bars, brothels and dance halls where women were paid to dance with customers. The verb to shanghai is said to have been coined here: many a sailor woke after a night's leave to find himself on a ship bound for some faraway port. The 1906 fire destroyed most of the buildings on this stretch, and within three months more than a dozen dance halls and bars had reopened. Musicians had called this block Terrific Street since the 1890s for the music in its clubs, and dances such as the Texas Tommy and the Turkey Trot are said to have started here. The building at 555 was the Moulin Rouge by 1912, later the Red Mill, and in the early 1920s the Hippodrome dance hall. The bas-relief panels by its entrance today are reproductions; Arthur Putnam's originals were removed in 1937. Local legend tells of secret tunnels beneath these buildings for moving shanghaied men to the waterfront, and one old tunnel is said to survive in the basement of the former Hippodrome. Treat the stories of what they were used for as legend. In 1913 the police banned dancing where liquor was served, and in 1917 the Red Light Abatement Act closed the brothels.",
+      "legendLabel": "Local legend",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Barbary_Coast,_San_Francisco",
+        "https://en.wikipedia.org/wiki/Terrific_Street",
+        "https://sanfranciscotheatres.blogspot.com/2017/07/hippodrome-555-pacific.html"
+      ],
+      "images": [
+        {
+          "src": "images/terrific-street-1.jpg",
+          "alt": "Brick and stucco buildings on the 500 block of Pacific Avenue that once held Terrific Street dance halls, with parked cars and street trees",
+          "credit": "James Carroll",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SpiderKellys_Hippodrome_Purcells_Buildings_in2014_Pacific_St_San_Francisco.jpg",
+          "caption": "Former dance hall buildings on Pacific Avenue in 2014"
+        }
+      ],
+      "funFacts": [
+        {
+          "text": "Sailors started calling this district the Barbary Coast in the 1860s, after the North African coast known for pirates.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Barbary_Coast,_San_Francisco"
+        },
+        {
+          "text": "The Texas Tommy and the Turkey Trot are said to have been invented on Terrific Street.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Terrific_Street"
+        },
+        {
+          "text": "Local legend says tunnels under these buildings carried shanghaied sailors to the waterfront; one is said to survive under the old Hippodrome.",
+          "kind": "legend",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Terrific_Street"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What did musicians nickname this block after the 1906 rebuild?",
+          "options": ["Terrific Street", "Easy Street", "Gold Street", "Jazz Alley"],
+          "answerIndex": 0,
+          "explanation": "Musicians called it Terrific Street, starting in the mid-1890s, for the quality of the music in its clubs."
+        },
+        {
+          "question": "What closed the district's brothels in 1917?",
+          "options": [
+            "The 1906 fire",
+            "Prohibition",
+            "The Red Light Abatement Act",
+            "A court order from Sacramento"
+          ],
+          "answerIndex": 2,
+          "explanation": "The Red Light Abatement Act closed the brothels in 1917."
+        }
+      ],
+      "extraStory": {
+        "text": "The decline of Terrific Street came in steps. In September 1913 the Hearst-owned Examiner ran a full-page editorial against the district, and about ten days later the Police Commission barred dancing in any establishment that served alcohol. Coppa's Neptune Palace, a famous club nearby, closed in 1914. The brothels were shut in 1917 under the Red Light Abatement Act. Prohibition took the liquor away in 1920, and in 1921 taxi dancing and closed dance halls were banned by law. The building at 555 Pacific lived on under new names, reopening as the Diana on November 11, 1933. The old Hippodrome building later became an art-supply store, and the brick fronts along the block are what remains of the music."
+      },
+      "challenge": "Find the bas-relief panels beside the entrance of 555 Pacific and count the figures.",
+      "lookFor": "Look for the decorated entrance at 555 Pacific and the old brick dance-hall fronts along the block.",
+      "discuss": "The Barbary Coast is remembered as colorful fun. Who paid the price for that fun, and are their stories told?"
+    },
+    {
+      "id": "old-ship-saloon",
+      "name": "The Old Ship Saloon",
+      "lat": 37.79779,
+      "lon": -122.40071,
+      "address": "298 Pacific Ave, San Francisco, CA 94111",
+      "viewpoint": {
+        "lat": 37.797758,
+        "lon": -122.400652,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the north side of Pacific Avenue just east of Battery Street, beside the saloon's hanging ship sign."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Walk east along Pacific Avenue to Battery Street. The ground here is flat for a reason: in 1849 this was the water of Yerba Buena Cove, and by 1851 more than 800 ships crowded the cove as their crews deserted for the gold fields. Many were never sailed again. One of them lies under the building in front of you. The Arkansas, a wooden three-master built in New York in 1833, ran onto rocks near Alcatraz on December 20, 1849. The steamship Senator was paid to tow her onto the tidal flats here, her masts were cut, and she became a storeship. An entrepreneur named Joe Anthony cut a door into the hull and opened the Old Ship Alehouse, and the city's landfill crept around her until, by 1855, the shore had moved east to Front Street. In 1859 a hotel was built over the hull. After the 1906 fire Henry Klee rebuilt the building in 1907, and his painted name still shows on the wall. Now the legend. Stories told about this saloon say that its first bartender, a former cabin boy named Jimmy Laflin, became a shanghaier, and that later owners drugged patrons and sold them to short-handed captains. Shanghaiing was real on this waterfront, but those tales about this bar are hard to prove. What is proven: in 2016 builders next door found timbers of the Arkansas about 25 feet down, and reburied them. The ship is still there.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Old_Ship_Saloon",
+        "https://www.nps.gov/safr/learn/historyculture/buried-ships-of-san-francisco.htm"
+      ],
+      "images": [
+        {
+          "src": "images/old-ship-saloon-1.jpg",
+          "alt": "Red-brick corner building at 298 Pacific with a ship-shaped Old Ship Saloon sign and green-trimmed doors, seen from the sidewalk",
+          "credit": "LittleT889",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Old_Ship_Saloon.jpg",
+          "caption": "The Old Ship Saloon at Pacific and Battery"
+        },
+        {
+          "src": "images/old-ship-saloon-2.jpg",
+          "alt": "Looking up at the Old Ship Saloon building and its painted lettering from the corner of Battery Street",
+          "credit": "Willis Lam",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Looking_Up_at_The_Old_Ship_Saloon.jpg"
+        }
+      ],
+      "funFacts": [
+        {
+          "text": "By 1851 more than 800 ships filled Yerba Buena Cove, many abandoned by crews who left for the gold fields.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/safr/learn/historyculture/buried-ships-of-san-francisco.htm"
+        },
+        {
+          "text": "The Arkansas ran onto rocks near Alcatraz on December 20, 1849, and was towed here to become a storeship and then an alehouse.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Old_Ship_Saloon"
+        },
+        {
+          "text": "Stories say the bar's first bartender, Jimmy Laflin, became a shanghaier who kidnapped patrons for ship captains.",
+          "kind": "legend",
+          "sourceUrl": "https://en.wikipedia.org/wiki/The_Old_Ship_Saloon"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What lies buried beneath the Old Ship Saloon?",
+          "options": [
+            "A cable car",
+            "The hull of the ship Arkansas",
+            "A Gold Rush bank vault",
+            "A Spanish cannon"
+          ],
+          "answerIndex": 1,
+          "explanation": "The bar began inside the hull of the Arkansas, and remains of the ship were found nearby in 2016."
+        },
+        {
+          "question": "By 1855, how far east had landfill pushed the shoreline?",
+          "options": [
+            "Montgomery Street",
+            "Kearny Street",
+            "Front Street",
+            "The Ferry Building"
+          ],
+          "answerIndex": 2,
+          "explanation": "By 1855 the cove had been filled in as far as Front Street."
+        }
+      ],
+      "extraStory": {
+        "text": "The California Mutual Benefit and Joint Stock Association bought the Arkansas for 21,000 dollars in February 1849. She sailed from New York on June 26, 1849, and stopped at Rio de Janeiro and Talcahuano on the way around Cape Horn. After nearly six months at sea she struck the rocks near Alcatraz. Once she was a saloon, the Daily Alta California reported that the old ship once broke loose and crashed into the hotel from below. The bar has had many names, including the Monte Carlo Cafe from 1937, before a new owner restored the Old Ship name in 1992. In 2016 a construction crew next door found a 15-foot piece of the ship's false keel, but archaeologists judged it too hard to remove and it was reburied."
+      },
+      "challenge": "Find the painted sign on the side wall naming Henry Klee as proprietor.",
+      "lookFor": "Look for the ship-shaped hanging sign and the bollards, and remember you are standing on filled-in bay.",
+      "discuss": "Hundreds of ships were abandoned in this cove. What would make a whole crew walk away from a ship?"
+    },
+    {
+      "id": "montgomery-block",
+      "name": "Montgomery Block Site (Transamerica Pyramid)",
+      "lat": 37.79517,
+      "lon": -122.40279,
+      "address": "600 Montgomery St, San Francisco, CA 94111",
+      "viewpoint": {
+        "lat": 37.795401,
+        "lon": -122.403207,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of Montgomery Street at Washington Street, at the foot of the Transamerica Pyramid."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Head back west and south to the corner of Montgomery and Washington Streets, all on level ground. The pyramid beside you stands on the site of one of the most storied buildings in the West. The Montgomery Block, four stories tall, was built in 1853 by Henry Wager Halleck, later general in chief of the Union Army. It was called the first fireproof and earthquake-resistant building in the city, and critics called it Halleck's Folly because it was reportedly built on a raft of redwood logs. On May 14, 1856, at about five in the afternoon, the newspaper editor James King of William left his Bulletin office on the west side of Montgomery, just north of Washington, across the street from you. James Casey, a city supervisor King had exposed as a former Sing Sing inmate, stepped into the street, told him to draw and defend himself, and shot him in the chest. King was carried into a room in the Montgomery Block, and more than ten thousand people crowded around the building for news. He died on May 20, and the shooting brought the Committee of Vigilance back to life. Over the next century the Monkey Block, as it was nicknamed, housed lawyers, financiers, writers and painters. Mark Twain is listed among its visitors. A popular story says Twain, then a reporter for the Daily Morning Call, named Tom Sawyer after a San Francisco volunteer fireman he knew. That is a legend; Twain scholars have been unable to verify it. The block survived 1906 but was demolished in 1959, and after years as a parking lot the site became the Transamerica Pyramid.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Montgomery_Block",
+        "https://sfmuseum.org/hist1/vigil56.html",
+        "https://en.wikipedia.org/wiki/James_King_of_William",
+        "https://sfmuseum.org/hist10/sawyer.html"
+      ],
+      "images": [
+        {
+          "src": "images/montgomery-block-1.jpg",
+          "alt": "Black-and-white 19th-century photograph of the four-story Montgomery Block with rows of arched windows along the street",
+          "credit": "George Robinson Fardon",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montgomery_Block,_1862.jpg",
+          "caption": "The Montgomery Block in the 19th century"
+        },
+        {
+          "src": "images/montgomery-block-2.jpg",
+          "alt": "1856 newspaper engraving of James Casey shooting the editor James King of William on Montgomery Street as onlookers react",
+          "credit": "Unknown author",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:WW18560601.1.4-528-456-2297-1289-574w.jpg",
+          "caption": "The shooting of James King of William, 1856 engraving"
+        }
+      ],
+      "funFacts": [
+        {
+          "text": "The Montgomery Block was built in 1853 by Henry Wager Halleck and was the tallest building west of the Mississippi when built.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Montgomery_Block"
+        },
+        {
+          "text": "Shot on Montgomery Street on May 14, 1856, the editor James King of William was carried into a room in the Montgomery Block; he died on May 20.",
+          "kind": "fact",
+          "sourceUrl": "https://sfmuseum.org/hist1/vigil56.html"
+        },
+        {
+          "text": "A popular story says Mark Twain named Tom Sawyer after a San Francisco fireman he knew; scholars have been unable to verify it.",
+          "kind": "legend",
+          "sourceUrl": "https://sfmuseum.org/hist10/sawyer.html"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What nickname did critics give the Montgomery Block?",
+          "options": [
+            "Halleck's Folly",
+            "Brannan's Bank",
+            "The Iron Fort",
+            "Casey's Corner"
+          ],
+          "answerIndex": 0,
+          "explanation": "It was called Halleck's Folly, reportedly because it was built on a raft of redwood logs."
+        },
+        {
+          "question": "What happened to the Montgomery Block in 1959?",
+          "options": [
+            "It burned",
+            "It was demolished",
+            "It became a hotel",
+            "It was moved to Oakland"
+          ],
+          "answerIndex": 1,
+          "explanation": "The building was demolished in 1959, and the site later became the Transamerica Pyramid."
+        }
+      ],
+      "extraStory": {
+        "text": "The feud that ended here was fought in print first. On May 4, 1856, King's Daily Evening Bulletin reported that James Casey had served time in Sing Sing prison for grand larceny. Casey was also a friend of the gambler Charles Cora, whose case King had been campaigning about. Ten days later Casey confronted King in the middle of Montgomery Street, asked whether he was armed, and fired a single shot from a large Navy revolver. King lingered for six days before he died on May 20. On the day of his funeral, Casey and Cora would be hanged by the vigilantes, at the last stop on this walk. California Historical Landmark No. 80 now marks the site of the Montgomery Block."
+      },
+      "challenge": "Stand where you can see both sides of Montgomery and picture the editor stepping out of the Bulletin office on the west side.",
+      "lookFor": "Look up the slope of the Pyramid, then across Montgomery to the west side, where the Bulletin office stood.",
+      "discuss": "The building survived the 1906 earthquake but not 1959. What makes a city decide an old building is worth saving?"
+    },
+    {
+      "id": "first-branch-mint",
+      "name": "Site of the First U.S. Branch Mint",
+      "lat": 37.79424,
+      "lon": -122.4036,
+      "address": "608 Commercial St, San Francisco, CA 94111",
+      "viewpoint": {
+        "lat": 37.794202,
+        "lon": -122.403553,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on Commercial Street just west of Montgomery Street, in front of the state landmark plaque at 608 Commercial."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Walk south on Montgomery and turn right onto narrow Commercial Street, once the site of the Long Wharf where Gold Rush cargo came ashore. The low brick-and-stone building with the bronze plaque marks the site of the first United States branch mint in California. Congress authorized it on July 3, 1852, and it opened on April 3, 1854, turning Gold Rush gold into coin. The building became a U.S. subtreasury in 1877, when coining moved to a larger mint at Fifth and Mission Streets, and today it is the San Francisco Historical Society's museum. The mint's first assayer was Agoston Haraszthy, a Hungarian immigrant who became its melter and refiner in 1855. In 1857 a grand jury looked into missing gold, and Haraszthy was indicted for embezzling 151,550 dollars' worth. After a long investigation the criminal charges were dismissed, and a civil trial fully cleared him in 1861. Haraszthy went on to plant vineyards and became famous in the history of California wine. His ending became a legend. On July 6, 1869, he vanished in a river on his property in Nicaragua, and his body was never found. The story often told is that alligators dragged him under. It may be true, or he may simply have drowned and been carried away; what happened was never established. California Historical Landmark No. 87 marks this spot. Read the plaque from the sidewalk, and imagine the furnaces that once glowed here.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://ohp.parks.ca.gov/ListedResources/Detail/87",
+        "https://www.sfhistory.org/museum",
+        "https://en.wikipedia.org/wiki/Agoston_Haraszthy"
+      ],
+      "images": [
+        {
+          "src": "images/first-branch-mint-1.jpg",
+          "alt": "Low red-brick and stone building on Commercial Street with tall doors, a bronze landmark plaque and a modern tower above it",
+          "credit": "BrokenSphere",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pacific_Heritage_Museum.JPG",
+          "caption": "The old subtreasury building on the mint site"
+        }
+      ],
+      "funFacts": [
+        {
+          "text": "The first U.S. branch mint in San Francisco was authorized on July 3, 1852, and opened on April 3, 1854.",
+          "kind": "fact",
+          "sourceUrl": "https://ohp.parks.ca.gov/ListedResources/Detail/87"
+        },
+        {
+          "text": "Agoston Haraszthy, the first assayer, was indicted in 1857 for embezzling $151,550 in gold and fully cleared in 1861.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Agoston_Haraszthy"
+        },
+        {
+          "text": "Legend says alligators took Haraszthy in a Nicaraguan river in 1869; his body was never found and his fate was never established.",
+          "kind": "legend",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Agoston_Haraszthy"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "When did the first San Francisco branch mint open?",
+          "options": ["1849", "1852", "1854", "1874"],
+          "answerIndex": 2,
+          "explanation": "Authorized in 1852, it opened for operation on April 3, 1854."
+        },
+        {
+          "question": "What happened to the embezzlement case against Agoston Haraszthy?",
+          "options": [
+            "He was convicted",
+            "He fled the country",
+            "The charges were dismissed and he was cleared",
+            "It was never decided"
+          ],
+          "answerIndex": 2,
+          "explanation": "The criminal charges were dismissed, and a civil trial fully exonerated him in February 1861."
+        }
+      ],
+      "extraStory": {
+        "text": "The mint's first officers are named on the state landmark: Dr. L. A. Birdsall was the first superintendent, J. Huston the first minter, and A. Haraszthy the first assayer. Haraszthy's later fame came from wine, not gold. He founded the Buena Vista Winery in Sonoma and is often called the father of California viticulture. In 1868 he moved to Nicaragua to develop a sugar plantation near Corinto and make rum for American markets. A year later he vanished in a river on his land. One account says he fell in and was washed out to sea; another says alligators dragged him under. Neither version was ever proven, and so a man once accused of losing gold is remembered for being lost himself."
+      },
+      "challenge": "Read the landmark plaque and find the names of the mint's first superintendent, minter and assayer.",
+      "lookFor": "Look for the bronze state landmark plaque and the brick and stone front of the old subtreasury.",
+      "discuss": "Haraszthy was accused and then cleared. Why do accusations often stick to a name longer than the verdict?"
+    },
+    {
+      "id": "niantic",
+      "name": "Site of the Ship Niantic",
+      "lat": 37.79491,
+      "lon": -122.40183,
+      "address": "505 Sansome St, San Francisco, CA 94111",
+      "viewpoint": {
+        "lat": 37.794906,
+        "lon": -122.401795,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the north side of Clay Street just west of Sansome Street, near the Niantic plaque on the Clay Street side of 505 Sansome."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Walk east on Commercial to Montgomery, then along Clay Street to Sansome. Under the corner beside you lie the remains of a ship. The Niantic was a three-masted sailing ship that had worked as a whaler. She entered San Francisco Bay on July 5, 1849, and her crew, like so many others, deserted for the gold fields. Her owners had her hauled ashore on the mudflats of Yerba Buena Cove, and she became a store, a warehouse and a hotel, a building with a ship for its bones. On May 2, 1851, one of the great fires of the Gold Rush city burned all but the bottom of the Niantic. The charred hull became the foundation of the Niantic Hotel, which stood here from 1851 to 1872. When the hotel was torn down in 1872, workers reportedly found thirty-five baskets of champagne in the ruins. The ship kept coming back. Her remains were uncovered in 1872, again in 1907, and again in 1978, during construction of the office complex beside the Transamerica Pyramid. In that 1978 dig, a basket of champagne bottles turned up in the burned hull, still intact. A section of the stern and the rudder were saved, and you can see them today in the San Francisco Maritime Museum. A plaque placed in 1919 marks the site, now California Historical Landmark No. 88. Look for it in the alcove on the Clay Street side.",
+      "sources": [
+        "https://www.nps.gov/safr/learn/historyculture/niantic.htm",
+        "https://en.wikipedia.org/wiki/Niantic_(whaling_vessel)"
+      ],
+      "images": [
+        {
+          "src": "images/niantic-1.jpg",
+          "alt": "Bronze plaque on a building wall at Clay and Sansome Streets marking the site of the Gold Rush ship Niantic",
+          "credit": "BrokenSphere",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niantic_plaque,_Sansome_&_Clay_Sts.,_SF.JPG",
+          "caption": "The Niantic plaque at Clay and Sansome"
+        },
+        {
+          "src": "images/niantic-2.jpg",
+          "alt": "Old illustration of the Niantic beached as a storeship, its hull roofed over with a building and crowded by Gold Rush structures",
+          "credit": "Wells Fargo Bank Historical Museum",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niantic_storeship_(San_Francisco).jpg",
+          "caption": "The Niantic as a storeship and hotel"
+        }
+      ],
+      "funFacts": [
+        {
+          "text": "The Niantic entered San Francisco Bay on July 5, 1849, and her crew deserted for the gold fields.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/safr/learn/historyculture/niantic.htm"
+        },
+        {
+          "text": "A fire on May 2, 1851, burned all but the bottom of the ship, which became the foundation of the Niantic Hotel.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/safr/learn/historyculture/niantic.htm"
+        },
+        {
+          "text": "In 1978 a last basket of intact champagne bottles was found in the charred hull.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Niantic_(whaling_vessel)"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Before she was a hotel, what kind of work had the Niantic done?",
+          "options": [
+            "Whaling",
+            "Ferrying passengers to Oakland",
+            "Carrying mail for the Navy",
+            "Fishing for salmon"
+          ],
+          "answerIndex": 0,
+          "explanation": "The Niantic had worked as a whaler before she sailed to San Francisco in 1849."
+        },
+        {
+          "question": "Where can you see part of the Niantic today?",
+          "options": [
+            "In the Transamerica lobby",
+            "At the San Francisco Maritime Museum",
+            "On Alcatraz",
+            "At the Ferry Building"
+          ],
+          "answerIndex": 1,
+          "explanation": "A section of the stern and the ship's rudder are on display at the San Francisco Maritime Museum."
+        }
+      ],
+      "extraStory": {
+        "text": "The Niantic is one of several Gold Rush ships still buried under the Financial District. The National Park Service says the shallow cove was a mudflat at low tide and a shallow pond at high tide, and the city filled it with sand, dirt and debris to create new real estate. Ships became warehouses, saloons, housing and even a jail. The 1978 dig was rushed, leaving little time for study; part of the bow is thought to remain under the ground nearby. One of the rescued champagne bottles went to Dionis Coffin Riggs, a descendant of the Cleaveland family, who had donated the ship's log. That log, kept by First Mate James Cleaveland, is now in the maritime collection."
+      },
+      "challenge": "Find the Niantic plaque in its alcove and see what year it was placed.",
+      "lookFor": "Look at the pavement under your feet: you are standing on fill over the old cove, and on top of a ship.",
+      "discuss": "A city built on top of its own ships. What else might still be buried under these streets?"
+    },
+    {
+      "id": "fort-gunnybags",
+      "name": "Fort Gunnybags Site",
+      "lat": 37.79422,
+      "lon": -122.39834,
+      "address": "South side of Sacramento St between Front St and Davis St, San Francisco, CA 94111",
+      "viewpoint": {
+        "lat": 37.794306,
+        "lon": -122.398468,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the south side of Sacramento Street between Front and Davis Streets, at the site of the 1856 Vigilance Committee headquarters."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Walk east along Clay Street, then south to Sacramento Street, and stop mid-block between Front and Davis. You are standing where the last scene of the 1856 story played out. After James King of William was shot, the Committee of Vigilance re-formed and claimed some 6,000 members. Its headquarters stood here, on the south side of Sacramento Street between Front and Davis. It held meeting halls, an armory and prison cells, and after the committee arrested Judge David S. Terry in June 1856 it piled sand-filled gunny sacks around the building against a rescue. San Franciscans called it Fort Gunnybags. The committee had already taken James Casey and Charles Cora from the jail on Broadway and tried them before a jury of its own members. On May 22, 1856, the day of King's funeral, the two men were hanged from a platform built out from the second-story windows of this building. An immense crowd filled Sacramento Street from Battery to Davis to watch. The committee hanged four men that year before it disbanded in August 1856. Its members called it justice; it was also a private army acting outside the law. A plaque marks the site as California Historical Landmark No. 90. This is the end of the walk. From buried ships to vanished buildings, the ghosts of this shoreline are real people, and their stories are still under your feet. Embarcadero BART is a few blocks south.",
+      "sources": [
+        "https://ohp.parks.ca.gov/ListedResources/Detail/90",
+        "https://sfmuseum.org/hist1/vigil56.html",
+        "https://en.wikipedia.org/wiki/San_Francisco_Committee_of_Vigilance"
+      ],
+      "images": [
+        {
+          "src": "images/fort-gunnybags-1.jpg",
+          "alt": "1856 engraving of a vast crowd and armed lines in front of the Vigilance Committee rooms as James Casey and Charles Cora are hanged",
+          "credit": "Frank Leslie's Illustrated Newspaper",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanging-James_P_Casey_and_Charles_Cora.jpg",
+          "caption": "Execution of Casey and Cora, 1856"
+        }
+      ],
+      "funFacts": [
+        {
+          "text": "The committee fortified its headquarters with sand-filled bags after holding Judge David S. Terry there in June 1856, hence Fort Gunnybags.",
+          "kind": "fact",
+          "sourceUrl": "https://ohp.parks.ca.gov/ListedResources/Detail/90"
+        },
+        {
+          "text": "Casey and Cora were hanged on May 22, 1856, from a platform built out from the second-story windows of Fort Gunnybags.",
+          "kind": "fact",
+          "sourceUrl": "https://sfmuseum.org/hist1/vigil56.html"
+        },
+        {
+          "text": "The 1856 committee claimed about 6,000 members and hanged four people before it dissolved on August 11, 1856.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/San_Francisco_Committee_of_Vigilance"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Why was the headquarters called Fort Gunnybags?",
+          "options": [
+            "It sold sacks of grain",
+            "It was walled with sand-filled gunny sacks",
+            "It was built from old sails",
+            "Its owner was named Gunny"
+          ],
+          "answerIndex": 1,
+          "explanation": "After arresting Judge David S. Terry, the committee fortified the building with sand-filled bags against a rescue."
+        },
+        {
+          "question": "What else happened in the city on May 22, 1856, the day of the hanging?",
+          "options": [
+            "The 1856 fire",
+            "The funeral of James King of William",
+            "The opening of the mint",
+            "The Niantic was buried"
+          ],
+          "answerIndex": 1,
+          "explanation": "Casey and Cora were hanged on the day of King's funeral."
+        }
+      ],
+      "extraStory": {
+        "text": "The committee's prisoners included Judge David S. Terry, arrested and held in a cell here in June 1856. Fearing his supporters would try to free him, the committee reinforced the building with sand-filled sacks, and the nickname stuck. The headquarters held assembly halls, a military kitchen, an armory, an infirmary and prison cells, and its entrance was walled with sandbags nearly six feet thick. The boxer James Yankee Sullivan killed himself after being detained in a committee cell. The committee carried its flags in a grand parade and dissolved in August 1856. Whether it restored order or simply replaced one kind of lawlessness with another is a question worth asking as you stand here. A state landmark plaque marks the site today."
+      },
+      "challenge": "Find the Fort Gunnybags landmark plaque on this block of Sacramento Street.",
+      "lookFor": "Look up at the second-story windows along this block and picture a platform built out over a street packed with spectators.",
+      "discuss": "The vigilantes were praised by many at the time. Why might a frightened city welcome a private army?"
+    }
+  ]
+}

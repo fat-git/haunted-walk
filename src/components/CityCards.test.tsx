@@ -59,9 +59,9 @@ function buttons(node: ReactNode): ReactElement<ButtonProps>[] {
 }
 
 describe('CityCards (FAT-214)', () => {
-  it('ships a card for all 10 cities', () => {
-    expect(CITIES).toHaveLength(10)
-    expect(render().match(/class="city-card( selected)?"/g)).toHaveLength(10)
+  it('ships a card for all 14 cities', () => {
+    expect(CITIES).toHaveLength(14)
+    expect(render().match(/class="city-card( selected)?"/g)).toHaveLength(14)
   })
 
   it('shows each city with its photo, hook, stop count, length and time', () => {
