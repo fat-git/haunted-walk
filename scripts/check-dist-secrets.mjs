@@ -287,7 +287,7 @@ export function checkRetireScript(source) {
   return failures
 }
 
-const SITE_ORIGIN = 'https://chickennuggets.win'
+const SITE_ORIGIN = 'https://hauntedsidewalks.com'
 
 /**
  * FAT-213: every crawlable page (start page and each /tours/<id>/ page) must
