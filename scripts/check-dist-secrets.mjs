@@ -29,11 +29,13 @@ const BASE_PATH = '/'
 // if dist/index.html ships any directive whose value differs from this.
 const CSP_CONTRACT = {
   'default-src': "'self'",
-  'script-src': "'self'",
+  // Cloudflare Web Analytics beacon (FAT-248).
+  'script-src': "'self' https://static.cloudflareinsights.com",
   'style-src': "'self'",
   'img-src':
     "'self' data: https://tile.openstreetmap.org https://*.tile.openstreetmap.org",
-  'connect-src': "'self' https://tile.openstreetmap.org https://*.tile.openstreetmap.org",
+  'connect-src':
+    "'self' https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://cloudflareinsights.com",
   'font-src': "'self' data:",
   'media-src': "'self'",
   'worker-src': "'self'",

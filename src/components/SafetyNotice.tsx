@@ -85,8 +85,8 @@ export function SafetyNotice({ isOpen, onDismiss, onStartTour }: SafetyNoticePro
           </p>
 
           <p>
-            <strong>Your location stays on your device.</strong> No tracking, no accounts,
-            no data leaves your phone.
+            <strong>Your location stays on your device.</strong> No accounts, no ads, no
+            cookies. We count anonymous page visits with Cloudflare Web Analytics.
           </p>
 
           <p>

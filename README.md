@@ -54,6 +54,12 @@ shared. The one network traffic pattern to know about: every map tile is fetched
 OpenStreetMap, which means OSM sees the area you are viewing. That is inherent to
 third-party tiles, not to the app's data handling.
 
+The site also uses **Cloudflare Web Analytics** for aggregate page-view counts. Cloudflare
+injects its beacon (`static.cloudflareinsights.com`) at the edge. It sets no cookies, does
+not fingerprint, and never sees your GPS position. It reports which page was loaded, the
+referrer, and page-speed timings. The CSP allows exactly that script origin and its
+reporting endpoint, and nothing else.
+
 Cloudflare Pages serves this site from the root of its custom domain, so
 Vite's `base`, the service-worker scope, and the manifest `start_url` must all
 be `/`. If they don't match, the installed PWA 404s the first time someone

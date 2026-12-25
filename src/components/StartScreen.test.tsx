@@ -130,7 +130,7 @@ describe('StartScreen first impression (FAT-214)', () => {
   it('has one page heading and a trust line', () => {
     expect(markup.match(/<h1[ >]/g)).toHaveLength(1)
     expect(markup).toContain('aria-label="About this app"')
-    for (const point of ['Free', 'No account', 'Works offline', 'No tracking']) {
+    for (const point of ['Free', 'No account', 'Works offline', 'No ad tracking']) {
       expect(markup).toContain(`<li>${point}</li>`)
     }
   })
