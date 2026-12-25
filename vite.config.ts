@@ -37,6 +37,16 @@ const BASE_PATH = '/'
 const OSM_TILE_ORIGINS = 'https://tile.openstreetmap.org https://*.tile.openstreetmap.org'
 
 /**
+ * Cloudflare Web Analytics (FAT-248). Cloudflare injects its cookieless beacon
+ * into every HTML response at the edge. The script loads from
+ * static.cloudflareinsights.com and reports page views to cloudflareinsights.com
+ * (or same-origin /cdn-cgi/rum, which 'self' already covers). These are the only
+ * origins the owner approved beyond OSM tiles; do not widen them.
+ */
+const CF_ANALYTICS_SCRIPT_ORIGIN = 'https://static.cloudflareinsights.com'
+const CF_ANALYTICS_CONNECT_ORIGIN = 'https://cloudflareinsights.com'
+
+/**
  * The production CSP. It is injected at build time rather than written in
  * index.html because Vite's dev server and React Fast Refresh use inline
  * scripts that a strict `script-src 'self'` would block. Production output,
@@ -47,10 +57,10 @@ const OSM_TILE_ORIGINS = 'https://tile.openstreetmap.org https://*.tile.openstre
  */
 const CONTENT_SECURITY_POLICY = [
   "default-src 'self'",
-  "script-src 'self'",
+  `script-src 'self' ${CF_ANALYTICS_SCRIPT_ORIGIN}`,
   "style-src 'self'",
   `img-src 'self' data: ${OSM_TILE_ORIGINS}`,
-  `connect-src 'self' ${OSM_TILE_ORIGINS}`,
+  `connect-src 'self' ${OSM_TILE_ORIGINS} ${CF_ANALYTICS_CONNECT_ORIGIN}`,
   "font-src 'self' data:",
   "media-src 'self'",
   "worker-src 'self'",

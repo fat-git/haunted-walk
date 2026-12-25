@@ -20,13 +20,15 @@ const BASE_PATH = '/'
 // contains a gitleaks-matchable 40-char base64 shape.
 const SECRET_VALUE = ['ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmn'].join('')
 const OSM = 'https://tile.openstreetmap.org https://*.tile.openstreetmap.org'
+const CF_SCRIPT = 'https://static.cloudflareinsights.com'
+const CF_CONNECT = 'https://cloudflareinsights.com'
 
 const VALID_CSP = [
   "default-src 'self'",
-  "script-src 'self'",
+  `script-src 'self' ${CF_SCRIPT}`,
   "style-src 'self'",
   `img-src 'self' data: ${OSM}`,
-  `connect-src 'self' ${OSM}`,
+  `connect-src 'self' ${OSM} ${CF_CONNECT}`,
   "font-src 'self' data:",
   "media-src 'self'",
   "worker-src 'self'",
@@ -127,8 +129,8 @@ describe('checkCSP — exact directive equality (QA 1)', () => {
 
   it('fails on connect-src superset with an evil origin', () => {
     const csp = VALID_CSP.replace(
-      `connect-src 'self' ${OSM}`,
-      `connect-src 'self' ${OSM} https://evil.example.com`,
+      `connect-src 'self' ${OSM} ${CF_CONNECT}`,
+      `connect-src 'self' ${OSM} ${CF_CONNECT} https://evil.example.com`,
     )
     const failures = checkCSP(htmlWithCsp(csp))
     expect(failures.length).toBeGreaterThan(0)
@@ -136,7 +138,7 @@ describe('checkCSP — exact directive equality (QA 1)', () => {
   })
 
   it('fails when a directive is dropped', () => {
-    const csp = VALID_CSP.replace("; script-src 'self'", '')
+    const csp = VALID_CSP.replace(`; script-src 'self' ${CF_SCRIPT}`, '')
     const failures = checkCSP(htmlWithCsp(csp))
     expect(failures.some((f) => f.includes('missing directive script-src'))).toBe(true)
   })
