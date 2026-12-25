@@ -6,8 +6,9 @@ picker whenever the registry lists more than one city, so no application code
 changes are needed or expected.
 
 The build validates every city before it compiles the app. A malformed stop, a
-missing source, missing coordinates, or a viewpoint that is not marked as a
-public sidewalk fails `npm run build`.
+missing source, missing coordinates, a viewpoint that is not marked as a
+public sidewalk, a stop too far from its named landmark, a sentence repeated
+across stops, or two stops with one address fails `npm run build`.
 
 ## 1. Create the city directory
 
@@ -16,11 +17,13 @@ public/tours/<city-id>/
   tour.json
   route.geojson
 data/osm/<city-id>.json
+data/osm/landmarks/<city-id>.json
 ```
 
 `<city-id>` is kebab-case and must match the registry id, for example
 `new-orleans-fq`. The folder name and the registry id are the same value. The
-`data/osm/` snapshot is described in step 4.
+`data/osm/` routing snapshot is described in step 4, the landmark snapshot in
+step 4c.
 
 ## 2. Add one registry line
 
@@ -280,7 +283,36 @@ Every stop needs at least one source URL that supports its historical claims.
 Prefer primary or institutional sources: a city agency, a state or national
 park service, a historical society, a university, or a reputable local archive.
 A source URL is not decoration; a reviewer will check that it supports the
-script.
+script. That reviewer is never the author: the PR's claims table
+(CONTRIBUTING.md, section 4) lists every claim, its source, and who checked it.
+
+Dead links are checked outside the build, by the `Source links` workflow
+(weekly, or run it from the Actions tab), or locally:
+
+```sh
+node scripts/check-source-links.mjs                       # every live city
+node scripts/check-source-links.mjs public/tours/<city-id>/tour.json
+```
+
+A 404, a 410 or a host name that doesn't resolve fails it: replace the source,
+or cut the claim it supported. A 401/403/429, a bot-check page, a timeout or a
+5xx is listed under "Needs a human" and does not fail: open the link in a
+browser and confirm it still supports the claim.
+
+### Text is not shared between stops
+
+The validator fails a tour when the same sentence of 8 or more words appears in
+two or more stops (narration, `extraStory`, `lookFor`, `discuss`, `challenge`,
+fun facts or quiz explanations; case, spacing and quote style are ignored).
+Every stop needs its own sourced text. Shared filler such as "The documented
+history here is clear and well sourced" is what got four tours taken offline.
+
+### One address per stop
+
+Two stops with the same `address` (ignoring case, punctuation and
+abbreviations such as `St`/`Street`) fail the validator. Either it is one place
+listed twice, or one stop has borrowed another's address. Confirm each address
+against its source.
 
 ## 4. Commit an OSM way snapshot and compute `route.geojson`
 
@@ -353,6 +385,71 @@ fails the build until it is recomputed and committed. Do not commit a live API
 key or a client-side routing call. If a routing source needs a key, the key
 belongs in the build environment or local tooling, never in the repo or the
 bundle.
+
+## 4c. Tie every stop to its OSM landmark
+
+Wrong coordinates are the failure that is easiest to miss in review and worst
+for a walker: the narration never starts, or starts at the wrong building. So
+every stop names the OpenStreetMap element that _is_ its landmark, in
+`data/osm/landmarks/<city-id>.json`, and the validator measures the distance
+offline.
+
+1. For each stop, find the landmark on openstreetmap.org (the building, the
+   cemetery area, the alley, or, for a lost building, the address point of
+   the site) and note its type and id, e.g. `way/215904008`.
+2. Write the mapping:
+
+   ```json
+   {
+     "city": "<city-id>",
+     "stops": {
+       "witch-house": { "osm": "way/215904008" }
+     }
+   }
+   ```
+
+3. Download the geometry (the only step that needs the network):
+
+   ```sh
+   node scripts/fetch-landmarks.mjs <city-id>
+   ```
+
+   It adds `osm3s` and `elements` (Overpass `out body geom`) to the file. OSM
+   data is © OpenStreetMap contributors, ODbL. Re-run it only when you change a
+   mapping, and review the diff.
+
+The validator then fails any stop whose **map marker or viewpoint** is more than
+**`geofenceRadiusM` + 30 m** from the landmark's geometry (distance to the
+building outline or area edge; 0 inside it). With the usual 30 m geofence the
+limit is 60 m. It also fails a stop with no entry, an entry for a stop that
+doesn't exist, and two stops mapped to the same landmark (one place listed
+twice, like Salem's Old Burying Point and Charter Street Cemetery).
+
+**Overrides are exceptions, reviewed one by one.** If a stop really must sit
+further away, for example because the only public view is across a wide plaza,
+add an override:
+
+```json
+"congress-plaza-hotel": {
+  "osm": "way/147077307",
+  "override": {
+    "maxDistanceM": 90,
+    "reason": "Seen from the Grant Park side of Michigan Avenue; the hotel side has no safe place to stop.",
+    "reviewedBy": "<reviewer who checked it on the map, not the author>"
+  }
+}
+```
+
+- `reason` (at least 20 characters) and `reviewedBy` are required.
+- `maxDistanceM` allows up to that distance and no further; an override that is
+  no longer needed fails, so remove it when the stop moves.
+- `sharedWith: "<other-stop-id>"` allows two stops on one landmark (say, the
+  front and the back of one building).
+- `"osm": null` with an override is for a stop with no OSM feature at all. The
+  distance can't be measured, so use it rarely; if a location can't be
+  verified, cut the stop.
+
+Every build prints the stops that rely on an override, so they stay visible.
 
 ## 4b. Render the narrator audio
 
@@ -439,4 +536,6 @@ If a shipped tour turns out to be wrong, pull it rather than patch it live:
    current registry, even if its data is still cached.
 
 Bringing it back is the reverse: restore the directory and registry entry,
-remove the id from `offline`, and regenerate the share images.
+remove the id from `offline`, and regenerate the share images. The rebuilt
+city also needs its `data/osm/landmarks/<city-id>.json` (step 4c) and must pass
+the claims review.

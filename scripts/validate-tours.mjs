@@ -13,10 +13,13 @@ import { fileURLToPath } from 'node:url'
 import { validateCityRegistry, validateRoute, validateTour } from './tour-schema.mjs'
 import { walkStats } from './seo-pages.mjs'
 import { validateCityAudio } from './narration-audio.mjs'
+import { validateLandmarks } from './landmarks.mjs'
+import { validateTourContent } from './content-checks.mjs'
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const TOURS_DIR = join(ROOT, 'public', 'tours')
 const REGISTRY_PATH = join(TOURS_DIR, 'index.json')
+const LANDMARKS_DIR = join(ROOT, 'data', 'osm', 'landmarks')
 
 // 150 KB, matching the stop-image data contract.
 const MAX_IMAGE_SIZE_BYTES = 150 * 1024
@@ -122,8 +125,23 @@ export function checkCityCard(city, cityDir, tour, route, errors) {
   }
 }
 
+/**
+ * FAT-245 checks that need more than one stop or an external snapshot: stop
+ * distance from the named OSM landmark, repeated filler sentences, and
+ * duplicate addresses. Returns `{ errors, notices }` with file-prefixed
+ * messages.
+ */
+export function checkTourQuality(tour, landmarks, { tourLabel, landmarksLabel }) {
+  const landmarkResult = validateLandmarks(tour, landmarks, landmarksLabel)
+  return {
+    errors: [...landmarkResult.errors, ...prefix(validateTourContent(tour), tourLabel)],
+    notices: landmarkResult.notices.map((notice) => `${landmarksLabel}: ${notice}`),
+  }
+}
+
 function main() {
   const errors = []
+  const notices = []
   const summary = []
 
   const registry = readJson(REGISTRY_PATH, 'public/tours/index.json', errors)
@@ -181,6 +199,15 @@ function main() {
       }
       // FAT-227: pre-recorded narration must match the current text.
       errors.push(...validateCityAudio(city.id, cityDir, tour))
+
+      const landmarksLabel = `data/osm/landmarks/${city.id}.json`
+      const landmarksPath = join(LANDMARKS_DIR, `${city.id}.json`)
+      const landmarks = existsSync(landmarksPath)
+        ? readJson(landmarksPath, landmarksLabel, errors)
+        : undefined
+      const quality = checkTourQuality(tour, landmarks, { tourLabel, landmarksLabel })
+      errors.push(...quality.errors)
+      notices.push(...quality.notices)
     }
 
     const route = readJson(join(cityDir, 'route.geojson'), routeLabel, errors)
@@ -208,6 +235,10 @@ function main() {
   console.log(
     `Tour data OK: ${cities.length} ${cities.length === 1 ? 'city' : 'cities'} (${summary.join(', ')})`,
   )
+  if (notices.length > 0) {
+    console.log(`Reviewed landmark exceptions (${notices.length}):`)
+    for (const notice of notices) console.log(`  - ${notice}`)
+  }
 }
 
-main()
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) main()

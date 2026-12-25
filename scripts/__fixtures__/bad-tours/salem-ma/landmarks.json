@@ -1,0 +1,605 @@
+{
+  "city": "salem-ma",
+  "stops": {
+    "salem-common": {
+      "osm": "way/29693359"
+    },
+    "witch-house-outside": {
+      "osm": "way/215904008"
+    },
+    "old-burying-point-cemetery": {
+      "osm": "way/29689259"
+    },
+    "charter-street-cemetery": {
+      "osm": "way/29689259"
+    },
+    "joshward-house": {
+      "osm": "way/759718749"
+    },
+    "pickering-wharf": {
+      "osm": "node/3998796126"
+    },
+    "salem-custom-house": {
+      "osm": "way/100079201"
+    }
+  },
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-25T19:54:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 3998796126,
+      "lat": 42.519787,
+      "lon": -70.8876099,
+      "tags": {
+        "addr:city": "Salem",
+        "addr:state": "MA",
+        "addr:street": "Wharf Street",
+        "name": "Pickering Wharf",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "way",
+      "id": 100079201,
+      "bounds": {
+        "minlat": 42.5215323,
+        "minlon": -70.8873795,
+        "maxlat": 42.5217744,
+        "maxlon": -70.8870583
+      },
+      "nodes": [
+        1156940799,
+        9480875848,
+        9480875850,
+        1156940766,
+        1156940818,
+        9480875852,
+        1156940810,
+        1156940731,
+        6498781570,
+        6498781573,
+        9477256367,
+        9477256369,
+        6498781572,
+        6498781571,
+        1156940801,
+        1156940759,
+        1156940824,
+        1156940799
+      ],
+      "geometry": [
+        {
+          "lat": 42.5217744,
+          "lon": -70.8871398
+        },
+        {
+          "lat": 42.5217415,
+          "lon": -70.8872279
+        },
+        {
+          "lat": 42.5217091,
+          "lon": -70.8873147
+        },
+        {
+          "lat": 42.5216849,
+          "lon": -70.8873795
+        },
+        {
+          "lat": 42.5216143,
+          "lon": -70.887331
+        },
+        {
+          "lat": 42.521624,
+          "lon": -70.887305
+        },
+        {
+          "lat": 42.5216309,
+          "lon": -70.8872865
+        },
+        {
+          "lat": 42.5215323,
+          "lon": -70.8872187
+        },
+        {
+          "lat": 42.5215436,
+          "lon": -70.8871884
+        },
+        {
+          "lat": 42.5215325,
+          "lon": -70.8871807
+        },
+        {
+          "lat": 42.5215401,
+          "lon": -70.8871603
+        },
+        {
+          "lat": 42.521553,
+          "lon": -70.8871258
+        },
+        {
+          "lat": 42.5215673,
+          "lon": -70.8870874
+        },
+        {
+          "lat": 42.5215816,
+          "lon": -70.8870973
+        },
+        {
+          "lat": 42.5215961,
+          "lon": -70.8870583
+        },
+        {
+          "lat": 42.5216947,
+          "lon": -70.887126
+        },
+        {
+          "lat": 42.5217069,
+          "lon": -70.8870934
+        },
+        {
+          "lat": 42.5217744,
+          "lon": -70.8871398
+        }
+      ],
+      "tags": {
+        "addr:city": "Salem",
+        "addr:housenumber": "164;174;178",
+        "addr:postcode": "01970",
+        "addr:state": "MA",
+        "addr:street": "Derby Street",
+        "building": "yes",
+        "building:levels": "3",
+        "description": "Exhibits on the tools of the Custom Service, the work of the Customs inspectors, and the office of Nathaniel Hawthorne, whose three-year-long stint in the Salem Custom House inspired his classic novel, The Scarlet Letter.",
+        "heritage": "2",
+        "heritage:operator": "nrhp",
+        "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+        "historic": "maritime",
+        "museum": "history",
+        "name": "Custom House",
+        "nrhp:criteria": "A;C",
+        "nrhp:inscription_date": "1966-10-15",
+        "operator": "Salem National Historic Site",
+        "operator:type": "government",
+        "protection_title": "Salem Maritime National Historic Site",
+        "ref:nrhp": "66000048",
+        "source_ref": "https://catalog.archives.gov/id/63794742",
+        "start_date": "1819",
+        "tourism": "museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 215904008,
+      "bounds": {
+        "minlat": 42.5214814,
+        "minlon": -70.8989991,
+        "maxlat": 42.5216157,
+        "maxlon": -70.8987984
+      },
+      "nodes": [
+        2253195302,
+        2253195306,
+        2253195307,
+        2253195304,
+        7097092595,
+        2253195305,
+        2253195303,
+        2253195301,
+        2253195300,
+        7097092593,
+        2253195302
+      ],
+      "geometry": [
+        {
+          "lat": 42.5214814,
+          "lon": -70.8989129
+        },
+        {
+          "lat": 42.5214988,
+          "lon": -70.8989165
+        },
+        {
+          "lat": 42.5214919,
+          "lon": -70.8989776
+        },
+        {
+          "lat": 42.5215956,
+          "lon": -70.8989991
+        },
+        {
+          "lat": 42.5216109,
+          "lon": -70.8988627
+        },
+        {
+          "lat": 42.5216157,
+          "lon": -70.8988198
+        },
+        {
+          "lat": 42.5215121,
+          "lon": -70.8987984
+        },
+        {
+          "lat": 42.5215039,
+          "lon": -70.8988707
+        },
+        {
+          "lat": 42.5214865,
+          "lon": -70.8988671
+        },
+        {
+          "lat": 42.5214846,
+          "lon": -70.898884
+        },
+        {
+          "lat": 42.5214814,
+          "lon": -70.8989129
+        }
+      ],
+      "tags": {
+        "addr:city": "Salem",
+        "addr:housenumber": "310 1/2",
+        "addr:postcode": "01970",
+        "addr:state": "MA",
+        "addr:street": "Essex Street",
+        "alt_name": "Jonathan Corwin House",
+        "building": "detached",
+        "check_date": "2025-08-01",
+        "gnis:feature_id": "1979432",
+        "name": "The Witch House",
+        "opening_hours": "Mo-Su 10:00-17:00",
+        "phone": "+1 978-744-8815",
+        "tourism": "museum",
+        "website": "https://witchhouse.info/",
+        "wikidata": "Q7775277",
+        "wikipedia": "en:The Witch House"
+      }
+    },
+    {
+      "type": "way",
+      "id": 29689259,
+      "bounds": {
+        "minlat": 42.5199364,
+        "minlon": -70.8928807,
+        "maxlat": 42.5209793,
+        "maxlon": -70.8916337
+      },
+      "nodes": [
+        326728887,
+        326744537,
+        487330428,
+        487330462,
+        326738489,
+        326753896,
+        10749797184,
+        10749797183,
+        2253177081,
+        326732191,
+        326726776,
+        10744517017,
+        326736359,
+        7096021085,
+        326728887
+      ],
+      "geometry": [
+        {
+          "lat": 42.5202172,
+          "lon": -70.8916801
+        },
+        {
+          "lat": 42.5199364,
+          "lon": -70.8924418
+        },
+        {
+          "lat": 42.5202535,
+          "lon": -70.8925806
+        },
+        {
+          "lat": 42.5202763,
+          "lon": -70.8926432
+        },
+        {
+          "lat": 42.5204706,
+          "lon": -70.8927205
+        },
+        {
+          "lat": 42.5205028,
+          "lon": -70.8926574
+        },
+        {
+          "lat": 42.520805,
+          "lon": -70.8928807
+        },
+        {
+          "lat": 42.5209793,
+          "lon": -70.8921457
+        },
+        {
+          "lat": 42.5208754,
+          "lon": -70.8921212
+        },
+        {
+          "lat": 42.5207507,
+          "lon": -70.892092
+        },
+        {
+          "lat": 42.5208124,
+          "lon": -70.8916707
+        },
+        {
+          "lat": 42.5207015,
+          "lon": -70.8916337
+        },
+        {
+          "lat": 42.5206711,
+          "lon": -70.8918404
+        },
+        {
+          "lat": 42.5205672,
+          "lon": -70.8918037
+        },
+        {
+          "lat": 42.5202172,
+          "lon": -70.8916801
+        }
+      ],
+      "tags": {
+        "historic": "cemetery",
+        "landuse": "cemetery",
+        "massgis:ARTICLE97": "9",
+        "massgis:ASSESS_ACR": "1.47000000",
+        "massgis:ASSESS_LOT": "264",
+        "massgis:ASSESS_MAP": "35",
+        "massgis:ATT_DATE": "1996/03/28",
+        "massgis:BASE_MAP": "258-9",
+        "massgis:DCAM_ID": "0",
+        "massgis:DEED_ACRES": "0.00000000",
+        "massgis:EOEAINVOLV": "0",
+        "massgis:FEESYM": "M",
+        "massgis:FEE_OWNER": "City of Salem",
+        "massgis:FY_FUNDING": "0",
+        "massgis:LEV_PROT": "L",
+        "massgis:MANAGER": "City of Salem Cemetery Department",
+        "massgis:MANAGR_ABR": "M258CD",
+        "massgis:MANAGR_TYP": "M",
+        "massgis:OS_DEED_BO": "0",
+        "massgis:OS_DEED_PA": "0",
+        "massgis:OS_ID": "258-1370",
+        "massgis:OWNER_ABRV": "M258",
+        "massgis:OWNER_TYPE": "M",
+        "massgis:POLY_ID": "1370",
+        "massgis:PRIM_PURP": "H",
+        "massgis:PUB_ACCESS": "X",
+        "massgis:SITE_NAME": "CHARTER STREET CEMETERY",
+        "massgis:SOURCE_MAP": "1",
+        "massgis:TOWN_ID": "258",
+        "name": "Charter Street Cemetery",
+        "owner": "City Of Salem",
+        "ownership": "municipal",
+        "protected": "limited",
+        "source": "MassGIS OpenSpace (http://www.mass.gov/mgis/osp.htm)",
+        "wikidata": "Q65295477"
+      }
+    },
+    {
+      "type": "way",
+      "id": 29693359,
+      "bounds": {
+        "minlat": 42.5230176,
+        "minlon": -70.8906317,
+        "maxlat": 42.5253153,
+        "maxlon": -70.887587
+      },
+      "nodes": [
+        326872073,
+        7616930121,
+        1478363068,
+        1478363071,
+        1478363074,
+        326865954,
+        10949457767,
+        1478363099,
+        1478363101,
+        1478363102,
+        1478363100,
+        326880257,
+        487339180,
+        487339164,
+        1478363066,
+        1478363064,
+        1478363063,
+        326874192,
+        1478363059,
+        1478363060,
+        9703710712,
+        7616930111,
+        7616923072,
+        326872073
+      ],
+      "geometry": [
+        {
+          "lat": 42.5230665,
+          "lon": -70.8905318
+        },
+        {
+          "lat": 42.523096,
+          "lon": -70.8905378
+        },
+        {
+          "lat": 42.5234895,
+          "lon": -70.8906176
+        },
+        {
+          "lat": 42.5235933,
+          "lon": -70.8906317
+        },
+        {
+          "lat": 42.5236665,
+          "lon": -70.8906117
+        },
+        {
+          "lat": 42.523737,
+          "lon": -70.8905797
+        },
+        {
+          "lat": 42.5237868,
+          "lon": -70.8905356
+        },
+        {
+          "lat": 42.5252537,
+          "lon": -70.8890621
+        },
+        {
+          "lat": 42.5253045,
+          "lon": -70.8889726
+        },
+        {
+          "lat": 42.5253153,
+          "lon": -70.8888656
+        },
+        {
+          "lat": 42.5253034,
+          "lon": -70.888763
+        },
+        {
+          "lat": 42.5252522,
+          "lon": -70.8886763
+        },
+        {
+          "lat": 42.5236647,
+          "lon": -70.8876943
+        },
+        {
+          "lat": 42.5234512,
+          "lon": -70.887587
+        },
+        {
+          "lat": 42.5234031,
+          "lon": -70.8876046
+        },
+        {
+          "lat": 42.5233599,
+          "lon": -70.8876386
+        },
+        {
+          "lat": 42.5233305,
+          "lon": -70.8876878
+        },
+        {
+          "lat": 42.5233064,
+          "lon": -70.88774
+        },
+        {
+          "lat": 42.5230176,
+          "lon": -70.8904347
+        },
+        {
+          "lat": 42.5230366,
+          "lon": -70.8904886
+        },
+        {
+          "lat": 42.5230387,
+          "lon": -70.8904916
+        },
+        {
+          "lat": 42.5230407,
+          "lon": -70.8904945
+        },
+        {
+          "lat": 42.5230475,
+          "lon": -70.8904934
+        },
+        {
+          "lat": 42.5230665,
+          "lon": -70.8905318
+        }
+      ],
+      "tags": {
+        "access": "yes",
+        "leisure": "park",
+        "massgis:ARTICLE97": "9",
+        "massgis:ASSESS_ACR": "9.40000000",
+        "massgis:ASSESS_LOT": "78 79",
+        "massgis:ASSESS_MAP": "35",
+        "massgis:ATT_DATE": "1996/03/29",
+        "massgis:COMMENTS": "ACREAGE APRX PP ALSO H",
+        "massgis:DCAM_ID": "0",
+        "massgis:DEED_ACRES": "0.00000000",
+        "massgis:EOEAINVOLV": "0",
+        "massgis:FEESYM": "M",
+        "massgis:FEE_OWNER": "City of Salem",
+        "massgis:FY_FUNDING": "0",
+        "massgis:LEV_PROT": "P",
+        "massgis:OS_DEED_BO": "0",
+        "massgis:OS_DEED_PA": "0",
+        "massgis:OS_ID": "258-696",
+        "massgis:OWNER_ABRV": "M258",
+        "massgis:OWNER_TYPE": "M",
+        "massgis:POLY_ID": "696",
+        "massgis:PRIM_PURP": "R",
+        "massgis:PUB_ACCESS": "Y",
+        "massgis:SITE_NAME": "SALEM COMMON",
+        "massgis:TOWN_ID": "258",
+        "name": "Salem Common",
+        "owner": "City Of Salem",
+        "ownership": "municipal",
+        "protected": "perpetuity",
+        "source": "MassGIS OpenSpace (http://www.mass.gov/mgis/osp.htm)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 759718749,
+      "bounds": {
+        "minlat": 42.5203532,
+        "minlon": -70.8960125,
+        "maxlat": 42.5204957,
+        "maxlon": -70.8958389
+      },
+      "nodes": [
+        7096792824,
+        7096792825,
+        7096792826,
+        7096792829,
+        7096792827,
+        7096792824
+      ],
+      "geometry": [
+        {
+          "lat": 42.5204879,
+          "lon": -70.8960125
+        },
+        {
+          "lat": 42.5203532,
+          "lon": -70.8960007
+        },
+        {
+          "lat": 42.5203609,
+          "lon": -70.8958389
+        },
+        {
+          "lat": 42.5204373,
+          "lon": -70.8958456
+        },
+        {
+          "lat": 42.5204957,
+          "lon": -70.8958507
+        },
+        {
+          "lat": 42.5204879,
+          "lon": -70.8960125
+        }
+      ],
+      "tags": {
+        "addr:housenumber": "148;150",
+        "addr:street": "Washington Street",
+        "building": "yes",
+        "check_date": "2025-08-01",
+        "name": "The Merchant",
+        "tourism": "hotel"
+      }
+    }
+  ]
+}
