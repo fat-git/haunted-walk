@@ -80,3 +80,26 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      # Purge the chickennuggets.win zone cache so removed/renamed files can't
+      # outlive a deploy (FAT-259). No-op until both secrets are configured.
+      # Token scope: Zone -> Cache Purge -> Purge, for that zone only.
+      - name: Purge Cloudflare zone cache
+        env:
+          CLOUDFLARE_PURGE_TOKEN: ${{ secrets.CLOUDFLARE_PURGE_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_PURGE_TOKEN" ] || [ -z "$CLOUDFLARE_ZONE_ID" ]; then
+            echo "::notice::CLOUDFLARE_PURGE_TOKEN / CLOUDFLARE_ZONE_ID not set; skipping cache purge."
+            exit 0
+          fi
+          resp=$(curl -sS -X POST \
+            "https://api.cloudflare.com/client/v4/zones/${CLOUDFLARE_ZONE_ID}/purge_cache" \
+            -H "Authorization: Bearer ${CLOUDFLARE_PURGE_TOKEN}" \
+            -H "Content-Type: application/json" \
+            --data '{"purge_everything":true}')
+          if [ "$(echo "$resp" | jq -r .success)" != "true" ]; then
+            echo "::error::Cloudflare cache purge failed: $(echo "$resp" | jq -c .errors)"
+            exit 1
+          fi
+          echo "Cloudflare zone cache purged."
