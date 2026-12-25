@@ -247,6 +247,32 @@ export function checkServiceWorker(sw) {
   return failures
 }
 
+/**
+ * FAT-240: every offline city's old URLs must be redirected by dist/_redirects,
+ * and no offline city may still have files in dist/.
+ */
+export function checkOfflineRedirects(redirects, offlineIds, distDir = DIST) {
+  const failures = []
+  const rules = new Set(redirects.split('\n').map((line) => line.trim()))
+  for (const id of offlineIds) {
+    for (const rule of [
+      `/tours/${id} /?city=${id} 302`,
+      `/tours/${id}/* /?city=${id} 302`,
+      `/og/${id}.jpg /og/site.jpg 302`,
+    ]) {
+      if (!rules.has(rule))
+        failures.push(`_redirects is missing "${rule}" for offline city ${id}`)
+    }
+    if (
+      existsSync(join(distDir, 'tours', id)) ||
+      existsSync(join(distDir, 'og', `${id}.jpg`))
+    ) {
+      failures.push(`offline city ${id} still has files in dist/`)
+    }
+  }
+  return failures
+}
+
 /** The retire script must delete every retired cache name (FAT-240). */
 export function checkRetireScript(source) {
   const failures = []
@@ -359,10 +385,18 @@ function main() {
 
   const registryPath = join(DIST, 'tours', 'index.json')
   let cityIds = []
+  let offlineIds = []
   if (!existsSync(registryPath)) {
     failures.push('check-dist: dist/tours/index.json is missing')
   } else {
-    cityIds = JSON.parse(readFileSync(registryPath, 'utf8')).cities.map((city) => city.id)
+    const registry = JSON.parse(readFileSync(registryPath, 'utf8'))
+    cityIds = registry.cities.map((city) => city.id)
+    offlineIds = Array.isArray(registry.offline) ? registry.offline : []
+  }
+  const redirectsPath = join(DIST, '_redirects')
+  const redirects = existsSync(redirectsPath) ? readFileSync(redirectsPath, 'utf8') : ''
+  for (const message of checkOfflineRedirects(redirects, offlineIds)) {
+    failures.push(`check-dist: ${message}`)
   }
   for (const id of cityIds) {
     const pagePath = join(DIST, 'tours', id, 'index.html')

@@ -426,7 +426,11 @@ If a shipped tour turns out to be wrong, pull it rather than patch it live:
    the `offline` list there. Old links (`/tours/<city>/`, `?city=<city>`) and a
    remembered choice then show "This tour is temporarily offline while we
    re-check it" and the city picker. The validator rejects an id that is both
-   live and offline.
+   live and offline. The build also writes `dist/_redirects` from that list,
+   sending `/tours/<city>/*` to `/?city=<city>` and `/og/<city>.jpg` to the
+   site card: the custom domain otherwise keeps serving copies of removed
+   files from before the deploy, and a dashboard cache purge does not clear
+   them (FAT-240).
 3. Regenerate the share images (section 5a) so `og/site.jpg` drops the city.
 4. If visitors may hold the bad data in the service-worker cache, bump the
    runtime cache names in `scripts/sw-caches.mjs`, add the old names to

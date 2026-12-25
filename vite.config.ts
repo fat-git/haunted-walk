@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import react from '@vitejs/plugin-react'
 import { defineConfig, type Plugin, type ResolvedConfig } from 'vite'
@@ -14,6 +14,7 @@ import {
   startHead,
   startRoot,
 } from './scripts/seo-pages.mjs'
+import { buildRedirectsFile } from './scripts/offline-redirects.mjs'
 import {
   OSM_TILES_CACHE,
   RETIRE_SCRIPT,
@@ -131,6 +132,12 @@ function seoPagesPlugin(): Plugin {
         )
       }
       writeFileSync(join(outDir, 'sitemap.xml'), buildSitemap(cityData))
+      // FAT-240: redirect every URL of an offline city (see the script).
+      const registry = JSON.parse(
+        readFileSync(join(config.publicDir, 'tours', 'index.json'), 'utf8'),
+      ) as { offline?: string[] }
+      const redirects = buildRedirectsFile(registry.offline)
+      if (redirects) writeFileSync(join(outDir, '_redirects'), redirects)
     },
   }
 }
