@@ -10,6 +10,8 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 import {
   NARRATION_TIMING,
+  DRAMATIC_PAUSES,
+  pauseBetween,
   SPEECH_RATE_KEY,
   VOICE_PREFERENCE_KEY,
   NarrationEngine,
@@ -460,7 +462,7 @@ describe('FAT-49 voice ranking (fixture voice lists per platform)', () => {
 describe('FAT-49 speed and voice persistence', () => {
   it('defaults to the tuned delivery rate when nothing is stored', () => {
     stubLocalStorage()
-    expect(loadSpeechRate()).toBe(0.92)
+    expect(loadSpeechRate()).toBe(0.85)
   })
 
   it('round-trips a chosen speed', () => {
@@ -473,11 +475,11 @@ describe('FAT-49 speed and voice persistence', () => {
 
   it('falls back to the default on corrupt or out-of-range stored values', () => {
     stubLocalStorage({ [SPEECH_RATE_KEY]: 'not-a-number' })
-    expect(loadSpeechRate()).toBe(0.92)
+    expect(loadSpeechRate()).toBe(0.85)
     stubLocalStorage({ [SPEECH_RATE_KEY]: '9' })
-    expect(loadSpeechRate()).toBe(0.92)
+    expect(loadSpeechRate()).toBe(0.85)
     stubLocalStorage({ [SPEECH_RATE_KEY]: '-1' })
-    expect(loadSpeechRate()).toBe(0.92)
+    expect(loadSpeechRate()).toBe(0.85)
   })
 
   it('round-trips the voice preference and ignores garbage', () => {
@@ -491,12 +493,12 @@ describe('FAT-49 speed and voice persistence', () => {
 })
 
 describe('FAT-49 engine delivery', () => {
-  it('speaks at the tuned default rate 0.92 and pitch 1', () => {
+  it('speaks at the FAT-221 atmospheric default rate 0.85 and pitch 0.95', () => {
     const engine = new NarrationEngine('One.')
     engine.play()
     expect(spoken).toHaveLength(1)
-    expect(spoken[0].rate).toBe(0.92)
-    expect(spoken[0].pitch).toBe(1)
+    expect(spoken[0].rate).toBe(0.85)
+    expect(spoken[0].pitch).toBe(0.95)
   })
 
   it('honors the start-screen Speed choice', () => {
@@ -534,10 +536,12 @@ describe('FAT-49 engine delivery', () => {
     expect(spoken[0].voice?.name).toBe('Ava (Premium)')
   })
 
-  it('leaves a 250 ms spoken pause between sentences, not between chunks', () => {
+  it('leaves the base spoken pause between sentences, not between chunks', () => {
     const clause = 'C'.repeat(38)
     const long = Array.from({ length: 6 }, () => clause).join(', ') + '.'
-    const engine = new NarrationEngine(`${long} Two.`)
+    const engine = new NarrationEngine(
+      `${long} The second sentence is long enough to be no reveal.`,
+    )
     engine.play()
     expect(spoken).toHaveLength(1)
     // Chunk of the same sentence: chains immediately, no pause.
@@ -552,7 +556,7 @@ describe('FAT-49 engine delivery', () => {
     expect(spoken).toHaveLength(2)
     vi.advanceTimersByTime(1)
     expect(spoken).toHaveLength(3)
-    expect(spoken[2].text).toBe('Two.')
+    expect(spoken[2].text).toBe('The second sentence is long enough to be no reveal.')
   })
 
   it('drops a pending pause when the walker stops or skips', () => {
@@ -586,5 +590,57 @@ describe('FAT-49 audio check honors the picked voice and speed', () => {
     active?.onend?.()
     const result = await promise
     expect(result.voiceName).toBe('Picked Voice')
+  })
+})
+
+describe('FAT-221 dramatic pauses', () => {
+  const base = NARRATION_TIMING.sentencePauseMs
+  const plain = 'This sentence is comfortably longer than forty characters.'
+
+  it('uses the base pause between ordinary sentences', () => {
+    expect(pauseBetween('It was built in 1831.', plain, base)).toBe(base)
+  })
+
+  it('holds longer after an ellipsis or a dash', () => {
+    expect(pauseBetween('And then...', plain, base)).toBe(
+      base + DRAMATIC_PAUSES.suspenseMs,
+    )
+    expect(pauseBetween('The door opened…', plain, base)).toBe(
+      base + DRAMATIC_PAUSES.suspenseMs,
+    )
+    expect(pauseBetween('She whispered, “Wait—”', plain, base)).toBe(
+      base + DRAMATIC_PAUSES.suspenseMs,
+    )
+  })
+
+  it('lets a question sink in', () => {
+    expect(pauseBetween('Who was knocking?', plain, base)).toBe(
+      base + DRAMATIC_PAUSES.questionMs,
+    )
+  })
+
+  it('takes a breath before a short reveal and stacks with other beats', () => {
+    expect(pauseBetween('It was built in 1831.', 'Nobody answered.', base)).toBe(
+      base + DRAMATIC_PAUSES.beforeRevealMs,
+    )
+    expect(pauseBetween('Who was knocking?', 'Nobody.', base)).toBe(
+      base + DRAMATIC_PAUSES.questionMs + DRAMATIC_PAUSES.beforeRevealMs,
+    )
+    expect(pauseBetween('Last line.', undefined, base)).toBe(base)
+  })
+
+  it('disables every pause when the base is 0', () => {
+    expect(pauseBetween('And then...', 'Nobody.', 0)).toBe(0)
+  })
+
+  it('the engine waits the dramatic pause before a reveal', () => {
+    const engine = new NarrationEngine('Who was knocking? Nobody.')
+    engine.play()
+    advanceCurrent()
+    vi.advanceTimersByTime(base + DRAMATIC_PAUSES.questionMs)
+    expect(spoken).toHaveLength(1)
+    vi.advanceTimersByTime(DRAMATIC_PAUSES.beforeRevealMs)
+    expect(spoken).toHaveLength(2)
+    expect(spoken[1].text).toBe('Nobody.')
   })
 })
