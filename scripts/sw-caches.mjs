@@ -14,7 +14,7 @@ export const TOUR_AUDIO_CACHE = 'tour-audio-v1'
 export const RETIRED_CACHES = [
   'tour-data',
   'tour-images',
-  // FAT-246: Georgetown taken offline.
+  // FAT-246: Georgetown and Gettysburg taken offline.
   'tour-data-v2',
   'tour-images-v2',
 ]
