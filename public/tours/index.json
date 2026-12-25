@@ -108,28 +108,13 @@
           "caption": "Evergreen Cemetery Gatehouse"
         }
       }
-    },
-    {
-      "id": "washington-dc-georgetown",
-      "name": "Georgetown Ghosts",
-      "defaultTour": "washington-dc-georgetown-ghosts",
-      "description": "A self-guided walking tour of Georgetown's documented history and the ghost legends attached to it, staying on public sidewalks and out of secured federal property.",
-      "card": {
-        "hook": "The Exorcist Steps, a woman in white at Oak Hill, and DC's oldest standing house.",
-        "stops": 10,
-        "distanceKm": 3.8,
-        "distanceMi": 2.4,
-        "minutes": 60,
-        "image": {
-          "src": "card.jpg",
-          "alt": "Healy Hall's Gothic clock spire and slate roofs silhouetted against a pink and orange sunset sky",
-          "credit": "Patrick Morrissey",
-          "license": "CC-BY-SA-2.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Healy_Hall_at_sunset.jpg",
-          "caption": "Healy Hall (Georgetown University)"
-        }
-      }
     }
   ],
-  "offline": ["salem-ma", "savannah-ga", "charleston-sc", "san-antonio"]
+  "offline": [
+    "salem-ma",
+    "savannah-ga",
+    "charleston-sc",
+    "san-antonio",
+    "washington-dc-georgetown"
+  ]
 }
