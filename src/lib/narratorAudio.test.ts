@@ -16,6 +16,7 @@ import {
 } from './narration'
 import {
   NARRATOR_VOICE_URI,
+  cacheCityData,
   chooseAudioFormat,
   cityAudioUrls,
   cityDataUrls,
@@ -308,5 +309,33 @@ describe('FAT-227 narrator helpers', () => {
     expect(prefersNarrator()).toBe(true)
     store[VOICE_PREFERENCE_KEY] = 'com.apple.voice.Ava'
     expect(prefersNarrator()).toBe(false)
+  })
+})
+
+describe('cacheCityData (FAT-249)', () => {
+  it('fetches every data file of the city and drains the bodies', async () => {
+    const drained: string[] = []
+    const fetchImpl = vi.fn(async (url: string) => ({
+      ok: true,
+      arrayBuffer: async () => {
+        drained.push(url)
+        return new ArrayBuffer(0)
+      },
+    })) as unknown as typeof fetch
+    await cacheCityData('test-city', {}, fetchImpl)
+    expect(drained).toEqual(cityDataUrls('test-city'))
+  })
+
+  it('keeps going past a failed file and stops when aborted', async () => {
+    const seen: string[] = []
+    const controller = new AbortController()
+    const fetchImpl = vi.fn(async (url: string) => {
+      seen.push(url)
+      if (seen.length === 1) throw new TypeError('offline')
+      if (seen.length === 2) controller.abort()
+      return { ok: true, arrayBuffer: async () => new ArrayBuffer(0) }
+    }) as unknown as typeof fetch
+    await cacheCityData('test-city', { signal: controller.signal }, fetchImpl)
+    expect(seen).toHaveLength(2)
   })
 })
