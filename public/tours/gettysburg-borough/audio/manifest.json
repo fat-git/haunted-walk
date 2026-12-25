@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "voice": {
+    "id": "am_michael",
+    "engine": "kokoro",
+    "model": "am_michael",
+    "speed": 0.92,
+    "license": "Apache-2.0 (Kokoro-82M)"
+  },
+  "formats": [
+    "webm",
+    "m4a"
+  ],
+  "stops": {
+    "pennsylvania-hall": {
+      "narration": [
+        "11691db54e6b134e",
+        "c866f491f82b5f1c",
+        "9a36551ebf369741",
+        "b7d2f88a1414eb8a",
+        "0594a32c0fd68d20",
+        "f90db579425b43b4",
+        "3d168c50cc7a854b"
+      ]
+    },
+    "lincoln-square": {
+      "narration": [
+        "5d38a69f4121a37a",
+        "29b4a795e0197afa",
+        "85e9750ef38d569d",
+        "c9e73481c8dc50d6",
+        "d9172283479711ac",
+        "3df58fddce91365e",
+        "1d5b9c2e67dbc9b0",
+        "0a34603e865de7de"
+      ]
+    },
+    "david-wills-house": {
+      "narration": [
+        "4f8751793ffa0622",
+        "dd2790fbdc05f7a1",
+        "06749163d59c3d58",
+        "9456c213d87f8dea",
+        "41670dd53d5bbee0",
+        "d0de7376488ff943",
+        "0413d9fcb087e495",
+        "dbe183945fa4ba00",
+        "124dbf93bcfefc14"
+      ]
+    },
+    "christ-lutheran-church": {
+      "narration": [
+        "f6b819b64b7d2ed5",
+        "b044dd6670e3e3ff",
+        "c83a21259cdba249",
+        "66169b088ac54f9f",
+        "72d2a181dd188cac",
+        "a8178f9f42065af7",
+        "7396a0cdf2351c77",
+        "e79695b4df198261"
+      ]
+    },
+    "adams-county-courthouse": {
+      "narration": [
+        "09580aa588df8b5f",
+        "67d1f9b8931aabb9",
+        "6cdf7afab3d1ac23",
+        "7661017168d2829a",
+        "152b8631b39b3034",
+        "677ca711ebb2a6af",
+        "037edddb4b9daedd",
+        "fdeaf83f69ea3bfc"
+      ]
+    },
+    "shriver-house-museum": {
+      "narration": [
+        "bf859affe6ab52b7",
+        "1c527937539f8c9c",
+        "61e78cc6aef9846d",
+        "01894a16c61c5b93",
+        "0e7791b78154ba26",
+        "5175596351ac1f44",
+        "6f52e1d3d55ea295",
+        "fa6df6e6dfd1109d"
+      ]
+    },
+    "farnsworth-house-inn": {
+      "narration": [
+        "cec180a39a8aa175",
+        "6f97e24bb055828b",
+        "929ccda056842abd",
+        "e880c8817cf06a77",
+        "d4536ef322e94543",
+        "c8f51a320912662e",
+        "e01ba4c7b92ea98e",
+        "e2e742102aa827bb"
+      ]
+    },
+    "jennie-wade-house": {
+      "narration": [
+        "b2a57d590d5dfd82",
+        "65f7ad72f9214fb9",
+        "0c6f5cb89e1b2bd0",
+        "8b1f02ab6b312d6a",
+        "f68fd935f94c638c",
+        "5d9ca8d32fc797c3",
+        "e2e1f18b71c8c195",
+        "c64b9f7666593090",
+        "fba064fed379f193"
+      ]
+    },
+    "dobbin-house-tavern": {
+      "narration": [
+        "eddcb6454c83b74d",
+        "5760b781586eaac7",
+        "9b3bd33cea5e03bf",
+        "b5a691051bbd1713",
+        "406c96f6a2640041",
+        "5f6b1b926c928e8e",
+        "42c59e652884301f"
+      ]
+    },
+    "evergreen-cemetery-gatehouse": {
+      "narration": [
+        "0629eda37014deeb",
+        "d30f9b1d2b7fd76b",
+        "12446a89b551cea5",
+        "048cfdd048fd6212",
+        "464aa0f48ca821e9",
+        "43d2408d555cd0d5",
+        "9474649782042656",
+        "e7707c3518dbcd04"
+      ]
+    }
+  }
+}

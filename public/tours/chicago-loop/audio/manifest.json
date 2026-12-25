@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "voice": {
+    "id": "am_michael",
+    "engine": "kokoro",
+    "model": "am_michael",
+    "speed": 0.92,
+    "license": "Apache-2.0 (Kokoro-82M)"
+  },
+  "formats": [
+    "webm",
+    "m4a"
+  ],
+  "stops": {
+    "congress-plaza-hotel": {
+      "narration": [
+        "16f3a81fcf95f213",
+        "de008177d12c4148",
+        "a8f822e329c8512a",
+        "2c74c52b750ea14c",
+        "a9a564f2336e914a",
+        "32aaa2aed330ac37",
+        "881bdc83efd8a500",
+        "6596f746b5adf20d",
+        "ea99c50ecfb27d90",
+        "72c42214f2efee1f",
+        "a2e0930ca272674a",
+        "237f3165874d9271",
+        "874755a8b4b26f75",
+        "bbb884925d54d76b"
+      ],
+      "extraStory": [
+        "663e87167493152e",
+        "11b3543fb675b82c",
+        "db729e13a45eab2a",
+        "8e8d872101c5c375",
+        "fdb58f33e0526032"
+      ]
+    },
+    "auditorium-building": {
+      "narration": [
+        "9271698e24ed656d",
+        "40b607d65de0e075",
+        "a31585c3fa9f5b40",
+        "c9d724969bbc8cfa",
+        "93f3f78fa9d75329",
+        "0ecca35feef80813",
+        "72471826dcbaf97e",
+        "b971d6127727fee0",
+        "fae8f037cbdd2949",
+        "54819139781138f9"
+      ],
+      "extraStory": [
+        "ede7914aded88a93",
+        "01341f117181df61",
+        "ddcf877bf2ddb212",
+        "0a540982818264dc",
+        "2541cc6572cde308",
+        "14a44b7e8f93c693"
+      ]
+    },
+    "palmer-house": {
+      "narration": [
+        "624284c3d0e889e0",
+        "06fd068eeb7196cf",
+        "76ab7b38bbe7df00",
+        "a5860746c3ad0c27",
+        "6be471abd5545377",
+        "305341070e487133",
+        "44a46fe5ee0f59f2",
+        "42c548833d9771eb",
+        "fc6ec95c10a8aa56",
+        "62bdebccf05c1738",
+        "40ea9b1f740d8eba",
+        "964afd043cfea90f",
+        "eb30891d0587a731",
+        "4726689be47bf92c",
+        "5aac9f0e7eb7c2ee"
+      ],
+      "extraStory": [
+        "78bb57dd39cc1752",
+        "252f67f7d9613c0e",
+        "1d13e71e21c07431",
+        "e8298ffbfed60d74",
+        "a67c7b61eb6eed53",
+        "1eaf4e6310371931",
+        "fbafd0ca2f6e0d90",
+        "85c5f8e6fdc536ea"
+      ]
+    },
+    "chicago-cultural-center": {
+      "narration": [
+        "9d20087955840b7e",
+        "65fcce310ed69c8f",
+        "f38da1484606f9ca",
+        "e53657178cb6855a",
+        "18d20f20f2c8a2f2",
+        "0240c1fed34ec175",
+        "7a4e348625acee95",
+        "e492bf2edb397dac",
+        "5e8cf0bb5022820c",
+        "fae8f037cbdd2949",
+        "0559dbb649c395dd"
+      ],
+      "extraStory": [
+        "44548a2159a4fbd7",
+        "87bc4b54a7c938f7",
+        "4fb277be85e23316",
+        "0f5a6632c991292c",
+        "e53657178cb6855a",
+        "5272716b9b155209",
+        "a564d1f44bba0cee",
+        "e2abc30514e65df0",
+        "944388cbb39b40df",
+        "b2b31cd409be9cf8"
+      ]
+    },
+    "marshall-fields": {
+      "narration": [
+        "23139caf9a7abcc6",
+        "b70a6f9f982c1f61",
+        "c5707076558b6ad1",
+        "9480fc143d73c8c0",
+        "972d192436aeca15",
+        "340d9d8f5b33a526",
+        "60c4f33354ea384e",
+        "0722051898fd2432",
+        "68c480939f0c6bb4",
+        "bb0465626723b3c5",
+        "87ad3aabc615bb22",
+        "fae8f037cbdd2949",
+        "949a0acb0a7fcdab"
+      ],
+      "extraStory": [
+        "8a4b043f73e479a3",
+        "a5fb70d41baece75",
+        "90e0563e5228d6a5",
+        "0b57cabf1e128c4d",
+        "924d99b974b9b409",
+        "2276c2f44eca3065"
+      ]
+    },
+    "chicago-theatre": {
+      "narration": [
+        "8029b746dc38cfba",
+        "abb21f8f629e9d87",
+        "795c2668faaf7257",
+        "ddcbc4077a832c57",
+        "1df143ddc450d9a1",
+        "7da047cd01145aa1",
+        "0649d90c7e107aaa",
+        "7ea12791c6fb4f0d",
+        "0a7f973469e5b4ad",
+        "141225df868e7324",
+        "d4e5a1eeaef6f18a",
+        "8f10222eafa0f1c7",
+        "c58eafb181188785"
+      ],
+      "extraStory": [
+        "64384353e5dccfa5",
+        "0786160b03614cce",
+        "f062a90a8a27f053",
+        "0d056e219ced6aeb",
+        "b12bb4e7057e319f",
+        "95a1ea5680168439"
+      ]
+    },
+    "death-alley": {
+      "narration": [
+        "4a25471e4f576c67",
+        "1392921a5f29d8a3",
+        "b0111238427d214e",
+        "d569ea31bf8b6c59",
+        "b4699e0d461c2d50",
+        "3b2df5c748ff8e1f",
+        "ab6768833d8d0143",
+        "aaa6b9e9e0939f7a",
+        "1369ce68ef44f6f0",
+        "8d4be5817d914287",
+        "5b06cc09fbd5c230"
+      ],
+      "extraStory": [
+        "0069d4f5844d1694",
+        "ab5bc0eb73f6aae4",
+        "593bdaa3ff45363f",
+        "3d1f624ca14186c4",
+        "6ccd176788e96d71",
+        "1a42c4f79ecb7ac6"
+      ]
+    }
+  }
+}
