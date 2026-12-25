@@ -50,6 +50,11 @@ interface StartScreenProps {
   wakeLockSupported: boolean
   speechSupported: boolean
   fallbackMessage: string | null
+  /**
+   * FAT-240: the fallback is the "temporarily offline" notice. It is shown
+   * right above the city picker, which the app scrolls into view.
+   */
+  offlineCity?: boolean
 }
 
 export function StartScreen({
@@ -62,6 +67,7 @@ export function StartScreen({
   wakeLockSupported,
   speechSupported,
   fallbackMessage,
+  offlineCity = false,
 }: StartScreenProps) {
   const [audioCheck, setAudioCheck] = useState<AudioCheckResult | null>(null)
   const [checkingAudio, setCheckingAudio] = useState(false)
@@ -190,7 +196,7 @@ export function StartScreen({
         </div>
       </header>
 
-      {fallbackMessage && (
+      {fallbackMessage && !offlineCity && (
         <p className="fallback-banner" role="status" aria-live="polite">
           {fallbackMessage}
         </p>
@@ -241,6 +247,17 @@ export function StartScreen({
           </p>
         </div>
       </section>
+
+      {fallbackMessage && offlineCity && (
+        <p
+          id="offline-city-notice"
+          className="fallback-banner"
+          role="status"
+          aria-live="polite"
+        >
+          {fallbackMessage}
+        </p>
+      )}
 
       {cities.length > 1 && (
         <CityCards cities={cities} selectedCityId={city.id} onSelect={handleSelectCity} />

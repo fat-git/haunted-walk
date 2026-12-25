@@ -14,6 +14,8 @@ import {
   cityIdFromLocation,
   cityIdFromSearchParams,
   readSelectedCity,
+  persistSelectedCity,
+  OFFLINE_CITY_MESSAGE,
   type LoadTourResult,
 } from './loadTour'
 import type { CityCard, CityRegistry, Tour } from '../types/tour'
@@ -100,6 +102,9 @@ function installStorage() {
       getItem: (key: string) => store.get(key) ?? null,
       setItem: (key: string, value: string) => {
         store.set(key, value)
+      },
+      removeItem: (key: string) => {
+        store.delete(key)
       },
     } as unknown as Storage,
   })
@@ -214,3 +219,77 @@ describe('cityIdFromLocation', () => {
     expect(cityIdFromLocation('/other/salem-ma/', '')).toBeNull()
   })
 })
+
+describe('offline cities (FAT-240)', () => {
+  // gamma-city is offline, but its old tour.json is still fetchable, as it
+  // would be from a returning visitor's service-worker cache.
+  const OFFLINE_REGISTRY: CityRegistry = { ...REGISTRY, offline: ['gamma-city'] }
+  const GAMMA_TOUR = { ...ALPHA_TOUR, id: 'gamma-tour', city: 'gamma-city' }
+  const requested: string[] = []
+
+  beforeEach(() => {
+    requested.length = 0
+    const routes: Record<string, unknown> = {
+      ...ROUTES,
+      '/tours/index.json': OFFLINE_REGISTRY,
+      '/tours/gamma-city/tour.json': GAMMA_TOUR,
+    }
+    vi.stubGlobal('fetch', (input: string) => {
+      requested.push(String(input))
+      const body = routes[String(input)]
+      return body === undefined ? new Response(null, { status: 404 }) : jsonResponse(body)
+    })
+  })
+
+  it('never opens an offline city from a link, even with its data cached', async () => {
+    const result = await loadTour('gamma-city', '/')
+    expect(result.city.id).toBe('alpha-city')
+    expect(result.offlineCity).toBe(true)
+    expect(result.fallbackMessage).toBe(OFFLINE_CITY_MESSAGE)
+    expect(requested).not.toContain('/tours/gamma-city/tour.json')
+  })
+
+  it('forgets a remembered offline city and shows the notice', async () => {
+    installStorage()
+    persistSelectedCity('gamma-city')
+    const result = await loadTour(null, '/')
+    expect(result.city.id).toBe('alpha-city')
+    expect(result.offlineCity).toBe(true)
+    expect(result.fallbackMessage).toBe(OFFLINE_CITY_MESSAGE)
+    expect(readSelectedCity()).toBeNull()
+    expect(requested).not.toContain('/tours/gamma-city/tour.json')
+  })
+
+  it('forgets a remembered city that is no longer registered at all', async () => {
+    installStorage()
+    persistSelectedCity('gone-city')
+    const result = await loadTour(null, '/')
+    expect(result.city.id).toBe('alpha-city')
+    expect(result.offlineCity).toBe(false)
+    expect(readSelectedCity()).toBeNull()
+  })
+
+  it('treats an id listed as offline as offline even if it is also in cities', async () => {
+    const both: CityRegistry = { ...REGISTRY, offline: ['beta-city'] }
+    vi.stubGlobal('fetch', (input: string) =>
+      String(input) === '/tours/index.json'
+        ? jsonResponse(both)
+        : installFetchBody(input),
+    )
+    const result = await loadTour('beta-city', '/')
+    expect(result.city.id).toBe('alpha-city')
+    expect(result.offlineCity).toBe(true)
+  })
+
+  it('keeps live cities working', async () => {
+    const result = await loadTour('beta-city', '/')
+    expect(result.city.id).toBe('beta-city')
+    expect(result.offlineCity).toBe(false)
+    expect(result.fallbackMessage).toBeNull()
+  })
+})
+
+function installFetchBody(input: string): Response {
+  const body = ROUTES[String(input)]
+  return body === undefined ? new Response(null, { status: 404 }) : jsonResponse(body)
+}

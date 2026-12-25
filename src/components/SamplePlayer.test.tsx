@@ -13,7 +13,10 @@ import { narrationSample } from '../lib/sample'
 import type { Tour } from '../types/tour'
 
 const TOUR: Tour = JSON.parse(
-  readFileSync(new URL('../../public/tours/salem-ma/tour.json', import.meta.url), 'utf8'),
+  readFileSync(
+    new URL('../../public/tours/gettysburg-borough/tour.json', import.meta.url),
+    'utf8',
+  ),
 )
 const SAMPLE = narrationSample(TOUR)!
 

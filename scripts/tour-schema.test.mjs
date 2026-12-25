@@ -533,3 +533,34 @@ describe('city card (FAT-214)', () => {
     expect(withCard(card).join('\n')).toContain('rating')
   })
 })
+
+describe('offline cities (FAT-240)', () => {
+  const withOffline = (offline) => {
+    const copy = clone(registry)
+    copy.offline = offline
+    return validateCityRegistry(copy)
+  }
+
+  it('accepts a list of kebab-case ids that are not live cities', () => {
+    expect(withOffline(['salem-ma', 'san-antonio'])).toEqual([])
+    expect(withOffline(undefined)).toEqual([])
+  })
+
+  it('rejects a non-array, a bad id and a duplicate', () => {
+    expect(withOffline('salem-ma').join('\n')).toContain(
+      'index.json.offline: must be an array',
+    )
+    expect(withOffline(['Salem MA']).join('\n')).toContain(
+      'offline[0]: must be a kebab-case',
+    )
+    expect(withOffline(['salem-ma', 'salem-ma']).join('\n')).toContain(
+      'duplicate offline',
+    )
+  })
+
+  it('rejects an id that is also a live city', () => {
+    expect(withOffline([registry.cities[0].id]).join('\n')).toContain(
+      'is also a live city',
+    )
+  })
+})

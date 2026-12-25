@@ -141,6 +141,12 @@ export interface CityEntry {
 export interface CityRegistry {
   schemaVersion: 1
   cities: CityEntry[]
+  /**
+   * FAT-240: ids of cities taken offline while their tour is re-checked. Old
+   * links and remembered choices for these show a "temporarily offline"
+   * notice and the city picker instead of a tour.
+   */
+  offline?: string[]
 }
 
 export interface Maneuver {

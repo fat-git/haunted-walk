@@ -35,6 +35,21 @@ export function readSelectedCity(): string | null {
   }
 }
 
+/** Forget a remembered city that can no longer be opened (FAT-240). */
+export function clearSelectedCity(): void {
+  const storage = availableStorage()
+  if (!storage) return
+  try {
+    storage.removeItem(SELECTED_CITY_STORAGE_KEY)
+  } catch {
+    // Storage blocked: nothing was remembered either.
+  }
+}
+
+/** Banner shown when an old link or remembered choice names an offline city. */
+export const OFFLINE_CITY_MESSAGE =
+  'This tour is temporarily offline while we re-check it. Pick another city below.'
+
 export function persistSelectedCity(cityId: string): void {
   const storage = availableStorage()
   if (!storage) return
@@ -74,6 +89,11 @@ export interface LoadTourResult {
   registry: CityRegistry
   /** Set when an unknown/missing id fell back to the first city. */
   fallbackMessage: string | null
+  /**
+   * True when the requested or remembered city is offline (FAT-240): the app
+   * shows the start screen's city picker instead of a tour for that city.
+   */
+  offlineCity: boolean
 }
 
 /**
@@ -97,22 +117,40 @@ export async function loadTour(
     throw new Error('No cities found in tour registry')
   }
 
+  // Only a city in the current registry's `cities` can ever be opened, even
+  // if an older copy of its tour data is still in a cache (FAT-240).
+  const offlineIds = new Set(Array.isArray(registry.offline) ? registry.offline : [])
+  const liveCity = (id: string): CityEntry | undefined =>
+    offlineIds.has(id) ? undefined : cities.find((candidate) => candidate.id === id)
+
   let city: CityEntry
   let fallbackMessage: string | null = null
+  let offlineCity = false
 
   if (requestedCityId) {
-    const found = cities.find((candidate) => candidate.id === requestedCityId)
+    const found = liveCity(requestedCityId)
     if (found) {
       city = found
       persistSelectedCity(requestedCityId)
     } else {
       city = cities[0]
-      fallbackMessage = `Unknown city "${requestedCityId}". Showing ${cities[0].name}.`
+      offlineCity = offlineIds.has(requestedCityId)
+      fallbackMessage = offlineCity
+        ? OFFLINE_CITY_MESSAGE
+        : `Unknown city "${requestedCityId}". Showing ${cities[0].name}.`
+      if (readSelectedCity() === requestedCityId) clearSelectedCity()
     }
   } else {
     const stored = readSelectedCity()
-    const found = stored ? cities.find((candidate) => candidate.id === stored) : undefined
+    const found = stored ? liveCity(stored) : undefined
     city = found ?? cities[0]
+    if (stored && !found) {
+      clearSelectedCity()
+      if (offlineIds.has(stored)) {
+        offlineCity = true
+        fallbackMessage = OFFLINE_CITY_MESSAGE
+      }
+    }
   }
 
   const tourResponse = await fetch(tourUrl(city.id, base))
@@ -129,5 +167,5 @@ export async function loadTour(
     )
   }
 
-  return { tour, city, registry, fallbackMessage }
+  return { tour, city, registry, fallbackMessage, offlineCity }
 }

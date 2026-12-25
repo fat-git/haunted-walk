@@ -110,92 +110,6 @@
       }
     },
     {
-      "id": "savannah-ga",
-      "name": "Savannah Ghosts",
-      "defaultTour": "savannah-ga-ghosts",
-      "description": "A self-guided evening walk through the documented history and ghost legends of Savannah's Historic District.",
-      "card": {
-        "hook": "Moss-hung squares, the Mercer-Williams House and a cemetery older than the nation.",
-        "afterDark": true,
-        "stops": 9,
-        "distanceKm": 1.5,
-        "distanceMi": 0.9,
-        "minutes": 30,
-        "image": {
-          "src": "card.jpg",
-          "alt": "White cast-iron Forsyth Park fountain spraying water, framed by live oaks hung with Spanish moss in low golden light",
-          "credit": "Derrick Gaines",
-          "license": "CC-BY-SA-4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Fountain_at_Forsyth.jpg",
-          "caption": "Forsyth Park Fountain"
-        }
-      }
-    },
-    {
-      "id": "charleston-sc",
-      "name": "Charleston Ghosts",
-      "defaultTour": "charleston-sc-ghosts",
-      "description": "A self-guided evening walk through the documented history and ghost legends of Charleston's Historic District.",
-      "card": {
-        "hook": "Drums on the Battery, chains under the Old Exchange, and steeples full of stories.",
-        "afterDark": true,
-        "stops": 9,
-        "distanceKm": 5.1,
-        "distanceMi": 3.2,
-        "minutes": 75,
-        "image": {
-          "src": "card.jpg",
-          "alt": "Old headstones and a cross in St. Philip's churchyard, Charleston, beneath the sprawling branches of a live oak",
-          "credit": "Brian Stansberry",
-          "license": "CC-BY-3.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint-philips-church-cemetery-sc1.jpg",
-          "caption": "St. Philip's Church"
-        }
-      }
-    },
-    {
-      "id": "salem-ma",
-      "name": "Salem Ghosts",
-      "defaultTour": "salem-ma-ghosts",
-      "description": "A self-guided walking tour of documented 1692 witch trial history and the ghost legends attached to downtown Salem.",
-      "card": {
-        "hook": "Walk the real 1692 witch-trial sites and the legends that grew around them.",
-        "stops": 9,
-        "distanceKm": 7.5,
-        "distanceMi": 4.7,
-        "minutes": 105,
-        "image": {
-          "src": "card.jpg",
-          "alt": "The Witch House in Salem: a dark grey 17th-century timber house with three steep gables and diamond-pane windows",
-          "credit": "RoastedGarlic2018",
-          "license": "CC-BY-SA-4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Witch_House,_Salem_MA.jpg",
-          "caption": "Witch House"
-        }
-      }
-    },
-    {
-      "id": "san-antonio",
-      "name": "San Antonio Ghosts",
-      "defaultTour": "san-antonio-ghosts",
-      "description": "A self-guided walking ghost tour through the legends and lost landmarks of San Antonio's historic downtown.",
-      "card": {
-        "hook": "The Alamo, the Menger Hotel, and a cathedral bell said to toll at midnight.",
-        "stops": 10,
-        "distanceKm": 2.4,
-        "distanceMi": 1.5,
-        "minutes": 40,
-        "image": {
-          "src": "card.jpg",
-          "alt": "The Alamo's carved limestone church facade lit by floodlights against a black night sky",
-          "credit": "Nan Palmero from San Antonio, TX, USA",
-          "license": "CC-BY-2.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Alamo_at_Night,_San_Antonio,_Texas_(2014-12-12_23.00.05_by_Nan_Palmero).jpg",
-          "caption": "The Alamo"
-        }
-      }
-    },
-    {
       "id": "washington-dc-georgetown",
       "name": "Georgetown Ghosts",
       "defaultTour": "washington-dc-georgetown-ghosts",
@@ -216,5 +130,6 @@
         }
       }
     }
-  ]
+  ],
+  "offline": ["salem-ma", "savannah-ga", "charleston-sc", "san-antonio"]
 }

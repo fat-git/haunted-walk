@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { spawnSync } from 'child_process'
-import { mkdtempSync, writeFileSync, rmSync, mkdirSync } from 'node:fs'
+import { mkdtempSync, readFileSync, writeFileSync, rmSync, mkdirSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { dirname, join, resolve } from 'node:path'
 import {
@@ -8,6 +8,7 @@ import {
   checkCSP,
   checkManifest,
   checkServiceWorker,
+  checkRetireScript,
   checkSeoPage,
   checkSitemap,
   parseCspDirectives,
@@ -210,11 +211,16 @@ describe('checkManifest — deployment contract', () => {
 // and the three self-contained runtime-cache matchers.
 const SW_WRAP = (body) => `define(["./workbox-x"],function(e){"use strict";${body}})`
 const SW_MATCHERS =
-  `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&(a.pathname.endsWith(".json")||a.pathname.endsWith(".geojson")),new e.NetworkFirst({cacheName:"tour-data"}),"GET"),` +
-  `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&/\\.(jpg|jpeg|png|webp)$/i.test(a.pathname),new e.CacheFirst({cacheName:"tour-images"}),"GET"),` +
+  `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&(a.pathname.endsWith(".json")||a.pathname.endsWith(".geojson")),new e.NetworkFirst({cacheName:"tour-data-v2"}),"GET"),` +
+  `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&/\\.(jpg|jpeg|png|webp)$/i.test(a.pathname),new e.CacheFirst({cacheName:"tour-images-v2"}),"GET"),` +
   `e.registerRoute(({url:a})=>"tile.openstreetmap.org"===a.hostname||a.hostname.endsWith(".tile.openstreetmap.org"),new e.CacheFirst({cacheName:"osm-tiles"}),"GET")`
-const VALID_SW = SW_WRAP(
-  `e.clientsClaim(),e.precacheAndRoute([{url:"index.html",revision:"1"},{url:"tours/nola/tour.json",revision:"1"},{url:"tours/nola/route.geojson",revision:"1"}]),${SW_MATCHERS}`,
+const VALID_SW = `importScripts("sw-retire-caches.js"),${SW_WRAP(
+  `self.skipWaiting(),e.clientsClaim(),e.precacheAndRoute([{url:"index.html",revision:"1"},{url:"tours/nola/tour.json",revision:"1"},{url:"tours/nola/route.geojson",revision:"1"}]),${SW_MATCHERS}`,
+)}`
+
+const VALID_RETIRE_SCRIPT = readFileSync(
+  new URL('../public/sw-retire-caches.js', import.meta.url),
+  'utf8',
 )
 
 describe('checkServiceWorker', () => {
@@ -222,6 +228,40 @@ describe('checkServiceWorker', () => {
     expect(checkServiceWorker(VALID_SW)).toEqual([])
   })
 
+  it('fails when the worker does not skip waiting (FAT-240)', () => {
+    const failures = checkServiceWorker(VALID_SW.replace('self.skipWaiting(),', ''))
+    expect(failures.some((f) => f.includes('does not skip waiting'))).toBe(true)
+  })
+
+  it('fails when the cache retire script is not imported (FAT-240)', () => {
+    const failures = checkServiceWorker(
+      VALID_SW.replace('importScripts("sw-retire-caches.js"),', ''),
+    )
+    expect(failures.some((f) => f.includes('does not import sw-retire-caches.js'))).toBe(
+      true,
+    )
+  })
+
+  it('fails when a runtime cache still uses a retired name (FAT-240)', () => {
+    const failures = checkServiceWorker(VALID_SW.replace('"tour-data-v2"', '"tour-data"'))
+    expect(failures.some((f) => f.includes('retired "tour-data" cache'))).toBe(true)
+  })
+})
+
+describe('checkRetireScript (FAT-240)', () => {
+  it('passes the shipped retire script', () => {
+    expect(checkRetireScript(VALID_RETIRE_SCRIPT)).toEqual([])
+  })
+
+  it('fails when a retired cache is not deleted', () => {
+    const failures = checkRetireScript(
+      VALID_RETIRE_SCRIPT.replace("'tour-images'", "'x'"),
+    )
+    expect(failures.some((f) => f.includes('retired "tour-images" cache'))).toBe(true)
+  })
+})
+
+describe('checkServiceWorker basics', () => {
   it('fails when index.html is not precached', () => {
     const failures = checkServiceWorker(VALID_SW.replace('index.html', 'other.html'))
     expect(failures.some((f) => f.includes('index.html'))).toBe(true)
@@ -340,6 +380,7 @@ describe('check:dist CLI end-to-end', () => {
         scope: BASE_PATH,
       }),
       'sw.js': VALID_SW,
+      'sw-retire-caches.js': VALID_RETIRE_SCRIPT,
       'tours/index.json': JSON.stringify({ cities: [{ id: 'alpha' }] }),
       'tours/alpha/index.html': seoPage('/tours/alpha/'),
       'og/site.jpg': 'jpg',

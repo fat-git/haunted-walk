@@ -69,7 +69,7 @@ export const CARD_KEYS = [
 ]
 /** The one-line hook on a start-screen city card (FAT-214). */
 export const MAX_CARD_HOOK_CHARS = 90
-const REGISTRY_KEYS = ['schemaVersion', 'cities']
+const REGISTRY_KEYS = ['schemaVersion', 'cities', 'offline']
 const TOUR_KEYS = [
   'schemaVersion',
   'id',
@@ -716,6 +716,33 @@ export function validateCityRegistry(registry) {
     errors.push(...validateCityCard(city.card, `${path}.card`))
   })
 
+  errors.push(...validateOfflineCities(registry.offline, seenIds))
+
+  return errors
+}
+
+/**
+ * FAT-240: ids of cities taken offline while their tour is re-checked. Old
+ * links and remembered choices for these ids show a "temporarily offline"
+ * notice instead of a tour. An offline id must not also be a live city.
+ */
+function validateOfflineCities(offline, liveIds) {
+  if (offline === undefined) return []
+  if (!Array.isArray(offline)) return ['index.json.offline: must be an array of city ids']
+  const errors = []
+  const seen = new Set()
+  offline.forEach((id, index) => {
+    const path = `index.json.offline[${index}]`
+    if (typeof id !== 'string' || !ID_PATTERN.test(id)) {
+      errors.push(`${path}: must be a kebab-case city id`)
+      return
+    }
+    if (seen.has(id)) errors.push(`${path}: duplicate offline city id "${id}"`)
+    seen.add(id)
+    if (liveIds.has(id)) {
+      errors.push(`${path}: "${id}" is also a live city in index.json.cities`)
+    }
+  })
   return errors
 }
 

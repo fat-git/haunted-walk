@@ -18,6 +18,7 @@ import { describe, expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { StartScreen } from './StartScreen'
+import { OFFLINE_CITY_MESSAGE } from '../lib/loadTour'
 import type { Tour, CityEntry, CityRegistry } from '../types/tour'
 
 const TOUR: Tour = JSON.parse(
@@ -99,7 +100,7 @@ describe('StartScreen city choice (FAT-66, cards since FAT-214)', () => {
   it('renders a card for every registered city when there is more than one', () => {
     const markup = renderStartScreen({ cities: REGISTRY.cities })
     expect(markup).toContain('class="city-cards"')
-    expect(markup).toContain('10 cities, all free')
+    expect(markup).toContain(`${REGISTRY.cities.length} cities, all free`)
     for (const city of REGISTRY.cities) {
       expect(markup).toContain(city.name)
       expect(markup).toContain(city.card.hook)
@@ -121,6 +122,19 @@ describe('StartScreen city choice (FAT-66, cards since FAT-214)', () => {
     })
     expect(markup).toContain('Unknown city "nowhere"')
     expect(markup).toContain('Showing New Orleans French Quarter')
+  })
+
+  it('shows the offline notice right above the city picker (FAT-240)', () => {
+    const markup = renderStartScreen({
+      cities: REGISTRY.cities,
+      fallbackMessage: OFFLINE_CITY_MESSAGE,
+      offlineCity: true,
+    })
+    const notice = markup.indexOf('id="offline-city-notice"')
+    expect(notice).toBeGreaterThan(-1)
+    expect(markup).toContain('temporarily offline while we re-check it')
+    expect(markup.match(/class="fallback-banner"/g)).toHaveLength(1)
+    expect(markup.indexOf('class="city-cards"')).toBeGreaterThan(notice)
   })
 })
 

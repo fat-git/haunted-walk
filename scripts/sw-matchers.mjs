@@ -8,26 +8,31 @@
  */
 
 import vm from 'node:vm'
+import { OSM_TILES_CACHE, TOUR_DATA_CACHE, TOUR_IMAGES_CACHE } from './sw-caches.mjs'
 
 const ORIGIN = 'https://chickennuggets.win'
 const BASE = '/'
 
 // [description, url, cache expected to claim it (or null for no runtime cache)]
 export const MATCHER_CASES = [
-  ['city tour.json', `${ORIGIN}${BASE}tours/second-city/tour.json`, 'tour-data'],
-  ['city route.geojson', `${ORIGIN}${BASE}tours/second-city/route.geojson`, 'tour-data'],
-  ['tour index.json', `${ORIGIN}${BASE}tours/index.json`, 'tour-data'],
+  ['city tour.json', `${ORIGIN}${BASE}tours/second-city/tour.json`, TOUR_DATA_CACHE],
+  [
+    'city route.geojson',
+    `${ORIGIN}${BASE}tours/second-city/route.geojson`,
+    TOUR_DATA_CACHE,
+  ],
+  ['tour index.json', `${ORIGIN}${BASE}tours/index.json`, TOUR_DATA_CACHE],
   [
     'stop image (jpg)',
     `${ORIGIN}${BASE}tours/second-city/images/stop-1.jpg`,
-    'tour-images',
+    TOUR_IMAGES_CACHE,
   ],
   [
     'stop image (webp)',
     `${ORIGIN}${BASE}tours/second-city/images/stop-1.webp`,
-    'tour-images',
+    TOUR_IMAGES_CACHE,
   ],
-  ['OSM tile', 'https://a.tile.openstreetmap.org/16/12/34.png', 'osm-tiles'],
+  ['OSM tile', 'https://a.tile.openstreetmap.org/16/12/34.png', OSM_TILES_CACHE],
   ['cross-origin tour.json', `https://example.com${BASE}tours/x/tour.json`, null],
   ['cross-origin image', `https://example.com${BASE}tours/x/a.jpg`, null],
   ['app asset', `${ORIGIN}${BASE}assets/index-abc.js`, null],
@@ -77,7 +82,7 @@ export function checkMatchers(swSource) {
   } catch (error) {
     return [`sw.js could not be evaluated in Node: ${error.message}`]
   }
-  for (const cacheName of ['tour-data', 'tour-images', 'osm-tiles']) {
+  for (const cacheName of [TOUR_DATA_CACHE, TOUR_IMAGES_CACHE, OSM_TILES_CACHE]) {
     if (!routes.some((r) => r.cacheName === cacheName)) {
       problems.push(`sw.js registers no function matcher for the ${cacheName} cache`)
     }

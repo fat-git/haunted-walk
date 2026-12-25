@@ -14,6 +14,12 @@ import {
   startHead,
   startRoot,
 } from './scripts/seo-pages.mjs'
+import {
+  OSM_TILES_CACHE,
+  RETIRE_SCRIPT,
+  TOUR_DATA_CACHE,
+  TOUR_IMAGES_CACHE,
+} from './scripts/sw-caches.mjs'
 
 /**
  * Cloudflare Pages serves this site from the root of its custom domain. The
@@ -187,7 +193,12 @@ export default defineConfig({
         navigateFallback: '/index.html',
         navigateFallbackAllowlist: [/^\//],
         cleanupOutdatedCaches: true,
+        // autoUpdate already makes a new worker skip waiting; state it so a
+        // returning visitor's old worker is replaced on the next load.
+        skipWaiting: true,
         clientsClaim: true,
+        // FAT-240: deletes the retired runtime caches on activate.
+        importScripts: [RETIRE_SCRIPT],
         runtimeCaching: [
           {
             // Per-city tour data: fetched from the network the first time a
@@ -199,7 +210,7 @@ export default defineConfig({
               (url.pathname.endsWith('.json') || url.pathname.endsWith('.geojson')),
             handler: 'CacheFirst',
             options: {
-              cacheName: 'tour-data',
+              cacheName: TOUR_DATA_CACHE,
               expiration: {
                 maxEntries: 50,
                 maxAgeSeconds: 60 * 60 * 24 * 30,
@@ -216,7 +227,7 @@ export default defineConfig({
               /\.(jpg|jpeg|png|webp)$/i.test(url.pathname),
             handler: 'CacheFirst',
             options: {
-              cacheName: 'tour-images',
+              cacheName: TOUR_IMAGES_CACHE,
               expiration: {
                 maxEntries: 80,
                 maxAgeSeconds: 60 * 60 * 24 * 30,
@@ -234,7 +245,7 @@ export default defineConfig({
               url.hostname.endsWith('.tile.openstreetmap.org'),
             handler: 'CacheFirst',
             options: {
-              cacheName: 'osm-tiles',
+              cacheName: OSM_TILES_CACHE,
               expiration: {
                 maxEntries: 250,
                 maxAgeSeconds: 60 * 60 * 24 * 7,
