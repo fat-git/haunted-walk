@@ -9,8 +9,21 @@
 
 import { useEffect, useRef, useState } from 'react'
 import type { Tour } from '../types/tour'
-import { loadSpeechRate, loadVoicePreference, pickBestVoice } from '../lib/narration'
-import { narrationSample, playSample } from '../lib/sample'
+import {
+  NarrationEngine,
+  loadSpeechRate,
+  loadVoicePreference,
+  pickBestVoice,
+  splitIntoSentences,
+} from '../lib/narration'
+import {
+  getNarratorAudioElement,
+  loadCityNarratorAudio,
+  prefersNarrator,
+  stopAudioSource,
+  type CityNarratorAudio,
+} from '../lib/narratorAudio'
+import { narrationSample, playSample, type NarrationSample } from '../lib/sample'
 
 export type SampleStatus = 'idle' | 'playing' | 'error'
 
@@ -28,6 +41,27 @@ function chooseVoice(): SpeechSynthesisVoice | null {
   return voices.find((voice) => voice.voiceURI === saved) ?? pickBestVoice(voices)
 }
 
+/**
+ * FAT-227: the sample's sentences as recorded files, when the city has the
+ * narrator and the walker has not picked a device voice. The sample is a run
+ * of stop 1's sentences, so its files are a contiguous slice of stop 1's.
+ */
+function recordedSample(
+  tour: Tour,
+  sample: NarrationSample,
+  narrator: CityNarratorAudio | null,
+): { urls: string[]; title: string; album: string } | null {
+  const stop = tour.stops[0]
+  if (!narrator || !stop || !prefersNarrator()) return null
+  const source = stopAudioSource(narrator, stop, 'narration', tour.name)
+  if (!source) return null
+  const all = splitIntoSentences(stop.narration).map((s) => s.text)
+  const start = all.indexOf(sample.sentences[0])
+  if (start < 0) return null
+  const urls = source.urls.slice(start, start + sample.sentences.length)
+  return urls.length === sample.sentences.length ? { ...source, urls } : null
+}
+
 export function SamplePlayer({
   tour,
   speechSupported,
@@ -39,6 +73,17 @@ export function SamplePlayer({
   const [error, setError] = useState<string | null>(initialError)
   const [textShown, setTextShown] = useState(initialStatus !== 'idle')
   const stopRef = useRef<(() => void) | null>(null)
+  const [narrator, setNarrator] = useState<CityNarratorAudio | null>(null)
+
+  useEffect(() => {
+    let cancelled = false
+    loadCityNarratorAudio(tour.city).then((audio) => {
+      if (!cancelled) setNarrator(audio)
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [tour.city])
 
   // Leaving the start screen or switching city stops the sample.
   useEffect(
@@ -61,6 +106,30 @@ export function SamplePlayer({
     setError(null)
     setTextShown(true)
     setStatus('playing')
+    const recorded = sample ? recordedSample(tour, sample, narrator) : null
+    const element = recorded ? getNarratorAudioElement() : null
+    if (recorded && element) {
+      // Same engine as the tour, so the sample has the tour's pauses and
+      // falls back to the device voice if a file fails.
+      const engine = new NarrationEngine(
+        sample.text,
+        { rate: loadSpeechRate() },
+        { ...recorded, element },
+      )
+      engine.setOnEnd(() => {
+        stopRef.current = null
+        setStatus('idle')
+      })
+      engine.setOnProblem((problem) => {
+        engine.stop()
+        stopRef.current = null
+        setError(problem.message.replace('Tap Retry', 'Try again'))
+        setStatus('error')
+      })
+      engine.play()
+      stopRef.current = () => engine.stop()
+      return
+    }
     stopRef.current = playSample(sample.sentences, {
       synth: speechSynthesis,
       voice: chooseVoice(),
@@ -79,13 +148,16 @@ export function SamplePlayer({
 
   const playing = status === 'playing'
 
+  const narratorReady = recordedSample(tour, sample, narrator) !== null
+  const canPlay = speechSupported || narratorReady
+
   return (
     <section className="sample-player" aria-labelledby="sample-heading">
       <div className="sample-head">
         <h3 id="sample-heading" className="sample-heading">
           Hear how it sounds
         </h3>
-        {speechSupported && (
+        {canPlay && (
           <button
             type="button"
             className={`btn sample-button${playing ? ' playing' : ''}`}
@@ -104,7 +176,7 @@ export function SamplePlayer({
         )}
       </div>
 
-      {(textShown || !speechSupported) && (
+      {(textShown || !canPlay) && (
         <blockquote className="sample-text">
           <p>{sample.text}</p>
           <footer>From stop 1, {sample.stopName}</footer>
@@ -112,9 +184,11 @@ export function SamplePlayer({
       )}
 
       <p id="sample-note" className="sample-note">
-        {speechSupported
-          ? 'Plays here with your phone’s voice. No location or sign-up needed.'
-          : 'This browser can’t speak, so here is the text. Narration needs Safari (iOS) or Chrome (Android).'}
+        {narratorReady
+          ? 'Plays the Haunted Walk narrator. No location or sign-up needed.'
+          : speechSupported
+            ? 'Plays here with your phone’s voice. No location or sign-up needed.'
+            : 'This browser can’t speak, so here is the text. Narration needs Safari (iOS) or Chrome (Android).'}
       </p>
 
       <p className="sample-status" role="status" aria-live="polite">

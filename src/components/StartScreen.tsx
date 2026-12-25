@@ -36,6 +36,14 @@ import {
   type VoiceOption,
 } from '../lib/narration'
 import { imageUrl } from '../lib/tourPaths'
+import {
+  NARRATOR_VOICE_LABEL,
+  NARRATOR_VOICE_URI,
+  loadCityNarratorAudio,
+  runNarratorCheck,
+  stopAudioSource,
+  type CityNarratorAudio,
+} from '../lib/narratorAudio'
 import { CityCards, PhotoCredit } from './CityCards'
 import { TRUST_POINTS, formatCardStats } from '../lib/cityCard'
 import { SamplePlayer } from './SamplePlayer'
@@ -74,8 +82,23 @@ export function StartScreen({
   // Voice picker state (FAT-49). Null means "not loaded yet"; an empty list
   // means the device exposed no voices for the tour language.
   const [voiceOptions, setVoiceOptions] = useState<VoiceOption[] | null>(null)
-  const [selectedVoiceURI, setSelectedVoiceURI] = useState<string>('')
+  // FAT-227: the pre-recorded narrator is the default when no voice is saved.
+  const [selectedVoiceURI, setSelectedVoiceURI] = useState<string>(
+    () => loadVoicePreference() ?? NARRATOR_VOICE_URI,
+  )
+  const [bestDeviceVoiceURI, setBestDeviceVoiceURI] = useState<string>('')
   const [speed, setSpeed] = useState<number>(() => loadSpeechRate())
+  const [narrator, setNarrator] = useState<CityNarratorAudio | null>(null)
+
+  useEffect(() => {
+    let cancelled = false
+    loadCityNarratorAudio(tour.city).then((audio) => {
+      if (!cancelled) setNarrator(audio)
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [tour.city])
 
   useEffect(() => {
     if (!speechSupported) return
@@ -96,7 +119,7 @@ export function StartScreen({
         options.find((o) => o.voice.voiceURI === saved)?.voice ??
         pickBestVoice(voices, tourLang)
       if (initial && options.some((o) => o.voice.voiceURI === initial.voiceURI)) {
-        setSelectedVoiceURI(initial.voiceURI)
+        setBestDeviceVoiceURI(initial.voiceURI)
       }
     })
     return () => {
@@ -123,12 +146,32 @@ export function StartScreen({
     onCityChange(cityId)
   }
 
+  // What the picker shows: the narrator when chosen and this city has it,
+  // else the saved device voice, else the ranked best device voice.
+  const narratorSelected = selectedVoiceURI === NARRATOR_VOICE_URI && narrator !== null
+  const pickerValue = narratorSelected
+    ? NARRATOR_VOICE_URI
+    : (voiceOptions?.some((o) => o.voice.voiceURI === selectedVoiceURI) ?? false)
+      ? selectedVoiceURI
+      : bestDeviceVoiceURI
+  const firstStop = tour.stops[0]
+  const narratorCheckUrl =
+    narrator && firstStop
+      ? (stopAudioSource(narrator, firstStop, 'narration', tour.name)?.urls[0] ?? null)
+      : null
+  const canTestAudio = speechSupported || (narratorSelected && narratorCheckUrl !== null)
+  const showVoiceSettings =
+    (voiceOptions !== null && voiceOptions.length > 0) || narrator !== null
+
   const handleTestAudio = async () => {
     setCheckingAudio(true)
     setAudioCheck(null)
     try {
-      const selected =
-        voiceOptions?.find((o) => o.voice.voiceURI === selectedVoiceURI) ?? null
+      if (narratorSelected && narratorCheckUrl) {
+        setAudioCheck(await runNarratorCheck(narratorCheckUrl, voiceOptions?.length ?? 0))
+        return
+      }
+      const selected = voiceOptions?.find((o) => o.voice.voiceURI === pickerValue) ?? null
       setAudioCheck(await runAudioCheck(selected?.voice ?? null))
     } finally {
       setCheckingAudio(false)
@@ -347,7 +390,7 @@ export function StartScreen({
           <button
             className="btn btn-secondary audio-check-button"
             onClick={handleTestAudio}
-            disabled={!speechSupported || checkingAudio}
+            disabled={!canTestAudio || checkingAudio}
             type="button"
           >
             {checkingAudio ? 'Testing audio…' : 'Test audio'}
@@ -357,14 +400,14 @@ export function StartScreen({
               {formatAudioCheck(audioCheck)}
             </p>
           )}
-          {!speechSupported && (
+          {!speechSupported && !narrator && (
             <p className="audio-check-hint">
               This browser cannot speak. Narration needs Safari (iOS) or Chrome (Android).
             </p>
           )}
         </div>
 
-        {voiceOptions !== null && voiceOptions.length > 0 && (
+        {showVoiceSettings && (
           <div className="voice-settings">
             <label className="voice-settings-label" htmlFor="voice-picker">
               Voice
@@ -372,10 +415,13 @@ export function StartScreen({
             <select
               id="voice-picker"
               className="voice-picker"
-              value={selectedVoiceURI}
+              value={pickerValue}
               onChange={handleVoiceChange}
             >
-              {voiceOptions.map((option) => (
+              {narrator && (
+                <option value={NARRATOR_VOICE_URI}>{NARRATOR_VOICE_LABEL}</option>
+              )}
+              {(voiceOptions ?? []).map((option) => (
                 <option key={option.voice.voiceURI} value={option.voice.voiceURI}>
                   {option.name}
                 </option>
@@ -402,6 +448,9 @@ export function StartScreen({
             </div>
 
             <p className="voice-settings-hint">
+              {narrator
+                ? 'The Haunted Walk narrator is a recorded voice and sounds the same on every phone. '
+                : ''}
               Tip: the best-sounding voices are iPhone “Ava (Premium)” or “Siri” (download
               free in Settings › Accessibility › Spoken Content › Voices), Android “Google
               US English” (Settings › Text-to-speech), and on a computer any voice marked

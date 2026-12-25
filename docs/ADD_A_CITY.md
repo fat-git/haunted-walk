@@ -354,6 +354,22 @@ key or a client-side routing call. If a routing source needs a key, the key
 belongs in the build environment or local tooling, never in the repo or the
 bundle.
 
+## 4b. Render the narrator audio
+
+The app plays pre-recorded narration from the Haunted Walk narrator voice and
+falls back to the visitor's device voice (Web Speech) when a city has no audio.
+A new city therefore works without this step, but it should not ship without it:
+
+```sh
+npm run narration:render -- <city-id>   # writes public/tours/<city-id>/audio/
+```
+
+Setup (local Python TTS model and ffmpeg), the voice licence, and the size
+budget are in [NARRATION_AUDIO.md](NARRATION_AUDIO.md). Commit the `audio/`
+folder with the tour. Any later edit to a stop's `narration` or
+`extraStory.text` changes that stop's sentence hashes, and `validate:tours`
+fails until you re-run the command. Only the changed stops are re-rendered.
+
 ## 5. Validate and build
 
 ```sh

@@ -19,7 +19,23 @@ import {
   updateGeofence,
   resetGeofence,
 } from '../lib/geofence'
-import { NarrationEngine, loadSpeechRate, type NarrationProblem } from '../lib/narration'
+import {
+  NarrationEngine,
+  loadSpeechRate,
+  type NarrationAudio,
+  type NarrationProblem,
+} from '../lib/narration'
+import {
+  downloadCityAudio,
+  getNarratorAudioElement,
+  loadCityNarratorAudio,
+  prefersNarrator,
+  saveDataRequested,
+  stopAudioSource,
+  unlockNarratorAudio,
+  type AudioTrack,
+  type CityNarratorAudio,
+} from '../lib/narratorAudio'
 import {
   distanceToRouteM as measureDistanceToRouteM,
   isOffRoutePoint,
@@ -162,6 +178,51 @@ export function useTour(tour: Tour): TourState & TourControls {
   const [extraStoryEngine, setExtraStoryEngine] = useState<NarrationEngine | null>(null)
   const extraStoryRef = useRef<NarrationEngine | null>(null)
 
+  // FAT-227: the city's pre-recorded narrator, if it has one. A ref so engines
+  // created later pick it up without re-creating every callback.
+  const narratorAudioRef = useRef<CityNarratorAudio | null>(null)
+  const [narratorAvailable, setNarratorAvailable] = useState(false)
+
+  useEffect(() => {
+    let cancelled = false
+    narratorAudioRef.current = null
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setNarratorAvailable(false)
+    loadCityNarratorAudio(tour.city).then((audio) => {
+      if (cancelled) return
+      narratorAudioRef.current = audio
+      setNarratorAvailable(audio !== null)
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [tour.city])
+
+  // FAT-227 offline: once the walker starts this city's tour, fetch the rest
+  // of its narrator files in the background so the service worker caches
+  // them (CacheFirst) and the tour narrates offline from then on. Only the
+  // opened city, only in the playable format, and never with Save-Data on.
+  const tourStarted = phase !== 'idle'
+  useEffect(() => {
+    const audio = narratorAudioRef.current
+    if (!tourStarted || !narratorAvailable || !audio) return
+    if (!prefersNarrator() || saveDataRequested()) return
+    const controller = new AbortController()
+    downloadCityAudio(audio, { signal: controller.signal }).catch(() => {})
+    return () => controller.abort()
+  }, [tourStarted, narratorAvailable, tour.city])
+
+  /** Recorded audio for a stop track, unless the walker chose a device voice. */
+  const narrationAudioFor = useCallback(
+    (stop: TourStop, track: AudioTrack): NarrationAudio | null => {
+      if (!prefersNarrator()) return null
+      const source = stopAudioSource(narratorAudioRef.current, stop, track, tour.name)
+      const element = getNarratorAudioElement()
+      return source && element ? { ...source, element } : null
+    },
+    [tour.name],
+  )
+
   const stopExtraStory = useCallback(() => {
     extraStoryRef.current?.stop()
     setExtraStoryEngine(null)
@@ -175,7 +236,11 @@ export function useTour(tour: Tour): TourState & TourControls {
     if (narrationEngine?.getState().isPlaying) return
     let engine = extraStoryRef.current
     if (!engine) {
-      engine = new NarrationEngine(text, { rate: loadSpeechRate() })
+      engine = new NarrationEngine(
+        text,
+        { rate: loadSpeechRate() },
+        currentStop ? narrationAudioFor(currentStop, 'extraStory') : null,
+      )
       engine.setOnEnd(() => {
         engine?.stop()
         setExtraStoryEngine(null)
@@ -185,7 +250,7 @@ export function useTour(tour: Tour): TourState & TourControls {
       setExtraStoryEngine(engine)
     }
     engine.play()
-  }, [currentStop, narrationEngine])
+  }, [currentStop, narrationEngine, narrationAudioFor])
 
   const pauseExtraStory = useCallback(() => {
     extraStoryRef.current?.pause()
@@ -200,7 +265,11 @@ export function useTour(tour: Tour): TourState & TourControls {
       return
     }
     stopExtraStory()
-    const engine = new NarrationEngine(text, { rate: loadSpeechRate() })
+    const engine = new NarrationEngine(
+      text,
+      { rate: loadSpeechRate() },
+      currentStop ? narrationAudioFor(currentStop, 'extraStory') : null,
+    )
     engine.setOnEnd(() => {
       engine.stop()
       if (extraStoryRef.current === engine) {
@@ -299,7 +368,11 @@ export function useTour(tour: Tour): TourState & TourControls {
       }
 
       // FAT-49: honor the start-screen Speed choice for this tour run.
-      const engine = new NarrationEngine(stop.narration, { rate: loadSpeechRate() })
+      const engine = new NarrationEngine(
+        stop.narration,
+        { rate: loadSpeechRate() },
+        narrationAudioFor(stop, 'narration'),
+      )
       setNarrationEngine(engine)
       setNarrationProblem(null)
 
@@ -323,7 +396,7 @@ export function useTour(tour: Tour): TourState & TourControls {
 
       engine.init().catch(console.error)
     },
-    [tour.stops, narrationEngine],
+    [tour.stops, narrationEngine, narrationAudioFor],
   )
 
   // Store initializeNarration in ref for nextStop to use
@@ -391,12 +464,16 @@ export function useTour(tour: Tour): TourState & TourControls {
   // Audio unlock - must be called from user gesture
   const unlockAudio = useCallback(() => {
     if (!audioUnlocked) {
-      // Speak a real (near-silent) word: some engines ignore empty or
-      // zero-volume utterances, which fails to unlock audio (FAT-43).
-      const unlockUtterance = new SpeechSynthesisUtterance('ghost')
-      unlockUtterance.volume = 0.01
-      unlockUtterance.rate = 10
-      speechSynthesis.speak(unlockUtterance)
+      // FAT-227: unlock the shared narrator <audio> element in the same tap.
+      unlockNarratorAudio()
+      if (NarrationEngine.isSupported()) {
+        // Speak a real (near-silent) word: some engines ignore empty or
+        // zero-volume utterances, which fails to unlock audio (FAT-43).
+        const unlockUtterance = new SpeechSynthesisUtterance('ghost')
+        unlockUtterance.volume = 0.01
+        unlockUtterance.rate = 10
+        speechSynthesis.speak(unlockUtterance)
+      }
       setAudioUnlocked(true)
     }
   }, [audioUnlocked])
@@ -586,7 +663,7 @@ export function useTour(tour: Tour): TourState & TourControls {
 
   const extraStoryPlaying = extraStoryEngine?.getState().isPlaying ?? false
   const extraStoryPaused = extraStoryEngine?.getState().isPaused ?? false
-  const extraStorySupported = NarrationEngine.isSupported()
+  const extraStorySupported = NarrationEngine.isSupported() || narratorAvailable
 
   // FAT-56: memoize guidance so leg slicing + haversine only recompute when
   // their inputs change, not on unrelated state churn (sentence ticks, etc.).

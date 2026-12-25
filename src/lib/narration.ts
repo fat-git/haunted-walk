@@ -33,6 +33,36 @@ export interface VoiceOption {
   lang: string
 }
 
+/**
+ * Pre-recorded narration for one track (FAT-227): one file per sentence, in
+ * splitIntoSentences() order, played on a shared <audio> element. Built by
+ * src/lib/narratorAudio.ts; kept as a plain type here so this file stays
+ * importable by the build scripts.
+ */
+export interface NarrationAudio {
+  urls: string[]
+  /** Lock-screen title (stop name) and album (tour name). */
+  title: string
+  album: string
+  element: HTMLAudioElement
+}
+
+/**
+ * Map the walker's speed choice to playbackRate. The recordings are already
+ * paced like the tuned default (0.85), so the default plays at 1x and the
+ * other choices keep the same relative change.
+ */
+export function audioPlaybackRate(rate: number): number {
+  return rate / DEFAULT_NARRATION_CONFIG.rate
+}
+
+/** The engine currently driving the shared narrator <audio> element. */
+let audioOwner: object | null = null
+
+function speechAvailable(): boolean {
+  return typeof speechSynthesis !== 'undefined'
+}
+
 /** A user-visible narration failure the UI renders with a retry action. */
 export interface NarrationProblem {
   kind: 'speech-error' | 'no-start' | 'no-voices'
@@ -49,6 +79,9 @@ export interface NarrationProblem {
  * - voicesTimeoutMs: getVoices() must never hang waiting for voiceschanged.
  * - maxSpeakChunkLength: Chrome/Android stops utterances around 15 s, so
  *   long sentences are split for speaking only.
+ * - audioWatchdogMs: a pre-recorded sentence (FAT-227) that has not started
+ *   playing this long after play() (slow or dropped network) falls back to
+ *   Web Speech for the rest of the stop.
  * - sentencePauseMs: base spoken pause between sentences (FAT-49, FAT-221
  *   lengthened it and adds DRAMATIC_PAUSES on top) — the next
  *   speak() call is delayed by this much so the read breathes instead of
@@ -60,6 +93,7 @@ export const NARRATION_TIMING = {
   voicesTimeoutMs: 1500,
   maxSpeakChunkLength: 180,
   sentencePauseMs: 450,
+  audioWatchdogMs: 8000,
 } as const
 
 /**
@@ -559,21 +593,40 @@ export class NarrationEngine {
   private watchdogRetried = false
   private generation = 0
   private chunks: string[] = []
+  // Pre-recorded narrator (FAT-227); null means Web Speech.
+  private audio: NarrationAudio | null = null
+  /** Identity for the shared-element owner check (engines share one <audio>). */
+  private readonly audioToken = {}
 
-  constructor(text: string, config: Partial<typeof DEFAULT_NARRATION_CONFIG> = {}) {
+  constructor(
+    text: string,
+    config: Partial<typeof DEFAULT_NARRATION_CONFIG> = {},
+    audio: NarrationAudio | null = null,
+  ) {
     this.config = { ...DEFAULT_NARRATION_CONFIG, ...config }
+    const sentences = splitIntoSentences(text)
     this.state = {
       isPlaying: false,
       isPaused: false,
       currentSentenceIndex: 0,
       currentUtterance: null,
-      sentences: splitIntoSentences(text),
+      sentences,
       fullText: text,
     }
+    // Files must line up one-to-one with the transcript sentences.
+    if (audio && audio.urls.length === sentences.length && sentences.length > 0) {
+      this.audio = audio
+    }
+  }
+
+  /** True while this engine plays the pre-recorded narrator (FAT-227). */
+  usesRecordedAudio(): boolean {
+    return this.audio !== null
   }
 
   /** Initialize the engine (load voices; never blocks playback). */
   async init(): Promise<void> {
+    if (!speechAvailable()) return
     const voices = await getVoices()
     // A voice picked on the start screen wins; otherwise the ranked choice.
     const preferred = loadVoicePreference()
@@ -581,7 +634,8 @@ export class NarrationEngine {
       ? (voices.find((v) => v.voiceURI === preferred) ?? null)
       : null
     this.voice = saved ?? pickBestVoice(voices, this.config.lang)
-    if (voices.length === 0) {
+    // With recorded audio, device voices only matter as a fallback.
+    if (voices.length === 0 && !this.audio) {
       this.reportProblem({
         kind: 'no-voices',
         message: 'No speech voices are installed on this device.',
@@ -646,12 +700,18 @@ export class NarrationEngine {
     this.cancelSpeech()
     this.state.isPaused = true
     this.state.isPlaying = false
+    this.updateMediaSessionState()
   }
 
   /** Resume from tracked sentence index. */
   private resume(): void {
     this.state.isPlaying = true
     this.state.isPaused = false
+    // Recorded audio resumes mid-sentence; speech restarts the sentence.
+    if (this.audio && this.canResumeAudio()) {
+      this.playAudioSentence(true)
+      return
+    }
     this.speakCurrentSentence()
   }
 
@@ -662,7 +722,8 @@ export class NarrationEngine {
     this.clearSpeakDelay()
     this.clearSentencePause()
     this.needsCancelDelay = false
-    speechSynthesis.cancel()
+    if (speechAvailable()) speechSynthesis.cancel()
+    this.releaseAudio()
     this.state.isPlaying = false
     this.state.isPaused = false
     this.state.currentSentenceIndex = 0
@@ -731,7 +792,8 @@ export class NarrationEngine {
     this.bumpGeneration()
     this.clearWatchdog()
     this.needsCancelDelay = true
-    speechSynthesis.cancel()
+    if (speechAvailable()) speechSynthesis.cancel()
+    if (this.audio && audioOwner === this.audioToken) this.audio.element.pause()
   }
 
   private bumpGeneration(): void {
@@ -774,11 +836,216 @@ export class NarrationEngine {
     }
 
     const sentence = sentences[currentSentenceIndex]
-    this.chunks = splitForSpeaking(sentence.text)
     this.state.isPlaying = true
     this.state.isPaused = false
     this.onSentenceChange?.(currentSentenceIndex)
+    if (this.audio) {
+      this.playAudioSentence(false)
+      return
+    }
+    this.chunks = splitForSpeaking(sentence.text)
     this.startChunk(0)
+  }
+
+  /**
+   * Advance after a sentence finished (speech or recorded audio): pause for
+   * the FAT-221 beat, then the next sentence, or end the track.
+   */
+  private finishSentence(): void {
+    this.state.currentSentenceIndex += 1
+    this.onSentenceChange?.(this.state.currentSentenceIndex)
+    if (this.state.currentSentenceIndex < this.state.sentences.length) {
+      // Between sentences: brief pause instead of an immediate speak (FAT-49).
+      const index = this.state.currentSentenceIndex
+      const pauseMs = pauseBetween(
+        this.state.sentences[index - 1].text,
+        this.state.sentences[index].text,
+        this.config.sentencePauseMs,
+      )
+      if (pauseMs > 0) {
+        this.scheduleSentencePause(pauseMs)
+      } else {
+        this.speakCurrentSentence()
+      }
+    } else {
+      this.stop()
+      this.onEnd?.()
+    }
+  }
+
+  /** True when the shared element still holds this sentence, part-played. */
+  private canResumeAudio(): boolean {
+    if (!this.audio || audioOwner !== this.audioToken) return false
+    const { element, urls } = this.audio
+    const url = urls[this.state.currentSentenceIndex]
+    return (
+      url !== undefined &&
+      element.src.endsWith(url) &&
+      element.currentTime > 0 &&
+      !element.ended
+    )
+  }
+
+  /**
+   * Play the current sentence's file (FAT-227). Same contract as speech:
+   * generation tokens drop stale events, `playing` clears the watchdog,
+   * `ended` advances with the FAT-221 pause, and any load failure or stall
+   * falls back to Web Speech for the rest of this track.
+   */
+  private playAudioSentence(resumeInPlace: boolean): void {
+    const audio = this.audio
+    if (!audio) return
+    const { element } = audio
+    const url = audio.urls[this.state.currentSentenceIndex]
+    const gen = this.generation
+    audioOwner = this.audioToken
+    this.startedCurrent = false
+
+    element.onplaying = () => {
+      if (gen !== this.generation) return
+      this.startedCurrent = true
+      this.clearWatchdog()
+      this.clearProblem()
+      this.updateMediaSessionState()
+    }
+    element.onended = () => {
+      if (gen !== this.generation) return
+      this.clearWatchdog()
+      this.finishSentence()
+    }
+    element.onerror = () => {
+      if (gen !== this.generation) return
+      this.fallBackToSpeech()
+    }
+
+    if (!resumeInPlace) {
+      element.src = url
+      element.currentTime = 0
+    }
+    element.muted = false
+    element.playbackRate = audioPlaybackRate(this.config.rate)
+    element.preservesPitch = true
+    ;(
+      element as HTMLAudioElement & { webkitPreservesPitch?: boolean }
+    ).webkitPreservesPitch = true
+    this.setMediaSession()
+
+    this.clearWatchdog()
+    this.watchdogTimer = setTimeout(() => {
+      this.watchdogTimer = null
+      if (gen !== this.generation || this.startedCurrent) return
+      this.fallBackToSpeech()
+    }, NARRATION_TIMING.audioWatchdogMs)
+
+    let played: Promise<void> | undefined
+    try {
+      played = element.play()
+    } catch {
+      played = Promise.reject(new Error('play() threw'))
+    }
+    played?.catch((error: unknown) => {
+      if (gen !== this.generation) return
+      if (error instanceof DOMException && error.name === 'NotAllowedError') {
+        // Autoplay blocked: same banner and Retry path as blocked speech.
+        this.clearWatchdog()
+        this.state.isPlaying = false
+        this.state.isPaused = false
+        this.reportProblem({
+          kind: 'speech-error',
+          message: describeSpeechError('not-allowed'),
+        })
+        return
+      }
+      if (error instanceof DOMException && error.name === 'AbortError') return
+      this.fallBackToSpeech()
+    })
+  }
+
+  /**
+   * A recorded file failed (missing, offline and uncached, undecodable, or
+   * stalled): drop to Web Speech for the rest of this track and keep going
+   * from the same sentence. Without speech, surface the usual problem.
+   */
+  private fallBackToSpeech(): void {
+    this.bumpGeneration()
+    this.clearWatchdog()
+    this.releaseAudio()
+    this.audio = null
+    if (!speechAvailable()) {
+      this.state.isPlaying = false
+      this.state.isPaused = false
+      this.reportProblem({
+        kind: 'no-start',
+        message:
+          'The narration audio could not load. Check your connection, then tap Retry.',
+      })
+      return
+    }
+    if (this.voice === null) {
+      void this.init()
+    }
+    if (this.state.isPlaying) this.speakCurrentSentence()
+  }
+
+  /** Stop the shared element if this engine is driving it. */
+  private releaseAudio(): void {
+    if (!this.audio || audioOwner !== this.audioToken) return
+    const { element } = this.audio
+    element.onplaying = null
+    element.onended = null
+    element.onerror = null
+    element.pause()
+    audioOwner = null
+    if (typeof navigator !== 'undefined' && 'mediaSession' in navigator) {
+      navigator.mediaSession.playbackState = 'none'
+    }
+  }
+
+  /** Lock-screen metadata and controls for the recorded narrator (FAT-227). */
+  private setMediaSession(): void {
+    if (
+      !this.audio ||
+      typeof navigator === 'undefined' ||
+      !('mediaSession' in navigator)
+    ) {
+      return
+    }
+    const session = navigator.mediaSession
+    try {
+      if (typeof MediaMetadata !== 'undefined') {
+        session.metadata = new MediaMetadata({
+          title: this.audio.title,
+          artist: 'Haunted Walk',
+          album: this.audio.album,
+        })
+      }
+      // Lock-screen actions go through the engine so state stays truthful;
+      // the sentence callback re-renders the on-screen controls.
+      const notify = () => this.onSentenceChange?.(this.state.currentSentenceIndex)
+      session.setActionHandler('play', () => {
+        this.play()
+        notify()
+      })
+      session.setActionHandler('pause', () => {
+        this.pause()
+        notify()
+      })
+      session.setActionHandler('previoustrack', () => this.previous())
+      session.setActionHandler('nexttrack', () => this.next())
+    } catch {
+      // Older browsers reject unknown actions; metadata alone is fine.
+    }
+  }
+
+  private updateMediaSessionState(): void {
+    if (
+      !this.audio ||
+      typeof navigator === 'undefined' ||
+      !('mediaSession' in navigator)
+    ) {
+      return
+    }
+    navigator.mediaSession.playbackState = this.state.isPlaying ? 'playing' : 'paused'
   }
 
   /**
@@ -853,25 +1120,7 @@ export class NarrationEngine {
         this.startChunk(nextChunk)
         return
       }
-      this.state.currentSentenceIndex += 1
-      this.onSentenceChange?.(this.state.currentSentenceIndex)
-      if (this.state.currentSentenceIndex < this.state.sentences.length) {
-        // Between sentences: brief pause instead of an immediate speak (FAT-49).
-        const index = this.state.currentSentenceIndex
-        const pauseMs = pauseBetween(
-          this.state.sentences[index - 1].text,
-          this.state.sentences[index].text,
-          this.config.sentencePauseMs,
-        )
-        if (pauseMs > 0) {
-          this.scheduleSentencePause(pauseMs)
-        } else {
-          this.speakCurrentSentence()
-        }
-      } else {
-        this.stop()
-        this.onEnd?.()
-      }
+      this.finishSentence()
     }
 
     utterance.onerror = (event: SpeechSynthesisErrorEvent) => {

@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "voice": {
+    "id": "am_michael",
+    "engine": "kokoro",
+    "model": "am_michael",
+    "speed": 0.92,
+    "license": "Apache-2.0 (Kokoro-82M)"
+  },
+  "formats": [
+    "webm",
+    "m4a"
+  ],
+  "stops": {
+    "st-louis-cemetery-no-1": {
+      "narration": [
+        "c52294d3984822af",
+        "abfa84b0c2d5794f",
+        "f87a5c8d9cf89ba0",
+        "98804d943c7f86b3",
+        "15aa0ab76185535d",
+        "e8a1cb72ad3fa9e3",
+        "cbb1ce956808bd4c",
+        "1568729a23f5f387",
+        "279fc882091953de",
+        "2e48a193494e0fe9",
+        "f4a291d02d948698"
+      ],
+      "extraStory": [
+        "9e1b173d9b862bf6",
+        "c28f16bf18abf577",
+        "441002aa7fb8594a",
+        "9ee2bf04b47bb1e8",
+        "d32baa708e063f57",
+        "1d260d64fed2f6ab"
+      ]
+    },
+    "marie-laveau-house-site": {
+      "narration": [
+        "f091e4ef75a9f290",
+        "7409d4ad6a2cb8d6",
+        "b4fe6e7fe6abef1e",
+        "f7f95164a05b32bb",
+        "1e34acc4fc7c64e7",
+        "79b41df1709f2654",
+        "998441ce7f5dd4e0",
+        "0d8b3710e2fe2787",
+        "13484e657329272e",
+        "cbae04813fe13b51"
+      ],
+      "extraStory": [
+        "391620bdff00f4c2",
+        "b4fe6e7fe6abef1e",
+        "f2eabd2018414276",
+        "1e34acc4fc7c64e7",
+        "68ccbba082d25620"
+      ]
+    },
+    "lalaurie-mansion": {
+      "narration": [
+        "e0a044a5603e89b1",
+        "2128c70cba03c9c3",
+        "eb62f73e0b7ccb81",
+        "2059647b97fd7f3a",
+        "62df8bd0575e99bd",
+        "5e26d3ccac92b833",
+        "d97a3bc3a0ce83a1",
+        "a1e52c68366aea1b",
+        "0de6906b471c04a3",
+        "8a09a91090432acd",
+        "aeb976cbc1f9bd35",
+        "478cef19adf50b92"
+      ],
+      "extraStory": [
+        "e0a044a5603e89b1",
+        "e026bf28a64e0c45",
+        "297d511032d058d8",
+        "5e26d3ccac92b833",
+        "d97a3bc3a0ce83a1",
+        "a1e52c68366aea1b",
+        "8a09a91090432acd",
+        "636ae7f8aff662bd"
+      ]
+    },
+    "lafittes-blacksmith-shop": {
+      "narration": [
+        "033faa258a79867b",
+        "64b25c86aa825fba",
+        "0b42788b7afaa1ed",
+        "f9c3fa348982f096",
+        "0947d1d871cbb380",
+        "45c247057efd403f",
+        "1fe76dc22f702e08",
+        "356ffe8609ebbff4",
+        "d3994940f023d0ea",
+        "85c420c8359c6ebc",
+        "b3187fa8eab807d8"
+      ],
+      "extraStory": [
+        "033faa258a79867b",
+        "64b25c86aa825fba",
+        "0b42788b7afaa1ed",
+        "18deb9e72813adac",
+        "0947d1d871cbb380",
+        "45c247057efd403f",
+        "2acb85fc6b881113"
+      ]
+    },
+    "andrew-jackson-hotel": {
+      "narration": [
+        "97a56f97a36f99e3",
+        "ef7f7fce9cab04ce",
+        "1423099acf8674e8",
+        "a1f1234ad8f5f4b0",
+        "5d00ec94d267f861",
+        "224b1adc16ce93c0",
+        "57c9c110d87319e2",
+        "ae284870f4e5fa13",
+        "f5613068bac5cd7b",
+        "85c420c8359c6ebc"
+      ],
+      "extraStory": [
+        "ba00b7595388cf4b",
+        "ef7f7fce9cab04ce",
+        "1423099acf8674e8",
+        "1142cc9f3f498986",
+        "4196e8de908aa4a2"
+      ]
+    },
+    "pirates-alley": {
+      "narration": [
+        "a70a36bf88c68c4b",
+        "d9c2ccc637d81aa3",
+        "d8f03a895adc0eef",
+        "d51c3a3d1fabfbc5",
+        "52b50f1b70d5a9ec",
+        "0df918c6e707dcbb",
+        "9dd6b062833c0fd8",
+        "968ceee46aa8d043",
+        "81d3b1b80d275c34"
+      ],
+      "extraStory": [
+        "a70a36bf88c68c4b",
+        "d9c2ccc637d81aa3",
+        "d8f03a895adc0eef",
+        "7c0bfd9a874cb7a7",
+        "1441fbcb61bf4594",
+        "bd589ab3e7e4b8d6"
+      ]
+    },
+    "napoleon-house": {
+      "narration": [
+        "88ea22e39e8ba727",
+        "c26fb927b717b6ab",
+        "92000d5ffb3ecce1",
+        "278184de09af5fbb",
+        "f6539bd2a3add469",
+        "a534d4e7d9e3000b",
+        "c65a9aef9b05ca81",
+        "6647e63d70b65d08",
+        "431778b7d4eb9394",
+        "b322b34fd8c81e14",
+        "e002213439c2b6c5"
+      ],
+      "extraStory": [
+        "88ea22e39e8ba727",
+        "c26fb927b717b6ab",
+        "eb97ebb8db4cea30",
+        "278184de09af5fbb",
+        "f6539bd2a3add469",
+        "28b7d0ad352bba52"
+      ]
+    },
+    "french-opera-house-site": {
+      "narration": [
+        "6e1145a135119f7c",
+        "20520f833e29be95",
+        "46184b63fc5988b6",
+        "dd6677a9ea84c83d",
+        "b0d173f958b15fd6",
+        "9572257887ba0133",
+        "e4289c6860ffd810",
+        "7ef9a85b3e94d295",
+        "2bcc70a4230a2b93",
+        "0a145f5a8ac993e4"
+      ],
+      "extraStory": [
+        "6e1145a135119f7c",
+        "20520f833e29be95",
+        "46184b63fc5988b6",
+        "dd6677a9ea84c83d",
+        "b0d173f958b15fd6",
+        "e4289c6860ffd810",
+        "7ef9a85b3e94d295"
+      ]
+    },
+    "rising-sun-hotel-site": {
+      "narration": [
+        "2f0b120ed665c287",
+        "812eba9430378df2",
+        "522af328c04343ed",
+        "82fd7d4b05064fca",
+        "481d17588322061e",
+        "f7d0c303911ca101",
+        "dce007aa48911d1e",
+        "a016dce4d845cefc",
+        "b0b0598762a2e7eb",
+        "41af5daf8b204d3b"
+      ],
+      "extraStory": [
+        "2f0b120ed665c287",
+        "f943ab808802e0ed",
+        "522af328c04343ed",
+        "77ec4d78ab9ad8a4",
+        "481d17588322061e",
+        "6458548738a26787"
+      ]
+    },
+    "old-absinthe-house": {
+      "narration": [
+        "e57c018dd039161a",
+        "61916dcc41a54323",
+        "02ab80dedc7d4983",
+        "888cef1d70f42ccb",
+        "1dfd6478a748a93b",
+        "05a0b715a31ef604",
+        "e38c8b086f74b3ba",
+        "3538cbb8da6714c7",
+        "d6e668b6f2942d1c"
+      ],
+      "extraStory": [
+        "e57c018dd039161a",
+        "61916dcc41a54323",
+        "a63a8adad7d591f0",
+        "e9707ab74419d579",
+        "45456fe7352c6a4e",
+        "7d893b633e319281"
+      ]
+    }
+  }
+}

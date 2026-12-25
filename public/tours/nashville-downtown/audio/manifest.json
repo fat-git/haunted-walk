@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "voice": {
+    "id": "am_michael",
+    "engine": "kokoro",
+    "model": "am_michael",
+    "speed": 0.92,
+    "license": "Apache-2.0 (Kokoro-82M)"
+  },
+  "formats": [
+    "webm",
+    "m4a"
+  ],
+  "stops": {
+    "tennessee-state-capitol": {
+      "narration": [
+        "d611103e1859e04e",
+        "eec63b2eee52ec54",
+        "4333d87bb5001310",
+        "c795e0074cf548c2",
+        "b8bffbcabd3ba923",
+        "eba0ae17b95787dc",
+        "5879c79bd5b775fd",
+        "eaa801b53843f4b1",
+        "3325057e889d2716",
+        "777dc60effa7ae04",
+        "c0bb8203ee0499e0"
+      ],
+      "extraStory": [
+        "8d01aaf7b300906b",
+        "9f42be7960b728e8",
+        "d6c0f9647bb46457",
+        "c42055be48da4ec4",
+        "3fc16a2ee331f4b4",
+        "2844b385877555cf",
+        "947aeaf6e0d61ac6"
+      ]
+    },
+    "hermitage-hotel": {
+      "narration": [
+        "fc8efba41a137aba",
+        "525a746ee7730a0f",
+        "6986ad06331ee67d",
+        "1cad567cc460907e",
+        "bfc941ff28dbf3ca",
+        "c446aad26a24ac3f",
+        "b067d402929eba33",
+        "2aa804a24bfc1db8"
+      ],
+      "extraStory": [
+        "b88767bb9fb376e8",
+        "2b2b3f6d7ad182c5",
+        "8f15e34962f3be06",
+        "f72a0ce3fde8a54f",
+        "2abb27ff387ddb5a"
+      ]
+    },
+    "downtown-presbyterian-church": {
+      "narration": [
+        "326dc3a205e2c248",
+        "ec22ff30e484c465",
+        "e1d3a48eeb9a67f1",
+        "0aa0cf74a430797b",
+        "3bd4ef7092bb78e5",
+        "3fd6b7cbc7c276e2",
+        "988676294557c01b",
+        "ffd0a23cfcc3646b",
+        "da39019f074a8ff8",
+        "f906ae59d66ac3c7"
+      ],
+      "extraStory": [
+        "b8c0900b374a1290",
+        "9eebd98e13aa92bc",
+        "123a2a95eeee134d",
+        "aee736d12b570e0c",
+        "1224b4aec898e9a0",
+        "e0f8581927c48664",
+        "303598dd199c02a6",
+        "3320ca70ffd220f5"
+      ]
+    },
+    "ryman-auditorium": {
+      "narration": [
+        "ea157f15a107ccc5",
+        "dd4dbd9468e9e88b",
+        "453ed3c8c8216057",
+        "99c8b5a96b75498e",
+        "d2b32c4d4f410596",
+        "9fa80bd36225fa18",
+        "46351795fab0098b",
+        "e6e45f79c2392ae9",
+        "3bc0935de8a09a0e",
+        "2aa804a24bfc1db8"
+      ],
+      "extraStory": [
+        "6e25d4056305dfff",
+        "d9c254d2e516706e",
+        "04e0d92b7020e6a5",
+        "f9b50b6b98eec1d1",
+        "bc224c20222659c4",
+        "5bd2681f392cdba4"
+      ]
+    },
+    "tootsies-orchid-lounge": {
+      "narration": [
+        "2a922e3aab156a1c",
+        "99cd30606fee0d03",
+        "94452085c9b4fd51",
+        "19ba5bc937f8224a",
+        "15f3b9ebfd3cab59",
+        "861b4ac4424f774e",
+        "fa054ecf9e970883",
+        "d766fd03c0329a8c"
+      ],
+      "extraStory": [
+        "6b58a5f523701421",
+        "858ae0305a2ac558",
+        "a81d8c9c4445db99",
+        "7e8da0ccbcdac8bf",
+        "c296adcbd43eb346",
+        "7252254fc99b3a98"
+      ]
+    },
+    "bridgestone-arena": {
+      "narration": [
+        "48c383c429d70994",
+        "a14ced8dfe62c016",
+        "a1fadc7fc739eb5e",
+        "16558b9cc6930032",
+        "43e0ed501d9e0ba7",
+        "a07a3c1dd9e2e6cb",
+        "0a6594c4507d9857",
+        "187d9aaa3fcb73c7",
+        "1847ee0d9397cc1f"
+      ],
+      "extraStory": [
+        "e270223047b4c7c7",
+        "3f4f8a185c3c7504",
+        "66a05de2f775e4fc",
+        "a247a4d2c5f930a4",
+        "6af2c74215e30e77"
+      ]
+    },
+    "frist-art-museum": {
+      "narration": [
+        "3119b5ee8898573c",
+        "230decfc9a3560db",
+        "a7dd75866b7ffc6f",
+        "04e0dac9961b8ccf",
+        "3714da97d1d6d111",
+        "b220f853c0b987e9",
+        "9d9aa6d42eaab8a4",
+        "b2c59b353ea4a080",
+        "2aa804a24bfc1db8"
+      ],
+      "extraStory": [
+        "b0b05fce70c4c8cf",
+        "f26f2a8abfb8874f",
+        "ceab0c582b8dde05",
+        "9151dd4806653bae",
+        "086b5320eeb65b61",
+        "59eb946a760c5c48",
+        "ddfc948811f33d9f"
+      ]
+    },
+    "union-station": {
+      "narration": [
+        "c83cd38b09390735",
+        "cfa2bc5aff18047e",
+        "d7cb1d8dc9722e20",
+        "a9b7745736ac8f3c",
+        "8f58c0a99396d57d",
+        "0aee80da52c1f6b5",
+        "fc575641c62eb3eb",
+        "c407805d0168ed38",
+        "39134d2ce8c0121c"
+      ],
+      "extraStory": [
+        "057916a8a6ac792f",
+        "a996ec432d270c63",
+        "059b32ea06ab1c6e",
+        "5d04cb4c8c8641d7",
+        "44b00e1cf8402aba",
+        "251843f649700484",
+        "f8c740daaebaa607"
+      ]
+    }
+  }
+}

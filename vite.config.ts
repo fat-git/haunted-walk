@@ -17,6 +17,7 @@ import {
 import {
   OSM_TILES_CACHE,
   RETIRE_SCRIPT,
+  TOUR_AUDIO_CACHE,
   TOUR_DATA_CACHE,
   TOUR_IMAGES_CACHE,
 } from './scripts/sw-caches.mjs'
@@ -195,6 +196,10 @@ export default defineConfig({
           'tours/index.json',
           'tours/new-orleans-fq/tour.json',
           'tours/new-orleans-fq/route.geojson',
+          // FAT-227: 0.25 s of silence that unlocks the narrator <audio> on
+          // the Start tap, so it must work offline too. Narration audio
+          // itself is never precached (see the tour-audio rule below).
+          'silence.m4a',
         ],
         // Pre-rendered city pages (FAT-213) are for crawlers and link
         // previews; once the service worker is installed, the app shell
@@ -243,6 +248,29 @@ export default defineConfig({
                 maxAgeSeconds: 60 * 60 * 24 * 30,
               },
               cacheableResponse: { statuses: [0, 200] },
+            },
+          },
+          {
+            // FAT-227 pre-recorded narration. Never precached: a city's files
+            // are fetched (and so cached here) only after the walker starts
+            // that city's tour (useTour downloadCityAudio), so the first visit
+            // does not grow. <audio> asks for byte ranges, so cached files
+            // answer Range requests; partial (206) network responses are not
+            // stored. ~200-300 files per city, so this keeps a few cities.
+            urlPattern: ({ url }: { url: URL }) =>
+              url.origin === 'https://chickennuggets.win' &&
+              url.pathname.includes('/tours/') &&
+              /\.(webm|m4a)$/i.test(url.pathname),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: TOUR_AUDIO_CACHE,
+              rangeRequests: true,
+              expiration: {
+                maxEntries: 1500,
+                maxAgeSeconds: 60 * 60 * 24 * 30,
+                purgeOnQuotaError: true,
+              },
+              cacheableResponse: { statuses: [200] },
             },
           },
           {

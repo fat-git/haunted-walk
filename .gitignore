@@ -46,3 +46,7 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+
+# FAT-227: local TTS models for npm run narration:render (never committed)
+.tts-models/
+__pycache__/
