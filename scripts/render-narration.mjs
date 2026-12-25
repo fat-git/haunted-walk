@@ -176,6 +176,19 @@ function renderStop(cityDir, stop, voice, formats, env) {
   }
 }
 
+function writeManifest(audioDir, manifest, carried, keep) {
+  const stops = {}
+  for (const [id, entry] of Object.entries(carried ?? {})) {
+    if (keep.has(id)) stops[id] = entry
+  }
+  Object.assign(stops, manifest.stops)
+  mkdirSync(audioDir, { recursive: true })
+  writeFileSync(
+    join(audioDir, MANIFEST_FILE),
+    `${JSON.stringify({ ...manifest, stops }, null, 2)}\n`,
+  )
+}
+
 function renderCity(cityId, options, env) {
   const cityDir = join(TOURS_DIR, cityId)
   const tour = JSON.parse(readFileSync(join(cityDir, 'tour.json'), 'utf8'))
@@ -223,10 +236,13 @@ function renderCity(cityId, options, env) {
       if (sentences.length > 0) entry[track] = sentences.map((s) => s.hash)
     }
     manifest.stops[stop.id] = entry
+    // Save after every stop so an interrupted run resumes where it stopped.
+    // Stops not processed yet keep their previous entry (same voice only), so
+    // they are still re-checked against their files on the next run.
+    writeManifest(audioDir, manifest, sameVoice ? previous?.stops : undefined, keep)
   }
 
-  mkdirSync(audioDir, { recursive: true })
-  writeFileSync(join(audioDir, MANIFEST_FILE), `${JSON.stringify(manifest, null, 2)}\n`)
+  writeManifest(audioDir, manifest, undefined, keep)
   const mb = (dirBytes(audioDir) / 1024 / 1024).toFixed(1)
   console.log(
     `${cityId}: ${tour.stops.length} stops, ${mb} MB of audio (${options.formats.join(' + ')})`,
