@@ -158,8 +158,11 @@ function cityPage(data) {
 /** "Historic Downtown Nashville" -> "Nashville", for the two-column site card. */
 function compactName(city) {
   return shortCityName(city)
-    .replace(/^(?:Historic )?Downtown /, '')
-    .replace(/ (?:French Quarter|Loop|Borough)$/, '')
+    .replace(/^(?:Historic )?(?:Downtown )?/, '')
+    .replace(
+      / (?:French Quarter|Loop|Borough|Barbary Coast|Old City|Common and the Freedom Trail)$/,
+      '',
+    )
 }
 
 function sitePage(cityData) {

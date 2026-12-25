@@ -1,0 +1,688 @@
+{
+  "schemaVersion": 1,
+  "id": "st-augustine-ghosts",
+  "city": "st-augustine",
+  "name": "St. Augustine Ghosts",
+  "description": "A self-guided walk through the documented history and the ghost legends of St. Augustine's historic district, from the Castillo to the St. Francis Inn.",
+  "stops": [
+    {
+      "id": "castillo-de-san-marcos",
+      "name": "Castillo de San Marcos",
+      "lat": 29.897825,
+      "lon": -81.311503,
+      "address": "1 S Castillo Dr, St. Augustine, FL 32084",
+      "viewpoint": {
+        "lat": 29.897395,
+        "lon": -81.312833,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of South Castillo Drive, at the edge of the fort's west lawn."
+      },
+      "geofenceRadiusM": 35,
+      "narration": "Stand on the sidewalk along South Castillo Drive and look east across the lawn to the low grey walls of the Castillo de San Marcos. The Spanish began building this fort in 1672 and finished its first phase in 1695. The National Park Service calls it the oldest masonry fortress in the United States, and one of only two forts in the world built of coquina, a soft stone made of compacted shells. That softness turned out to be a strength: cannonballs fired at these walls burrowed into the rock and stuck instead of shattering it. When an English force from Carolina besieged St. Augustine in 1702, about 1,500 people crowded inside for 51 days while the town beyond the walls was burned. The British later renamed the fort Fort Saint Mark, and the United States called it Fort Marion from 1825 until Congress restored the Spanish name in 1942. In late 1837 the Army held more than 230 Seminole prisoners here, among them Osceola, who had been seized under a white flag of truce. That is the documented history. The ghost stories are another matter. Local ghost tours tell of a Spanish officer who discovered his wife's affair; both lovers vanished, and years later workers are said to have found a sealed chamber holding remains in chains. Even a local tourism guide notes that historians treat this as more legend than confirmed fact. Some storytellers also claim Osceola's head drifts along these walls, though he died far away at Fort Moultrie in South Carolina.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://www.nps.gov/casa/learn/historyculture/construction.htm",
+        "https://www.nps.gov/casa/learn/historyculture/coquina-the-rock-that-saved-st-augustine.htm",
+        "https://www.nps.gov/casa/learn/historyculture/the-siege-of-1702.htm",
+        "https://www.nps.gov/casa/learn/historyculture/seminole-incarceration.htm",
+        "https://www.visitstaugustine.com/article/ghost-stories-st-augustine",
+        "https://daily.jstor.org/ghost-stories-at-flagler-college/"
+      ],
+      "images": [
+        {
+          "src": "images/castillo-de-san-marcos-1.jpg",
+          "alt": "The coquina walls and a corner bastion of the Castillo de San Marcos above a green lawn under a dark, cloudy sky",
+          "credit": "PeterNunezPhotography",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillo_de_San_Marcos_by_PeterNunezPhotography.jpg",
+          "caption": "Castillo de San Marcos"
+        }
+      ],
+      "lookFor": "Look for the pointed, diamond-shaped bastions at the corners of the walls and the moat that rings the fort below them.",
+      "discuss": "The fort kept the same walls under four flags. Why do you think each new owner bothered to give it a new name?",
+      "funFacts": [
+        {
+          "text": "The Castillo is one of only two fortifications in the world built of coquina. The other is Fort Matanzas, 14 miles south of St. Augustine.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/casa/learn/historyculture/construction.htm"
+        },
+        {
+          "text": "The fort has four bastions, named San Pedro, San Agustín, San Carlos and San Pablo.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Castillo_de_San_Marcos"
+        },
+        {
+          "text": "Ghost tours tell of an officer's wife and her lover sealed inside a hidden chamber in the walls. Historians treat it as more legend than fact.",
+          "kind": "legend",
+          "sourceUrl": "https://www.visitstaugustine.com/article/ghost-stories-st-augustine"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Why did coquina walls stand up so well to cannon fire?",
+          "options": [
+            "Cannonballs burrowed into the soft stone instead of shattering it",
+            "The walls were faced with iron plates",
+            "The stone was harder than granite",
+            "Wet sand was packed behind every wall"
+          ],
+          "answerIndex": 0,
+          "explanation": "Coquina is full of tiny air pockets, so cannonballs sank into it and stuck rather than breaking the wall apart."
+        },
+        {
+          "question": "What did the United States call the fort from 1825 until 1942?",
+          "options": ["Fort Saint Mark", "Fort Matanzas", "Fort Marion", "Fort Mose"],
+          "answerIndex": 2,
+          "explanation": "The U.S. Army named it Fort Marion in 1825; the Spanish name was restored in 1942."
+        }
+      ],
+      "extraStory": {
+        "text": "On the night of November 29, 1837, the Seminole leader Coacoochee, also called Wild Cat, escaped from this fort with about 20 other prisoners. According to U.S. Army records, they climbed out of a window in a room in the southwest corner. Wild Cat later told a reporter that only he and one other man got out, and some historians doubt the windows were wide enough at all. The National Park Service suggests the details matter less than the fact that the escape happened. Wild Cat went on to lead Seminole fighters in the war that followed, and the Park Service notes that most members of the Seminole Tribe of Florida today trace their heritage to those 20 escaped prisoners."
+      },
+      "challenge": "From the sidewalk, find the pointed tip of the nearest bastion, then follow the wall with your eyes to the next one."
+    },
+    {
+      "id": "old-city-gates",
+      "name": "Old City Gates",
+      "lat": 29.897957,
+      "lon": -81.313712,
+      "address": "St. George St at Orange St, St. Augustine, FL 32084",
+      "viewpoint": {
+        "lat": 29.89788,
+        "lon": -81.31364,
+        "access": "public-sidewalk",
+        "description": "Public pedestrian way at the north end of St. George Street, just inside the coquina gate pillars."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "You are standing just inside the two coquina pillars of the City Gate, at the head of St. George Street. This was the main gate in the town's northern defenses. After Carolina's Governor James Moore burned much of St. Augustine in 1702, the Spanish began a land defense called the Cubo Line in 1704. It was an earthen wall planted with sharp-leaved yucca around a nine-foot stockade of palm logs, running about half a mile from the Castillo to the San Sebastian River, with a forty-foot moat in front and a small drawbridge here at the main gate. When Georgia's Governor James Oglethorpe attacked in 1740, the line did its job and the town was spared. The pillars you see now went up in 1808, when Spain, back in control after the British years, rebuilt the northern wall to keep the Americans out. The National Park Service describes the gate as open for trade by day, with farmers bringing in crops from the fields, and locked up at night. Look on both sides for the restored stretches of wall. The gate has a ghost story too. Regional ghost lore says it is haunted by a young woman named Elizabeth who died of yellow fever, and who supposedly signals from the gate late at night whether it is safe to enter the city. Nobody has found a record of her; the tale is better read as a memory of the epidemics that killed so many here in the nineteenth century.",
+      "legendLabel": "Local legend",
+      "sources": [
+        "https://www.nps.gov/places/000/city-gate.htm",
+        "https://www.floridashistoriccoast.com/blog/the-city-gate-and-the-cubo-defense-line/",
+        "https://exploresouthernhistory.com/staugustineghost.html"
+      ],
+      "images": [
+        {
+          "src": "images/old-city-gates-1.jpg",
+          "alt": "Two weathered coquina pillars topped with stone finials frame a view down the pedestrian St. George Street",
+          "credit": "Diego Delso",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_Gate,_St._Augustine,_Florida,_USA.jpg",
+          "caption": "The City Gate"
+        }
+      ],
+      "lookFor": "Look at the low walls on either side of the pillars; these restored sections show where the Cubo Line once ran.",
+      "discuss": "A gate that is open by day and locked at night changes how a town feels. What would it have been like to arrive here after dark?",
+      "funFacts": [
+        {
+          "text": "The coquina gate pillars date from 1808, more than 100 years after the Castillo was completed.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/places/000/city-gate.htm"
+        },
+        {
+          "text": "The Cubo Line had a 40-foot-wide moat with a small drawbridge at the main gate.",
+          "kind": "fact",
+          "sourceUrl": "https://www.floridashistoriccoast.com/blog/the-city-gate-and-the-cubo-defense-line/"
+        },
+        {
+          "text": "Local lore says a young woman named Elizabeth, a yellow fever victim, signals from the gate at night. No record of her has been found.",
+          "kind": "legend",
+          "sourceUrl": "https://exploresouthernhistory.com/staugustineghost.html"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What plant was used to make the Cubo Line's earthen wall harder to climb?",
+          "options": [
+            "Spanish moss",
+            "Sharp-leaved yucca",
+            "Saw palmetto",
+            "Orange trees"
+          ],
+          "answerIndex": 1,
+          "explanation": "The earthen wall was covered with sharp-leaved yucca around a palm-log stockade."
+        }
+      ],
+      "extraStory": {
+        "text": "The Cubo Line took its name from a medieval term. In the early eighteenth century, the Spanish in Florida used the word cubo for the rounded, pointed or square bastions built into defensive walls. The line was the town's first defense raised outside the Castillo after the disaster of 1702, when Carolina troops burned much of the town. It proved itself in 1740, when Georgia's Governor James Oglethorpe attacked and the town held. The earth and log walls have long since vanished beneath modern streets, and only this gate, rebuilt in coquina in 1808, still stands. A historical marker for the Cubo Line stands a block west, at the corner of Cordova and Orange Streets."
+      },
+      "challenge": "Find the small stone caps on top of each gate pillar, then spot the restored wall on both sides."
+    },
+    {
+      "id": "huguenot-cemetery",
+      "name": "Huguenot Cemetery",
+      "lat": 29.898269,
+      "lon": -81.31415,
+      "address": "S Castillo Dr at Orange St, St. Augustine, FL 32084",
+      "viewpoint": {
+        "lat": 29.898317,
+        "lon": -81.313871,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the west side of South Castillo Drive, beside the cemetery fence."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "From this sidewalk you can look through the fence into the Huguenot Cemetery, also called the St. Augustine Public Burying Ground. Despite the name, it is not believed to hold any members of the French Protestant sect. Before 1821, the only cemetery in the city was Tolomato, and it was limited to Catholics. When the United States took over Florida that year, a yellow fever epidemic swept through St. Augustine, and the new administration opened this ground just outside the City Gate for Protestant burials. The Florida Division of Historical Resources notes four known marked burials from that outbreak, along with local accounts of mass burials whose numbers are unknown. The Presbyterian church acquired the ground in 1832, and burials continued until 1884, when both this cemetery and Tolomato were closed. City records suggest at least 436 burials. The most retold ghost here belongs to Judge John B. Stickney. The cemetery's inscription record lists him as born in Lynn, Massachusetts, in 1832, a U.S. Attorney for the Northern District of Florida, who died in Washington, D.C., in 1882 and was later re-interred there. Legend says that when his remains were dug up for the move, the gravediggers stepped away and returned to find thieves had taken his gold teeth, and that the judge now wanders the grounds or sits in a tree, searching for them. In the legend's telling he died of yellow fever here in St. Augustine, which does not match the record that he died in Washington, a sign of how far the story has drifted. The cemetery is gated, so stay on the sidewalk.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://dos.fl.gov/historical/preservation/national-register/recent-national-register-listings/huguenot-cemetery/",
+        "https://en.wikipedia.org/wiki/Huguenot_Cemetery",
+        "https://www.legendsofamerica.com/fl-staugustineghosts/"
+      ],
+      "images": [
+        {
+          "src": "images/huguenot-cemetery-1.jpg",
+          "alt": "Old headstones and live oaks behind a black iron fence at the Huguenot Cemetery, seen from outside on a sunny day",
+          "credit": "DanTD",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_Huguenot_Cemetery_from_Civic_Center_Bus_Loop.jpg",
+          "caption": "Huguenot Cemetery"
+        }
+      ],
+      "lookFor": "Look for the mix of marble headstones, raised tombs and simple markers, and the live oaks that shade the oldest rows.",
+      "discuss": "This ground was opened in a hurry during an epidemic. How does a crisis shape the places a town leaves behind?",
+      "funFacts": [
+        {
+          "text": "Huguenot Cemetery was the first public cemetery founded after the American takeover of St. Augustine in 1821.",
+          "kind": "fact",
+          "sourceUrl": "https://dos.fl.gov/historical/preservation/national-register/recent-national-register-listings/huguenot-cemetery/"
+        },
+        {
+          "text": "Despite its name, the cemetery is not believed to contain any Huguenots.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Huguenot_Cemetery"
+        },
+        {
+          "text": "Legend says thieves stole Judge Stickney's gold teeth when his body was exhumed, and that he still searches the grounds for them.",
+          "kind": "legend",
+          "sourceUrl": "https://www.legendsofamerica.com/fl-staugustineghosts/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Why was this cemetery opened in 1821?",
+          "options": [
+            "The city's only cemetery was reserved for Catholics, and a yellow fever epidemic struck",
+            "A hurricane destroyed the old burial ground",
+            "The British army needed a military cemetery",
+            "Huguenot settlers asked for their own ground"
+          ],
+          "answerIndex": 0,
+          "explanation": "Tolomato was limited to Catholics, and the 1821 yellow fever epidemic created an urgent need for a Protestant burial ground."
+        },
+        {
+          "question": "When did burials here end?",
+          "options": ["1832", "1862", "1884", "1913"],
+          "answerIndex": 2,
+          "explanation": "Burials continued until 1884, when both Huguenot and Tolomato cemeteries were closed."
+        }
+      ],
+      "extraStory": {
+        "text": "The Florida Division of Historical Resources lists two notable people buried here. Charles Downing Sr., who lived from 1797 to 1841, was one of the most important political figures of Territorial Florida and served two terms as the territory's delegate to the U.S. House of Representatives, speaking for territorial interests during the Second Seminole War. Buckingham Smith, who lived from 1810 to 1871, translated major Spanish primary sources into English. The state also points to the cemetery's nineteenth-century funerary art, including work by Charleston, South Carolina, stone carvers such as the Walker and White families and Richard Steele."
+      },
+      "challenge": "Without stepping off the sidewalk, find the tallest monument you can see inside the fence."
+    },
+    {
+      "id": "tolomato-cemetery",
+      "name": "Tolomato Cemetery",
+      "lat": 29.896998,
+      "lon": -81.315209,
+      "address": "14 Cordova St, St. Augustine, FL 32084",
+      "viewpoint": {
+        "lat": 29.896987,
+        "lon": -81.314823,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the west side of Cordova Street, outside the cemetery gate and historical marker."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Across the fence on Cordova Street lies Tolomato Cemetery. Before it was a graveyard, this was a mission village. According to the Tolomato Cemetery Preservation Association, Guale people from Georgia, named for a place called Tolomato in the marshes south of modern Savannah, were resettled here in the early 1700s at the mission of Nuestra Señora de Guadalupe de Tolomato, with a chapel and a four-story coquina bell tower. In 1777 Menorcan refugees arrived with their priest, Father Pedro Camps, and this became their first burial ground. From 1784 until 1884 it served as the parish cemetery for what is now the Cathedral, until all cemeteries inside the city limits were closed over fears of yellow fever. The first Bishop of St. Augustine, Augustin Verot, who died in 1876, lies in the mortuary chapel at the back. The Cuban priest Félix Varela was buried here for some sixty years before his remains were taken to Havana. Ghost tours love this place. One popular story describes a small boy in a white gown playing among the headstones and vanishing; others describe robed figures drifting between the graves. Even the tourism site that repeats those stories admits there is no historical record of them. The woman who led the preservation association told a reporter in 2012 that she tells ghost-seekers, \"we have nothing but happy dead here.\" The cemetery opens on the third Saturday of each month; otherwise, enjoy it from the sidewalk.",
+      "legendLabel": "Local legend",
+      "sources": [
+        "https://www.tolomatocemetery.com/page-18055",
+        "https://www.tolomatocemetery.com/",
+        "https://en.wikipedia.org/wiki/Tolomato_Cemetery",
+        "https://www.wusf.org/culture/2012-07-14/tolomato-cemetery-floridas-history-writ-small",
+        "https://www.visitstaugustine.com/article/ghost-stories-st-augustine"
+      ],
+      "images": [
+        {
+          "src": "images/tolomato-cemetery-1.jpg",
+          "alt": "A blue Florida historical marker reading Tolomato Cemetery stands beside a large oak trunk at the edge of the cemetery lawn",
+          "credit": "w_lemay",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historical_Marker,_Tolomato_Cemetery,_Cordova_Street,_Colonial_Quarter,_St._Augustine,_FL.jpg",
+          "caption": "Tolomato Cemetery marker"
+        }
+      ],
+      "lookFor": "Look for the small white mortuary chapel at the back of the cemetery and the historical marker near the Cordova Street fence.",
+      "discuss": "The keeper of this cemetery says it holds only happy dead. Why do you think ghost stories gather around graveyards anyway?",
+      "funFacts": [
+        {
+          "text": "Before it was a cemetery, the site held the mission of Nuestra Señora de Guadalupe de Tolomato, with a four-story coquina bell tower.",
+          "kind": "fact",
+          "sourceUrl": "https://www.tolomatocemetery.com/page-18055"
+        },
+        {
+          "text": "Two unauthorized burials took place after the 1884 closing; in both cases the family was fined $25.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Tolomato_Cemetery"
+        },
+        {
+          "text": "Ghost tours describe a small boy in a white gown playing among the headstones. There is no historical record of him.",
+          "kind": "legend",
+          "sourceUrl": "https://www.visitstaugustine.com/article/ghost-stories-st-augustine"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Who were the first Indigenous residents of the Tolomato mission village?",
+          "options": [
+            "Timucua people from the St. Johns River",
+            "Guale people from Georgia",
+            "Seminole people from central Florida",
+            "Calusa people from the Gulf coast"
+          ],
+          "answerIndex": 1,
+          "explanation": "The mission was settled by Guale people who came from Georgia, where Tolomato was a place in the coastal marshes."
+        }
+      ],
+      "extraStory": {
+        "text": "Félix Varela is the figure who dominates both the history and the grounds of Tolomato. After leaving Cuba, he founded the first Spanish-language newspaper in the United States, in New York, and published articles on human rights, Cuban independence and the abolition of slavery. He retired to St. Augustine, died here in 1853, and was buried at Tolomato. Nearly sixty years later, after Cuba became independent, his remains were moved to Havana. The Vatican has declared him venerable, a step on the road to sainthood, and visitors still come to the chapel that honors his memory."
+      },
+      "challenge": "Read the first line of the historical marker by the fence and find the name of the mission it mentions."
+    },
+    {
+      "id": "ponce-de-leon-hotel",
+      "name": "Ponce de León Hotel (Flagler College)",
+      "lat": 29.89265,
+      "lon": -81.314756,
+      "address": "74 King St, St. Augustine, FL 32084",
+      "viewpoint": {
+        "lat": 29.892603,
+        "lon": -81.314083,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the west side of Cordova Street, beside the hotel's east wall, just north of King Street."
+      },
+      "geofenceRadiusM": 35,
+      "narration": "From the Cordova Street sidewalk, look up at the towers and red-tiled roofs of the former Hotel Ponce de León, now the heart of Flagler College. Henry Flagler, a co-founder of Standard Oil, spent the winter of 1882 to 1883 in St. Augustine and saw its potential as a resort for wealthy northerners. He built this 540-room hotel between 1885 and 1887, and it opened in January 1888. It was the first major project of the New York architects Carrère and Hastings, who later designed the New York Public Library. The building was poured concrete, using local coquina as aggregate, and it was wired for electricity from the start, with generators installed by Flagler's friend Thomas Edison. Louis Comfort Tiffany's company supplied the stained glass in the dining room. In 1968 the hotel became the centerpiece of the new Flagler College. Students have kept the ghost stories alive. A folklorist who interviewed them found several versions of each tale, and wrote of guilt that rustles the drapes of Flagler College. The best-known legend says that when Flagler died in 1913 and his casket was carried out of the rotunda, every door slammed, trapping his spirit inside. Other stories place his second wife, Ida Alice, who was declared insane, in the women's dormitory. These are campus legends; the documented fact is that Flagler died in Palm Beach after a fall and was entombed at Memorial Presbyterian Church in this city. The campus is a working college, so enjoy it from the sidewalk; the main gate is around the corner on King Street.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ponce_de_Leon_Hotel",
+        "https://en.wikipedia.org/wiki/Henry_Flagler",
+        "https://daily.jstor.org/ghost-stories-at-flagler-college/",
+        "https://www.legendsofamerica.com/fl-staugustineghosts/"
+      ],
+      "images": [
+        {
+          "src": "images/ponce-de-leon-hotel-1.jpg",
+          "alt": "The ornate towers, balconies and terracotta trim of the former Ponce de León Hotel behind a fence along King Street",
+          "credit": "Leonard J. DeFrancisci",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flagler_College_(St._Augustine,_Florida)_001.jpg",
+          "caption": "Flagler College, the former Ponce de León Hotel"
+        }
+      ],
+      "lookFor": "Look for the twin towers above the entrance and the red terracotta trim against the grey concrete walls.",
+      "discuss": "Why do you think students, more than tour guides, keep a campus ghost story going from year to year?",
+      "funFacts": [
+        {
+          "text": "The hotel was one of the first buildings in the country wired for electricity from the start, with DC generators installed by Thomas Edison.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Ponce_de_Leon_Hotel"
+        },
+        {
+          "text": "On the day of Flagler's funeral in 1913, every engine on the Florida East Coast Railway stopped for ten minutes.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Henry_Flagler"
+        },
+        {
+          "text": "Legend says every door slammed as Flagler's casket left the rotunda, trapping his spirit inside.",
+          "kind": "legend",
+          "sourceUrl": "https://www.legendsofamerica.com/fl-staugustineghosts/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which architecture firm designed the Ponce de León Hotel as its first major project?",
+          "options": [
+            "McKim, Mead & White",
+            "Carrère and Hastings",
+            "Adler & Sullivan",
+            "Richard Morris Hunt"
+          ],
+          "answerIndex": 1,
+          "explanation": "The hotel was the first major project of Carrère and Hastings, who later designed the New York Public Library."
+        },
+        {
+          "question": "When did the hotel become the centerpiece of Flagler College?",
+          "options": ["1913", "1942", "1968", "2006"],
+          "answerIndex": 2,
+          "explanation": "Flagler College was founded in 1968 with the old hotel at its center."
+        }
+      ],
+      "extraStory": {
+        "text": "Flagler did not plan to build alone at first. He had admired the poured-concrete Villa Zorayda, the winter home of businessman Franklin Smith, and in 1885 he offered Smith a partnership: if Smith could raise fifty thousand dollars, Flagler would put in one hundred fifty thousand and they would build a hotel together. Smith could not raise the money, so Flagler went ahead by himself and spent several times his original estimate. Smith still helped, training the masons in the mixing and pouring methods he had used on his villa. Two years later Smith built the Casa Monica Hotel across the street, on land Flagler sold him."
+      },
+      "challenge": "Count the towers you can see from this corner, then walk to the King Street gate and count again."
+    },
+    {
+      "id": "government-house",
+      "name": "Government House",
+      "lat": 29.892474,
+      "lon": -81.313081,
+      "address": "48 King St, St. Augustine, FL 32084",
+      "viewpoint": {
+        "lat": 29.892302,
+        "lon": -81.313061,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the north side of King Street, in front of Government House."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "The pale building in front of you is Government House, and its site has been the seat of power in St. Augustine for more than four centuries. Governor Gonzalo Méndez de Canzo was the first to build his residence on this spot, in 1598. A new structure went up in 1706 as residence, office, courthouse and social center of the town, and the east wing of today's building dates to that work, between 1706 and 1713. When Florida passed to Britain in 1763, this was the home of the royal governor James Grant, whose guests included the explorer Daniel Boone, who had come to ask about buying land. After Spain regained Florida, Governor Vicente Manuel de Zéspedes hosted General Nathanael Greene here in 1784 for an elaborate seven-course meal. By the time the United States took over in 1821, only the walls were left standing. In 1833 and 1834 the building was rebuilt with federal money to plans by Robert Mills, later the designer of the Washington Monument, and it housed a post office and courtroom. Federal troops made it their headquarters during the Civil War, and the post office stayed until 1965. The State of Florida took it over in 1966. Today the ground floor is the Governor's House Cultural Center and Museum, run by UF Historic St. Augustine. There is no ghost story at this stop, only layer upon layer of documented government. In 2001, King Juan Carlos and Queen Sofía of Spain appeared on its east balcony.",
+      "sources": ["https://en.wikipedia.org/wiki/Government_House_(St._Augustine)"],
+      "images": [
+        {
+          "src": "images/government-house-1.jpg",
+          "alt": "Government House, a pale stuccoed building with arched balconies, under spreading live oaks on King Street",
+          "credit": "Farragutful",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Government_House_-_St._Augustine,_Florida.jpg",
+          "caption": "Government House"
+        }
+      ],
+      "lookFor": "Look for the balcony on the side facing the plaza, where the King and Queen of Spain appeared in 2001.",
+      "discuss": "Spanish, British and American governments all ruled from this spot. What do you think each one wanted the building to say about it?",
+      "funFacts": [
+        {
+          "text": "The 1833 to 1834 rebuilding followed plans by Robert Mills, later famous for designing the Washington Monument.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Government_House_(St._Augustine)"
+        },
+        {
+          "text": "The U.S. Postal Service used the building until 1965, when a new post office was built.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Government_House_(St._Augustine)"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which American frontiersman visited the British governor here?",
+          "options": ["Davy Crockett", "Daniel Boone", "Kit Carson", "Meriwether Lewis"],
+          "answerIndex": 1,
+          "explanation": "Daniel Boone was a guest of Governor James Grant while he looked into buying land in East Florida."
+        }
+      ],
+      "extraStory": {
+        "text": "Government House kept changing jobs. In 1873 it was remodeled again, to plans by the architect William M. Kimball, and over the next sixty years the post office and customs house gradually took over more of the building as the town grew. In 1937 the Jacksonville architect Mellen Clark Greeley renovated it once more as a Works Progress Administration project. After the state took control in 1966, a preservation board used the 1937 wing for a research library, archaeological laboratories and displays until the board was dissolved in 1997. A University of Florida research library now occupies the second floor."
+      },
+      "challenge": "Find the corner where King Street meets St. George Street and spot the building's balcony facing the plaza."
+    },
+    {
+      "id": "cathedral-basilica",
+      "name": "Cathedral Basilica of St. Augustine",
+      "lat": 29.893069,
+      "lon": -81.312407,
+      "address": "38 Cathedral Pl, St. Augustine, FL 32084",
+      "viewpoint": {
+        "lat": 29.892794,
+        "lon": -81.31241,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the north side of Cathedral Place, in front of the cathedral."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Look up at the curved bell gables and tall tower of the Cathedral Basilica of St. Augustine. Its congregation was founded in 1565, and it is considered the oldest Christian congregation in the contiguous United States. The buildings did not last as long as the parish. The first church burned in 1586, when Sir Francis Drake attacked the town. A church of straw and palmetto burned in 1599. A timber church built in 1605 stood for ninety-five years before it burned in 1702, during the Carolina attack under Governor James Moore. For most of the next century, the parish had no proper church at all; rebuilding money sent from Spain went to provisions, soldiers' pay and graft. The present church was built between 1793 and 1797, after Spain regained Florida. In April 1887 it burned again, but its coquina walls survived. Henry Flagler helped pay for the rebuilding, and the New York architect James Renwick Jr. enlarged the church and added the Spanish Renaissance-style bell tower you see today. One of its four bells came from an earlier church and carries the inscription Sancte Joseph, Ora Pro Nobis, and the date 1682. It became a cathedral in 1870 and a minor basilica in 1976. This is a working church and a history stop, not a ghost story, so it is worth simply standing here and letting four centuries of fires and rebuilding sink in.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_St._Augustine",
+        "https://www.nps.gov/places/st-augustine-town-plan-historic-district-st-augustine-florida.htm"
+      ],
+      "images": [
+        {
+          "src": "images/cathedral-basilica-1.jpg",
+          "alt": "The white facade and bell tower of the Cathedral Basilica of St. Augustine glowing in early morning light",
+          "credit": "Nheyob",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cathedral_Basilica_of_St._Augustine_(St._Augustine,_Florida)_-_morning.jpg",
+          "caption": "Cathedral Basilica of St. Augustine"
+        }
+      ],
+      "lookFor": "Look for the exposed bell hanging in the tower and the curving bell gables on the front of the church.",
+      "discuss": "This parish lost its church to fire again and again and rebuilt each time. What keeps a community rebuilding in the same place?",
+      "funFacts": [
+        {
+          "text": "One of the cathedral's four bells is inscribed with the date 1682 and was salvaged from an earlier church.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_St._Augustine"
+        },
+        {
+          "text": "The cathedral was designated a National Historic Landmark on April 15, 1970.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_St._Augustine"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which architect rebuilt the church after the 1887 fire?",
+          "options": [
+            "James Renwick Jr.",
+            "Robert Mills",
+            "Thomas Hastings",
+            "Addison Mizner"
+          ],
+          "answerIndex": 0,
+          "explanation": "The congregation hired the New York architect James Renwick Jr., who enlarged the church and added the bell tower."
+        }
+      ],
+      "extraStory": {
+        "text": "During the long gap without a church in the early eighteenth century, priests held Mass in St. Augustine's hospital. It soon became too small for the congregation, which was an embarrassment in front of the Native American converts to Catholicism. British rule from 1763 to 1784 stalled any plans. When Spain returned, a new sense of civic pride drove the large-scale construction of the present church from 1793 to 1797. Its walls were built of coquina, the same shell stone used in the Castillo, and those walls are what allowed the church to be saved after the fire of 1887."
+      },
+      "challenge": "Find the statue niche on the front of the cathedral and count the bells you can see from the sidewalk."
+    },
+    {
+      "id": "plaza-de-la-constitucion",
+      "name": "Plaza de la Constitución",
+      "lat": 29.892487,
+      "lon": -81.312105,
+      "address": "Plaza de la Constitución, between King St and Cathedral Pl, St. Augustine, FL 32084",
+      "viewpoint": {
+        "lat": 29.89249,
+        "lon": -81.31233,
+        "access": "public-sidewalk",
+        "description": "Public footpath in the Plaza de la Constitución, a public park, beside the Constitution Monument."
+      },
+      "geofenceRadiusM": 35,
+      "narration": "You are standing in the Plaza de la Constitución, beside a white obelisk. Spain's 1573 Laws of the Indies set out rules for laying out new colonial towns, and St. Augustine's grid of streets grew outward from this main plaza. The National Park Service calls the town plan the earliest surviving example of a European planned community laid out as a sixteenth-century Spanish colonial town, with this plaza still at its center. The obelisk is the Constitution Monument, built in 1813 to celebrate the new Spanish constitution, and it is believed to be the only surviving monument of its kind. At the east end stands the Public Market Place. A market first stood here in 1598; it was rebuilt in 1824 for meat and produce, and again in 1888 after a fire. This square also holds harder history. In 1963 and 1964, St. Augustine was the scene of a civil rights movement that played a role in the passage of the Civil Rights Act of 1964. Marchers walked King Street night after night, and Martin Luther King Jr. was arrested in this city on June 11, 1964, the only place in Florida where that happened. In 2011 the St. Augustine Foot Soldiers Monument was unveiled in the southeast corner of the plaza to honor the people who protested peacefully, and bronze footprints trace the path the Reverend Andrew Young marched. No ghost story is needed here; the plaza's documented past is weighty enough.",
+      "sources": [
+        "https://www.nps.gov/places/st-augustine-town-plan-historic-district-st-augustine-florida.htm",
+        "https://www.floridashistoriccoast.com/blog/the-plaza-de-la-constitucion/",
+        "https://en.wikipedia.org/wiki/St._Augustine_movement"
+      ],
+      "images": [
+        {
+          "src": "images/plaza-de-la-constitucion-1.jpg",
+          "alt": "The tall white Constitution Monument obelisk under live oaks in the Plaza de la Constitución, with a gazebo behind",
+          "credit": "Michael Rivera",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Constitution_Monument_in_Plaza_De_La_Constitucion.JPG",
+          "caption": "Constitution Monument"
+        }
+      ],
+      "lookFor": "Look for the bronze footprints marking Andrew Young's route and the Foot Soldiers Monument near King and Charlotte Streets.",
+      "discuss": "The plaza holds a monument to a Spanish constitution and one to civil rights marchers. What does each say about who gets rights, and when?",
+      "funFacts": [
+        {
+          "text": "The Constitution Monument, built in 1813, is believed to be the only surviving monument of its kind.",
+          "kind": "fact",
+          "sourceUrl": "https://www.floridashistoriccoast.com/blog/the-plaza-de-la-constitucion/"
+        },
+        {
+          "text": "The St. Augustine Foot Soldiers Monument in the plaza's southeast corner was dedicated on May 14, 2011.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/St._Augustine_movement"
+        },
+        {
+          "text": "Florida's Historic Coast says the plaza's market is where a standard of weights and measures was first introduced in the country.",
+          "kind": "fact",
+          "sourceUrl": "https://www.floridashistoriccoast.com/blog/the-plaza-de-la-constitucion/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which 1573 Spanish rules shaped the layout of this plaza and the streets around it?",
+          "options": [
+            "The Laws of Burgos",
+            "The Laws of the Indies",
+            "The Treaty of Tordesillas",
+            "The Constitution of Cádiz"
+          ],
+          "answerIndex": 1,
+          "explanation": "The 1573 Laws of the Indies set out how new colonial towns should be laid out around a main plaza."
+        },
+        {
+          "question": "On what date was Martin Luther King Jr. arrested in St. Augustine?",
+          "options": [
+            "March 7, 1965",
+            "June 11, 1964",
+            "August 28, 1963",
+            "April 4, 1968"
+          ],
+          "answerIndex": 1,
+          "explanation": "King was arrested on June 11, 1964, on the steps of the Monson Motor Lodge restaurant."
+        }
+      ],
+      "extraStory": {
+        "text": "King's arrest at the Monson Motor Lodge on June 11, 1964, led him to write a Letter from the St. Augustine Jail to his friend Rabbi Israel Dresner in New Jersey, asking him to recruit rabbis to join the movement. A week later, on June 18, seventeen rabbis were arrested at the Monson motel, the largest mass arrest of rabbis in American history. The protests peaked when Black and white demonstrators jumped into the motel's swimming pool and the manager poured what he claimed was muriatic acid into the water. That manager, James Brock, was also president of the Florida Hotel and Motel Association."
+      },
+      "challenge": "Find the bronze footprints marking Andrew Young's path and follow them a few steps."
+    },
+    {
+      "id": "spanish-military-hospital",
+      "name": "Spanish Military Hospital Museum",
+      "lat": 29.891867,
+      "lon": -81.311586,
+      "address": "3 Aviles St, St. Augustine, FL 32084",
+      "viewpoint": {
+        "lat": 29.89187,
+        "lon": -81.31163,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk edge of Aviles Street, a narrow brick-paved street, in front of the museum."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Walk a few steps down Aviles Street and stop outside the pink building with dark shutters. This is the Spanish Military Hospital Museum, a reconstruction of part of a hospital complex that served the Spanish garrison during the Second Spanish Period, from 1784 to 1821. The complex had three parts: Hospital West, built in the First Spanish Period, Hospital East, built during the British years, and an apothecary in the William Watson House. In fact this street ran between the two wings, and it was called Hospital Street until it was renamed in 1924. Only soldiers were treated here, and only military staff worked here. Hospital West burned in 1818, and the hospital closed in 1823, two years into American rule. Hospital East was destroyed in the fire of 1895. In the 1960s the state preservation commission rebuilt Hospital East on its original foundations as it appeared in the 1790s, and it opened to the public in 1968. Today guides demonstrate eighteenth-century surgery and apothecary work inside. With so much suffering in its past, the building was bound to gather ghost stories. Local tourism writers say it is said to echo with the presence of soldiers who died there, and ghost-lore sites describe cries and moans, and figures in hospital gowns. Treat those as stories told about the place. The reconstruction itself is a careful piece of history; enjoy its front from the street.",
+      "legendLabel": "Local legend",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spanish_Military_Hospital_Museum",
+        "https://www.spanishmilitaryhospital.com/",
+        "https://www.visitstaugustine.com/article/ghost-stories-st-augustine",
+        "https://www.legendsofamerica.com/fl-staugustineghosts/"
+      ],
+      "images": [
+        {
+          "src": "images/spanish-military-hospital-1.jpg",
+          "alt": "The pink stucco Spanish Military Hospital Museum with dark shutters and a lantern on a narrow brick street",
+          "credit": "Kiran891",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spanish_Military_Hospital_Museum,_St._Augustine_01.jpg",
+          "caption": "Spanish Military Hospital Museum"
+        }
+      ],
+      "lookFor": "Look down the brick paving of Aviles Street and picture a hospital wing on each side, with patients carried between them.",
+      "discuss": "Why do you think hospitals, more than other old buildings, attract ghost stories?",
+      "funFacts": [
+        {
+          "text": "Aviles Street ran between the two hospital wings and was called Hospital Street until 1924.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Spanish_Military_Hospital_Museum"
+        },
+        {
+          "text": "The hospital was strictly military: only soldiers were treated and only military personnel served on the staff.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Spanish_Military_Hospital_Museum"
+        },
+        {
+          "text": "The museum is said to echo with the presence of soldiers who died there centuries ago.",
+          "kind": "legend",
+          "sourceUrl": "https://www.visitstaugustine.com/article/ghost-stories-st-augustine"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What was Aviles Street called before 1924?",
+          "options": ["Hospital Street", "Soldiers Lane", "Calle Real", "Apothecary Row"],
+          "answerIndex": 0,
+          "explanation": "The street ran between the two hospital wings and was named Hospital Street until it was renamed in 1924."
+        }
+      ],
+      "extraStory": {
+        "text": "The reconstructed building had a second life as a medical museum. Dr. William M. Straight, historian of the Florida Medical Association, suggested the idea, and a museum on the second floor opened in July 1973, sponsored by the association, its Woman's Auxiliary and the state preservation board. Costs closed it in 1977, and the property was leased for commercial use until 1990, when the preservation board reopened it on July 20 as part of a living history program. Today the State of Florida owns the building and the University of Florida manages it, while a private business runs the tours."
+      },
+      "challenge": "Find the lantern on the museum's wall and the flag hanging beside it."
+    },
+    {
+      "id": "st-francis-inn",
+      "name": "St. Francis Inn",
+      "lat": 29.887968,
+      "lon": -81.3112,
+      "address": "279 St George St, St. Augustine, FL 32084",
+      "viewpoint": {
+        "lat": 29.88804,
+        "lon": -81.31131,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of St. George Street, just north of St. Francis Street, outside the inn."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "End the walk at the corner of St. George and St. Francis Streets, outside the white St. Francis Inn with its long wooden balconies. The house is often dated to 1791, and the Clio, a history site, says it was built by Gaspar Garcia, a wealthy sugar planter, with its first two floors of coquina. It was long known as the Garcia-Dummett House, after Garcia and the family of Colonel Dummett, its best-known occupants. After the Civil War it passed through many owners and served as a private boarding house before it became an inn, and local tourism promoters describe it as the oldest inn in St. Augustine. Now the story. Legend says a young woman named Lily, described in most versions as enslaved in the household, fell in love with the owner's nephew. When the romance was discovered and forbidden, the tellings say, it ended in death, and the inn's third floor has been haunted ever since; a top-floor room carries her name. The versions do not agree on who she was or how she died. When a Jacksonville television station covered the inn's ghost lore in 2021, it reported that there is no historical documentation of Lily, and a researcher with the St. Augustine Historical Society put it bluntly: so many of the town's ghost stories have not a kernel of truth, and the names are not accurate. That is a fitting place to finish. Keep the stories as stories, and keep the history close. The inn is private lodging, so admire it from the sidewalk.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://www.theclio.com/entry/69769",
+        "https://www.news4jax.com/features/2021/10/29/historic-st-franic-inn-ghostlore-bewitches-paranormal-investigator",
+        "https://www.floridashistoriccoast.com/blog/haunted-st-augustine/",
+        "https://stfrancisinn.com/bed-breakfast/lilys-room/"
+      ],
+      "images": [
+        {
+          "src": "images/st-francis-inn-1.jpg",
+          "alt": "The white three-story St. Francis Inn with a mansard roof and long wooden balconies on a street corner",
+          "credit": "Ebyabe",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Aug_St_Francis_Inn02.jpg",
+          "caption": "St. Francis Inn"
+        }
+      ],
+      "lookFor": "Look up at the mansard roof and third floor, where the inn's ghost stories are set, and at the balconies that overhang the street.",
+      "discuss": "A historian calls most of the town's ghost stories fiction, yet guests keep telling them. What do the stories give people that the records do not?",
+      "funFacts": [
+        {
+          "text": "The building was long known as the Garcia-Dummett House, after its builder Gaspar Garcia and the Dummett family who later lived there.",
+          "kind": "fact",
+          "sourceUrl": "https://www.theclio.com/entry/69769"
+        },
+        {
+          "text": "Florida's Historic Coast describes the St. Francis Inn, built in 1791, as the oldest inn in St. Augustine.",
+          "kind": "fact",
+          "sourceUrl": "https://www.floridashistoriccoast.com/blog/haunted-st-augustine/"
+        },
+        {
+          "text": "Legend says Lily, a young woman in the household, and the owner's nephew were star-crossed lovers whose story ended in death.",
+          "kind": "legend",
+          "sourceUrl": "https://www.news4jax.com/features/2021/10/29/historic-st-franic-inn-ghostlore-bewitches-paranormal-investigator"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "According to a 2021 news report, what historical documentation exists for the ghost named Lily?",
+          "options": [
+            "A death certificate",
+            "A diary kept by the nephew",
+            "None; there are only stories",
+            "A newspaper notice from 1850"
+          ],
+          "answerIndex": 2,
+          "explanation": "The report noted there is no historical documentation about Lily, only stories."
+        }
+      ],
+      "extraStory": {
+        "text": "The Lily legend changes with the teller. Florida's Historic Coast, the area's tourism office, tells it as the tale of an enslaved girl beaten for her affair and of the manager's nephew who took his own life when he learned of her death. The 2021 television report described a romance with the owner's nephew that his uncle forbade, after which both died. Guests, the innkeeper said, report what they experience, and he always believes them. The St. Augustine Historical Society's researcher said he had seen nothing himself. Both accounts can stand side by side, as long as nobody mistakes one for the other."
+      },
+      "challenge": "Count the balconies on the two street sides of the inn."
+    }
+  ]
+}

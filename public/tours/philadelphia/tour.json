@@ -1,0 +1,781 @@
+{
+  "schemaVersion": 1,
+  "id": "philadelphia-old-city-ghosts",
+  "city": "philadelphia",
+  "name": "Old City Ghosts",
+  "description": "An evening self-guided walk through Philadelphia's Old City and Society Hill, from a colonial potter's field to Franklin's grave, telling documented history and the ghost legends attached to it from public sidewalks.",
+  "stops": [
+    {
+      "id": "washington-square",
+      "name": "Washington Square",
+      "lat": 39.9470951,
+      "lon": -75.1527084,
+      "address": "Washington Square, S 6th St & Walnut St, Philadelphia, PA 19106",
+      "viewpoint": {
+        "lat": 39.94717,
+        "lon": -75.152438,
+        "access": "public-sidewalk",
+        "description": "Paved public park walkway in Washington Square, just east of the Tomb of the Unknown Revolutionary War Soldier."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Welcome to Washington Square. Stand on the paved park walkway just east of the Tomb of the Unknown Revolutionary War Soldier, the long stone wall with a bronze George Washington at its center. This leafy square looks like a park, but its history is a graveyard. In William Penn's plan it was Southeast Square, and in 1706 Penn set it aside as a public burial ground for the poor, a potter's field. The National Park Service records that free and enslaved Africans, strangers to the city, and people with no church ties were buried here. During the Revolution it became a military cemetery for British and American soldiers. In April 1777 John Adams spent an hour among the graves and was told they numbered about two thousand. Then came the yellow fever epidemic of 1793, which added more than thirteen hundred victims and filled the remaining ground. The city closed the burial ground the following year and in 1825 renamed the square for Washington. An unknown number of people still lie beneath the lawns. Grave robbing for anatomy lectures was a real fear in colonial Philadelphia, and the Park Service notes that Black Philadelphians sometimes guarded graves here to stop bodies being dug up. Local legend builds on that fear. Tour guides tell of a Quaker woman named Leah who kept watch over the dead to drive off body snatchers, and some say her figure still patrols the square after dark. Treat Leah as a story. The burials are history, and yellow fever will follow us through the rest of this walk.",
+      "legendLabel": "Local legend",
+      "sources": [
+        "https://www.nps.gov/inde/learn/historyculture/invisible-architects-stop-7.htm",
+        "https://en.wikipedia.org/wiki/Washington_Square_(Philadelphia)",
+        "https://billypenn.com/2026/10/20/philadelphia-haunted-places-ghost-stories-legends/"
+      ],
+      "images": [
+        {
+          "src": "images/washington-square-1.jpg",
+          "alt": "The stone Tomb of the Unknown Revolutionary War Soldier in Washington Square, with a bronze statue of George Washington and an eternal flame.",
+          "credit": "Michael McConville",
+          "license": "CC-BY-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tomb_of_the_Unknown_Revolutionary_War_Soldier_1.jpg",
+          "caption": "Tomb of the Unknown Revolutionary War Soldier"
+        }
+      ],
+      "lookFor": "Find the bronze Washington at the center of the tomb wall and the small flame in front of it. Then look at the open lawns and remember what lies beneath them.",
+      "discuss": "Thousands of people were buried here with no marker. How should a city remember the dead it has turned into a park?",
+      "funFacts": [
+        {
+          "text": "In April 1777 John Adams visited this burial ground and was told the graves numbered about two thousand.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/inde/learn/historyculture/invisible-architects-stop-7.htm"
+        },
+        {
+          "text": "The 1793 yellow fever epidemic added more than 1,300 burials here, and the city closed the burial ground in 1794.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/inde/learn/historyculture/invisible-architects-stop-7.htm"
+        },
+        {
+          "text": "Local legend says a Quaker woman named Leah guarded these graves from body snatchers, and that her ghost still patrols the square.",
+          "kind": "legend",
+          "sourceUrl": "https://billypenn.com/2026/10/20/philadelphia-haunted-places-ghost-stories-legends/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What was Washington Square originally called in William Penn's plan?",
+          "options": [
+            "Center Square",
+            "Southeast Square",
+            "Potter's Square",
+            "Liberty Square"
+          ],
+          "answerIndex": 1,
+          "explanation": "It was first called Southeast Square and was renamed for George Washington in 1825."
+        },
+        {
+          "question": "Which epidemic filled the last of the burial space here?",
+          "options": [
+            "Smallpox, 1763",
+            "Cholera, 1832",
+            "Yellow fever, 1793",
+            "Influenza, 1918"
+          ],
+          "answerIndex": 2,
+          "explanation": "More than 1,300 victims of the 1793 yellow fever epidemic were buried here, and the ground closed in 1794."
+        }
+      ],
+      "extraStory": {
+        "text": "The square was not only a place of death. Before the Revolution, free and enslaved Africans gathered here, and according to oral tradition the area was sometimes called Congo Square. The National Park Service notes that some of them guarded the graves of their own dead, because bodies were being dug up for the anatomy lectures of Dr. William Shippen. In January 1777 Deborah Norris wrote to her friend Sally Wister about a shocking sight here: large open pits holding dozens of soldiers' coffins. During the British occupation of 1777 and 1778, American prisoners who died in captivity were buried in the square too. In 1956 workers found a soldier's remains nearby, and the memorial in front of you followed."
+      },
+      "challenge": "Find the Tomb's eternal flame, then count how many paved paths meet in the square around you."
+    },
+    {
+      "id": "independence-hall",
+      "name": "Independence Hall",
+      "lat": 39.9488873,
+      "lon": -75.150026,
+      "address": "520 Chestnut St, Philadelphia, PA 19106",
+      "viewpoint": {
+        "lat": 39.949216,
+        "lon": -75.150039,
+        "access": "public-sidewalk",
+        "description": "North sidewalk of Chestnut Street at the edge of Independence Mall, facing Independence Hall across the street."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Stand on the north sidewalk of Chestnut Street, at the edge of Independence Mall, and look across the street at the red-brick building with the white clock tower. This is Independence Hall. Construction began in 1732, and it was built to be the Pennsylvania State House, home to all three branches of the colony's government. The Pennsylvania legislature lent its Assembly Room to the Second Continental Congress, and in that room the delegates adopted the Declaration of Independence on July 4, 1776. Eleven years later the Constitutional Convention met in the same room, and the Constitution was completed there on September 17, 1787. Both documents were debated and signed in this building, and it is now a UNESCO World Heritage Site. The tower is not quite what the founders saw. A steeple designed by William Strickland was added in 1828; you will meet another of his buildings later on this walk. In 1824 the building hosted the Marquis de Lafayette on his return visit to the United States, and that visit gave it the name Hall of Independence. Its most solemn days came in 1865, when Abraham Lincoln's body lay in state in the Assembly Room and more than three hundred thousand mourners filed past. This stop is history only; no ghost story is told here. Visits inside are run by the National Park Service, and this tour stays on the public sidewalk. When you are ready, walk east along Chestnut Street toward Third Street.",
+      "sources": [
+        "https://www.nps.gov/inde/learn/historyculture/places-independencehall.htm",
+        "https://en.wikipedia.org/wiki/Independence_Hall"
+      ],
+      "images": [
+        {
+          "src": "images/independence-hall-1.jpg",
+          "alt": "The red-brick north front of Independence Hall with its white clock tower, seen across a lawn with modern office towers behind.",
+          "credit": "Mys 721tx",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Independence_Hall,_Aug_2019.jpg",
+          "caption": "Independence Hall from the north"
+        }
+      ],
+      "lookFor": "Look for the clock on the tower and the matching low wings on either side of the main building.",
+      "discuss": "The same room saw the Declaration adopted and the Constitution completed. Why might delegates have chosen a working state house rather than a grand new hall?",
+      "funFacts": [
+        {
+          "text": "Independence Hall was built as the Pennsylvania State House; construction began in 1732.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/inde/learn/historyculture/places-independencehall.htm"
+        },
+        {
+          "text": "The building got the name Hall of Independence when it hosted the Marquis de Lafayette in 1824.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Independence_Hall"
+        },
+        {
+          "text": "More than 300,000 mourners viewed Abraham Lincoln's body when it lay in state here in 1865.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Independence_Hall"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What was Independence Hall built to be?",
+          "options": [
+            "A courthouse",
+            "The Pennsylvania State House",
+            "A church",
+            "A college"
+          ],
+          "answerIndex": 1,
+          "explanation": "It was built as the Pennsylvania State House, home to the colony's government."
+        },
+        {
+          "question": "On what date was the Constitution completed in this building?",
+          "options": [
+            "July 4, 1776",
+            "September 17, 1787",
+            "March 4, 1789",
+            "June 21, 1788"
+          ],
+          "answerIndex": 1,
+          "explanation": "The Constitutional Convention completed the Constitution on September 17, 1787."
+        }
+      ],
+      "extraStory": {
+        "text": "The Pennsylvania State House was a working government building long before it was a shrine. When it was built, it housed all three branches of Pennsylvania's colonial government, and its Assembly Room was the legislature's own chamber, lent first to the Second Continental Congress and later to the Constitutional Convention. For more than a century the Liberty Bell was part of the building too: it was displayed on the ground floor from the 1850s until 1976, when it moved across the street to its own pavilion. In 1824 the old State House hosted the Marquis de Lafayette and became the Hall of Independence. In 1979 it was designated a UNESCO World Heritage Site."
+      },
+      "challenge": "Read the time on the Independence Hall clock tower from the sidewalk."
+    },
+    {
+      "id": "carpenters-hall",
+      "name": "Carpenters' Hall",
+      "lat": 39.9481417,
+      "lon": -75.1472146,
+      "address": "320 Chestnut St, Philadelphia, PA 19106",
+      "viewpoint": {
+        "lat": 39.948732,
+        "lon": -75.147193,
+        "access": "public-sidewalk",
+        "description": "South sidewalk of Chestnut Street at the entrance to Carpenters' Court, looking down the brick walk to the hall."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Stand on the south sidewalk of Chestnut Street at the entrance to Carpenters' Court, and look down the brick walk to the small hall with the cupola. Carpenters' Hall belongs to the Carpenters' Company of the City and County of Philadelphia, a builders' guild founded in 1724, and the company still owns it. Robert Smith submitted the design, and the hall was far enough along by September 1774 to host the First Continental Congress, which met here from September 5 to October 26. That would be fame enough, but Carpenters' Hall also has a crime story, and this one is documented. In 1798 the Bank of Pennsylvania was renting space here. On the night of August 31 to September 1, while yellow fever emptied the city, someone opened the vaults without forcing a door and carried off $162,821. Suspicion fell on Patrick Lyon, the blacksmith who had recently fitted the vault locks and who had left town to escape the fever. He came back to clear his name and was locked in the Walnut Street Prison instead, on bail of $150,000, and he caught yellow fever there. The real thieves were Isaac Davis, a member of the Carpenters' Company itself, and the bank porter Thomas Cunningham, who died of yellow fever within days. Davis gave himself away by depositing the stolen money in local banks, including the one he had robbed. A grand jury cleared Lyon in January 1799, and he later sued and won damages. Davis was pardoned in exchange for returning the money. The only mystery at this hall was solved more than two centuries ago.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carpenters%27_Hall",
+        "https://www.carpentershall.org/pages/america-s-first-bank-robbery",
+        "https://en.wikipedia.org/wiki/1798_Bank_of_Pennsylvania_heist"
+      ],
+      "images": [
+        {
+          "src": "images/carpenters-hall-1.jpg",
+          "alt": "Carpenters' Hall, a small two-story Georgian brick hall with a cupola, lit at dusk at the end of a brick and cobblestone walk.",
+          "credit": "Pbjamesphoto",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpenters'_Hall,_Philadelphia,_U.S.,_May_2015.jpg",
+          "caption": "Carpenters' Hall"
+        }
+      ],
+      "lookFor": "Look for the cupola and weathervane on the roof, and the quiet brick court that sets the hall back from busy Chestnut Street.",
+      "discuss": "The wrong man went to prison because he had the skills to make the locks. What does Patrick Lyon's story say about who gets suspected first?",
+      "funFacts": [
+        {
+          "text": "The First Continental Congress met in Carpenters' Hall from September 5 to October 26, 1774.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Carpenters%27_Hall"
+        },
+        {
+          "text": "In 1798 thieves took $162,821 from the Bank of Pennsylvania's vaults in this hall, and there was no sign of forced entry.",
+          "kind": "fact",
+          "sourceUrl": "https://www.carpentershall.org/pages/america-s-first-bank-robbery"
+        },
+        {
+          "text": "Wrongly jailed blacksmith Patrick Lyon won $12,000 in damages in 1805 and later commissioned the painting Pat Lyon at the Forge.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/1798_Bank_of_Pennsylvania_heist"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Who was wrongly jailed for the 1798 robbery?",
+          "options": ["Isaac Davis", "Thomas Cunningham", "Patrick Lyon", "Robert Smith"],
+          "answerIndex": 2,
+          "explanation": "Patrick Lyon, the blacksmith who had fitted the vault locks, was jailed until a grand jury cleared him in 1799."
+        },
+        {
+          "question": "How did Isaac Davis draw suspicion?",
+          "options": [
+            "He bragged in a tavern",
+            "He deposited the money in local banks",
+            "He dropped the key",
+            "He fled to Delaware"
+          ],
+          "answerIndex": 1,
+          "explanation": "Davis deposited the stolen money in several banks, including the one he robbed, and later confessed."
+        }
+      ],
+      "extraStory": {
+        "text": "Patrick Lyon never let the injustice go. After a grand jury cleared him in January 1799, he published a narrative of his ordeal and sued the bank's president, two other officials, the constable and an alderman for false imprisonment. In 1805 a jury awarded him $12,000, and in 1807 the defendants settled for $9,000 rather than face a new trial. Lyon used the money to commission the artist John Neagle. The result, Pat Lyon at the Forge, finished in 1829, shows him at work at his forge. In the background you can see the cupola of the Walnut Street Prison, where he had been held."
+      },
+      "challenge": "Spot the weathervane on top of Carpenters' Hall's cupola from the Chestnut Street sidewalk."
+    },
+    {
+      "id": "old-st-josephs",
+      "name": "Old St. Joseph's Church",
+      "lat": 39.9468471,
+      "lon": -75.1475369,
+      "address": "321 Willings Alley, Philadelphia, PA 19106",
+      "viewpoint": {
+        "lat": 39.946515,
+        "lon": -75.147802,
+        "access": "public-sidewalk",
+        "description": "Sidewalk of Willings Alley outside the church's arched iron gateway, between South 3rd and 4th Streets."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "You are in Willings Alley, a narrow lane between Third and Fourth Streets. Stand on the alley sidewalk outside the arched iron gate. Behind it, almost invisible from the street, is Old St. Joseph's Church, and that hiddenness is part of its story. In 1733 the Jesuit priest Joseph Greaton built the first chapel here, the first Roman Catholic church in Philadelphia. The following year the deputy governor of Pennsylvania challenged the congregation's right to worship, but the Provincial Assembly decided not to ban the Mass, citing William Penn's Charter of Privileges. Historian Anthony Andreassi has called it the only place in the English-speaking world where it was legal to celebrate Mass publicly. Even so, the chapel stood back from the street, reached through a narrow arch and a small courtyard. The present church, dedicated in 1839, keeps that arrangement: its front wall is a party wall shared with the neighboring building, so there is no door on the street at all. The congregation had reason for caution. Quakers twice helped defend the original chapel from Protestant mobs, in 1740 and again in 1755. During the Revolution, the Marquis de Lafayette and the Comte de Rochambeau both worshiped here. And when yellow fever swept central Philadelphia in 1793, killing about a tenth of the population, the parish founded an orphanage for the children it left behind. Look through the gate, but remember that this is an active parish; stay in the public alley.",
+      "sources": ["https://en.wikipedia.org/wiki/Old_St._Joseph%27s_Church"],
+      "images": [
+        {
+          "src": "images/old-st-josephs-1.jpg",
+          "alt": "The arched brick gateway with iron gates to Old St. Joseph's on cobbled Willings Alley, beside a row of shuttered brick buildings.",
+          "credit": "NMGiovannucci",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_St_Joseph's_National_Shrine_321_Willings_Alley_Philadelphia_PA_(DSC_4244).jpg",
+          "caption": "The Willings Alley gateway"
+        }
+      ],
+      "lookFor": "Look at the arched gateway and iron gates, and notice that you cannot see a church front from the alley at all.",
+      "discuss": "A church built to be hard to see from the street: was that caution, compromise, or both?",
+      "funFacts": [
+        {
+          "text": "Father Joseph Greaton built the first chapel here in 1733, the first Roman Catholic church in Philadelphia.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Old_St._Joseph%27s_Church"
+        },
+        {
+          "text": "Quakers helped defend the original chapel from Protestant mobs in 1740 and 1755.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Old_St._Joseph%27s_Church"
+        },
+        {
+          "text": "The Marquis de Lafayette and the Comte de Rochambeau both worshiped at St. Joseph's during the Revolution.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Old_St._Joseph%27s_Church"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Why is there no church door on the street?",
+          "options": [
+            "It burned down",
+            "The front wall is shared with a neighboring building",
+            "The door was bricked up in 1793",
+            "The street was moved"
+          ],
+          "answerIndex": 1,
+          "explanation": "The front wall of the 1839 church is a party wall, so visitors enter through the gate and courtyard."
+        }
+      ],
+      "extraStory": {
+        "text": "Joseph Greaton, an English Jesuit, came to Philadelphia from Maryland in 1729 to start a mission, and in 1733 he built the chapel off this alley. The next year the deputy governor of Pennsylvania challenged the Catholics' right to worship; the Provincial Assembly ruled that Penn's Charter of Privileges protected them. Twice in the next generation, in 1740 and 1755, Protestant mobs threatened the chapel, and twice local Quakers helped defend it. The church in front of you was dedicated on February 9, 1839. Visitors still reach it the old way, through a narrow arch with iron gates that opens onto an unassuming courtyard. Its tucked-away layout carries that early caution into the present."
+      },
+      "challenge": "Find the Old St. Joseph's sign beside the Willings Alley gateway without stepping inside."
+    },
+    {
+      "id": "powel-house",
+      "name": "Powel House",
+      "lat": 39.9457815,
+      "lon": -75.1469201,
+      "address": "244 S 3rd St, Philadelphia, PA 19106",
+      "viewpoint": {
+        "lat": 39.945781,
+        "lon": -75.146728,
+        "access": "public-sidewalk",
+        "description": "West sidewalk of South 3rd Street in front of number 244, the Powel House."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Stand on the west sidewalk of South Third Street in front of number 244, the tall red-brick townhouse with white-framed windows. This is the Powel House, built in 1765 and bought in 1769 by Samuel Powel, a wealthy merchant later called the Patriot Mayor: he was the last mayor of Philadelphia under the British Crown and the first under the new republic. His wife, Elizabeth Willing Powel, made the house a center of political society. The Washingtons and the Adamses were frequent guests, and Elizabeth became one of George Washington's close confidants; she wrote him a powerful letter urging him to serve a second term. In 1793 yellow fever came to the city. The Washingtons invited the Powels to Mount Vernon, but they declined. Samuel urged Elizabeth to leave, and he died of the fever at Powelton, the family's estate outside the city, on September 29, 1793. By 1931 the house faced demolition for a parking lot. Frances Anne Wister rallied friends to buy it, and the group she founded, the Philadelphia Society for the Preservation of Landmarks, still runs it as a museum. Now the legend. Ghost stories say the parties never really ended. Witnesses are said to have seen Revolutionary-era guests here, among them the Marquis de Lafayette, and it has been claimed that Peggy Shippen, the Philadelphia woman who married Benedict Arnold, appears in a lavender gown. These are stories, not records. What is documented is a house that very nearly became a parking lot.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://www.philalandmarks.org/powel-house",
+        "https://en.wikipedia.org/wiki/Powel_House",
+        "https://billypenn.com/2026/10/20/philadelphia-haunted-places-ghost-stories-legends/"
+      ],
+      "images": [
+        {
+          "src": "images/powel-house-1.jpg",
+          "alt": "The Powel House, a three-story red-brick Georgian townhouse with white shutters and a dormered roof on South 3rd Street.",
+          "credit": "Beyond My Ken",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Powel_House_244_S._3rd_Street.jpg",
+          "caption": "Powel House, 244 S. 3rd Street"
+        }
+      ],
+      "lookFor": "Look for the classical doorway, the white-framed sash windows, and the dormers in the roof of this 1765 townhouse.",
+      "discuss": "This house was saved because people said George Washington danced here. Should a building's fame decide whether it survives?",
+      "funFacts": [
+        {
+          "text": "Samuel Powel was the last mayor of Philadelphia under the British Crown and the first mayor of the new republic.",
+          "kind": "fact",
+          "sourceUrl": "https://www.philalandmarks.org/powel-house"
+        },
+        {
+          "text": "Samuel Powel died of yellow fever at Powelton on September 29, 1793, after urging his wife to leave the city.",
+          "kind": "fact",
+          "sourceUrl": "https://www.philalandmarks.org/powel-house"
+        },
+        {
+          "text": "Legend says Peggy Shippen, wife of Benedict Arnold, haunts the Powel House in a lavender gown.",
+          "kind": "legend",
+          "sourceUrl": "https://billypenn.com/2026/10/20/philadelphia-haunted-places-ghost-stories-legends/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What nearly replaced the Powel House in 1931?",
+          "options": ["A bank", "A parking lot", "A rail station", "A hotel"],
+          "answerIndex": 1,
+          "explanation": "By 1931 the house faced demolition for a parking lot until Frances Anne Wister's group bought it."
+        },
+        {
+          "question": "What did Elizabeth Powel urge George Washington to do?",
+          "options": [
+            "Retire to Mount Vernon",
+            "Serve a second term",
+            "Move the capital",
+            "Free Lafayette"
+          ],
+          "answerIndex": 1,
+          "explanation": "She wrote a powerful letter urging Washington to serve a second term as president."
+        }
+      ],
+      "extraStory": {
+        "text": "Before the house was saved, it was being taken apart. Parts of its interior were sold to the Metropolitan Museum of Art in New York in 1918 and to the Philadelphia Museum of Art in 1925. By 1930 what was left faced demolition. Frances Anne Wister founded the Philadelphia Society for the Preservation of Landmarks, which bought the property in 1931, and the architect H. Louis Duhring Jr. restored the house. Elizabeth Powel herself sold it in 1798 to William Bingham. The Powels' guests had included George and Martha Washington, Benjamin Franklin and Lafayette."
+      },
+      "challenge": "Count the windows across the front of the Powel House, floor by floor."
+    },
+    {
+      "id": "merchants-exchange",
+      "name": "Merchants' Exchange Building",
+      "lat": 39.9472918,
+      "lon": -75.145965,
+      "address": "143 S 3rd St, Philadelphia, PA 19106",
+      "viewpoint": {
+        "lat": 39.947091,
+        "lon": -75.145709,
+        "access": "public-sidewalk",
+        "description": "North sidewalk of Walnut Street near Dock Street, beside the Merchants' Exchange Building."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Stand on the north sidewalk of Walnut Street near Dock Street, and look at the pale stone building with the rounded, columned end and the lantern tower on top. This is the Merchants' Exchange Building, designed by William Strickland, the architect whose steeple you saw on Independence Hall. It went up between 1832 and 1834 in the Greek Revival style, and Strickland modeled its tower on an ancient monument in Athens, the Choragic Monument of Lysicrates. Here merchants met to trade, and the city's stock exchange did business under this roof. Today it is described as the oldest existing stock exchange building in the United States, and it serves as the headquarters of Independence National Historical Park. Notice how it fits its awkward, wedge-shaped lot, bounded by Dock, Third and Walnut Streets, with the curved colonnade turned toward Dock Street. Strickland's career is a good reminder that early American architects travelled with their work. He also designed the Second Bank of the United States a block west of here, and late in life he went south to build the Tennessee State Capitol in Nashville. He died in 1854, before it was finished, and he is buried within the walls of that capitol, a building he never saw complete. Look up at the tower, then walk east one block to Second Street for one of the most famous taverns in American history.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Merchants%27_Exchange_Building_(Philadelphia)",
+        "https://en.wikipedia.org/wiki/William_Strickland_(architect)"
+      ],
+      "images": [
+        {
+          "src": "images/merchants-exchange-1.jpg",
+          "alt": "The Merchants' Exchange Building's curved stone colonnade and lantern tower under a blue sky with clouds.",
+          "credit": "Eric Kilby",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philadelphia_Merchants_Exchange_Building_(20864134401).jpg",
+          "caption": "Merchants' Exchange Building"
+        }
+      ],
+      "lookFor": "Look up at the lantern tower on the roof, Strickland's version of an ancient Athenian monument.",
+      "discuss": "Why might a young nation's merchants have wanted their trading house to look like an ancient Greek temple?",
+      "funFacts": [
+        {
+          "text": "The Merchants' Exchange is described as the oldest existing stock exchange building in the United States.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Merchants%27_Exchange_Building_(Philadelphia)"
+        },
+        {
+          "text": "Strickland based the building's lantern tower on the Choragic Monument of Lysicrates in Athens.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Merchants%27_Exchange_Building_(Philadelphia)"
+        },
+        {
+          "text": "William Strickland is buried within the walls of the Tennessee State Capitol, which he designed.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/William_Strickland_(architect)"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Who designed the Merchants' Exchange?",
+          "options": [
+            "Robert Smith",
+            "William Strickland",
+            "Benjamin Latrobe",
+            "Thomas Jefferson"
+          ],
+          "answerIndex": 1,
+          "explanation": "William Strickland designed it; it was built between 1832 and 1834."
+        }
+      ],
+      "extraStory": {
+        "text": "William Strickland's big break came when he won the competition to design the Second Bank of the United States, built between 1819 and 1824 a block west of here, beating the celebrated architect Benjamin Henry Latrobe. The Merchants' Exchange followed in 1832 to 1834, with its tower modeled on an ancient Athenian monument. Strickland also restored the tower of Independence Hall in 1828. In 1845 he began the Tennessee State Capitol in Nashville. He died in Nashville on April 6, 1854, years before the capitol was completed in 1859, and he was interred in a crypt within its walls. Today the Exchange serves as headquarters of Independence National Historical Park."
+      },
+      "challenge": "Count the columns you can see in the Exchange's curved colonnade from the sidewalk."
+    },
+    {
+      "id": "city-tavern",
+      "name": "City Tavern",
+      "lat": 39.9471264,
+      "lon": -75.1445559,
+      "address": "138 S 2nd St, Philadelphia, PA 19106",
+      "viewpoint": {
+        "lat": 39.94712,
+        "lon": -75.14443,
+        "access": "public-sidewalk",
+        "description": "West sidewalk of South 2nd Street just north of Walnut Street, in front of City Tavern."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Stand on the west sidewalk of South Second Street, just north of Walnut, in front of the three-story brick tavern with the long awning. City Tavern was built in the early 1770s, paid for by subscription on land conveyed by Samuel Powel, whose house you just passed. It quickly became the meeting place of Philadelphia's elite, and John Adams called it the most genteel tavern in America. On May 20, 1774, more than two hundred men gathered here to answer Boston's plea for help after the Boston Port Bill. On July 4, 1777, the first Fourth of July celebration was held here, and that year George Washington first met the young Marquis de Lafayette at the tavern. In 1784 the Society of the Cincinnati, meeting here, elected Washington its first president general. The original building was partly destroyed by fire on March 22, 1834, and fully demolished by 1854. What you see is a reconstruction dating to 1975, opened for the Bicentennial in 1976 and owned by the National Park Service, which currently lists the site as closed; enjoy it from the sidewalk. Tour guides tell a local legend about this place. They say a bride preparing for her wedding was killed when a candle's flame set the curtains alight, and that her ghost can sometimes be seen in an upstairs window. Another story claims a waiter killed in a duel rattles the silverware. No record we have found confirms either death, and remember that the building you are looking at was not standing when the bride supposedly died. Look up at the windows anyway.",
+      "legendLabel": "Local legend",
+      "sources": [
+        "https://en.wikipedia.org/wiki/City_Tavern",
+        "https://www.nps.gov/places/city-tavern.htm",
+        "https://www.cbsnews.com/philadelphia/news/top-haunted-bars-in-philadelphia/"
+      ],
+      "images": [
+        {
+          "src": "images/city-tavern-1.jpg",
+          "alt": "City Tavern's reconstructed three-story brick front and side awning on South 2nd Street, with trees and a high-rise behind.",
+          "credit": "Smallbones",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_Tavern_Philly_2nd_&_Walnut.JPG",
+          "caption": "City Tavern, reconstructed"
+        }
+      ],
+      "lookFor": "Look at the upper-floor windows, where the legend places the bride, and at the brick that is younger than it looks.",
+      "discuss": "City Tavern is a 1970s reconstruction. Can a ghost story belong to a building that is not the original?",
+      "funFacts": [
+        {
+          "text": "John Adams called City Tavern the most genteel tavern in America.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/City_Tavern"
+        },
+        {
+          "text": "The original tavern was torn down in 1854; today's building is a reconstruction dating to 1975.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/places/city-tavern.htm"
+        },
+        {
+          "text": "Local legend says a bride killed when a candle ignited the curtains appears in the tavern's window.",
+          "kind": "legend",
+          "sourceUrl": "https://www.cbsnews.com/philadelphia/news/top-haunted-bars-in-philadelphia/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Where was the first Fourth of July celebration held, in 1777?",
+          "options": [
+            "Independence Hall",
+            "City Tavern",
+            "Carpenters' Hall",
+            "Christ Church"
+          ],
+          "answerIndex": 1,
+          "explanation": "The first Fourth of July celebration was held at City Tavern on July 4, 1777."
+        },
+        {
+          "question": "When was the original City Tavern fully demolished?",
+          "options": ["1793", "1834", "1854", "1976"],
+          "answerIndex": 2,
+          "explanation": "A fire in 1834 damaged it, and it was fully demolished by 1854. The reconstruction opened in 1976."
+        }
+      ],
+      "extraStory": {
+        "text": "City Tavern was built as a business venture with a civic purpose. In 1772 Samuel Powel conveyed the land to seven citizens, and the building was completed by subscription at a cost of more than three thousand pounds. It became a favorite meeting place of members of the First Continental Congress, and in 1784 the Society of the Cincinnati, a fraternal group of Revolutionary officers, met here and elected George Washington its first president general. A fire damaged the tavern on March 22, 1834, and it was gone by 1854. The reconstruction you see dates to 1975 and opened for the Bicentennial."
+      },
+      "challenge": "Find the tavern's name on its front, then spot the upstairs window where the legend places the bride."
+    },
+    {
+      "id": "christ-church",
+      "name": "Christ Church",
+      "lat": 39.9507302,
+      "lon": -75.1438805,
+      "address": "20 N American St, Philadelphia, PA 19106",
+      "viewpoint": {
+        "lat": 39.950728,
+        "lon": -75.143637,
+        "access": "public-sidewalk",
+        "description": "West sidewalk of North 2nd Street just north of Market Street, beside the Christ Church yard."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Walk north on Second Street across Market Street, and stand on the west sidewalk beside the churchyard railing. Look up at the white steeple. Christ Church was founded in 1695 as a parish of the Church of England, and a small wooden church stood on this site within a year. The brick church in front of you was built between 1727 and 1744, and the steeple was added in 1754. At 196 feet, it made Christ Church the tallest building in what would become the United States. George Washington, Benjamin Franklin, Robert Morris and Betsy Ross all worshiped here, and brass plaques inside mark their former pews. Fifteen signers of the Declaration of Independence belonged to this congregation. Independence changed the church itself. Its rector, William White, became the first Episcopal bishop of Pennsylvania and the first Presiding Bishop of the new Episcopal Church, and the first meeting of its House of Bishops was held here in 1789. Some famous Philadelphians are buried in the church and its small yard, among them the signers Robert Morris and James Wilson. But the church's larger burial ground, where Benjamin Franklin lies, is three blocks west at Fifth and Arch, and that is where this walk will end. The ghost stories resume at the next stop. Before you go, find the steeple's tip from the sidewalk and imagine it as the highest point on the colonial skyline.",
+      "sources": ["https://en.wikipedia.org/wiki/Christ_Church,_Philadelphia"],
+      "images": [
+        {
+          "src": "images/christ-church-1.jpg",
+          "alt": "Christ Church's tall white steeple rising above its red-brick Georgian body and arched windows, behind bare trees under a blue sky.",
+          "credit": "PVSBond; cropped by Beyond My Ken",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christ_Church_Phila_crop.JPG",
+          "caption": "Christ Church from Market Street"
+        }
+      ],
+      "lookFor": "Look for the large arched Palladian window at the east end of the church and the steeple's stacked white stages.",
+      "discuss": "This steeple once made Christ Church the tallest building in the future United States. What does a skyline topped by a church say about a city?",
+      "funFacts": [
+        {
+          "text": "Christ Church's 196-foot steeple, added in 1754, made it the tallest building in the future United States.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Christ_Church,_Philadelphia"
+        },
+        {
+          "text": "Brass plaques inside Christ Church mark the former pews of George Washington, Benjamin Franklin, Robert Morris and Betsy Ross.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Christ_Church,_Philadelphia"
+        },
+        {
+          "text": "Fifteen signers of the Declaration of Independence were members of the Christ Church congregation.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Christ_Church,_Philadelphia"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "How tall is Christ Church's steeple?",
+          "options": ["96 feet", "146 feet", "196 feet", "246 feet"],
+          "answerIndex": 2,
+          "explanation": "The steeple, added in 1754, rises 196 feet (60 m)."
+        }
+      ],
+      "extraStory": {
+        "text": "Christ Church began as a small wooden church built in 1696, a year after the parish was founded under the Church of England. The present brick church rose between 1727 and 1744, and the 196-foot steeple followed in 1754. After independence, the church's rector, William White, became the first Episcopal Bishop of Pennsylvania and the first Presiding Bishop of the Episcopal Church, and the first meeting of the House of Bishops was held here in 1789. Besides Robert Morris and James Wilson, two signers of the Constitution, Pierce Butler and Jacob Broom, are buried at Christ Church or its burial ground."
+      },
+      "challenge": "From the sidewalk, count the stages of the steeple from the brick tower to the very top."
+    },
+    {
+      "id": "elfreths-alley",
+      "name": "Elfreth's Alley",
+      "lat": 39.9527723,
+      "lon": -75.1423814,
+      "address": "126 Elfreth's Alley, Philadelphia, PA 19106",
+      "viewpoint": {
+        "lat": 39.952812,
+        "lon": -75.1426,
+        "access": "public-sidewalk",
+        "description": "Narrow public sidewalk beside the cobblestones of Elfreth's Alley, east of North 2nd Street, near the museum houses."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Turn off North Second Street into Elfreth's Alley and walk a short way along its narrow sidewalk beside the cobblestones, toward the museum houses at numbers 124 and 126. This public street dates to 1703, when a cart path was opened between two properties, and its houses were built between 1720 and 1836. It is named for Jeremiah Elfreth, a blacksmith who lived on Second Street, though it was not commonly called Elfreth's Alley until about 1750. Before that it was Gilbert's Alley, and then Preston's Alley. The Elfreth's Alley Association describes it as one of the oldest continuously inhabited residential streets in the United States. Its first residents were mostly craftspeople and working people, not the merchants of Society Hill. The museum at 124 and 126 preserves the eighteenth-century home of two dressmakers. In 1960 the alley was designated a National Historic Landmark District. People still live in nearly every one of these thirty-two houses, so this is a stop for quiet voices: please keep to the street, stay off doorsteps, and do not peer into windows. The alley has a local legend too. Folklore says a soldier accused of spying during the Revolutionary War was hanged along this alley, and that his figure appears between the houses or in visitors' photographs. No confirmed record shows that such an execution ever happened here, so treat it as a story attached to a street that has simply been lived in for more than three centuries. Walk back out to Second Street and turn left onto Arch.",
+      "legendLabel": "Local legend",
+      "sources": [
+        "https://www.elfrethsalley.org/",
+        "https://en.wikipedia.org/wiki/Elfreth%27s_Alley",
+        "https://billypenn.com/2026/10/20/philadelphia-haunted-places-ghost-stories-legends/"
+      ],
+      "images": [
+        {
+          "src": "images/elfreths-alley-1.jpg",
+          "alt": "Narrow cobbled Elfreth's Alley lined with old brick row houses, shutters, flags and iron bollards, seen from street level.",
+          "credit": "ajay_suresh",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elfreth's_Alley_(53572700168).jpg",
+          "caption": "Elfreth's Alley"
+        }
+      ],
+      "lookFor": "Look for the varied doorways, shutters and flags on the old brick houses, and the cobblestones underfoot.",
+      "discuss": "This is a museum street where people still live. How should visitors balance curiosity with the residents' privacy?",
+      "funFacts": [
+        {
+          "text": "Elfreth's Alley dates to 1703, and its houses were built between 1720 and 1836.",
+          "kind": "fact",
+          "sourceUrl": "https://www.elfrethsalley.org/"
+        },
+        {
+          "text": "Before it was Elfreth's Alley, the street was called Gilbert's Alley and then Preston's Alley.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Elfreth%27s_Alley"
+        },
+        {
+          "text": "Folklore says a Revolutionary War soldier accused of spying was hanged here, though no confirmed record shows it.",
+          "kind": "legend",
+          "sourceUrl": "https://billypenn.com/2026/10/20/philadelphia-haunted-places-ghost-stories-legends/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What was Jeremiah Elfreth's trade?",
+          "options": ["Printer", "Blacksmith", "Shipbuilder", "Upholsterer"],
+          "answerIndex": 1,
+          "explanation": "Jeremiah Elfreth was a blacksmith who lived on Second Street."
+        },
+        {
+          "question": "When was Elfreth's Alley designated a National Historic Landmark District?",
+          "options": ["1876", "1926", "1960", "1976"],
+          "answerIndex": 2,
+          "explanation": "It was designated on October 9, 1960."
+        }
+      ],
+      "extraStory": {
+        "text": "Elfreth's Alley survived because it was ordinary. Its small brick houses were home mainly to craftspeople and working-class laborers, and its namesake, Jeremiah Elfreth, was a blacksmith. Over the centuries the residents changed with the city, and the alley's festivals now celebrate that diverse heritage. For more than seventy years, residents have opened some of their homes each June for Fete Day, with reenactments and a parade, and since about 2000 a December self-guided tour called Deck the Alley has shown off decorated private homes. The rest of the year, the houses are simply private homes."
+      },
+      "challenge": "Find house number 126 and the museum sign without stepping off the public street."
+    },
+    {
+      "id": "betsy-ross-house",
+      "name": "Betsy Ross House",
+      "lat": 39.9522851,
+      "lon": -75.144625,
+      "address": "239 Arch St, Philadelphia, PA 19106",
+      "viewpoint": {
+        "lat": 39.952179,
+        "lon": -75.14462,
+        "access": "public-sidewalk",
+        "description": "North sidewalk of Arch Street in front of number 239, the Betsy Ross House."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Stand on the north sidewalk of Arch Street in front of number 239, the small brick house with the flag hanging from it. This is the Betsy Ross House. Its front part was built around 1740, with a rear section added some years later. Betsy Ross was born Elizabeth Griscom in 1752, raised a Quaker, and trained as an upholsterer, a trade she practised for most of her life. The war took two husbands from her. John Ross died early in the Revolution, and her second husband, the mariner Joseph Ashburn, was captured in 1780 and died in a British prison. She then married John Claypoole, who survived until 1817. The famous story that she sewed the first Stars and Stripes for George Washington is best treated as a legend. It became public in 1870, when her grandson William Canby told it to the Historical Society of Pennsylvania, about a century after the events. Historians have found no archival evidence to support it, and even the claim that she lived in this house is debated. The story caught on around the 1876 Centennial. When officials tried to move her remains here in 1975, no remains were found under her tombstone, so bones from the family plot were reburied in the courtyard. And the ghost story? According to local lore, staff and visitors have described voices and a weeping woman near a bed, said to be Betsy herself, mourning the family she lost. Enjoy the legends; the documented life of a widowed working woman in wartime is remarkable enough.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Betsy_Ross",
+        "https://en.wikipedia.org/wiki/Betsy_Ross_House",
+        "https://historicphiladelphia.org/betsy-ross-house/history/",
+        "https://billypenn.com/2026/10/20/philadelphia-haunted-places-ghost-stories-legends/"
+      ],
+      "images": [
+        {
+          "src": "images/betsy-ross-house-1.jpg",
+          "alt": "The Betsy Ross House, a narrow colonial brick house with an American flag, beside its courtyard and a large bare tree on Arch Street.",
+          "credit": "ajay_suresh",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betsy_Ross_House_(53572939795).jpg",
+          "caption": "Betsy Ross House on Arch Street"
+        }
+      ],
+      "lookFor": "Look for the flag on the front of the house and the courtyard beside it, where the Ross and Claypoole graves are.",
+      "discuss": "A family story became a national legend. Why do some stories stick even when historians cannot confirm them?",
+      "funFacts": [
+        {
+          "text": "The story that Betsy Ross made the first flag was first told publicly in 1870 by her grandson William Canby.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Betsy_Ross"
+        },
+        {
+          "text": "In 1975 no remains were found under Betsy Ross's tombstone, so bones from the family plot were reinterred at the house.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Betsy_Ross"
+        },
+        {
+          "text": "Local lore says a weeping woman seen near a bed in the house is Betsy Ross, mourning her lost family.",
+          "kind": "legend",
+          "sourceUrl": "https://billypenn.com/2026/10/20/philadelphia-haunted-places-ghost-stories-legends/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Who first made the Betsy Ross flag story public?",
+          "options": [
+            "George Washington",
+            "Her grandson William Canby",
+            "Francis Hopkinson",
+            "The Continental Congress"
+          ],
+          "answerIndex": 1,
+          "explanation": "William Canby told the story to the Historical Society of Pennsylvania in 1870."
+        },
+        {
+          "question": "What was Betsy Ross's trade?",
+          "options": ["Printer", "Upholsterer", "Silversmith", "Innkeeper"],
+          "answerIndex": 1,
+          "explanation": "She was trained as an upholsterer and worked in that trade for most of her life."
+        }
+      ],
+      "extraStory": {
+        "text": "If Betsy Ross probably did not design the flag, who did? Scholars instead credit Francis Hopkinson, a signer of the Declaration of Independence, with designing elements of the early flag. One suggestion gives Ross a smaller part: changing the stars from six points to five. Even that is unproven. What is certain is that she worked as an upholsterer, outlived three husbands, and died in Philadelphia on January 30, 1836, at the age of 84. Her remains were moved to Mount Moriah Cemetery in 1856, which is where officials went looking for them in 1975, and found nothing under her stone."
+      },
+      "challenge": "Count the stars you can see on the flag at the Betsy Ross House."
+    },
+    {
+      "id": "christ-church-burial-ground",
+      "name": "Christ Church Burial Ground",
+      "lat": 39.9524436,
+      "lon": -75.1482674,
+      "address": "N 5th St & Arch St, Philadelphia, PA 19106",
+      "viewpoint": {
+        "lat": 39.952475,
+        "lon": -75.148213,
+        "access": "public-sidewalk",
+        "description": "South sidewalk of Arch Street just east of North 5th Street, at the iron railing beside Franklin's grave."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "End on the south sidewalk of Arch Street, just east of Fifth Street, beside the brick wall and iron railing of Christ Church Burial Ground. Look through the railing near the corner and you can see the flat stone over the graves of Benjamin and Deborah Franklin. Christ Church opened this two-acre burial ground in 1719, and it is still an active cemetery. The church counts about 1,400 markers and more than 4,000 members of its congregation buried here, including five signers of the Declaration of Independence: Franklin, Benjamin Rush, Francis Hopkinson, Joseph Hewes and George Ross. Doctor Benjamin Rush is a fitting last name for this walk. During the yellow fever epidemic of 1793, the same epidemic that filled Washington Square and killed Samuel Powel, Rush stayed in the city and treated many patients a day, often by bleeding them, a treatment that was often ineffective and sometimes brought patients closer to death. He caught the fever himself and survived. Visitors have long tossed pennies onto Franklin's grave in honor of the saying a penny saved is a penny earned, and the church notes that the habit has damaged the marker, so please keep your coins. A local legend has grown from that habit: some ghost stories claim Franklin's spirit throws the coins back at visitors, or makes pennies vanish. There is no reliable evidence for any of it. Entry to the burial ground is ticketed during open hours, but this view through the railing is free. That ends the walk. Thank you for walking with the ghosts, and the history, of Old City.",
+      "legendLabel": "Local legend",
+      "sources": [
+        "https://www.christchurchphila.org/historic-christ-church/burial-ground/",
+        "https://en.wikipedia.org/wiki/Christ_Church_Burial_Ground",
+        "https://en.wikipedia.org/wiki/Benjamin_Rush",
+        "https://billypenn.com/2026/10/20/philadelphia-haunted-places-ghost-stories-legends/"
+      ],
+      "images": [
+        {
+          "src": "images/christ-church-burial-ground-1.jpg",
+          "alt": "A bronze plaque marking Benjamin Franklin's resting place on the brick wall of Christ Church Burial Ground, beside the iron railing.",
+          "credit": "Diego Delso",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Cementery-Philadelphia5530.JPG",
+          "caption": "Franklin's grave site at Fifth and Arch"
+        }
+      ],
+      "lookFor": "Look through the railing for the flat stone of the Franklin family plot, and the bronze plaque on the wall beside the gate.",
+      "discuss": "Franklin is honored with pennies that slowly wear away his grave. What is the most respectful way to remember someone famous?",
+      "funFacts": [
+        {
+          "text": "Christ Church Burial Ground opened in 1719 and holds about 1,400 markers and more than 4,000 burials.",
+          "kind": "fact",
+          "sourceUrl": "https://www.christchurchphila.org/historic-christ-church/burial-ground/"
+        },
+        {
+          "text": "Five signers of the Declaration of Independence are buried here, including Benjamin Franklin and Benjamin Rush.",
+          "kind": "fact",
+          "sourceUrl": "https://www.christchurchphila.org/historic-christ-church/burial-ground/"
+        },
+        {
+          "text": "Some ghost stories claim Franklin's spirit throws coins back at visitors; there is no reliable evidence for it.",
+          "kind": "legend",
+          "sourceUrl": "https://billypenn.com/2026/10/20/philadelphia-haunted-places-ghost-stories-legends/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Why do visitors toss pennies onto Franklin's grave?",
+          "options": [
+            "For good luck at exams",
+            "In honor of 'A penny saved is a penny earned'",
+            "To pay the ferryman",
+            "Because Franklin designed the penny"
+          ],
+          "answerIndex": 1,
+          "explanation": "The tradition honors the saying 'A penny saved is a penny earned', though the coins have damaged the marker."
+        },
+        {
+          "question": "How many signers of the Declaration are buried in this ground?",
+          "options": ["Two", "Five", "Nine", "Fifteen"],
+          "answerIndex": 1,
+          "explanation": "Five: Benjamin Franklin, Benjamin Rush, Francis Hopkinson, Joseph Hewes and George Ross."
+        }
+      ],
+      "extraStory": {
+        "text": "The burial ground holds more than the signers. Philip Syng Physick, often called the father of modern surgery, is buried here, and so is Commodore William Bainbridge, who commanded USS Constitution in the War of 1812. For many years people believed an opening had been left in the wall so the public could see Franklin's grave day or night, and the metal railing you are standing beside made it easier for admirers to toss their pennies. Benjamin Rush lies near Franklin, beside his wife Julia, with a small plaque in his honor."
+      },
+      "challenge": "Find Franklin's grave through the railing without throwing a single coin."
+    }
+  ]
+}

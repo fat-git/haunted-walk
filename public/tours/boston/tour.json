@@ -1,0 +1,856 @@
+{
+  "schemaVersion": 1,
+  "id": "boston-common-freedom-trail",
+  "city": "boston",
+  "name": "Boston: Graveyards, Gallows and the Freedom Trail",
+  "description": "A self-guided walk from the Theatre District across Boston Common and along the Freedom Trail, separating Boston's documented history from the ghost stories told about it.",
+  "stops": [
+    {
+      "id": "cutler-majestic-theatre",
+      "name": "Emerson Cutler Majestic Theatre",
+      "lat": 42.351548,
+      "lon": -71.065115,
+      "address": "219 Tremont St, Boston, MA 02116",
+      "viewpoint": {
+        "lat": 42.35155,
+        "lon": -71.06487,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the west side of Tremont Street, directly in front of the theatre's facade."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Welcome to Boston. We begin on the Tremont Street sidewalk, in front of the Emerson Cutler Majestic Theatre. The Majestic opened in 1903, designed by the architect John Galen Howard in the Beaux-Arts style, one of three Boston theatres commissioned by Eben Dyer Jordan, son of the founder of the Jordan Marsh department store. Over the next century it staged opera, plays and vaudeville. In 1956 it became a movie house, and by the early 1980s the building was in severe disrepair. Emerson College acquired it in 1983, restored it, and in 2003 renamed it for the donors Ted and Joan Benard-Cutler. Today it seats about twelve hundred people. That is the documented history. That is the building's record; its folklore is another matter. Theatre people tell ghost stories the way other people tell weather reports, and Emerson staff and students have plenty. Legend has it, as Emerson's own programming director told a Boston television station, that a former staffer once looked up into a box and saw a woman sitting there in a dark blue dress, with lace at her cuffs and a hat from another era. Students who have worked in the balcony describe the feeling of a hand between the shoulder blades, pushing them toward the edge. Others talk about spring-loaded seats that stay down with no one in them. None of this is proven; it is the folklore of a building that has been full of people pretending for more than a century. Keep it in mind as we walk toward older and quieter ground: Boston's burying grounds.",
+      "legendLabel": "Local legend",
+      "sources": [
+        "https://emerson.edu/visit-campus/studios-stages-spaces/cutler-majestic-theatre/",
+        "https://www.cbsnews.com/boston/news/cutler-majestic-theater-boston/",
+        "https://berkeleybeacon.com/getting-ghosted-at-emerson-its-more-common-than-you-think/",
+        "https://en.wikipedia.org/wiki/Cutler_Majestic_Theatre"
+      ],
+      "images": [
+        {
+          "src": "images/cutler-majestic-theatre-1.jpg",
+          "alt": "The cream-coloured Beaux-Arts facade of the Cutler Majestic Theatre on Tremont Street, with arched entrances and a vertical sign",
+          "credit": "Daderot",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cutler_Majestic_Theatre_-_Boston,_MA_-_DSC06660.jpg",
+          "caption": "Cutler Majestic Theatre, Tremont Street"
+        }
+      ],
+      "lookFor": "Look up at the Beaux-Arts facade from 1903: the arched openings, the carved ornament and the theatre's name high on the front.",
+      "discuss": "Why do you think theatres, more than almost any other kind of building, collect ghost stories?",
+      "funFacts": [
+        {
+          "text": "The Majestic opened in 1903 and was designed by the architect John Galen Howard.",
+          "kind": "fact",
+          "sourceUrl": "https://emerson.edu/visit-campus/studios-stages-spaces/cutler-majestic-theatre/"
+        },
+        {
+          "text": "From 1956 the building worked as a movie house, running as the Saxon Theatre until 1983.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Cutler_Majestic_Theatre"
+        },
+        {
+          "text": "Legend has it a staffer once saw a woman in a dark blue dress, lace cuffs and an old-fashioned hat sitting in one of the theatre's boxes.",
+          "kind": "legend",
+          "sourceUrl": "https://www.cbsnews.com/boston/news/cutler-majestic-theater-boston/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "In what year did the Majestic Theatre open?",
+          "options": ["1875", "1903", "1927", "1956"],
+          "answerIndex": 1,
+          "explanation": "The Majestic opened in 1903, designed by John Galen Howard."
+        },
+        {
+          "question": "Which college acquired and restored the theatre?",
+          "options": [
+            "Harvard",
+            "Boston University",
+            "Emerson College",
+            "Suffolk University"
+          ],
+          "answerIndex": 2,
+          "explanation": "Emerson College acquired the run-down theatre in 1983 and completed a restoration in 2003."
+        }
+      ],
+      "extraStory": {
+        "text": "Emerson's student newspaper, the Berkeley Beacon, once collected the ghost stories told around campus, and the Majestic featured prominently. One alumnus described working a lighting call for a production of Follies, high in the balcony, when he felt what he called a hand in the centre of his back shoving him toward the edge. A head usher told the paper that in the top balcony you always feel as if a pair of eyes is on you. Nobody has offered proof. But the balcony is steep, the house is old, and late at night, after a show, an empty theatre is one of the quietest places in any city."
+      },
+      "challenge": "Find the theatre's name on the facade and count how many arched openings you can see from the sidewalk."
+    },
+    {
+      "id": "central-burying-ground",
+      "name": "Central Burying Ground",
+      "lat": 42.352911,
+      "lon": -71.066063,
+      "address": "125 Boylston St (Boston Common), Boston, MA 02116",
+      "viewpoint": {
+        "lat": 42.352556,
+        "lon": -71.0661,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the north (Common) side of Boylston Street, outside the burying ground's fence."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "You are on the Boylston Street sidewalk, outside the iron fence of the Central Burying Ground, tucked into the southern corner of Boston Common. The city laid it out in 1756 on land bought from Andrew Oliver Junior, because Boston's older burying grounds, King's Chapel, Copp's Hill and the Granary, were running out of room. Its burials include strangers who died far from home, free and enslaved African Americans, and a young Chinese sailor named Chow Manderien. The painter Gilbert Stuart, whose portrait of George Washington is the one on the one-dollar bill, is buried here, along with fourteen participants in the Boston Tea Party. The city's records say British officers who died after Bunker Hill may lie here too, though that cannot be confirmed. The ground has not rested easily. Tombs were removed in 1836, and in 1895 workers digging the subway tunnel along Boylston Street disturbed many burials. Then there is the story the ghost collectors tell. Local folklore writers describe a dentist who walked into this burying ground alone in the 1970s. In the story, something tapped his shoulder and tugged him backwards by the collar, and when he turned he saw a girl in a white dress who seemed to reappear wherever he looked. By the time he reached the sidewalk, the tale goes, his car keys had slipped out of his pocket by themselves. It is a story, retold in collections of Boston folklore, not a record. The gates open by day; after hours, this sidewalk is as close as you should go.",
+      "legendLabel": "Local legend",
+      "sources": [
+        "https://www.boston.gov/cemeteries/central-burying-ground",
+        "https://en.wikipedia.org/wiki/Central_Burying_Ground,_Boston",
+        "https://newenglandfolklore.blogspot.com/search/label/Central%20Burying%20Ground",
+        "https://en.wikipedia.org/wiki/Tremont_Street_subway"
+      ],
+      "images": [
+        {
+          "src": "images/central-burying-ground-1.jpg",
+          "alt": "Black iron fence along a paved path beside the Central Burying Ground, with old slate headstones under bare trees",
+          "credit": "Victorgrigas",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_burying_ground,_Boston.jpg",
+          "caption": "Central Burying Ground, Boston Common"
+        }
+      ],
+      "lookFor": "Look through the fence at the rows of slate headstones, and notice how close the busy Boylston Street traffic runs to the graves.",
+      "discuss": "Why might a city have buried strangers and outsiders on the edge of town rather than in its central burying grounds?",
+      "funFacts": [
+        {
+          "text": "The Central Burying Ground was established in 1756 to relieve overcrowding at Boston's older burying grounds.",
+          "kind": "fact",
+          "sourceUrl": "https://www.boston.gov/cemeteries/central-burying-ground"
+        },
+        {
+          "text": "Gilbert Stuart, painter of the George Washington portrait used on the one-dollar bill, is buried here.",
+          "kind": "fact",
+          "sourceUrl": "https://www.boston.gov/cemeteries/central-burying-ground"
+        },
+        {
+          "text": "Local folklore tells of a 1970s visitor tugged by the collar and followed by a girl in a white dress.",
+          "kind": "legend",
+          "sourceUrl": "https://newenglandfolklore.blogspot.com/search/label/Central%20Burying%20Ground"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which famous painter is buried in the Central Burying Ground?",
+          "options": [
+            "John Singleton Copley",
+            "Gilbert Stuart",
+            "Winslow Homer",
+            "John Singer Sargent"
+          ],
+          "answerIndex": 1,
+          "explanation": "Gilbert Stuart, who painted the Washington portrait on the one-dollar bill, is buried here."
+        },
+        {
+          "question": "What 1890s construction project disturbed burials along Boylston Street?",
+          "options": [
+            "A railway station",
+            "A subway tunnel",
+            "A water main",
+            "A department store"
+          ],
+          "answerIndex": 1,
+          "explanation": "In 1895 the subway tunnel dug along Boylston Street disturbed many burials."
+        }
+      ],
+      "extraStory": {
+        "text": "In the 1890s Boston dug the Tremont Street subway, now the oldest subway tunnel in North America, and part of it ran right along the edge of this burying ground. The city's own history of the site records that the work disturbed burials along Boylston Street. Today trains still run beneath the street a few steps from where you stand. Boston's cemetery records also note an older disturbance, in 1836, when tombs were removed. The industrialist Francis Cabot Lowell was buried here first and later moved to Forest Hills Cemetery. A burying ground that was meant to be a final resting place has, in other words, been rearranged more than once by the living city around it."
+      },
+      "challenge": "Without entering, find the oldest date you can read on a headstone through the fence."
+    },
+    {
+      "id": "great-elm-site",
+      "name": "Great Elm Site, Boston Common",
+      "lat": 42.355511,
+      "lon": -71.0649,
+      "address": "Boston Common, 139 Tremont St, Boston, MA 02111 (plaque on the Long Path, southeast of the Frog Pond)",
+      "viewpoint": {
+        "lat": 42.355512,
+        "lon": -71.064872,
+        "access": "public-sidewalk",
+        "description": "Public paved footpath (Long Path) on Boston Common, beside the small plaque marking the site of the Great Elm, southeast of the Frog Pond."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "You are standing on a public path on Boston Common, near a small plaque set into the ground. Established in 1634, the Common is often called America's oldest public park, and for nearly two centuries it was working land: townspeople grazed their cattle here until 1830. During the British occupation of Boston, redcoats camped on this ground, and the Common became the centre of the occupation. Near this spot stood the Great Elm. A study published in the 1850s judged it more than two hundred years old. The Sons of Liberty gathered beneath it, and in 1790 the Methodist preacher Jesse Lee preached under its branches. A storm brought it down on February 15, 1876, and today only the plaque remains. The Common was also a place of punishment. The City of Boston's own history notes that public executions were carried out on its large trees, including the Great Elm. In 1656 Ann Hibbins, a Boston widow, was hanged for witchcraft. In 1660 the Quaker Mary Dyer was hanged for returning to the colony after banishment; tradition places her death on the Common, though historians now generally place that gallows on Boston Neck, about a mile south. Legend goes further. An early twentieth-century historian of the Common recorded the tradition that many of Boston's early executions took place on a single limb of this tree. Whether or not that is true, the gentle lawn around you holds a harder history than it shows.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://www.boston.gov/departments/archaeology/boston-common-archaeology",
+        "https://www.thefreedomtrail.org/trail-sites/boston-common",
+        "https://en.wikipedia.org/wiki/Great_Elm_(Boston)",
+        "https://www.history.com/articles/witch-trial-execution-anne-hibbins-boston",
+        "https://en.wikipedia.org/wiki/Mary_Dyer"
+      ],
+      "images": [
+        {
+          "src": "images/great-elm-site-1.jpg",
+          "alt": "Weathered bronze plaque on a granite block reading Site of the Great Elm, set in the grass of Boston Common",
+          "credit": "Hertz1888",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:GreatElmSiteBoston.JPG",
+          "caption": "The Great Elm plaque"
+        },
+        {
+          "src": "images/great-elm-site-2.jpg",
+          "alt": "Nineteenth-century stereoscopic card showing the huge spreading Great Elm on Boston Common, fenced, with people beneath it",
+          "credit": "Unknown photographer (Robert N. Dennis collection of stereoscopic views)",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_elm_tree,_Boston_Common,_from_Robert_N._Dennis_collection_of_stereoscopic_views_3.jpg",
+          "caption": "The Great Elm before it fell in 1876"
+        }
+      ],
+      "lookFor": "Find the small bronze plaque near the path and read its wording about the Sons of Liberty and the preacher Jesse Lee.",
+      "discuss": "How should a pleasant public park remember that it was once a place of public executions?",
+      "funFacts": [
+        {
+          "text": "Townspeople grazed livestock on Boston Common until 1830.",
+          "kind": "fact",
+          "sourceUrl": "https://www.thefreedomtrail.org/trail-sites/boston-common"
+        },
+        {
+          "text": "The Great Elm blew down in a storm on February 15, 1876, after earlier storm damage in 1860.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Great_Elm_(Boston)"
+        },
+        {
+          "text": "Tradition asserts that many of Boston's early executions took place on a limb of the Great Elm.",
+          "kind": "legend",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Great_Elm_(Boston)"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "In what year was Boston Common established?",
+          "options": ["1620", "1634", "1692", "1776"],
+          "answerIndex": 1,
+          "explanation": "Boston Common was established in 1634 and is often called America's oldest public park."
+        },
+        {
+          "question": "What brought down the Great Elm in 1876?",
+          "options": ["A fire", "Lightning", "A storm", "The city cut it down"],
+          "answerIndex": 2,
+          "explanation": "The Great Elm fell during a storm on February 15, 1876."
+        }
+      ],
+      "extraStory": {
+        "text": "Mary Dyer's story is one of the hardest on the Common. A Quaker, she was banished from the Massachusetts Bay Colony for her faith and returned anyway. In 1659 she was led to the gallows with two other Quakers, William Robinson and Marmaduke Stephenson, saw them hanged, and was reprieved at the last moment. She came back again, and in 1660 she was executed. Where exactly that happened is still debated: a statue of her stands outside the Massachusetts State House, and tradition puts her death on the Common, but historians now generally place the gallows on Boston Neck. Her story eventually reached King Charles II, who ordered an end to the executions of Quakers, though harsh treatment continued for years afterwards."
+      },
+      "challenge": "Stand by the Great Elm plaque and turn slowly: spot the Frog Pond, the State House dome and the steeple of Park Street Church."
+    },
+    {
+      "id": "park-street-church",
+      "name": "Park Street Church",
+      "lat": 42.356856,
+      "lon": -71.06204,
+      "address": "1 Park St, Boston, MA 02108",
+      "viewpoint": {
+        "lat": 42.3568,
+        "lon": -71.061767,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the west side of Tremont Street in front of the church, near the corner of Park Street."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Look up at the white steeple above you. Park Street Church has stood on this corner since 1809, designed by the architect Peter Banner, and its steeple rises about two hundred and seventeen feet. The church was built on the site of the old town granary, which gave its name to the burying ground next door. Bostonians gave this corner a fierce nickname: Brimstone Corner. Two explanations are offered, and both may be true. One points to the fiery, missionary preaching heard from the pulpit; the other to the gunpowder said to have been stored in the church's basement during the War of 1812. Either way, a great deal of history was spoken here. On July 4, 1829, a young William Lloyd Garrison gave his first major public address against slavery from this church. Two years later, on July 4, 1831, the hymn America, which begins My Country, 'Tis of Thee, was sung in public for the first time here. The novelist Henry James later called the building the most interesting mass of bricks and mortar in America. This stop is history, with no ghost attached. But as you look along Tremont Street to the old stones beside the church, remember that the brimstone in the nickname may have come from sermons about the next world, and the dead of Boston lie only a few steps away.",
+      "sources": [
+        "https://www.nps.gov/places/park-street-church.htm",
+        "https://www.thefreedomtrail.org/trail-sites/park-street-church",
+        "https://en.wikipedia.org/wiki/Park_Street_Church"
+      ],
+      "images": [
+        {
+          "src": "images/park-street-church-1.jpg",
+          "alt": "Red-brick Park Street Church with white columned porch and tall white steeple against a blue sky, seen from the street",
+          "credit": "Farragutful",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Park_Street_Church_-_Boston_01.jpg",
+          "caption": "Park Street Church at Park and Tremont Streets"
+        }
+      ],
+      "lookFor": "Follow the steeple up through its stacked white stages to the spire, then look down to the columned porch on the corner.",
+      "discuss": "Garrison's first major anti-slavery speech was given on Independence Day. Why might he have chosen that day?",
+      "funFacts": [
+        {
+          "text": "The hymn America (My Country, 'Tis of Thee) was first sung at Park Street Church on July 4, 1831.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Park_Street_Church"
+        },
+        {
+          "text": "William Lloyd Garrison gave his first antislavery speech here in 1829.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/places/park-street-church.htm"
+        },
+        {
+          "text": "The nickname Brimstone Corner is credited both to fiery preaching and to gunpowder stored here in the War of 1812.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Park_Street_Church"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What is this corner's nickname?",
+          "options": [
+            "Gallows Corner",
+            "Brimstone Corner",
+            "Liberty Corner",
+            "Steeple Corner"
+          ],
+          "answerIndex": 1,
+          "explanation": "It is called Brimstone Corner, for fiery preaching and for gunpowder stored here in the War of 1812."
+        },
+        {
+          "question": "Which hymn was first sung here on July 4, 1831?",
+          "options": [
+            "Amazing Grace",
+            "America (My Country, 'Tis of Thee)",
+            "The Battle Hymn of the Republic",
+            "Yankee Doodle"
+          ],
+          "answerIndex": 1,
+          "explanation": "America, written by Samuel Francis Smith, was first sung here on July 4, 1831."
+        }
+      ],
+      "extraStory": {
+        "text": "Before the church, this corner held the town granary, where Boston stored its grain. The granary is long gone, but its name survives next door in the Granary Burying Ground, where we go next. When the church went up in 1809, its builders laid the cornerstone on the first of May and had the building finished by the end of the year. The Freedom Trail Foundation notes that the novelist Henry James called it the most interesting mass of bricks and mortar in America. Stand back far enough to take in the whole steeple, from the brick tower to the white spire, and you can judge for yourself whether James was right."
+      },
+      "challenge": "Count the stages of the steeple, from the brick tower up to the tip of the spire."
+    },
+    {
+      "id": "granary-burying-ground",
+      "name": "Granary Burying Ground",
+      "lat": 42.357341,
+      "lon": -71.061771,
+      "address": "Tremont St between Park St and School St, Boston, MA 02108",
+      "viewpoint": {
+        "lat": 42.3571,
+        "lon": -71.06146,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the west side of Tremont Street, outside the Egyptian Revival gate of the burying ground."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Stand at the heavy Egyptian Revival gate of the Granary Burying Ground. Founded in 1660, it was Boston's third burying ground, and it takes its name from the large town granary that once stood where Park Street Church is now. Few graveyards hold so many famous names. Here lie Samuel Adams, John Hancock and Paul Revere; Robert Treat Paine, another signer of the Declaration of Independence; James Otis; Peter Faneuil, whose hall ends this walk; and the five victims of the Boston Massacre, including Crispus Attucks. The tall obelisk in the middle marks the parents of Benjamin Franklin. Now look at the headstones in their neat rows. They did not start that way. In the Victorian era the stones were rearranged into lines, partly so the grass could be mowed, so the tidy rows you see are not the original layout. The city counts about two thousand three hundred gravestones and tombs here, but estimates that more than five thousand people are buried in this ground. The famous legend here belongs to children. A stone for a woman named Mary Goose is often pointed out as the grave of the original Mother Goose, and visitors toss coins at it for luck. Historians doubt it: there is no evidence this Mary Goose wrote any nursery rhymes. So the legend is a story about a story. Visitors may walk in during daytime hours; after closing, the view through the gate is all you need.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://www.boston.gov/cemeteries/granary-burying-ground",
+        "https://www.thefreedomtrail.org/trail-sites/granary-burying-ground",
+        "https://www.tclf.org/granary-burying-ground",
+        "https://www.history.com/articles/was-there-a-real-mother-goose"
+      ],
+      "images": [
+        {
+          "src": "images/granary-burying-ground-1.jpg",
+          "alt": "Weathered slate headstones leaning in rows on the lawn of the Granary Burying Ground in late-summer sun",
+          "credit": "Robert Linsdell",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granary_Burial_Ground,_Tremont_St,_Boston_(493534)_(11061538024).jpg",
+          "caption": "Granary Burying Ground"
+        }
+      ],
+      "lookFor": "Look at the gate's heavy Egyptian Revival columns, then find the tall Franklin obelisk rising in the middle of the ground.",
+      "discuss": "If the headstones were moved into rows for mowing, what does a gravestone actually mark today: a body, or a memory?",
+      "funFacts": [
+        {
+          "text": "About 2,345 gravestones and tombs stand here, but more than 5,000 people are estimated to be buried in the Granary.",
+          "kind": "fact",
+          "sourceUrl": "https://www.boston.gov/cemeteries/granary-burying-ground"
+        },
+        {
+          "text": "The Egyptian Revival gate and fence were designed by Isaiah Rogers and installed in 1840.",
+          "kind": "fact",
+          "sourceUrl": "https://www.tclf.org/granary-burying-ground"
+        },
+        {
+          "text": "Legend says the Mary Goose stone marks the original Mother Goose, though historians doubt it.",
+          "kind": "legend",
+          "sourceUrl": "https://www.history.com/articles/was-there-a-real-mother-goose"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Whose parents are commemorated by the tall obelisk in the Granary?",
+          "options": [
+            "George Washington",
+            "Benjamin Franklin",
+            "John Adams",
+            "Paul Revere"
+          ],
+          "answerIndex": 1,
+          "explanation": "The obelisk marks the tomb of Benjamin Franklin's parents."
+        },
+        {
+          "question": "Why were the Granary's headstones arranged into neat rows?",
+          "options": [
+            "To fit more burials",
+            "Partly to make mowing easier",
+            "To sort graves by date",
+            "To match the street grid"
+          ],
+          "answerIndex": 1,
+          "explanation": "In the Victorian era the stones were rearranged into rows, partly to make room for lawn mowers."
+        }
+      ],
+      "extraStory": {
+        "text": "Among the famous names in the Granary is a man remembered only as Boston, a free Black man who died in 1729. The city's burying-ground program believes his stone is the earliest gravestone for a free person of African descent. It is easy to walk past while looking for Paul Revere or John Hancock, but it is one of the most important markers here. The Granary also holds an Infant's Tomb, a reminder of how many Boston children died young in the colonial and early American city. The burying ground closed to new burials in 1880, and its gate, fence and wall were restored in 2016."
+      },
+      "challenge": "From the gate, find the Franklin obelisk and estimate how tall it is compared with the gate's columns."
+    },
+    {
+      "id": "kings-chapel",
+      "name": "King's Chapel and Burying Ground",
+      "lat": 42.358027,
+      "lon": -71.060039,
+      "address": "58 Tremont St, Boston, MA 02108",
+      "viewpoint": {
+        "lat": 42.3583,
+        "lon": -71.06011,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of Tremont Street, between the chapel's columned portico and the burying ground fence."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "You are on the Tremont Street sidewalk between two of Boston's oldest landmarks. To one side is King's Chapel, a squat, dark stone church with a columned porch. Its congregation, founded in 1686, was Boston's first Anglican church, a royal outpost in a Puritan town. The stone building you see was designed by Peter Harrison and built between 1749 and 1754, built around the older wooden chapel that stood here. A tall steeple was planned, but it was never built, and the tower still looks unfinished today. After the Revolution, the congregation that remained became the first Unitarian church in America. Beside it lies King's Chapel Burying Ground, founded in 1630 when Boston was settled, the oldest burying ground in the city. John Winthrop, the colony's first governor, is buried here, and so is Mary Chilton, said to be the first woman to step off the Mayflower. The legend here is a literary one. Somewhere in this ground stands the gravestone of Elizabeth Pain, who died in 1704. Years earlier she had been tried after the death of her child, found not guilty of murder, but sentenced to a public whipping. Popular tradition holds that Nathaniel Hawthorne saw her stone, with a shape on it that some read as a letter A, and that she inspired Hester Prynne, the heroine of The Scarlet Letter. The National Park Service repeats the story, while other sources call it popular tradition. Look through the fence and decide for yourself.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://www.boston.gov/cemeteries/kings-chapel-burying-ground",
+        "https://www.thefreedomtrail.org/trail-sites/kings-chapel-kings-chapel-burying-ground",
+        "https://www.nps.gov/places/king-s-chapel.htm",
+        "https://en.wikipedia.org/wiki/King%27s_Chapel",
+        "https://en.wikipedia.org/wiki/Elizabeth_Pain"
+      ],
+      "images": [
+        {
+          "src": "images/kings-chapel-1.jpg",
+          "alt": "King's Chapel seen from Tremont Street: a square granite tower above a porch of tall wooden Ionic columns",
+          "credit": "Beyond My Ken",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:King%27s_Chapel,_58_Tremont_Street,_Boston,_Massachusetts.jpg",
+          "caption": "King's Chapel, Tremont Street"
+        },
+        {
+          "src": "images/kings-chapel-2.jpg",
+          "alt": "Rows of old slate headstones in King's Chapel Burying Ground, with the granite chapel and city buildings behind",
+          "credit": "Seasider53",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:King%27s_Chapel_Burying_Ground_2022.jpg",
+          "caption": "King's Chapel Burying Ground"
+        }
+      ],
+      "lookFor": "Look at the chapel's blunt square tower, where a tall steeple was planned but never built, and the row of columns across its porch.",
+      "discuss": "Why do you think people want a real gravestone behind a famous fictional character like Hester Prynne?",
+      "funFacts": [
+        {
+          "text": "King's Chapel Burying Ground was founded in 1630, at the time of the settlement of Boston.",
+          "kind": "fact",
+          "sourceUrl": "https://www.boston.gov/cemeteries/kings-chapel-burying-ground"
+        },
+        {
+          "text": "The chapel's planned steeple was never built because of funding shortfalls.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/King%27s_Chapel"
+        },
+        {
+          "text": "Popular tradition says Elizabeth Pain's gravestone inspired Hester Prynne in The Scarlet Letter.",
+          "kind": "legend",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_Pain"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which colonial governor is buried in King's Chapel Burying Ground?",
+          "options": [
+            "John Winthrop",
+            "Thomas Hutchinson",
+            "John Hancock",
+            "William Bradford"
+          ],
+          "answerIndex": 0,
+          "explanation": "John Winthrop, the first governor of the Massachusetts Bay Colony, is buried here."
+        },
+        {
+          "question": "What did King's Chapel's congregation become after the Revolution?",
+          "options": [
+            "Methodist",
+            "Catholic",
+            "America's first Unitarian church",
+            "A Quaker meeting"
+          ],
+          "answerIndex": 2,
+          "explanation": "The remaining congregation formed the first Unitarian church in America in the 1780s."
+        }
+      ],
+      "extraStory": {
+        "text": "King's Chapel had a difficult Revolution. As the King's church, its congregation leaned Loyalist, and when the British evacuated Boston in 1776, many of its members left with them. Those who stayed reshaped the church, and in the 1780s it became the first Unitarian congregation in the country, which it remains. The chapel's bell has its own Boston connection. According to the Freedom Trail Foundation, the original bell was forged in England in 1772, cracked in 1814, and was recast by Paul Revere in 1816. It still rings to call people to worship, so listen for it if you are here at service time."
+      },
+      "challenge": "Count the columns across the front of King's Chapel's portico."
+    },
+    {
+      "id": "boston-athenaeum",
+      "name": "Boston Athenaeum",
+      "lat": 42.357931,
+      "lon": -71.062038,
+      "address": "10 1/2 Beacon St, Boston, MA 02108",
+      "viewpoint": {
+        "lat": 42.35808,
+        "lon": -71.0621,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the south side of Beacon Street, in front of the Athenaeum's entrance."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "You are on Beacon Street, in front of the Boston Athenaeum, which calls itself one of the country's oldest independent libraries. It was founded in 1807 by members of the Anthology Society, and this building, designed by Edward Clarke Cabot, opened in 1849. It is a member-supported library, so we stay on the sidewalk, but it has one of the best ghost stories in Boston, because the witness was Nathaniel Hawthorne, and he wrote it down himself. Years before this building existed, when the Athenaeum occupied an older mansion, Hawthorne used to read there. Day after day he saw an elderly clergyman, the Reverend Doctor Thaddeus Mason Harris, sitting in his usual chair, reading the newspaper. Then Hawthorne learned that Harris had died. Harris died in April 1842. Yet, according to Hawthorne's own account, the old man kept appearing in the reading room in the same place for weeks afterwards, perhaps months, and Hawthorne, who had never been introduced to him, never spoke a word to him; talking was forbidden in the reading room anyway. Years later Hawthorne wrote the story down for a friend. The piece, The Ghost of Doctor Harris, was published only after his death. Treat it as a famous author's ghost story rather than proof of ghosts. The Athenaeum itself enjoys the tale: it notes that a portrait of Harris now hangs on its first floor, but that when the library moved to Beacon Street, the ghost did not come along.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://bostonathenaeum.org/news/hawthornes-friendly-ghost/",
+        "https://en.wikisource.org/wiki/The_Ghost_of_Dr._Harris",
+        "https://en.wikipedia.org/wiki/Thaddeus_Mason_Harris",
+        "https://bostonathenaeum.org/about/"
+      ],
+      "images": [
+        {
+          "src": "images/boston-athenaeum-1.jpg",
+          "alt": "The stone Renaissance-style facade of the Boston Athenaeum on Beacon Street, with flags over the entrance and cars parked in front",
+          "credit": "ajay_suresh",
+          "license": "CC-BY-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boston_Athenaeum_(54958906703).jpg",
+          "caption": "Boston Athenaeum, 10½ Beacon Street"
+        }
+      ],
+      "lookFor": "Look up at the building's upper floors, which hold the library's galleried reading rooms, and at the carved stone around the entrance.",
+      "discuss": "Does it change how you hear a ghost story when the witness is a famous novelist who wrote fiction for a living?",
+      "funFacts": [
+        {
+          "text": "The Boston Athenaeum was founded in 1807, growing out of the Anthology Society formed in 1805.",
+          "kind": "fact",
+          "sourceUrl": "https://bostonathenaeum.org/about/"
+        },
+        {
+          "text": "The Beacon Street building, designed by Edward Clarke Cabot, was begun in 1847 and opened in 1849.",
+          "kind": "fact",
+          "sourceUrl": "https://bostonathenaeum.org/about/"
+        },
+        {
+          "text": "Hawthorne wrote that he kept seeing Dr. Harris in the Athenaeum's reading room after Harris had died.",
+          "kind": "legend",
+          "sourceUrl": "https://en.wikisource.org/wiki/The_Ghost_of_Dr._Harris"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which author wrote about seeing the 'ghost' of Dr. Harris at the Athenaeum?",
+          "options": [
+            "Edgar Allan Poe",
+            "Nathaniel Hawthorne",
+            "Henry Wadsworth Longfellow",
+            "Louisa May Alcott"
+          ],
+          "answerIndex": 1,
+          "explanation": "Nathaniel Hawthorne told the story in The Ghost of Doctor Harris, published after his death."
+        }
+      ],
+      "extraStory": {
+        "text": "Hawthorne's account is charming because it is so polite. He never spoke to Dr. Harris while the clergyman was alive, since they had not been introduced, and he felt it would be even stranger to start a conversation with him after his death. So, by his own telling, he simply went on reading, glancing over at the old man in his familiar chair, day after day, until the figure stopped appearing. He wrote it out years later for a friend, and it did not appear in print until 1900, long after his death. The Athenaeum's own blog calls Harris a friendly ghost, and notes that the library's move to Beacon Street left him behind."
+      },
+      "challenge": "Find the house number 10½ on Beacon Street. Have you ever seen a half address before?"
+    },
+    {
+      "id": "omni-parker-house",
+      "name": "Omni Parker House",
+      "lat": 42.357837,
+      "lon": -71.060236,
+      "address": "60 School St, Boston, MA 02108",
+      "viewpoint": {
+        "lat": 42.35785,
+        "lon": -71.060089,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the south side of School Street, outside the hotel's main entrance and across from King's Chapel."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "You are on the School Street sidewalk outside the Omni Parker House, across the street from King's Chapel. Harvey D. Parker opened the Parker House here on October 8, 1855. The building above you replaced the original in 1927, but the name, and a good deal of history, carried on. The hotel kitchen gave the world Parker House rolls and the Boston cream pie, which Massachusetts made its official state dessert in 1996. In 1867 and 1868, Charles Dickens lived here for about five months during his American reading tour, and he performed A Christmas Carol for the literary Saturday Club before reading it to the public. The actress Charlotte Cushman died in the hotel in 1876. Harvey Parker himself died in 1884. With that much history, the ghost stories were bound to follow. Some staff and at least one hotel historian have said that Harvey Parker never quite checked out. In a 1992 newspaper interview, a longtime bellman recalled that people used to say Parker roamed the halls of the tenth-floor annex, and a bearded figure has been reported on the upper floors. Ghost books tell of a third-floor room where a guest died in 1949, of odd smells and laughter, and of an elevator that keeps stopping on the third floor. Many tours claim the hotel inspired Stephen King's story 1408, but King's office has called that a rumour. Treat every one of these as hotel lore. Please enjoy them from the sidewalk; the hotel is for guests.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://www.historichotels.org/us/hotels-resorts/omni-parker-house/history",
+        "https://historyofmassachusetts.org/omni-parker-house-haunted/",
+        "https://en.wikipedia.org/wiki/Omni_Parker_House",
+        "https://en.wikipedia.org/wiki/Saturday_Club_(Boston,_Massachusetts)"
+      ],
+      "images": [
+        {
+          "src": "images/omni-parker-house-1.jpg",
+          "alt": "The gilded, lit marquee and brass doors of the Omni Parker House entrance on School Street, with pedestrians on the sidewalk",
+          "credit": "Kimberly Vardeman",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omniparkerhouse.jpg",
+          "caption": "Omni Parker House, School Street"
+        }
+      ],
+      "lookFor": "Look at the ornate gilded marquee over the entrance, then up the tall 1927 facade toward the upper floors of the ghost stories.",
+      "discuss": "Why might a hotel happily repeat ghost stories about its own founder?",
+      "funFacts": [
+        {
+          "text": "Harvey D. Parker opened the Parker House on October 8, 1855; the current building dates from 1927.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Omni_Parker_House"
+        },
+        {
+          "text": "Boston cream pie is credited to the hotel's kitchen and became the Massachusetts state dessert in 1996.",
+          "kind": "fact",
+          "sourceUrl": "https://www.historichotels.org/us/hotels-resorts/omni-parker-house/history"
+        },
+        {
+          "text": "Legend says founder Harvey Parker still roams the upper floors; a bellman told a newspaper in 1992 that people said so.",
+          "kind": "legend",
+          "sourceUrl": "https://historyofmassachusetts.org/omni-parker-house-haunted/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which dessert is credited to the Parker House kitchen?",
+          "options": [
+            "Whoopie pie",
+            "Boston cream pie",
+            "Apple pandowdy",
+            "Indian pudding"
+          ],
+          "answerIndex": 1,
+          "explanation": "Boston cream pie is credited to the hotel, and it became the Massachusetts state dessert in 1996."
+        },
+        {
+          "question": "Which famous author lived at the Parker House during his 1867-68 American tour?",
+          "options": [
+            "Mark Twain",
+            "Charles Dickens",
+            "Oscar Wilde",
+            "Arthur Conan Doyle"
+          ],
+          "answerIndex": 1,
+          "explanation": "Charles Dickens stayed for months and read A Christmas Carol for the Saturday Club at the hotel."
+        }
+      ],
+      "extraStory": {
+        "text": "The Saturday Club was a monthly dinner of Boston writers, scientists, philosophers and historians, and by 1856 it was meeting over dinner at the Parker House. Its members included Ralph Waldo Emerson, Henry Wadsworth Longfellow, Oliver Wendell Holmes and the naturalist Louis Agassiz, and it was for this club that Charles Dickens performed A Christmas Carol before his first public reading in Boston. Ghost-story writers later attached a legend to Dickens too: a mirror Dickens is said to have rehearsed in front of now hangs on the hotel's mezzanine, and one tour guide has claimed it is haunted. That is folklore built on top of real history. The literary dinners, on the other hand, are well documented, and for years they made this hotel a meeting place for Boston's best-known minds."
+      },
+      "challenge": "From the sidewalk, count the floors of the 1927 hotel building above the marquee."
+    },
+    {
+      "id": "old-corner-bookstore",
+      "name": "Old Corner Bookstore",
+      "lat": 42.357547,
+      "lon": -71.058422,
+      "address": "283 Washington St, Boston, MA 02108",
+      "viewpoint": {
+        "lat": 42.357522,
+        "lon": -71.05855,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the north side of School Street, beside the building at the corner of Washington Street."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "You have reached the corner of School and Washington Streets and a small brick building with a gambrel roof: the Old Corner Bookstore. It was built in 1718 by Thomas Crease, an apothecary, as his home and shop, after the great fire of 1711 burned the earlier house on this lot. That earlier house has its own story. This was the site of the home of Anne Hutchinson, the religious dissenter who held meetings in her house to discuss sermons, challenged the Puritan ministers, and was banished from Massachusetts. She left for Rhode Island in 1638. In the nineteenth century the building became the heart of American publishing. From 1832 to 1865 it housed the business of William Ticknor and his partners, best known as Ticknor and Fields. Books by Nathaniel Hawthorne, Ralph Waldo Emerson, Henry Wadsworth Longfellow and Harriet Beecher Stowe passed through here; The Scarlet Letter, Walden and the Atlantic Monthly are all part of the story. In 1960 the building was threatened with demolition to make room for a parking garage. Bostonians formed Historic Boston Incorporated to save it, and the group has been rescuing old buildings ever since. This stop is history only. No ghost story is attached here, but it is worth pausing at the corner where Hawthorne's publisher worked, after a walk on which, as you heard at earlier stops, Hawthorne himself keeps appearing.",
+      "sources": [
+        "https://www.thefreedomtrail.org/trail-sites/old-corner-bookstore",
+        "https://www.nps.gov/places/old-corner-bookstore.htm",
+        "https://en.wikipedia.org/wiki/Old_Corner_Bookstore",
+        "https://historicboston.org/about/",
+        "https://en.wikipedia.org/wiki/Anne_Hutchinson"
+      ],
+      "images": [
+        {
+          "src": "images/old-corner-bookstore-1.jpg",
+          "alt": "The small red-brick Old Corner Bookstore with its gambrel roof and dormers at the corner of School and Washington Streets",
+          "credit": "Beyond My Ken",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Old_Corner_Bookstore.jpg",
+          "caption": "Old Corner Bookstore, School and Washington Streets"
+        }
+      ],
+      "lookFor": "Look at the steep gambrel roof and the dormer windows, and compare the building's size with the towers around it.",
+      "discuss": "Should a city save a small old building in the middle of downtown, even when the land could hold something much bigger?",
+      "funFacts": [
+        {
+          "text": "The building was put up in 1718 by Thomas Crease as his home and apothecary shop.",
+          "kind": "fact",
+          "sourceUrl": "https://www.thefreedomtrail.org/trail-sites/old-corner-bookstore"
+        },
+        {
+          "text": "Anne Hutchinson's home stood on this site before she was exiled to Rhode Island in 1638.",
+          "kind": "fact",
+          "sourceUrl": "https://www.thefreedomtrail.org/trail-sites/old-corner-bookstore"
+        },
+        {
+          "text": "Historic Boston Incorporated was founded in 1960 to rescue this building from demolition.",
+          "kind": "fact",
+          "sourceUrl": "https://www.thefreedomtrail.org/trail-sites/old-corner-bookstore"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which publishing firm made this building famous in the nineteenth century?",
+          "options": [
+            "Houghton Mifflin",
+            "Little, Brown",
+            "Ticknor and Fields",
+            "Scribner's"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ticknor and Fields published Hawthorne, Emerson, Longfellow, Stowe and others from this building."
+        },
+        {
+          "question": "What was planned for the site before the building was saved in 1960?",
+          "options": ["A parking garage", "A bank tower", "A subway station", "A hotel"],
+          "answerIndex": 0,
+          "explanation": "The building was threatened with demolition for a parking garage, and Historic Boston Incorporated formed to save it."
+        }
+      ],
+      "extraStory": {
+        "text": "Anne Hutchinson's story began on this lot. In the 1630s she hosted weekly meetings in her home where Boston women discussed the sermons of the minister John Cotton; the meetings grew so popular that she began holding them for men too, sometimes drawing sixty or more people. Her views alarmed the colony's leaders. At her trial in November 1637 she was charged with slandering the ministers and banished, and in April 1638 she left Massachusetts for Rhode Island. Today a statue of her with her young daughter Susanna stands in front of the Massachusetts State House, honouring a woman the colony once drove out."
+      },
+      "challenge": "Count the dormer windows in the gambrel roof, then compare the building's height with the towers around it."
+    },
+    {
+      "id": "old-state-house",
+      "name": "Old State House and Boston Massacre Site",
+      "lat": 42.35873,
+      "lon": -71.057468,
+      "address": "206 Washington St, Boston, MA 02109",
+      "viewpoint": {
+        "lat": 42.3588,
+        "lon": -71.05712,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk beside the Boston Massacre marker, east of the Old State House at State, Congress and Devonshire Streets."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Look down at the sidewalk near your feet for a circle of granite paving stones inside a bronze ring of stars. That circle marks the Boston Massacre, and the brick building beside it is the Old State House, built in 1713, which served as the seat of colonial and later state government throughout the 1700s. On the cold night of March 5, 1770, a crowd confronted a group of British soldiers in the street outside this building. The soldiers fired. Five men died: Crispus Attucks, a dock worker of African and Indigenous heritage, Samuel Gray, James Caldwell, Samuel Maverick and Patrick Carr. The Sons of Liberty organised a vigorous propaganda campaign, and Paul Revere's print of the shooting circulated widely, turning opinion against the soldiers. Six years later, on July 18, 1776, the Declaration of Independence was read aloud to Bostonians from the balcony of this building. That same day, crowds pulled down the lion and unicorn, symbols of the Crown, from the roof and burned them. The figures you see today are replacements. One more fact worth knowing: the marker has been moved several times for road and subway work, so it shows roughly where the shooting happened, not the precise spot where each man fell. The ghost tours add their own chapter. Commercial ghost tours tell of a cold feeling on these stones, of a tall silent figure some say is Crispus Attucks, and of phantom musket fire heard most often in March. These are tour stories, not history; the history here needs no embellishment.",
+      "legendLabel": "Local legend",
+      "sources": [
+        "https://www.nps.gov/bost/learn/historyculture/osh.htm",
+        "https://www.nps.gov/places/boston-massacre-site.htm",
+        "https://www.thefreedomtrail.org/trail-sites/boston-massacre-site",
+        "https://revolutionaryspaces.org/discover/old-state-house/",
+        "https://historyofmassachusetts.org/boston-massacre-site-gets-a-makeover/",
+        "https://ghostcitytours.com/boston/haunted-boston/boston-massacre/",
+        "https://en.wikipedia.org/wiki/Old_State_House_(Boston)"
+      ],
+      "images": [
+        {
+          "src": "images/old-state-house-1.jpg",
+          "alt": "The red-brick Old State House with its white tower, framed by modern office buildings, seen from the corner of State and Congress Streets",
+          "credit": "Karlunun",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boston_Old_State_House_NE_StateCongressSt_9445_20190429.jpg",
+          "caption": "Old State House from State and Congress Streets"
+        }
+      ],
+      "lookFor": "Find the circle of stones in the sidewalk, then look up at the balcony on the Old State House and the lion and unicorn on its roof.",
+      "discuss": "The Massacre was quickly used as propaganda. How can one event be both a real tragedy and a political tool?",
+      "funFacts": [
+        {
+          "text": "Built in 1713, the Old State House served as the seat of colonial and later state government throughout the 1700s.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/bost/learn/historyculture/osh.htm"
+        },
+        {
+          "text": "The Declaration of Independence was first read to Bostonians from this balcony on July 18, 1776.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/bost/learn/historyculture/osh.htm"
+        },
+        {
+          "text": "Ghost tours tell of phantom musket fire heard near the Massacre marker, most often in March.",
+          "kind": "legend",
+          "sourceUrl": "https://ghostcitytours.com/boston/haunted-boston/boston-massacre/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "How many people were killed in the Boston Massacre?",
+          "options": ["Three", "Five", "Eleven", "Twenty"],
+          "answerIndex": 1,
+          "explanation": "Five men died: Crispus Attucks, Samuel Gray, James Caldwell, Samuel Maverick and Patrick Carr."
+        },
+        {
+          "question": "What happened to the original lion and unicorn after the Declaration was read in 1776?",
+          "options": [
+            "They were sent to London",
+            "They were pulled down and burned",
+            "They were hidden in a church",
+            "They were melted into cannon"
+          ],
+          "answerIndex": 1,
+          "explanation": "Crowds tore down the royal lion and unicorn and burned them; the figures on the roof today are replacements."
+        }
+      ],
+      "extraStory": {
+        "text": "The Massacre marker has had a restless life. It was first set in the street in the 1880s, then moved for subway construction in the early 1900s, changed again during road work in later decades, and placed on a traffic island in the 1960s. In 2011, during upgrades to State Station beneath your feet, it was moved to the widened sidewalk where it sits now. Each move was made for ordinary city reasons, but together they are a good reminder that a memorial marks an event, not always an exact spot. The Old State House, meanwhile, has stood through more than three centuries of change around it."
+      },
+      "challenge": "Count the stars in the bronze ring around the Massacre marker."
+    },
+    {
+      "id": "faneuil-hall",
+      "name": "Faneuil Hall",
+      "lat": 42.360034,
+      "lon": -71.056234,
+      "address": "1 Faneuil Hall Sq, Boston, MA 02109",
+      "viewpoint": {
+        "lat": 42.36,
+        "lon": -71.0565,
+        "access": "public-sidewalk",
+        "description": "Public pedestrian plaza of Faneuil Hall Square, on the west side of the hall facing Dock Square."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Our walk ends at Faneuil Hall, the building Bostonians call the Cradle of Liberty. The merchant Peter Faneuil paid for it as a market house with a meeting hall above, and it opened in 1742. Fire gutted it in 1761, and it was back in use and rededicated by 1763. In 1806 the architect Charles Bulfinch enlarged it, doubling its width and adding a third floor. In the years before the Revolution, town meetings here argued over taxes, troops and tea, and speakers in its upper hall helped turn protest into resistance. It has been a stage for public argument ever since. Now look up, to the top of the cupola, for the gilded grasshopper weathervane made by Shem Drowne in the 1740s. The grasshopper has a legend of its own. Tradition has it that during the War of 1812, suspicious strangers were asked what sat on top of Faneuil Hall. A true Bostonian would know it was a grasshopper; anyone who did not might be a spy. The Freedom Trail Foundation tells the story as tradition, not as a documented practice. The grasshopper has had real adventures too. It was knocked down in an earthquake in 1755, and it was stolen in the winter of 1973 to 1974 and missing for months before it was recovered and put back. Thank you for walking with us. You have crossed nearly four centuries of Boston, from its oldest graves to its loudest meeting hall.",
+      "legendLabel": "Legend",
+      "sources": [
+        "https://www.nps.gov/places/faneuil-hall.htm",
+        "https://www.thefreedomtrail.org/trail-sites/faneuil-hall",
+        "https://en.wikipedia.org/wiki/Faneuil_Hall",
+        "https://www.boston.com/news/wickedpedia/2023/04/03/why-grasshopper-faneuil-hall-boston/"
+      ],
+      "images": [
+        {
+          "src": "images/faneuil-hall-1.jpg",
+          "alt": "Red-brick Faneuil Hall with rows of arched windows and a white cupola topped by the gilded grasshopper weathervane",
+          "credit": "Miguel Hermoso Cuesta",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boston_Faneuil_Hall_02.jpg",
+          "caption": "Faneuil Hall"
+        }
+      ],
+      "lookFor": "Find the gilded grasshopper weathervane on top of the cupola, then the arched windows of the meeting hall on the upper floor.",
+      "discuss": "Why might a weathervane, of all things, become a test of whether someone truly belonged in Boston?",
+      "funFacts": [
+        {
+          "text": "Charles Bulfinch enlarged Faneuil Hall in 1806, doubling its width and adding a third floor.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Faneuil_Hall"
+        },
+        {
+          "text": "The grasshopper weathervane was stolen around the start of 1974 and was missing for months before its recovery.",
+          "kind": "fact",
+          "sourceUrl": "https://www.boston.com/news/wickedpedia/2023/04/03/why-grasshopper-faneuil-hall-boston/"
+        },
+        {
+          "text": "Tradition has it that the grasshopper weathervane was used during the War of 1812 to spot spies.",
+          "kind": "legend",
+          "sourceUrl": "https://www.thefreedomtrail.org/trail-sites/faneuil-hall"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What creature sits on top of Faneuil Hall as its weathervane?",
+          "options": ["A rooster", "A codfish", "A grasshopper", "An eagle"],
+          "answerIndex": 2,
+          "explanation": "Shem Drowne's gilded grasshopper has topped the hall since the 1740s."
+        },
+        {
+          "question": "What nickname is Faneuil Hall known by?",
+          "options": [
+            "The Cradle of Liberty",
+            "The Hub of the Universe",
+            "The Old South",
+            "Brimstone Corner"
+          ],
+          "answerIndex": 0,
+          "explanation": "Faneuil Hall is known as the Cradle of Liberty for the Patriot speeches and protest meetings held here before the Revolution."
+        }
+      ],
+      "extraStory": {
+        "text": "The theft of the grasshopper is one of Boston's odder crime stories. Sometime around the turn of 1974 the famous weathervane vanished from the top of the hall. According to Boston.com's account, a detective with the memorable name Paul Revere Carroll worked the case, and a steeplejack eventually confessed. The grasshopper came home after more than six months away, and a locking device was added to keep it in place. Inside its body, Boston.com reports, the grasshopper holds a time capsule. So the next time someone asks what sits on top of Faneuil Hall, you can give the right answer, and a few stories besides."
+      },
+      "challenge": "Find the statue of Samuel Adams on the plaza near the hall and read the name on its base."
+    }
+  ]
+}

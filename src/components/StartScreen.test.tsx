@@ -99,7 +99,7 @@ describe('StartScreen city choice (FAT-66, cards since FAT-214)', () => {
   it('renders a card for every registered city when there is more than one', () => {
     const markup = renderStartScreen({ cities: REGISTRY.cities })
     expect(markup).toContain('class="city-cards"')
-    expect(markup).toContain('10 cities, all free')
+    expect(markup).toContain('14 cities, all free')
     for (const city of REGISTRY.cities) {
       expect(markup).toContain(city.name)
       expect(markup).toContain(city.card.hook)
