@@ -213,10 +213,10 @@ describe('checkManifest — deployment contract', () => {
 })
 
 const ALLOWLIST_SOURCE = `[${APP_NAVIGATION_ALLOWLIST.map(String).join(',')}]`
-const NAVIGATION_ROUTE = `e.registerRoute(new e.NavigationRoute(e.createHandlerBoundToURL("/index.html"),{allowlist:${ALLOWLIST_SOURCE}}))`
+const NAVIGATION_ROUTE = `e.registerRoute(new e.NavigationRoute(e.createHandlerBoundToURL("/"),{allowlist:${ALLOWLIST_SOURCE}}))`
 
 // Mirrors the shape of a built Workbox sw.js: precache manifest, clientsClaim,
-// and the three self-contained runtime-cache matchers.
+// the app-shell navigation route, and the self-contained runtime-cache matchers.
 const SW_WRAP = (body) => `define(["./workbox-x"],function(e){"use strict";${body}})`
 const SW_MATCHERS =
   `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&(a.pathname.endsWith(".json")||a.pathname.endsWith(".geojson")),new e.NetworkFirst({cacheName:"tour-data-v3"}),"GET"),` +
@@ -225,7 +225,7 @@ const SW_MATCHERS =
   `e.registerRoute(({url:a})=>"tile.openstreetmap.org"===a.hostname||a.hostname.endsWith(".tile.openstreetmap.org"),new e.CacheFirst({cacheName:"osm-tiles"}),"GET"),` +
   NAVIGATION_ROUTE
 const VALID_SW = `importScripts("sw-retire-caches.js"),${SW_WRAP(
-  `self.skipWaiting(),e.clientsClaim(),e.precacheAndRoute([{url:"index.html",revision:"1"},{url:"tours/nola/tour.json",revision:"1"},{url:"tours/nola/route.geojson",revision:"1"}]),${SW_MATCHERS}`,
+  `self.skipWaiting(),e.clientsClaim(),e.precacheAndRoute([{url:"/",revision:"1"},{url:"tours/nola/tour.json",revision:"1"},{url:"tours/nola/route.geojson",revision:"1"}]),${SW_MATCHERS}`,
 )}`
 
 const VALID_RETIRE_SCRIPT = readFileSync(
@@ -296,9 +296,31 @@ describe('checkRetireScript (FAT-240)', () => {
 })
 
 describe('checkServiceWorker basics', () => {
-  it('fails when index.html is not precached', () => {
-    const failures = checkServiceWorker(VALID_SW.replace('index.html', 'other.html'))
-    expect(failures.some((f) => f.includes('index.html'))).toBe(true)
+  it('fails when the app shell is not precached', () => {
+    const failures = checkServiceWorker(VALID_SW.replace('{url:"/",revision:"1"},', ''))
+    expect(failures.some((f) => f.includes('fallback "/" is not precached'))).toBe(true)
+  })
+
+  it('fails when navigations fall back to /index.html, which Pages redirects (FAT-250)', () => {
+    const failures = checkServiceWorker(
+      VALID_SW.replace('url:"/"', 'url:"index.html"').replace(
+        'createHandlerBoundToURL("/")',
+        'createHandlerBoundToURL("/index.html")',
+      ),
+    )
+    expect(failures.some((f) => f.includes('navigation fallback is "/index.html"'))).toBe(
+      true,
+    )
+    expect(
+      failures.some((f) => f.includes('precaches index.html under its own URL')),
+    ).toBe(true)
+  })
+
+  it('fails without a navigation fallback (FAT-250)', () => {
+    const failures = checkServiceWorker(
+      VALID_SW.replace('createHandlerBoundToURL("/")', 'x'),
+    )
+    expect(failures.some((f) => f.includes('exactly one precached app shell'))).toBe(true)
   })
 
   it('fails without an OSM tile runtime cache', () => {
@@ -315,7 +337,7 @@ describe('checkServiceWorker basics', () => {
 
   it('fails on duplicate precache URLs', () => {
     const failures = checkServiceWorker(
-      VALID_SW.replace('}])', '},{url:"index.html",revision:"2"}])'),
+      VALID_SW.replace('}])', '},{url:"/",revision:"2"}])'),
     )
     expect(failures.some((f) => f.includes('duplicate URLs'))).toBe(true)
   })

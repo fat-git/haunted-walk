@@ -22,7 +22,8 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "check:dist": "node scripts/check-dist-secrets.mjs"
+    "check:dist": "node scripts/check-dist-secrets.mjs",
+    "test:sw-upgrade": "node scripts/sw-upgrade-test.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
