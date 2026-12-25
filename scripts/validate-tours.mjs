@@ -12,6 +12,7 @@ import { extname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { validateCityRegistry, validateRoute, validateTour } from './tour-schema.mjs'
 import { walkStats } from './seo-pages.mjs'
+import { validateCityAudio } from './narration-audio.mjs'
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const TOURS_DIR = join(ROOT, 'public', 'tours')
@@ -178,6 +179,8 @@ function main() {
           validateStopImages(stop, cityDir, errors)
         })
       }
+      // FAT-227: pre-recorded narration must match the current text.
+      errors.push(...validateCityAudio(city.id, cityDir, tour))
     }
 
     const route = readJson(join(cityDir, 'route.geojson'), routeLabel, errors)
