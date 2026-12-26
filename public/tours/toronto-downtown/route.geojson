@@ -156,8 +156,10 @@
           [-79.3777179, 43.655014],
           [-79.3778164, 43.6552495],
           [-79.3778721, 43.6552377],
-          [-79.3778164, 43.6552495],
-          [-79.3781989, 43.6561692],
+          [-79.3779399, 43.6552232],
+          [-79.3783236, 43.6561515],
+          [-79.3783372, 43.6561691],
+          [-79.3782706, 43.6561841],
           [-79.3781923, 43.6562018],
           [-79.3782145, 43.6562625],
           [-79.3782196, 43.6562763],
@@ -251,16 +253,16 @@
       {
         "from": "metropolitan-united-church",
         "to": "mackenzie-house",
-        "instruction": "Head northwest on the sidewalk to Mackenzie House (276 m).",
-        "distanceM": 276,
-        "durationS": 212
+        "instruction": "Head northwest on the sidewalk to Mackenzie House (389 m).",
+        "distanceM": 389,
+        "durationS": 299
       },
       {
         "from": "mackenzie-house",
         "to": "oakham-house",
-        "instruction": "Head north on the sidewalk to Oakham House (363 m).",
-        "distanceM": 363,
-        "durationS": 279
+        "instruction": "Head north on the sidewalk to Oakham House (263 m).",
+        "distanceM": 263,
+        "durationS": 202
       }
     ]
   }
