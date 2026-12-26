@@ -7,13 +7,13 @@ import { describe, expect, it } from 'vitest'
 import { rebuildStopGeofences, updateGeofence, type StopGeofence } from './geofence'
 
 const CITY_A = [
-  { id: 'a-1', lat: 29.95, lon: -90.06, geofenceRadiusM: 30 },
-  { id: 'a-2', lat: 29.951, lon: -90.061, geofenceRadiusM: 25 },
+  { id: 'a-1', viewpoint: { lat: 29.95, lon: -90.06 }, geofenceRadiusM: 30 },
+  { id: 'a-2', viewpoint: { lat: 29.951, lon: -90.061 }, geofenceRadiusM: 25 },
 ]
 const CITY_B = [
-  { id: 'b-1', lat: 41.88, lon: -87.63, geofenceRadiusM: 40 },
-  { id: 'b-2', lat: 41.881, lon: -87.631, geofenceRadiusM: 35 },
-  { id: 'b-3', lat: 41.882, lon: -87.632, geofenceRadiusM: 20 },
+  { id: 'b-1', viewpoint: { lat: 41.88, lon: -87.63 }, geofenceRadiusM: 40 },
+  { id: 'b-2', viewpoint: { lat: 41.881, lon: -87.631 }, geofenceRadiusM: 35 },
+  { id: 'b-3', viewpoint: { lat: 41.882, lon: -87.632 }, geofenceRadiusM: 20 },
 ]
 
 describe('rebuildStopGeofences', () => {
@@ -46,6 +46,27 @@ describe('rebuildStopGeofences', () => {
       entered = updateGeofence(geofence, { lat: 41.88, lon: -87.63 }, 5).entered
     }
     expect(entered).toBe(true)
+  })
+
+  it('centres the geofence on the viewpoint, not the landmark (FAT-267)', () => {
+    // Landmark 130 m north of its sidewalk viewpoint, like Chicago's
+    // congress-plaza-hotel. Standing at the viewpoint must trigger arrival.
+    const viewpoint = { lat: 41.8735, lon: -87.6244 }
+    const stop = {
+      id: 'big-landmark',
+      lat: viewpoint.lat + 130 / 111_195,
+      lon: viewpoint.lon,
+      viewpoint,
+      geofenceRadiusM: 30,
+    }
+    const map = new Map<string, StopGeofence>()
+    rebuildStopGeofences(map, [stop])
+    const geofence = map.get('big-landmark')!
+    expect(geofence.center).toEqual(viewpoint)
+    updateGeofence(geofence, viewpoint, 5)
+    const result = updateGeofence(geofence, viewpoint, 5)
+    expect(result.entered).toBe(true)
+    expect(result.distanceM).toBeCloseTo(0, 5)
   })
 
   it('clears everything for an empty stop list', () => {

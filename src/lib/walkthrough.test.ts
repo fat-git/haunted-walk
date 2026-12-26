@@ -13,6 +13,7 @@ import { readFileSync } from 'node:fs'
 import {
   createStopGeofence,
   haversineDistance,
+  rebuildStopGeofences,
   resetGeofence,
   updateGeofence,
   type GeoPoint,
@@ -73,20 +74,10 @@ function walkPath(fromIdx: number, toIdx: number, stepM = 3): GeoPoint[] {
   return path
 }
 
-/** Geofence map exactly as useTour builds it: center = stop.lat/lon, exit = radius + 15. */
+/** Geofence map exactly as useTour builds it: center = stop.viewpoint, exit = radius + 15. */
 function makeGeofences(): Map<string, StopGeofence> {
   const geofences = new Map<string, StopGeofence>()
-  for (const stop of stops) {
-    geofences.set(
-      stop.id,
-      createStopGeofence(
-        stop.id,
-        { lat: stop.lat, lon: stop.lon },
-        stop.geofenceRadiusM,
-        stop.geofenceRadiusM + 15,
-      ),
-    )
-  }
+  rebuildStopGeofences(geofences, stops)
   return geofences
 }
 
@@ -177,7 +168,7 @@ describe('FAT-34 simulated GPS walkthrough (10 stops in order)', () => {
 describe('FAT-34 geofence hysteresis (enter 30 m / exit 45 m)', () => {
   it('enters after two fixes, survives edge jitter, exits only after two fixes past 45 m', () => {
     const stop = stops[1]
-    const center: GeoPoint = { lat: stop.lat, lon: stop.lon }
+    const center: GeoPoint = { lat: stop.viewpoint.lat, lon: stop.viewpoint.lon }
     const geofence = createStopGeofence(
       stop.id,
       center,
@@ -447,12 +438,12 @@ describe('FAT-34 committed maneuver audit (route.geojson)', () => {
   })
 
   it('geofence centers sit on the viewpoints so arrival is inside 30 m', () => {
+    // FAT-267: the geofence is centred on the viewpoint, whatever the
+    // landmark's own lat/lon offset is.
+    const geofences = makeGeofences()
     for (const stop of stops) {
-      const offsetM = haversineDistance(
-        { lat: stop.lat, lon: stop.lon },
-        { lat: stop.viewpoint.lat, lon: stop.viewpoint.lon },
-      )
-      expect(offsetM).toBeLessThanOrEqual(3)
+      const center = geofences.get(stop.id)!.center
+      expect(haversineDistance(center, stop.viewpoint)).toBe(0)
     }
   })
 })

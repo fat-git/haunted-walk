@@ -170,7 +170,7 @@ describe('re-jump resets geofence state', () => {
     const target = stops[2]
     const geofence = createStopGeofence(
       target.id,
-      { lat: target.lat, lon: target.lon },
+      { lat: target.viewpoint.lat, lon: target.viewpoint.lon },
       target.geofenceRadiusM,
       target.geofenceRadiusM + 15,
     )
@@ -198,7 +198,7 @@ describe('re-jump resets geofence state', () => {
     const geofences = stops.map((stop) =>
       createStopGeofence(
         stop.id,
-        { lat: stop.lat, lon: stop.lon },
+        { lat: stop.viewpoint.lat, lon: stop.viewpoint.lon },
         stop.geofenceRadiusM,
         stop.geofenceRadiusM + 15,
       ),
