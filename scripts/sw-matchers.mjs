@@ -62,11 +62,17 @@ export const MATCHER_CASES = [
 
 /** Run sw.js in a sandbox with a recording Workbox stub; return its runtime routes. */
 export function loadRuntimeRoutes(swSource) {
+  return runServiceWorker(swSource).routes
+}
+
+function runServiceWorker(swSource) {
   const routes = []
+  const navigationRoutes = []
   const make = (name) =>
-    function Stub(opts) {
+    function Stub(handler, opts) {
       this.kind = name
-      this.cacheName = opts && opts.cacheName
+      this.cacheName = handler && handler.cacheName
+      if (name === 'NavigationRoute') navigationRoutes.push(opts ?? {})
     }
   const workbox = new Proxy(
     {},
@@ -91,7 +97,60 @@ export function loadRuntimeRoutes(swSource) {
     },
   }
   vm.runInNewContext(swSource, sandbox, { filename: 'sw.js' })
-  return routes.filter((r) => typeof r.matcher === 'function')
+  return {
+    routes: routes.filter((r) => typeof r.matcher === 'function'),
+    navigationRoutes,
+  }
+}
+
+// FAT-217: [navigation path + search, whether the app shell should answer it].
+// Workbox's NavigationRoute tests its allowlist against pathname + search.
+export const NAVIGATION_CASES = [
+  ['/', true],
+  ['/?city=new-orleans-fq', true],
+  ['/index.html', true],
+  ['/tours/new-orleans-fq/', true],
+  ['/tours/new-orleans-fq', true],
+  ['/tours/new-orleans-fq/index.html', true],
+  ['/tours/salem-ma/?utm_source=x', true],
+  ['/nowhere', false],
+  ['/haunted-walk/', false],
+  ['/tours/', false],
+  ['/tours/a/b/', false],
+  ['/tours/new-orleans-fq/tour.json', false],
+  ['/sitemap.xml', false],
+]
+
+/**
+ * FAT-217: the app shell must answer only real app routes, so any other
+ * navigation reaches the network and gets the 404 page. Returns failures.
+ */
+export function checkNavigationFallback(swSource) {
+  let navigationRoutes
+  try {
+    navigationRoutes = runServiceWorker(swSource).navigationRoutes
+  } catch (error) {
+    return [`sw.js could not be evaluated in Node: ${error.message}`]
+  }
+  if (navigationRoutes.length !== 1) {
+    return [`sw.js registers ${navigationRoutes.length} navigation routes, expected 1`]
+  }
+  const allowlist = navigationRoutes[0].allowlist
+  if (!Array.isArray(allowlist) || allowlist.length === 0) {
+    return ['navigation route has no allowlist, so it answers every path']
+  }
+  const problems = []
+  for (const [path, expected] of NAVIGATION_CASES) {
+    const allowed = allowlist.some((pattern) => pattern.test(path))
+    if (allowed !== expected) {
+      problems.push(
+        expected
+          ? `navigation to ${path} does not get the app shell`
+          : `navigation to ${path} gets the app shell instead of the 404 page`,
+      )
+    }
+  }
+  return problems
 }
 
 /** Returns a list of human-readable failures (empty when the matchers are sound). */

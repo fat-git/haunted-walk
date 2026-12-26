@@ -9,11 +9,14 @@ import {
   escapeHtml,
   fillTemplate,
   loadCityData,
+  notFoundHead,
+  notFoundRoot,
   sharePhotoCredit,
   siteDescription,
   startHead,
   startRoot,
   storyExcerpt,
+  stripAppScripts,
   walkStats,
 } from './seo-pages.mjs'
 
@@ -111,6 +114,29 @@ describe('page bodies', () => {
 
   it('links every city from the start page', () => {
     expect(startRoot([DATA])).toContain('<a href="/tours/alpha/">Alpha Ghosts</a>')
+  })
+})
+
+describe('404 page (FAT-217)', () => {
+  it('says not found, is noindex and links every city and the start page', () => {
+    expect(notFoundHead()).toContain('<meta name="robots" content="noindex" />')
+    expect(notFoundHead()).not.toContain('canonical')
+    const root = notFoundRoot([DATA])
+    expect(root).toContain('<h1>Page not found</h1>')
+    expect(root).toContain('<a href="/tours/alpha/">Alpha Ghosts</a>')
+    expect(root).toContain('<a href="/">Go to the start page</a>')
+  })
+
+  it('drops the app script and preloads but keeps the stylesheet', () => {
+    const html = `<head>
+    <link rel="stylesheet" crossorigin href="/assets/index.css">
+    <link rel="modulepreload" crossorigin href="/assets/vendor.js">
+    <script type="module" crossorigin src="/assets/index.js"></script>
+  </head>`
+    const out = stripAppScripts(html)
+    expect(out).not.toContain('<script')
+    expect(out).not.toContain('modulepreload')
+    expect(out).toContain('<link rel="stylesheet" crossorigin href="/assets/index.css">')
   })
 })
 
