@@ -129,7 +129,28 @@
           "caption": "Healy Hall (Georgetown University)"
         }
       }
+    },
+    {
+      "id": "salem-ma",
+      "name": "Salem",
+      "defaultTour": "salem-ma-witch-trials",
+      "description": "A self-guided walk through the documented history of Salem's 1692 witch trials, with the legends that grew around them clearly labelled as legends.",
+      "card": {
+        "hook": "The jails, judges and graves of 1692, and which famous stories are only legends.",
+        "stops": 8,
+        "distanceKm": 2.6,
+        "distanceMi": 1.6,
+        "minutes": 50,
+        "image": {
+          "src": "card.jpg",
+          "alt": "The Witch House in Salem: a dark grey 17th-century timber house with three steep gables and diamond-pane windows",
+          "credit": "RoastedGarlic2018",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Witch_House,_Salem_MA.jpg",
+          "caption": "The Witch House (Jonathan Corwin House)"
+        }
+      }
     }
   ],
-  "offline": ["salem-ma", "savannah-ga", "charleston-sc", "san-antonio"]
+  "offline": ["savannah-ga", "charleston-sc", "san-antonio"]
 }
