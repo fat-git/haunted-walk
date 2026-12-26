@@ -84,5 +84,48 @@
         "caption": "The Alamo"
       }
     }
+  },
+  {
+    "id": "washington-dc-georgetown",
+    "name": "Georgetown Ghosts",
+    "defaultTour": "washington-dc-georgetown-ghosts",
+    "description": "A self-guided walking tour of Georgetown's documented history and the ghost legends attached to it, staying on public sidewalks and out of secured federal property.",
+    "card": {
+      "hook": "The Exorcist Steps, a woman in white at Oak Hill, and DC's oldest standing house.",
+      "stops": 10,
+      "distanceKm": 3.8,
+      "distanceMi": 2.4,
+      "minutes": 60,
+      "image": {
+        "src": "card.jpg",
+        "alt": "Healy Hall's Gothic clock spire and slate roofs silhouetted against a pink and orange sunset sky",
+        "credit": "Patrick Morrissey",
+        "license": "CC-BY-SA-2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Healy_Hall_at_sunset.jpg",
+        "caption": "Healy Hall (Georgetown University)"
+      }
+    }
+  },
+  {
+    "id": "gettysburg-borough",
+    "name": "Gettysburg Borough",
+    "defaultTour": "gettysburg-borough-ghosts",
+    "description": "A self-guided walking tour of Gettysburg borough's documented history and the ghost legends attached to it, staying on public sidewalks and out of the National Military Park.",
+    "card": {
+      "hook": "Jennie Wade's house, a sharpshooters' attic, and a town the battle swept through.",
+      "afterDark": true,
+      "stops": 10,
+      "distanceKm": 2.3,
+      "distanceMi": 1.4,
+      "minutes": 40,
+      "image": {
+        "src": "card.jpg",
+        "alt": "Red brick arched gatehouse of Evergreen Cemetery in Gettysburg, with a road leading through the arch under a cloudy sky",
+        "credit": "George Neat",
+        "license": "CC-BY-SA-4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evergreen_Cemetery_Gatehouse_-_55477799362.jpg",
+        "caption": "Evergreen Cemetery Gatehouse"
+      }
+    }
   }
 ]
