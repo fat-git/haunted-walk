@@ -17,6 +17,13 @@ export const MIN_STOPS = 2
 export const MIN_SOURCES = 1
 export const MAX_GEOFENCE_RADIUS_M = 500
 export const MAX_VIEWPOINT_DISTANCE_M = 250
+/**
+ * The app centres each stop's geofence on its viewpoint (FAT-267). A stop's
+ * geofence must stop at least this far short of the previous stop's
+ * viewpoint, or a walker still standing at the previous stop auto-starts the
+ * next stop's narration without walking there.
+ */
+export const MIN_GEOFENCE_CLEARANCE_M = 5
 export const LEGEND_LABELS = ['Legend', 'Local legend']
 export const VIEWPOINT_ACCESS = 'public-sidewalk'
 export const ROUTE_STATUSES = ['placeholder', 'computed']
@@ -608,6 +615,33 @@ export function validateStop(stop, path = 'stop') {
   return errors
 }
 
+/**
+ * The geofence is centred on `stop.viewpoint` with radius `geofenceRadiusM`.
+ * Fail when it reaches within MIN_GEOFENCE_CLEARANCE_M of the previous stop's
+ * viewpoint (FAT-267).
+ */
+export function validateGeofenceClearance(previous, stop, path) {
+  const errors = []
+  const hasPoint = (point) =>
+    isPlainObject(point) && isLatitude(point.lat) && isLongitude(point.lon)
+  if (
+    !isPlainObject(previous) ||
+    !isPlainObject(stop) ||
+    !hasPoint(previous.viewpoint) ||
+    !hasPoint(stop.viewpoint) ||
+    !isFiniteNumber(stop.geofenceRadiusM)
+  ) {
+    return errors
+  }
+  const gapM = pointDistanceMeters(previous.viewpoint, stop.viewpoint)
+  if (gapM < stop.geofenceRadiusM + MIN_GEOFENCE_CLEARANCE_M) {
+    errors.push(
+      `${path}.geofenceRadiusM: the ${stop.geofenceRadiusM} m geofence (centred on the viewpoint) reaches within ${MIN_GEOFENCE_CLEARANCE_M} m of the previous stop's viewpoint ${Math.round(gapM)} m away, so narration would start before the walker leaves the previous stop; shrink the radius or move a viewpoint`,
+    )
+  }
+  return errors
+}
+
 export function validateTour(tour, options = {}) {
   const errors = []
   const { expectedCityId, expectedTourId } = options
@@ -654,6 +688,7 @@ export function validateTour(tour, options = {}) {
   tour.stops.forEach((stop, index) => {
     const path = `tour.stops[${index}]`
     errors.push(...validateStop(stop, path))
+    errors.push(...validateGeofenceClearance(tour.stops[index - 1], stop, path))
 
     if (isPlainObject(stop) && typeof stop.id === 'string') {
       if (seenIds.has(stop.id)) {
