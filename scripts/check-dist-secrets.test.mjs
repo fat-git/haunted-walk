@@ -219,8 +219,8 @@ const NAVIGATION_ROUTE = `e.registerRoute(new e.NavigationRoute(e.createHandlerB
 // and the three self-contained runtime-cache matchers.
 const SW_WRAP = (body) => `define(["./workbox-x"],function(e){"use strict";${body}})`
 const SW_MATCHERS =
-  `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&(a.pathname.endsWith(".json")||a.pathname.endsWith(".geojson")),new e.NetworkFirst({cacheName:"tour-data-v2"}),"GET"),` +
-  `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&/\\.(jpg|jpeg|png|webp)$/i.test(a.pathname),new e.CacheFirst({cacheName:"tour-images-v2"}),"GET"),` +
+  `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&(a.pathname.endsWith(".json")||a.pathname.endsWith(".geojson")),new e.NetworkFirst({cacheName:"tour-data-v3"}),"GET"),` +
+  `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&/\\.(jpg|jpeg|png|webp)$/i.test(a.pathname),new e.CacheFirst({cacheName:"tour-images-v3"}),"GET"),` +
   `e.registerRoute(({url:a,sameOrigin:s})=>s&&a.pathname.startsWith("/tours/")&&/\\.(webm|m4a)$/i.test(a.pathname),new e.CacheFirst({cacheName:"tour-audio-v1"}),"GET"),` +
   `e.registerRoute(({url:a})=>"tile.openstreetmap.org"===a.hostname||a.hostname.endsWith(".tile.openstreetmap.org"),new e.CacheFirst({cacheName:"osm-tiles"}),"GET"),` +
   NAVIGATION_ROUTE
@@ -277,7 +277,7 @@ describe('checkServiceWorker', () => {
   })
 
   it('fails when a runtime cache still uses a retired name (FAT-240)', () => {
-    const failures = checkServiceWorker(VALID_SW.replace('"tour-data-v2"', '"tour-data"'))
+    const failures = checkServiceWorker(VALID_SW.replace('"tour-data-v3"', '"tour-data"'))
     expect(failures.some((f) => f.includes('retired "tour-data" cache'))).toBe(true)
   })
 })
