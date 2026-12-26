@@ -37,6 +37,17 @@ import {
 const BASE_PATH = '/'
 
 /**
+ * FAT-250: the URL the service worker precaches the app shell under and
+ * answers every navigation with. It must be a URL that Cloudflare Pages
+ * serves with a plain 200: Pages answers `/index.html` with a 308 to `/`, and
+ * if the precached copy is ever missing, Workbox falls back to fetching the
+ * bound URL from the network. A redirected response to a navigation is a
+ * network error in Chrome (ERR_FAILED), so with `/index.html` every city link
+ * (`/tours/<id>/`, `/?city=<id>`) broke while `/` still loaded.
+ */
+const APP_SHELL_URL = BASE_PATH
+
+/**
  * The first city in the shipped registry is the pilot/default city. Its
  * tour.json and route.geojson are precached so the pilot works offline right
  * after the first install; other cities are cached lazily at runtime.
@@ -224,7 +235,17 @@ export default defineConfig({
         // below serves those URLs and reads the city from the path.
         // The 404 page (FAT-217) is only ever served by Cloudflare Pages.
         globIgnores: ['tours/**/index.html', '404.html'],
-        navigateFallback: '/index.html',
+        // FAT-250: precache the root index.html under APP_SHELL_URL (see
+        // above) and serve navigations from that entry.
+        manifestTransforms: [
+          (entries) => ({
+            manifest: entries.map((entry) =>
+              entry.url === 'index.html' ? { ...entry, url: APP_SHELL_URL } : entry,
+            ),
+            warnings: [],
+          }),
+        ],
+        navigateFallback: APP_SHELL_URL,
         // FAT-217: only real app routes get the app shell; any other path
         // goes to the network and gets the 404 page.
         navigateFallbackAllowlist: APP_NAVIGATION_ALLOWLIST,

@@ -86,6 +86,22 @@ PR. The secret scan is a required check: a finding fails the build and blocks th
 `.github/workflows/deploy.yml` publishes `dist/` to Cloudflare Pages from `main` (requires
 `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repo secrets).
 
+**Service-worker changes** (anything in the `VitePWA` block of `vite.config.ts`) should
+also pass the upgrade test, which is not in CI because it needs a real Chromium:
+
+```sh
+npm run build
+npm i --no-save playwright && npx playwright install chromium
+npm run test:sw-upgrade -- --from <older main commit> [--from <another>]
+```
+
+It builds each `--from` commit, installs its service worker in Chromium against a local
+Cloudflare Pages emulator, then serves `dist/` and opens every city link (see
+`scripts/sw-upgrade-test.mjs`). The service worker must answer navigations from the app
+shell precached as `/`, never `/index.html`: Pages redirects `/index.html`, and Chrome
+fails a navigation answered with a redirect (`ERR_FAILED`, FAT-250). `check:dist` enforces
+this.
+
 ## Working rules
 
 Every contributor — human or agent — follows [CONTRIBUTING.md](CONTRIBUTING.md). The

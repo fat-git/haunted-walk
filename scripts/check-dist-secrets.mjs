@@ -189,14 +189,46 @@ export function checkManifest(manifest) {
 }
 
 /**
+ * FAT-250: navigations are answered from the precached app shell, bound with
+ * createHandlerBoundToURL. If that precache entry is ever missing, Workbox
+ * fetches the bound URL from the network instead. Cloudflare Pages answers
+ * `/index.html` (and any `*.html`) with a 308, and Chrome rejects a
+ * redirected response to a navigation with ERR_FAILED, so the bound URL must
+ * be one Pages serves directly: `/` (precached as url:"/").
+ */
+export function checkAppShell(sw) {
+  const failures = []
+  const bound = [...sw.matchAll(/createHandlerBoundToURL\("([^"]*)"\)/g)].map((m) => m[1])
+  if (bound.length !== 1) {
+    failures.push(
+      `service worker must answer navigations from exactly one precached app shell (found ${bound.length})`,
+    )
+    return failures
+  }
+  const [url] = bound
+  if (url !== '/') {
+    failures.push(
+      `service worker navigation fallback is "${url}", not "/"; Cloudflare Pages redirects it, so a precache miss turns every city link into ERR_FAILED`,
+    )
+  }
+  if (!sw.includes(`url:"${url}"`)) {
+    failures.push(`service worker navigation fallback "${url}" is not precached`)
+  }
+  if (sw.includes('url:"index.html"')) {
+    failures.push(
+      'service worker precaches index.html under its own URL; precache it as "/" (FAT-250)',
+    )
+  }
+  return failures
+}
+
+/**
  * Check the service worker source for required/forbidden content. Returns
  * failure messages.
  */
 export function checkServiceWorker(sw) {
   const failures = []
-  if (!sw.includes('url:"index.html"')) {
-    failures.push('service worker precache does not include index.html')
-  }
+  failures.push(...checkAppShell(sw))
   if (!sw.includes('osm-tiles')) {
     failures.push('service worker has no runtime cache for OpenStreetMap tiles')
   }
