@@ -76,17 +76,17 @@
     {
       "id": "hermitage-hotel",
       "name": "The Hermitage Hotel",
-      "lat": 36.1631,
-      "lon": -86.7836,
+      "lat": 36.16367,
+      "lon": -86.78245,
       "address": "231 6th Avenue North, Nashville, TN 37219",
       "viewpoint": {
-        "lat": 36.16318,
-        "lon": -86.78341,
+        "lat": 36.16392,
+        "lon": -86.782313,
         "access": "public-sidewalk",
         "description": "Public sidewalk at the corner of Union Street and Sixth Avenue North, beside the hotel."
       },
       "geofenceRadiusM": 30,
-      "narration": "You are standing on the public sidewalk at the corner of Union Street and Sixth Avenue North, in front of the Hermitage Hotel. The hotel was commissioned by 250 Nashville residents in 1908 and opened on September 17, 1910, as the city's third skyscraper. It was designed in the Beaux-Arts style and remains the only surviving example of that style in a commercial building in Tennessee. In 1920, when Tennessee became the 36th state to ratify the 19th Amendment, granting women the right to vote, the Hermitage served as the headquarters for both pro- and anti-suffrage forces, and President Taft had earlier banqueted here in 1911. The hotel closed in 1977, was saved from demolition by local preservationists and Mayor Richard Fulton, and reopened in 1981 after a full renovation. It was listed on the National Register of Historic Places in 1975 and designated a National Historic Landmark in 2020 for its role in the suffrage victory. We are viewing the Beaux-Arts facade from the public sidewalk; the lobby and grand staircase are inside, open to guests. This stop recounts the documented history of the building.",
+      "narration": "You are standing on the public sidewalk at the corner of Union Street and Sixth Avenue North, in front of the Hermitage Hotel. The hotel was commissioned by 250 Nashville residents in 1908 and opened on September 17, 1910, as the city's third skyscraper. It was designed in the Beaux-Arts style and remains the only surviving example of that style in a commercial building in Tennessee. In 1920, when Tennessee became the 36th state to ratify the 19th Amendment, granting women the right to vote, the Hermitage was a national platform for both pro- and anti-suffrage forces, and President Taft had earlier banqueted here in 1911. The hotel closed in 1977, was saved from demolition by local preservationists and Mayor Richard Fulton, and reopened in 1981 after a full renovation. It was listed on the National Register of Historic Places in 1975 and designated a National Historic Landmark in 2020 for its role in the suffrage victory. We are viewing the Beaux-Arts facade from the public sidewalk; the lobby and grand staircase are inside, open to guests.",
       "sources": ["https://en.wikipedia.org/wiki/Hermitage_Hotel"],
       "funFacts": [
         {
@@ -224,7 +224,7 @@
         "description": "Public sidewalk on Fifth Avenue North at the rear entry plaza of the Ryman Auditorium."
       },
       "geofenceRadiusM": 30,
-      "narration": "You are standing on the public sidewalk outside the Ryman Auditorium at 116 Rep. John Lewis Way North. The building opened in 1892 as the Union Gospel Tabernacle, constructed over seven years at the urging of riverboat captain and saloon owner Thomas Ryman after his conversion at a revival. Architect Hugh Cathcart Thompson designed it, and when Ryman died in 1904, his memorial service was held here and the hall was renamed in his honor. From 1943 to 1974, the Ryman was the home of the Grand Ole Opry, the country-music radio broadcast that made Nashville Music City. Performers including Hank Williams, Patsy Cline, Johnny Cash, and Elvis all appeared on this stage. After the Opry moved to Opryland in 1974, the Ryman sat vacant for nearly twenty years before preservationists and performers revived it; Emmylou Harris's 1991 acoustic concerts helped spark the restoration. It was listed on the National Register of Historic Places in 1971 and designated a National Historic Landmark in 2001. We are viewing the historic facade from the public sidewalk; the Ryman is an active concert venue. This stop recounts the documented history of the building.",
+      "narration": "You are standing on the public sidewalk outside the Ryman Auditorium at 116 Rep. John Lewis Way North. The building opened in 1892 as the Union Gospel Tabernacle, constructed over seven years at the urging of riverboat captain and saloon owner Thomas Ryman after his conversion at a revival. Architect Hugh Cathcart Thompson designed it, and when Ryman died in 1904, his memorial service was held here and the hall was renamed in his honor. From 1943 to 1974, the Ryman was the home of the Grand Ole Opry, the country-music radio broadcast that made Nashville Music City. Performers including Hank Williams, Patsy Cline, Johnny Cash, and Elvis all appeared on this stage. After the Opry moved to Opryland in 1974, the Ryman sat vacant for nearly twenty years before preservationists and performers revived it; Emmylou Harris's 1991 acoustic concerts helped spark the restoration. It was listed on the National Register of Historic Places in 1971 and designated a National Historic Landmark in 2001. We are viewing the historic facade from the public sidewalk; the Ryman is an active concert venue.",
       "sources": ["https://en.wikipedia.org/wiki/Ryman_Auditorium"],
       "funFacts": [
         {
@@ -433,7 +433,7 @@
         "description": "Public sidewalk on Broadway beside the Frist Art Museum."
       },
       "geofenceRadiusM": 30,
-      "narration": "You are standing on the public sidewalk of Broadway in front of the Frist Art Museum, housed in Nashville's historic former main post office. The white marble Art Deco building was constructed in 1933 to 1934 to the designs of Marr and Holman Architects, its location near Union Station chosen for convenient mail distribution by train. When a new main post office opened near the airport in 1986, the old facility became a downtown branch, and in 1999 the City of Nashville acquired the building to create an art center. The Frist Center for the Visual Arts opened in April 2001 and was renamed the Frist Art Museum in 2018. The building is listed on the National Register of Historic Places as part of the Marr and Holman Buildings in Downtown Nashville. Today it presents rotating visual-art exhibitions and has no permanent collection, and a post office branch still operates in the basement. The city still owns the building and leases it to the museum for one dollar a year under a 99-year lease. We are viewing the Art Deco facade from the public sidewalk of Broadway; the galleries are inside. This stop recounts the documented history of the building.",
+      "narration": "You are standing on the public sidewalk of Broadway in front of the Frist Art Museum, housed in Nashville's historic former main post office. The white marble Art Deco building was constructed in 1933 to 1934 to the designs of Marr and Holman Architects, its location near Union Station chosen for convenient mail distribution by train. When a new main post office opened near the airport in 1986, the old facility became a downtown branch, and in 1999 the City of Nashville acquired the building to create an art center. The Frist Center for the Visual Arts opened in April 2001 and was renamed the Frist Art Museum in 2018. The building is listed on the National Register of Historic Places as part of the Marr and Holman Buildings in Downtown Nashville. Today it presents rotating visual-art exhibitions and has no permanent collection, and a post office branch still operates in the basement. The city still owns the building and leases it to the museum for one dollar a year under a 99-year lease. We are viewing the Art Deco facade from the public sidewalk of Broadway; the galleries are inside.",
       "sources": ["https://en.wikipedia.org/wiki/Frist_Art_Museum"],
       "funFacts": [
         {
