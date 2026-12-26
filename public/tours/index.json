@@ -30,8 +30,8 @@
       "card": {
         "hook": "The Capitol's architect sealed in its own wall, the Ryman, and Broadway's true history.",
         "stops": 8,
-        "distanceKm": 2.5,
-        "distanceMi": 1.5,
+        "distanceKm": 2.3,
+        "distanceMi": 1.4,
         "minutes": 40,
         "image": {
           "src": "card.jpg",
@@ -52,7 +52,7 @@
         "hook": "Judges who never left Old City Hall, and a theatre's dark upper house.",
         "afterDark": true,
         "stops": 10,
-        "distanceKm": 2.7,
+        "distanceKm": 2.8,
         "distanceMi": 1.7,
         "minutes": 50,
         "image": {
@@ -74,8 +74,8 @@
         "hook": "Room 441 at the Congress Plaza, and the alley Chicagoans call Death Alley.",
         "afterDark": true,
         "stops": 7,
-        "distanceKm": 2.4,
-        "distanceMi": 1.5,
+        "distanceKm": 2.2,
+        "distanceMi": 1.4,
         "minutes": 40,
         "image": {
           "src": "card.jpg",
