@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "voice": {
+    "id": "am_michael",
+    "engine": "kokoro",
+    "model": "am_michael",
+    "speed": 0.92,
+    "license": "Apache-2.0 (Kokoro-82M)"
+  },
+  "formats": [
+    "webm",
+    "m4a"
+  ],
+  "stops": {
+    "salem-common": {
+      "narration": [
+        "9929dfbf91f4395e",
+        "e82fc68e5a1670cb",
+        "87c9ce57472e8c51",
+        "6c83e91f4298f17a",
+        "a4a5e378254459b9",
+        "1b81f875c38c702d",
+        "257cf4432881ee11",
+        "ec3789762966deac",
+        "b3597637e67cc2c8",
+        "263098bb8e03c789",
+        "5aa5d969988552de",
+        "069026bc12b13eeb",
+        "3390a5c544079b81",
+        "5127ce240ddbebaf"
+      ]
+    },
+    "howard-street-cemetery": {
+      "narration": [
+        "5ba38a42c3deaaeb",
+        "a8ad250d06f76ff4",
+        "15ef06411ff31278",
+        "8fceca4ea82683be",
+        "b2e985ed85a274a7",
+        "db308aeeace1aeb9",
+        "4bebd6688f77120c",
+        "3648c3b49bcdf400",
+        "e91fcdf64ebda4ac",
+        "9a9e97b20cfebedc",
+        "fa68d89014042409",
+        "d1c083ec734bee89",
+        "b12729560246f0b6",
+        "8d11ee8db48c06fa",
+        "3555fc070cea7eff"
+      ]
+    },
+    "old-salem-jail": {
+      "narration": [
+        "340efbea0e26385d",
+        "7ca598daee577eb2",
+        "ccf98492350dae5b",
+        "cd4a419e8b6813ed",
+        "7ad6f82d3f80b286",
+        "fd0a559e715a1342",
+        "b6c36677abf5582f",
+        "0262e46eaef68587",
+        "a9fcfc49206f7fe1",
+        "776880a1a2e67020",
+        "7c8f48269c8aec6f",
+        "d7349e4efeac5d32",
+        "a35113828f897344",
+        "f03e0b649a673485",
+        "80f9936a8ee5ebda",
+        "a7712c90b2834f2a",
+        "6e0bbea01cf13a44"
+      ]
+    },
+    "site-of-1692-jail": {
+      "narration": [
+        "d9b6352e4e80c11c",
+        "d8deecf799ed4dc7",
+        "2361e18b77ac9226",
+        "d24854100b4fec63",
+        "77dc42c297203b3b",
+        "1145611bd87adedd",
+        "a9ce038bf86ebf96",
+        "a1f9c8415418ddeb",
+        "af74f57ad93b8bc8",
+        "e1e5743fcb6ac2c1",
+        "3def09afea063d70",
+        "64320245c827d5e6",
+        "2cf80e275b60a094",
+        "d1473e47abee9ff3"
+      ]
+    },
+    "witch-house": {
+      "narration": [
+        "6b9b7fab5f07dd50",
+        "61d6cda0a94f56f9",
+        "a30b1014f59c2ec1",
+        "a4d34df98d2e1eae",
+        "aac1b1b73a1bcdaf",
+        "2b8fd65291cee081",
+        "49f210e6ebbabe87",
+        "46f7bf15eebbe1b5",
+        "8747dc60642c40d1",
+        "850e9f42ed7d44e0",
+        "90e21f5f75560a7d",
+        "63491aaadd82591f",
+        "8b9a9e1703d01211",
+        "e449479a2d59122c",
+        "6d7f909c84bddafe",
+        "74de48af96c050ca"
+      ]
+    },
+    "joshua-ward-house": {
+      "narration": [
+        "09e4ae1862ae6745",
+        "1bd282c4477dc055",
+        "e5a5f8e75628e4ff",
+        "64804f1578a68ae3",
+        "383156e41fe2cda1",
+        "5bb6c228ce14a6ec",
+        "09f8667806d2a3eb",
+        "6192d2bd20cde0b6",
+        "8471be254d522bd7",
+        "bdfaa9bdd07702ad",
+        "674b710fdfe71733",
+        "47f687d11431fd27",
+        "9550a201f653856d",
+        "80676bbd477094c2",
+        "345204c0ad2015c3",
+        "58229d27c0e2e1d5"
+      ]
+    },
+    "charter-street-cemetery-and-memorial": {
+      "narration": [
+        "65d93724f6207253",
+        "953866c714a7d97e",
+        "310f42c1592bfab0",
+        "2127478f45955658",
+        "2017ede8a7fab61d",
+        "969da32f3cdc0c3d",
+        "3886bf9fcbf6ecb6",
+        "de2aa19538d884db",
+        "54f5f6f6f3130df6",
+        "29c5e7472d5d69f1",
+        "bc09e86c64883b4c",
+        "e8acb6ef45cfd513",
+        "278fb7ab790d436b",
+        "d546b7a65b82fd5e",
+        "03e81df48ad1ad2a",
+        "9b2a32eeda7889f7"
+      ]
+    },
+    "custom-house": {
+      "narration": [
+        "ea3cbec844f1de63",
+        "0125bc9e3fd0ad2e",
+        "50b8c22b7501169c",
+        "c816242732d6b53c",
+        "f04caa67c4b901d5",
+        "16567c6b594a5b8d",
+        "06541748a3610d89",
+        "890015aef6eaa62b",
+        "b0de1091765fe998",
+        "1cede97ef135dbaa",
+        "bdbc9e3afa2af17c",
+        "fd55c9f847292db3",
+        "09c7886f439a0ce7",
+        "dd42647d2ea446d7",
+        "c771ccabcdd72e8d"
+      ]
+    }
+  }
+}
