@@ -1,7 +1,7 @@
 /**
  * FAT-250: a small stand-in for how Cloudflare Pages serves dist/, used by
  * scripts/sw-upgrade-test.mjs. It reproduces the behaviours that matter to the
- * service worker, all checked against chickennuggets.win:
+ * service worker, all checked against hauntedsidewalks.com:
  *
  *  - `_redirects` rules are applied first (exact paths and `/prefix/*`).
  *  - `/x/index.html` and `/x.html` get a 308 to `/x/` and `/x` (query kept),

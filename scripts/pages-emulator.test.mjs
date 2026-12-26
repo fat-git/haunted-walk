@@ -23,7 +23,7 @@ describe('pages emulator (FAT-250)', () => {
     ])
   })
 
-  it('redirects /index.html to / with the query kept, like chickennuggets.win', () => {
+  it('redirects /index.html to / with the query kept, like hauntedsidewalks.com', () => {
     expect(resolvePagesRequest(root, '/index.html', '?__WB_REVISION__=1')).toEqual({
       status: 308,
       location: '/?__WB_REVISION__=1',

@@ -4,7 +4,7 @@
  *   npm run test:sw-upgrade -- --from <commit-or-dist> [--from ...] [--to <dist>]
  *
  * For each --from version: start a fresh browser profile, serve that build as
- * https://chickennuggets.win (Chromium's host resolver points the name at a
+ * https://hauntedsidewalks.com (Chromium's host resolver points the name at a
  * local Cloudflare Pages emulator, see pages-emulator.mjs), install its service
  * worker with two tabs open, then serve the --to build (default dist/) and
  * open every city link: `/tours/<id>/`, `/tours/<id>`, `/?city=<id>` for live
@@ -42,7 +42,10 @@ import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 import { startPagesEmulator } from './pages-emulator.mjs'
 
-const ORIGIN = 'https://chickennuggets.win'
+// The main address. Not chickennuggets.win: since #86 a worker there clears
+// its caches and unregisters itself on purpose (public/sw-retire-caches.js).
+const HOST = 'hauntedsidewalks.com'
+const ORIGIN = `https://${HOST}`
 const REPO = resolve(import.meta.dirname, '..')
 
 function parseArgs(argv) {
@@ -122,9 +125,9 @@ function makeCertificate() {
       '-out',
       join(dir, 'cert.pem'),
       '-subj',
-      '/CN=chickennuggets.win',
+      `/CN=${HOST}`,
       '-addext',
-      'subjectAltName=DNS:chickennuggets.win',
+      `subjectAltName=DNS:${HOST}`,
     ],
     { stdio: 'ignore' },
   )
@@ -214,7 +217,7 @@ async function runScenario({ chromium, emulator, fromDist, toDist, label, missin
     headless: true,
     ignoreHTTPSErrors: true,
     args: [
-      `--host-resolver-rules=MAP chickennuggets.win 127.0.0.1:${emulator.port}`,
+      `--host-resolver-rules=MAP ${HOST} 127.0.0.1:${emulator.port}`,
       '--ignore-certificate-errors',
     ],
   })
