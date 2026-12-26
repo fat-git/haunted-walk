@@ -47,10 +47,6 @@ function ErrorScreen({ message }: { message: string }) {
       </main>
       <footer className="footer">
         <p>
-          No accounts, no analytics. Your position stays on your device; map tiles come
-          from OpenStreetMap, which sees the area you view.
-        </p>
-        <p>
           Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>{' '}
           contributors, available under the Open Database License.
         </p>
@@ -75,10 +71,6 @@ function LoadingScreen() {
         </section>
       </main>
       <footer className="footer">
-        <p>
-          No accounts, no analytics. Your position stays on your device; map tiles come
-          from OpenStreetMap, which sees the area you view.
-        </p>
         <p>
           Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>{' '}
           contributors, available under the Open Database License.
@@ -504,10 +496,6 @@ function TourApp({
       </main>
 
       <footer className="footer">
-        <p>
-          No accounts, no analytics. Your position stays on your device; map tiles come
-          from OpenStreetMap, which sees the area you view.
-        </p>
         <p>
           Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>{' '}
           contributors, available under the Open Database License.
