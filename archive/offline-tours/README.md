@@ -3,6 +3,8 @@
 These four city tours were taken offline in FAT-240 (parent FAT-239) because
 their stops are far from the real landmarks and parts of their narration are
 not verifiable: `salem-ma`, `savannah-ga`, `charleston-sc`, `san-antonio`.
+`salem-ma` has since been rebuilt from scratch (FAT-241) and its old copy
+removed from here; the other three are still waiting.
 
 Nothing in this directory is built, validated, precached or deployed: Vite only
 ships `public/`, and `npm run validate:tours` / `routes:check` only read
