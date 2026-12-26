@@ -85,11 +85,6 @@ export function SafetyNotice({ isOpen, onDismiss, onStartTour }: SafetyNoticePro
           </p>
 
           <p>
-            <strong>Your location stays on your device.</strong> No accounts, no ads, no
-            cookies. We count anonymous page visits with Cloudflare Web Analytics.
-          </p>
-
-          <p>
             <strong>Screen stays awake.</strong> The app requests a wake lock so GPS keeps
             running. Your screen won't dim during the tour.
           </p>
