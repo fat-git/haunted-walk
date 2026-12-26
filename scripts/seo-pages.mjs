@@ -23,7 +23,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 
 /** The one production origin. Share/OG URLs must be absolute. */
-export const SITE_ORIGIN = 'https://chickennuggets.win'
+export const SITE_ORIGIN = 'https://hauntedsidewalks.com'
 export const SITE_NAME = 'Haunted Walk'
 
 /** Share images are 1200x630 JPEGs committed under public/og/. */

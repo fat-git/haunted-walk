@@ -241,7 +241,7 @@ export default defineConfig({
             // city is opened, then served from cache so that city loads
             // offline afterwards. Only opened cities are ever stored.
             urlPattern: ({ url }: { url: URL }) =>
-              url.origin === 'https://chickennuggets.win' &&
+              url.origin === 'https://hauntedsidewalks.com' &&
               url.pathname.includes('/tours/') &&
               (url.pathname.endsWith('.json') || url.pathname.endsWith('.geojson')),
             handler: 'CacheFirst',
@@ -258,7 +258,7 @@ export default defineConfig({
             // Stop images and the start-screen city card photos (FAT-214):
             // same-origin and within the app base only.
             urlPattern: ({ url }: { url: URL }) =>
-              url.origin === 'https://chickennuggets.win' &&
+              url.origin === 'https://hauntedsidewalks.com' &&
               url.pathname.includes('/tours/') &&
               /\.(jpg|jpeg|png|webp)$/i.test(url.pathname),
             handler: 'CacheFirst',
@@ -279,7 +279,7 @@ export default defineConfig({
             // answer Range requests; partial (206) network responses are not
             // stored. ~200-300 files per city, so this keeps a few cities.
             urlPattern: ({ url }: { url: URL }) =>
-              url.origin === 'https://chickennuggets.win' &&
+              url.origin === 'https://hauntedsidewalks.com' &&
               url.pathname.includes('/tours/') &&
               /\.(webm|m4a)$/i.test(url.pathname),
             handler: 'CacheFirst',

@@ -15,7 +15,7 @@ import {
   TOUR_IMAGES_CACHE,
 } from './sw-caches.mjs'
 
-const ORIGIN = 'https://chickennuggets.win'
+const ORIGIN = 'https://hauntedsidewalks.com'
 const BASE = '/'
 
 // [description, url, cache expected to claim it (or null for no runtime cache)]
