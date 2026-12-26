@@ -17,7 +17,7 @@ import {
 const payload = {
   title: 'Haunted Walk: Salem',
   text: 'I walked all 9 stops of Salem.',
-  url: 'https://chickennuggets.win/tours/salem-ma/',
+  url: 'https://hauntedsidewalks.com/tours/salem-ma/',
 }
 
 function abortError() {
@@ -28,8 +28,8 @@ function abortError() {
 
 describe('cityShareUrl', () => {
   it('points at the pre-rendered city page so previews use its card', () => {
-    expect(cityShareUrl('salem-ma', 'https://chickennuggets.win', '/')).toBe(
-      'https://chickennuggets.win/tours/salem-ma/',
+    expect(cityShareUrl('salem-ma', 'https://hauntedsidewalks.com', '/')).toBe(
+      'https://hauntedsidewalks.com/tours/salem-ma/',
     )
   })
 

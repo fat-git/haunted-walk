@@ -317,7 +317,7 @@ describe('checkServiceWorker basics', () => {
   })
 })
 
-const ORIGIN = 'https://chickennuggets.win'
+const ORIGIN = 'https://hauntedsidewalks.com'
 
 function seoPage(path, extraHead = '') {
   const csp = `<meta http-equiv="Content-Security-Policy" content="${VALID_CSP}">`
