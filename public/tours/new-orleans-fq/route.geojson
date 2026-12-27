@@ -38,7 +38,7 @@
           [-90.0674665, 29.9598032],
           [-90.0670836, 29.9602283],
           [-90.0666748, 29.9606909],
-          [-90.06715, 29.96094],
+          [-90.06713, 29.960963],
           [-90.0666748, 29.9606909],
           [-90.0658111, 29.9601074],
           [-90.0657717, 29.9600819],
@@ -53,20 +53,20 @@
           [-90.0625594, 29.960443],
           [-90.0618635, 29.9612171],
           [-90.0611689, 29.9619897],
-          [-90.06121, 29.96186],
+          [-90.061252, 29.961889],
           [-90.0611689, 29.9619897],
           [-90.0618635, 29.9612171],
           [-90.0625594, 29.960443],
           [-90.0626297, 29.9604912],
           [-90.0627257, 29.9605571],
           [-90.0634548, 29.9610575],
-          [-90.06358, 29.96103],
+          [-90.06356, 29.961016],
           [-90.0634548, 29.9610575],
           [-90.0627257, 29.9605571],
           [-90.0626297, 29.9604912],
           [-90.0625594, 29.960443],
-          [-90.0632766, 29.9596451],
-          [-90.06318, 29.95989],
+          [-90.062935, 29.960067],
+          [-90.0625594, 29.960443],
           [-90.0632766, 29.9596451],
           [-90.0639742, 29.9588693],
           [-90.0642705, 29.9585397],
@@ -107,7 +107,7 @@
           [-90.0654657, 29.9572103],
           [-90.0655107, 29.9572406],
           [-90.0663576, 29.9578122],
-          [-90.06628, 29.95782],
+          [-90.06633, 29.957913],
           [-90.0663576, 29.9578122],
           [-90.0670708, 29.957019],
           [-90.0662279, 29.9564501],
@@ -138,7 +138,7 @@
           [-90.0684413, 29.955422],
           [-90.0684651, 29.9554298],
           [-90.0684993, 29.9554136],
-          [-90.06848, 29.95537]
+          [-90.068516, 29.955394]
         ]
       },
       "properties": {
@@ -177,30 +177,30 @@
       {
         "from": "marie-laveau-house-site",
         "to": "lalaurie-mansion",
-        "instruction": "Head southeast on Saint Ann Street, then turn right onto the sidewalk, then turn right onto Bourbon Street, then turn left onto the sidewalk to LaLaurie Mansion (838 m).",
-        "distanceM": 838,
-        "durationS": 645
+        "instruction": "Head southeast on Saint Ann Street, then turn right onto the sidewalk, then turn right onto Bourbon Street, then turn left onto the sidewalk to LaLaurie Mansion (836 m).",
+        "distanceM": 836,
+        "durationS": 643
       },
       {
         "from": "lalaurie-mansion",
         "to": "lafittes-blacksmith-shop",
-        "instruction": "Head southwest on Royal Street, then turn left onto Saint Philip Street to Lafitte's Blacksmith Shop (355 m).",
-        "distanceM": 355,
-        "durationS": 273
+        "instruction": "Head southwest on Royal Street, then turn left onto Saint Philip Street to Lafitte's Blacksmith Shop (353 m).",
+        "distanceM": 353,
+        "durationS": 272
       },
       {
         "from": "lafittes-blacksmith-shop",
         "to": "andrew-jackson-hotel",
-        "instruction": "Head southeast on Saint Philip Street, then turn left onto Royal Street to The Andrew Jackson Hotel (264 m).",
-        "distanceM": 264,
-        "durationS": 203
+        "instruction": "Head southeast on Saint Philip Street to The Andrew Jackson Hotel (176 m).",
+        "distanceM": 176,
+        "durationS": 135
       },
       {
         "from": "andrew-jackson-hotel",
         "to": "pirates-alley",
-        "instruction": "Head southwest on Royal Street, then turn right onto Pirate Alley to Pirate's Alley (275 m).",
-        "distanceM": 275,
-        "durationS": 212
+        "instruction": "Head southwest on Royal Street, then turn right onto Pirate Alley to Pirate's Alley (414 m).",
+        "distanceM": 414,
+        "durationS": 318
       },
       {
         "from": "pirates-alley",
@@ -212,23 +212,23 @@
       {
         "from": "napoleon-house",
         "to": "french-opera-house-site",
-        "instruction": "Head northeast on the sidewalk, then continue on Chartres Street, then turn right onto the sidewalk, then turn right onto Toulouse Street to The French Opera House Site (327 m).",
-        "distanceM": 327,
-        "durationS": 252
+        "instruction": "Head northeast on the sidewalk, then continue on Chartres Street, then turn right onto the sidewalk, then turn right onto Toulouse Street to The French Opera House Site (331 m).",
+        "distanceM": 331,
+        "durationS": 255
       },
       {
         "from": "french-opera-house-site",
         "to": "rising-sun-hotel-site",
-        "instruction": "Head southwest on Bourbon Street, then turn right onto Saint Louis Street, then turn left onto the sidewalk, then turn left onto Royal Street to The Rising Sun Hotel Site (546 m).",
-        "distanceM": 546,
-        "durationS": 420
+        "instruction": "Head southwest on Bourbon Street, then turn right onto Saint Louis Street, then turn left onto the sidewalk, then turn left onto Royal Street to The Rising Sun Hotel Site (550 m).",
+        "distanceM": 550,
+        "durationS": 423
       },
       {
         "from": "rising-sun-hotel-site",
         "to": "old-absinthe-house",
-        "instruction": "Head northwest on Conti Street, then turn right onto the sidewalk, then turn right onto Chartres Street, then turn left onto Bienville Street to The Old Absinthe House (444 m).",
-        "distanceM": 444,
-        "durationS": 342
+        "instruction": "Head northwest on Conti Street, then turn right onto the sidewalk, then turn right onto Chartres Street, then turn left onto Bienville Street to The Old Absinthe House (441 m).",
+        "distanceM": 441,
+        "durationS": 339
       }
     ]
   }
