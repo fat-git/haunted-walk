@@ -128,7 +128,28 @@
           "caption": "Pennsylvania Hall (Old Dorm)"
         }
       }
+    },
+    {
+      "id": "washington-dc-georgetown",
+      "name": "Georgetown Ghosts",
+      "defaultTour": "washington-dc-georgetown-ghosts",
+      "description": "A self-guided walking tour of Georgetown's documented history and the ghost legends attached to it, staying on public sidewalks.",
+      "card": {
+        "hook": "Ten stops through Georgetown's history and legends, all on public sidewalks.",
+        "afterDark": false,
+        "stops": 10,
+        "distanceKm": 3.8,
+        "distanceMi": 2.4,
+        "minutes": 60,
+        "image": {
+          "src": "card.jpg",
+          "alt": "Old Stone House on M Street NW, the oldest structure still standing in Washington DC",
+          "credit": "APK",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Stone_House_-_Washington%2C_D.C.jpg"
+        }
+      }
     }
   ],
-  "offline": ["savannah-ga", "charleston-sc", "san-antonio", "washington-dc-georgetown"]
+  "offline": ["savannah-ga", "charleston-sc", "san-antonio"]
 }
