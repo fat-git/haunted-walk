@@ -6,7 +6,7 @@
  * RETIRED_CACHES. public/sw-retire-caches.js deletes the retired caches when
  * the new service worker activates; check:dist fails if the two lists drift.
  */
-export const TOUR_DATA_CACHE = 'tour-data-v3'
+export const TOUR_DATA_CACHE = 'tour-data-v4'
 export const TOUR_IMAGES_CACHE = 'tour-images-v3'
 export const OSM_TILES_CACHE = 'osm-tiles'
 /** FAT-227 pre-recorded narration, cached per opened city. */
@@ -17,6 +17,8 @@ export const RETIRED_CACHES = [
   // FAT-246: Georgetown and Gettysburg taken offline.
   'tour-data-v2',
   'tour-images-v2',
+  // FAT-266: Georgetown rebuilt; drop any copy of the old tour cached while #100 had it live.
+  'tour-data-v3',
 ]
 export const RETIRE_SCRIPT = 'sw-retire-caches.js'
 
