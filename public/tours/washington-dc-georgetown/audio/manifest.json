@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "voice": {
+    "id": "am_michael",
+    "engine": "kokoro",
+    "model": "am_michael",
+    "speed": 0.92,
+    "license": "Apache-2.0 (Kokoro-82M)"
+  },
+  "formats": [
+    "webm",
+    "m4a"
+  ],
+  "stops": {
+    "healy-hall": {
+      "narration": [
+        "6ba2f30ff333f248",
+        "eac70de12e1f21b4",
+        "a446c6ad30bd1c64",
+        "8d9805210d19b134",
+        "41344c2b0fc8144a",
+        "8e0bab9432a610fb",
+        "0f3f3a700fbf0376",
+        "3b1861e6873f71fa",
+        "91dadb9678de2427",
+        "494b762cd0262625",
+        "8641b75716952610",
+        "10d21c48dc6ec5a9",
+        "d4200b0f49c1022d",
+        "38a4f59c1e354b3f",
+        "7880d5fa11556163",
+        "1f752e0a68965479",
+        "a2c8356ca6336c77"
+      ]
+    },
+    "volta-bureau": {
+      "narration": [
+        "ee773c2f4232ccb3",
+        "8c446c8b54c7995d",
+        "0eaf55d4f4cbf3c2",
+        "9e800b85fc484dec",
+        "8aeba7613856f809",
+        "bdce94a756b129e1",
+        "60a252532b805c76",
+        "5d1b887a515f25bc",
+        "4f6dd58e118c16c8",
+        "74e8654705107fe7",
+        "51bed205155eaca5"
+      ]
+    },
+    "exorcist-steps": {
+      "narration": [
+        "e37efccbed1a21bb",
+        "dea5df1c84320f38",
+        "708e202351b2d76e",
+        "ce1dfa6307de75a4",
+        "c0cff01cb8993aea",
+        "2a977eb885cae6af",
+        "6f92e39cde6eab56",
+        "419d7ac24fc3cbd7",
+        "d8f144b796d43d08",
+        "1c8aacd35c616d4b",
+        "726843fdabd5aee9",
+        "174d4fc539da4e87",
+        "a5db52b477717a72"
+      ]
+    },
+    "halcyon-house": {
+      "narration": [
+        "ed18115961a01cb3",
+        "216b5c95bab4bb45",
+        "8de750db6bb4f4d0",
+        "8c7df6419112dbae",
+        "1814f50ba786f926",
+        "8ae34919d0c1e632",
+        "516f782cd25fcd58",
+        "081ffc0b954814d0",
+        "4c232282d108f74a",
+        "9344ef3fe025a403",
+        "d365f62c3d7bee5b",
+        "22bc57528105101a",
+        "13046fba089efec3",
+        "0b08b28a9402d2ff",
+        "feb8f79bc6f470b6",
+        "f4c38d05c3458af3",
+        "0db44e624ab43f97",
+        "74a185f249d272c8"
+      ]
+    },
+    "forrest-marbury-house": {
+      "narration": [
+        "f9ec7ba714663915",
+        "d2fe0c149f802014",
+        "6715d100ef015b1e",
+        "f106108e6f18ae4d",
+        "ee206b7dd3e7a3ae",
+        "ed396d63ba6ad335",
+        "5cabdab4ec9472b8",
+        "4b0af87854f51927",
+        "6fbed75fc33a4bc0",
+        "aaf997e9f2db5b95",
+        "a53dd2c66366ea93"
+      ]
+    },
+    "c-and-o-canal": {
+      "narration": [
+        "80c0de8804d96753",
+        "6f3ce22b97e78b4c",
+        "edd25c99641af01d",
+        "8c681b1b974e683f",
+        "75beb7d73a4d5bb9",
+        "8e894df5e6f8c89b",
+        "d8ecb90ce6a5f70d",
+        "f2a511aef6c884e6",
+        "a39109b1aee1fc06",
+        "bf78238e880301d6",
+        "f3783482dcf5caeb",
+        "78026ad52de416e5",
+        "0772fb791dce6d14"
+      ]
+    },
+    "old-stone-house": {
+      "narration": [
+        "d72e2aa50d7b2eab",
+        "d8a8614ae534729f",
+        "34c33fb6d1c5b118",
+        "8a6a0474f59ce150",
+        "6833e880d406ca44",
+        "a0c546b73bf5e807",
+        "0c5836796c037487",
+        "0e3e46f2b836ba5c",
+        "539db5f8f94789d5",
+        "a0e326e59e389adc",
+        "57c57aff22752657",
+        "abad6627ed789fc9",
+        "eabf59c7d2fb1273",
+        "7575f36df1a7dbd5",
+        "633e130c23c4f9ea"
+      ]
+    },
+    "m-street-bridge": {
+      "narration": [
+        "4dbc819f96e276ca",
+        "761265c0ce97560f",
+        "9afda527416d25d7",
+        "dbd74dfd964186ac",
+        "13cb6e099da71cf9",
+        "6ac723000fbadbf0",
+        "b8d40fb130dea4fc",
+        "68080b3862c4f683",
+        "59ff0c8af0c6946f",
+        "0a51ca9c7c4a0e97",
+        "e683bba7dd0dccf2",
+        "330ae1b421f5c19f",
+        "4cd9f121487311df",
+        "4752e49903b3c9e2"
+      ]
+    },
+    "mount-zion-church": {
+      "narration": [
+        "972a8f5bb3c3c38c",
+        "3ef787dc6535fe7e",
+        "8a32500fd9395827",
+        "359d32937f5b3135",
+        "072ef5d22266587d",
+        "92bbb2bd6a809cf5",
+        "903401289c161bb5",
+        "c955e900ab6c577d",
+        "727f2801a8a20c2d",
+        "58bfbb19acd336ff",
+        "217945ca1e92ddf2",
+        "7536f20486e9eae0",
+        "3fa9fa41f1b79f6a",
+        "f9ce73a3e3a37047"
+      ]
+    },
+    "dumbarton-house": {
+      "narration": [
+        "06e81c94cb567679",
+        "0661601c5f21ddcb",
+        "8acc00839453f96f",
+        "922ea88ca7627f4a",
+        "794b8477f7956541",
+        "101eedde2698ba63",
+        "04351b51b16835af",
+        "7db4963b846b5209",
+        "0aaa46f245f7eec3",
+        "b5f10098361f8396",
+        "ac02b173431646f2",
+        "63e24045b34b71d7"
+      ]
+    },
+    "oak-hill-cemetery": {
+      "narration": [
+        "ea98a774315db0fe",
+        "02498fc877d00ccf",
+        "521947fdc93ced1c",
+        "96a3549fe586cffc",
+        "002f6a0ab447e5a0",
+        "0049bba4a4dbc818",
+        "1587317f83e239ed",
+        "a0d833c5b65a9cd8",
+        "3044e19b3e9b8b2a",
+        "9103799d5e0775d1",
+        "f093d8725448d14a",
+        "35aec6e7a8a84d4a",
+        "4b51c10fed411b4c",
+        "5b7fb8435fc69b11",
+        "0f99dbf1c91bbbbe"
+      ]
+    }
+  }
+}
