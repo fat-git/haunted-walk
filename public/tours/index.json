@@ -107,10 +107,31 @@
           "caption": "The Witch House (Jonathan Corwin House)"
         }
       }
+    },
+    {
+      "id": "savannah-ga",
+      "name": "Savannah",
+      "defaultTour": "savannah-ga-squares",
+      "description": "A self-guided evening walk through Savannah's Historic District, from Wright Square to Forsyth Park, with the documented history first and every ghost story labelled as a story.",
+      "card": {
+        "hook": "Sherman's Christmas gift, the Midnight house, and which ghost stories are only legend.",
+        "afterDark": true,
+        "stops": 8,
+        "distanceKm": 2,
+        "distanceMi": 1.2,
+        "minutes": 40,
+        "image": {
+          "src": "card.jpg",
+          "alt": "White cast-iron Forsyth Park fountain spraying water, framed by live oaks hung with Spanish moss in low golden light",
+          "credit": "Derrick Gaines",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Fountain_at_Forsyth.jpg",
+          "caption": "Forsyth Park Fountain"
+        }
+      }
     }
   ],
   "offline": [
-    "savannah-ga",
     "charleston-sc",
     "san-antonio",
     "washington-dc-georgetown",

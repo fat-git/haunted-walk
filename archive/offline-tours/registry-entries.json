@@ -1,27 +1,5 @@
 [
   {
-    "id": "savannah-ga",
-    "name": "Savannah Ghosts",
-    "defaultTour": "savannah-ga-ghosts",
-    "description": "A self-guided evening walk through the documented history and ghost legends of Savannah's Historic District.",
-    "card": {
-      "hook": "Moss-hung squares, the Mercer-Williams House and a cemetery older than the nation.",
-      "afterDark": true,
-      "stops": 9,
-      "distanceKm": 1.5,
-      "distanceMi": 0.9,
-      "minutes": 30,
-      "image": {
-        "src": "card.jpg",
-        "alt": "White cast-iron Forsyth Park fountain spraying water, framed by live oaks hung with Spanish moss in low golden light",
-        "credit": "Derrick Gaines",
-        "license": "CC-BY-SA-4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Fountain_at_Forsyth.jpg",
-        "caption": "Forsyth Park Fountain"
-      }
-    }
-  },
-  {
     "id": "charleston-sc",
     "name": "Charleston Ghosts",
     "defaultTour": "charleston-sc-ghosts",

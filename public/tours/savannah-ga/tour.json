@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "id": "savannah-ga-squares",
+  "city": "savannah-ga",
+  "name": "Savannah's Squares: History and Ghost Stories",
+  "description": "A self-guided evening walk through Savannah's Historic District, from Wright Square to Forsyth Park, with the documented history first and every ghost story labelled as a story.",
+  "stops": [
+    {
+      "id": "wright-square",
+      "name": "Wright Square",
+      "lat": 32.07796,
+      "lon": -81.09234,
+      "address": "Wright Square, Bull Street between State and York Streets, Savannah, GA 31401",
+      "viewpoint": {
+        "lat": 32.077692,
+        "lon": -81.091935,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of Bull Street, across from the southeast corner of Wright Square and the Tomochichi boulder."
+      },
+      "geofenceRadiusM": 75,
+      "legendLabel": "Legend",
+      "narration": "Welcome to Savannah. You are on the Bull Street sidewalk across from the southeast corner of Wright Square. At every stop the documented history comes first, and any ghost story is named as a story. Wright Square was laid out in 1733 as one of the first four squares. It was first called Percival Square, for John Percival, Earl of Egmont, generally regarded as the man who gave the colony of Georgia its name, and in 1763 it was renamed for James Wright, the third and final royal governor of Georgia. Tomochichi, leader of the Yamacraw, went to England with James Oglethorpe a year after the colonists arrived. He died in October 1739, and Oglethorpe ordered him buried with military honors in the center of this square, serving himself as one of the six pallbearers. A pyramid of stone marked the grave; it has long since disappeared. The monument in the center today, completed in 1883, honors William Washington Gordon, founder of the Central of Georgia Railway and grandfather of Girl Scouts founder Juliette Gordon Low. The granite boulder at this corner was dedicated in 1899. Its plate calls Tomochichi the mico of the Yamacraws, the companion of Oglethorpe, and the ally of the colony of Georgia. The square's best-known ghost story starts with a real record. In 1735 Alice Riley, an indentured servant, was hanged in Savannah for the murder of her master, Will Wise. She is believed to be the first person legally executed in colonial Georgia. Ghost tour companies say she was hanged here, in what they call the Hanging Square, and that her ghost now follows pregnant women and mothers with infants. The historical sources we read name only Savannah, not this square, so treat that part as legend.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wright_Square",
+        "https://www.georgiaencyclopedia.org/articles/history-archaeology/tomochichi-ca-1644-1739/",
+        "https://en.wikipedia.org/wiki/Tomochichi",
+        "https://en.wikipedia.org/wiki/William_Washington_Gordon_Monument",
+        "https://digitalcommons.law.uga.edu/fac_pm/134/",
+        "https://gdc.georgia.gov/document/document/history-executions/download",
+        "https://ghostcitytours.com/savannah/alice-riley/",
+        "https://ghostcitytours.com/savannah/haunted-savannah/haunted-savannah-squares/wright-square/"
+      ],
+      "funFacts": [
+        {
+          "text": "William Washington Gordon is the only native Savannahian honored with a monument in one of the city's squares.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Wright_Square"
+        },
+        {
+          "text": "Ghost tour lore says Spanish moss won't grow on one side of the square's live oaks because of Alice Riley's curse. It is a story, not a record.",
+          "kind": "legend",
+          "sourceUrl": "https://ghostcitytours.com/savannah/alice-riley/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Who served as a pallbearer at Tomochichi's funeral in this square?",
+          "options": ["George Whitefield", "James Oglethorpe", "James Wright"],
+          "answerIndex": 1,
+          "explanation": "Tomochichi was given a public funeral, with Oglethorpe serving as one of the six pallbearers."
+        }
+      ]
+    },
+    {
+      "id": "owens-thomas-house",
+      "name": "Owens–Thomas House",
+      "lat": 32.07738,
+      "lon": -81.0894,
+      "address": "124 Abercorn Street, Savannah, GA 31401",
+      "viewpoint": {
+        "lat": 32.07738,
+        "lon": -81.0897,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east edge of Oglethorpe Square, across Abercorn Street from the house."
+      },
+      "geofenceRadiusM": 55,
+      "narration": "Across Abercorn Street, at the northeast corner of Oglethorpe Square, stands the Owens–Thomas House. An inscription found on its foundation reads: began house 1816, finished June 1819. It was built for Richard Richardson, a shipping merchant, domestic slave trader and bank president, to designs by the architect William Jay, who arrived in Savannah in 1817 to supervise construction. Architectural historians have called it one of the most beautiful English Regency homes in America. Telfair Museums, which runs it, says the cast-iron balcony on its south side, shipped from England in pieces, is the first large-scale structural use of cast iron in American architecture. Cisterns in the attic and basement fed flush toilets that were among the earliest in the country. After the Panic of 1819, a yellow fever epidemic, a fire that destroyed half the city, and the deaths of his wife Frances and two of their children, he sold. By 1824 the Bank of the United States held the title and rented it to Mary Maxwell, a widow who ran it as a boarding house. In March 1825 the Marquis de Lafayette stayed here as her guest, and addressed a large crowd from the house, once in English and once in French. In 1830 the lawyer and enslaver George Welshman Owens bought it at auction for ten thousand dollars. He lived here with his family and up to fourteen enslaved people, who lived and worked in the two-story quarters behind the house. Those quarters are one of the best-preserved urban slave quarters in the South, and their ceilings keep traces of haint blue paint, a color believed in African traditions to ward away evil spirits. Owens's granddaughter Margaret Thomas left the house to the Telfair Academy in 1951, and it opened as a museum in 1954.",
+      "sources": [
+        "https://www.telfair.org/article/the-history-of-the-owens-thomas-house/",
+        "https://www.telfair.org/visit/owens-thomas/",
+        "https://npgallery.nps.gov/GetAsset/4fdc246d-a940-4ae8-a4d9-9eb798b7bbe1",
+        "https://sah-archipedia.org/buildings/GA-01-SA04",
+        "https://en.wikipedia.org/wiki/Owens%E2%80%93Thomas_House"
+      ],
+      "funFacts": [
+        {
+          "text": "The dining room window is fitted with pale amber glass, which the National Register nomination calls an early indirect-lighting device.",
+          "kind": "fact",
+          "sourceUrl": "https://npgallery.nps.gov/GetAsset/4fdc246d-a940-4ae8-a4d9-9eb798b7bbe1"
+        },
+        {
+          "text": "Inside, a gently curved walkway bridges the stair well from front to back.",
+          "kind": "fact",
+          "sourceUrl": "https://npgallery.nps.gov/GetAsset/4fdc246d-a940-4ae8-a4d9-9eb798b7bbe1"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "In what two languages did Lafayette address the crowd here in 1825?",
+          "options": ["English and French", "French and Latin", "English and German"],
+          "answerIndex": 0,
+          "explanation": "Telfair Museums says the Marquis addressed a large crowd from the house, once in English and once in French."
+        }
+      ]
+    },
+    {
+      "id": "colonial-park-cemetery",
+      "name": "Colonial Park Cemetery",
+      "lat": 32.07605,
+      "lon": -81.09045,
+      "address": "Oglethorpe Avenue at Abercorn Street, Savannah, GA 31401",
+      "viewpoint": {
+        "lat": 32.07584,
+        "lon": -81.090562,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of Abercorn Street beside the cemetery wall, just south of the corner gate at Oglethorpe Avenue."
+      },
+      "geofenceRadiusM": 50,
+      "legendLabel": "Legend",
+      "narration": "You are on the Abercorn Street sidewalk beside the wall of Colonial Park Cemetery, just south of the corner gate at Oglethorpe Avenue. The City of Savannah says the cemetery was established in 1750 and served as the city's main public burial ground until 1853. It covers about six acres and holds over nine thousand graves. It began as the burial ground of Christ Church, the town's Church of England parish, and in 1789 it became a cemetery for Savannahians of all denominations. It closed to new burials in 1853, when Laurel Grove Cemetery replaced it, and became a city park in 1896. More than seven hundred victims of the 1820 yellow fever epidemic are buried here. So, it is believed, is Button Gwinnett, a signer of the Declaration of Independence, though historians disagree whether his monument marks his actual grave. In May 1777 Gwinnett fought a duel with Lachlan McIntosh. They exchanged pistol shots at twelve paces and both were wounded; Gwinnett died three days later. McIntosh was tried and acquitted, and he is buried here too. After Union troops occupied Savannah in December 1864, several hundred soldiers camped in the graveyard. They are said to have damaged headstones and altered some dates and ages, although one local guide notes there is little direct evidence. Now the story. Tour guides describe this as one of the most haunted places in the city. The most famous tale is of Rene Rondolier, a man almost seven feet tall who, the story goes, murdered two girls inside the cemetery and was hanged in a nearby square, and whose shadow is still reported among the stones. It is only a story. Ghost City Tours, which tells it, says the character has not been found in historical records.",
+      "sources": [
+        "https://www.savannahga.gov/879/Colonial-Park-Cemetery",
+        "https://en.wikipedia.org/wiki/Colonial_Park_Cemetery",
+        "https://sah-archipedia.org/buildings/GA-02-6.21",
+        "https://en.wikipedia.org/wiki/Button_Gwinnett",
+        "https://theclio.com/entry/26422",
+        "https://gosouthsavannah.com/historic-district-and-city/cemeteries/colonial-park-cemetery.html",
+        "https://ghostcitytours.com/savannah/haunted-savannah/colonial-park-cemetery/",
+        "https://www.trolleytours.com/savannah/haunted-colonial-park-cemetery"
+      ],
+      "funFacts": [
+        {
+          "text": "Because it closed to burials in 1853, eight years before the Civil War began, no Confederate soldiers are buried here.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Colonial_Park_Cemetery"
+        },
+        {
+          "text": "General Nathanael Greene's remains lay in a vault here from 1786 until 1901, when they were moved to Johnson Square.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Colonial_Park_Cemetery"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "How did Button Gwinnett die in 1777?",
+          "options": [
+            "Of yellow fever",
+            "Of wounds from a duel",
+            "In the Siege of Savannah"
+          ],
+          "answerIndex": 1,
+          "explanation": "Gwinnett and Lachlan McIntosh exchanged pistol shots at twelve paces; Gwinnett died of his wounds three days later."
+        }
+      ]
+    },
+    {
+      "id": "andrew-low-house",
+      "name": "Andrew Low House",
+      "lat": 32.07302,
+      "lon": -81.09246,
+      "address": "329 Abercorn Street, Savannah, GA 31401",
+      "viewpoint": {
+        "lat": 32.07302,
+        "lon": -81.092106,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the west edge of Lafayette Square, across Abercorn Street from the house."
+      },
+      "geofenceRadiusM": 55,
+      "narration": "Across Abercorn Street, facing Lafayette Square, is the Andrew Low House. It was built in 1848 and 1849 for Andrew Low, a wealthy cotton factor, which was the term for a middleman or broker. The designer was the New York architect John S. Norris, who also designed the U.S. Custom House in Savannah. Low came to Savannah as a young man to work for his uncle. When the uncle died in 1849, Low inherited a thriving shipping and cotton factoring business, with offices in Liverpool as well as Savannah, and was soon one of the city's richest men. A city jail built around 1800 had stood on part of this lot. The museum says that fact has surfaced more than a few ghost stories. The novelist William Makepeace Thackeray stayed here twice, in 1853 and 1856, during lecture tours, and wrote that these were the most comfortable quarters he had ever had in the United States. In 1870 Robert E. Lee visited Savannah; a reception in his honor was held in the double parlor, and he stayed in a second-floor bedroom. Andrew Low owned enslaved men and women, and the museum includes that in the story it tells. In 1905 William Mackay Low died and left all his property to his British mistress. His widow, Juliette Gordon Low, fought a long court battle and was granted this Savannah house. On March 12, 1912, in Savannah, she gathered girls to register for the first two troops of American Girl Guides, renamed the Girl Scouts by 1913. Their first headquarters was the carriage house behind this house. The museum says she died here on January 17, 1927. A year later the Colonial Dames of America in the State of Georgia bought the house, and they still govern the museum.",
+      "sources": [
+        "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000276_text",
+        "https://www.andrewlowhouse.com/explore/the-home/",
+        "https://www.andrewlowhouse.com/about-us/museum-history-and-governance/",
+        "https://www.andrewlowhouse.com/about-us/girl-scout-connection/",
+        "https://www.andrewlowhouse.com/explore/historical-figures/",
+        "https://en.wikipedia.org/wiki/Andrew_Low_House",
+        "https://en.wikipedia.org/wiki/Juliette_Gordon_Low"
+      ],
+      "funFacts": [
+        {
+          "text": "A pair of recumbent lions greets visitors on the sandstone steps.",
+          "kind": "fact",
+          "sourceUrl": "https://www.andrewlowhouse.com/explore/the-home/"
+        },
+        {
+          "text": "Ogden Nash's family rented the house from 1908 to 1913, and he later wrote a poem about \"Mrs Low's House\".",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Juliette_Gordon_Low"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which English novelist stayed in this house twice?",
+          "options": [
+            "Charles Dickens",
+            "William Makepeace Thackeray",
+            "Anthony Trollope"
+          ],
+          "answerIndex": 1,
+          "explanation": "Thackeray stayed here in 1853 and 1856 during lecture tours, visiting fellow Briton Andrew Low."
+        }
+      ]
+    },
+    {
+      "id": "sorrel-weed-house",
+      "name": "Sorrel-Weed House",
+      "lat": 32.07412,
+      "lon": -81.09405,
+      "address": "6 West Harris Street, Savannah, GA 31401",
+      "viewpoint": {
+        "lat": 32.074006,
+        "lon": -81.094086,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the north side of West Harris Street at Bull Street, in front of the house."
+      },
+      "geofenceRadiusM": 35,
+      "legendLabel": "Legend",
+      "narration": "You are in front of the Sorrel-Weed House, the oldest building on Madison Square. The state historical marker says it was completed in 1840 from the plans of Charles B. Cluskey, an Irish-born architect, for Francis Sorrel, a shipping merchant who as a child was saved by an enslaved man from the massacre of the white colonists in St. Domingo. Its Mediterranean villa style reflects his French background. In 1954 it was one of the first two homes in Georgia made a State Landmark. Sorrel enslaved between three and eleven people each year throughout his life. Robert E. Lee, a friend since the early 1830s, visited in late 1861 and early 1862, and again in 1870. Sorrel's son Gilbert Moxley Sorrel became a brigadier general at twenty-six, and critics have called him the best staff officer in the Confederate service. The businessman Henry D. Weed agreed to buy the house in 1859, took possession in 1862, and his family kept it until 1914. Now the legend, told on the evening ghost tours inside the house. The way the story goes, Francis Sorrel had an affair with an enslaved woman in his household, called Molly. His wife Matilda jumped from the balcony, and Molly is said to have been found hanged. The historian Tiya Miles says the affair cannot be verified and the story seems in large part myth, and no historical records associated with the Sorrel family mention an enslaved woman named Molly. Matilda Sorrel did die in 1860 after falling or jumping from a window, and a guide at the house told WTOC that records place her death next door, at 12 West Harris Street. Archaeologists who dug a depression in the carriage-house floor found a trash pit, not a grave.",
+      "sources": [
+        "https://www.georgiahistory.com/ghmi_marker_updated/old-sorrel-weed-house/",
+        "https://en.wikipedia.org/wiki/Sorrel-Weed_House",
+        "https://en.wikipedia.org/wiki/Charles_B._Cluskey",
+        "https://en.wikipedia.org/wiki/Gilbert_Moxley_Sorrel",
+        "https://en.wikipedia.org/wiki/Madison_Square_(Savannah,_Georgia)",
+        "https://www.wpr.org/shows/to-the-best-of-our-knowledge/uncovering-the-buried-history-of-savannahs-ghost-tours",
+        "https://www.wtoc.com/2026/10/29/halloween-spooktacular-sorrel-weed-house/"
+      ],
+      "funFacts": [
+        {
+          "text": "The opening scene of the 1994 film Forrest Gump was filmed from the rooftop of this house.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Sorrel-Weed_House"
+        },
+        {
+          "text": "In January 1940 the house was the first exhibit of the Society for the Preservation of Savannah Landmarks, later the Historic Savannah Foundation.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Sorrel-Weed_House"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What did archaeologists find under the carriage-house floor?",
+          "options": ["A grave", "A trash pit", "A tunnel"],
+          "answerIndex": 1,
+          "explanation": "Excavations found that the depression in the floor was created by a trash pit, debunking the belief that someone was buried there."
+        }
+      ]
+    },
+    {
+      "id": "green-meldrim-house",
+      "name": "Green–Meldrim House",
+      "lat": 32.07389,
+      "lon": -81.09472,
+      "address": "14 West Macon Street, Savannah, GA 31401",
+      "viewpoint": {
+        "lat": 32.073695,
+        "lon": -81.094293,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the west edge of Madison Square, across Bull Street from the house and its garden."
+      },
+      "geofenceRadiusM": 70,
+      "narration": "Across Bull Street, behind the garden, is the Green–Meldrim House, on the northwest corner of Madison Square. Its address is 14 West Macon Street; the main entrance is on that side street, and the drawing rooms open onto a porch and garden facing Bull Street. Charles Green, born in Shropshire, England, came to Savannah in 1833 and started as a clerk in the cotton trade. Building began on July 24, 1850, and according to the Green family records the house cost ninety-three thousand dollars. It is said to have been the most expensive house built in Savannah up to that time. The house's keepers credit it to the architect John S. Norris. In 1864 General William T. Sherman's army reached Savannah. Green, an Englishman and supposedly neutral in the war, invited Sherman to make his headquarters in his home, and Sherman occupied it from December 22, 1864, until February 1, 1865. It was in this house that Sherman composed his telegram to President Lincoln. The Library of Congress transcription reads: I beg to present you as a Christmas gift the City of Savannah with 150 heavy guns and plenty of ammunition and also about 25,000 bales of cotton. Lincoln replied: many, many thanks for your Christmas gift, the capture of Savannah. On January 12, 1865, Secretary of War Edwin Stanton and Sherman met here with twenty leaders of Savannah's African American churches. The meeting resulted in Special Field Orders No. 15, which reserved coastal land from Charleston south to Florida's St. Johns River for freed families in forty-acre tracts. President Andrew Johnson later revoked it. Judge Peter Meldrim, who also served as mayor of Savannah, bought the house in 1892. St. John's Episcopal Church has owned it since 1943, and it was made a National Historic Landmark in 1976.",
+      "sources": [
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/74000664_text",
+        "https://en.wikipedia.org/wiki/Green%E2%80%93Meldrim_House",
+        "https://greenmeldrimhouse.org/charles-green/",
+        "https://greenmeldrimhouse.org/sherman-norris-susie-taylor/",
+        "https://greenmeldrimhouse.org/history-green-meldrim-sherman/st-johns-church/",
+        "https://greenmeldrimhouse.org/peter-meldrim-family-sophie/",
+        "https://blogs.loc.gov/loc/2013/12/highlighting-the-holidays-a-special-telegram/",
+        "https://www.georgiahistory.com/ghmi_marker_updated/history-of-emancipation-special-field-orders-no-15/"
+      ],
+      "funFacts": [
+        {
+          "text": "The Gothic Revival portico, with two arches on octagonal columns, has been called unique in America.",
+          "kind": "fact",
+          "sourceUrl": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/74000664_text"
+        },
+        {
+          "text": "Charles Green promised to build his second wife, Lucy, a grand home as part of their marriage contract.",
+          "kind": "fact",
+          "sourceUrl": "https://greenmeldrimhouse.org/charles-green/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What did Sherman offer Lincoln as a Christmas gift?",
+          "options": [
+            "The city of Savannah",
+            "A captured Confederate flag",
+            "Fort Pulaski"
+          ],
+          "answerIndex": 0,
+          "explanation": "Sherman's telegram presented 'as a Christmas gift the City of Savannah', with guns, ammunition and about 25,000 bales of cotton."
+        }
+      ]
+    },
+    {
+      "id": "mercer-williams-house",
+      "name": "Mercer–Williams House",
+      "lat": 32.07137,
+      "lon": -81.09563,
+      "address": "429 Bull Street, Savannah, GA 31401",
+      "viewpoint": {
+        "lat": 32.071357,
+        "lon": -81.095199,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the west edge of Monterey Square, across Bull Street from the house."
+      },
+      "geofenceRadiusM": 65,
+      "legendLabel": "Local legend",
+      "narration": "Across Bull Street, on the west side of Monterey Square, is the Mercer–Williams House. The New York architect John S. Norris designed it for General Hugh W. Mercer, great-grandfather of the songwriter Johnny Mercer. Construction began in 1860 and was interrupted by the Civil War. It was completed in 1868, after General Mercer sold the unfinished house to John R. Wilder, a cotton merchant, so no Mercer ever actually lived in the house that bears the name. For a time in the twentieth century it was the Savannah Shriners' Alee Temple. Then it lay vacant for a decade, until 1969, when Jim Williams, one of the city's earliest private restorationists, bought it for fifty-five thousand dollars and restored it over two years. In the early hours of May 2, 1981, Williams and Danny Hansford had an argument here, and Williams shot Hansford in the study, at the front left of the house. Williams said it was self-defense; prosecutors said he had staged the scene. After four trials, a record in Georgia, the last one moved to Augusta, he was acquitted in May 1989. He died in his home eight months later. John Berendt's 1994 book, Midnight in the Garden of Good and Evil, told the story and was a New York Times best-seller for 216 weeks. Clint Eastwood directed the 1997 film. The ghost stories here are local lore. In 1969 an eleven-year-old boy, Tommy Downs, fell from the roof and was killed. Visitors report seeing a little boy on the balcony or in a window. The museum's tours focus on the antiques and the architecture, not on hauntings. Behind you, in the square, the Pulaski Monument honors Casimir Pulaski, mortally wounded in the assault on the British lines at Savannah on October 9, 1779.",
+      "sources": [
+        "https://mercerhouse.com/",
+        "https://mercerhouse.com/about",
+        "https://en.wikipedia.org/wiki/Mercer_House_(Savannah,_Georgia)",
+        "https://en.wikipedia.org/wiki/Killing_of_Danny_Hansford",
+        "https://en.wikipedia.org/wiki/James_Arthur_Williams",
+        "https://en.wikipedia.org/wiki/Midnight_in_the_Garden_of_Good_and_Evil",
+        "https://en.wikipedia.org/wiki/Midnight_in_the_Garden_of_Good_and_Evil_(film)",
+        "https://www.housebeautiful.com/lifestyle/a37948704/mercer-williams-house-history/",
+        "https://www.georgiahistory.com/ghmi_marker_updated/casimir-pulaski/"
+      ],
+      "funFacts": [
+        {
+          "text": "The grapeshot removed from Pulaski's thigh is held by the Georgia Historical Society in Savannah.",
+          "kind": "fact",
+          "sourceUrl": "https://www.georgiahistory.com/ghmi_marker_updated/casimir-pulaski/"
+        },
+        {
+          "text": "The house fills an entire city trust lot, the only privately owned building in Savannah to do so.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Mercer_House_(Savannah,_Georgia)"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "How many Mercers lived in the Mercer–Williams House?",
+          "options": ["None", "One", "Three generations"],
+          "answerIndex": 0,
+          "explanation": "General Mercer sold the unfinished house to John R. Wilder; the museum says no Mercer ever actually lived in it."
+        }
+      ]
+    },
+    {
+      "id": "forsyth-park-fountain",
+      "name": "Forsyth Park Fountain",
+      "lat": 32.06924,
+      "lon": -81.09559,
+      "address": "Forsyth Park, Whitaker Street at Gaston Street, Savannah, GA 31401",
+      "viewpoint": {
+        "lat": 32.069295,
+        "lon": -81.095435,
+        "access": "public-sidewalk",
+        "description": "Public paved walkway around the fountain in Forsyth Park, at the northeast side of the basin."
+      },
+      "geofenceRadiusM": 40,
+      "narration": "The walk ends at the fountain in Forsyth Park. In the 1840s William Brown Hodgson conceived the idea of setting aside ten acres of wooded land here for Savannah's first recreational park. In 1851 the park was expanded and named for Georgia Governor John Forsyth. William Bischoff created the original landscape design, and today the park covers thirty acres. The fountain came out of a catalogue. The City of Savannah says it was ordered from the Janes, Beebe and Company catalog as Model number 5. Installation began in July 1858, and it was first turned on a month later, in August. The firm closely modeled the design on a cast-iron fountain shown in 1851 at the Crystal Palace in London, made by a Paris iron foundry. A year after this one, the same New York company received the contract for the iron of the U.S. Capitol dome. Architectural historians call it possibly the first large-scale cast-iron fountain in the United States. It was originally painted to look like Siena marble. A local guide says it was first painted white in 1935. Its zinc figures were replaced with bronze copies in 1974, and it was restored in 1988. In June 2025 the fountain was taken out of its basin, the first time in over a century it had been completely removed, and carried to a foundry in Alabama for a full restoration before it came home. Copies of the same design stand in Madison, Indiana, in Poughkeepsie, New York, and in Cuzco, Peru. Every St. Patrick's Day the water is turned green. That is the end of the walk. Every story you heard tonight was labelled as a story, and the history behind it is sourced on each stop.",
+      "sources": [
+        "https://www.georgiahistory.com/ghmi_marker_updated/forsyth-park/",
+        "https://en.wikipedia.org/wiki/Forsyth_Park",
+        "https://www.savannahga.gov/4103/Forsyth-Park",
+        "https://www.savannahga.gov/4152/Forsyth-Fountain-Restoration-Project",
+        "https://savannahga.gov/m/newsflash?cat=35",
+        "https://sah-archipedia.org/buildings/GA-02-10.1.1",
+        "https://gosouthsavannah.com/historic-district-and-city/squares-and-parks/forsyth-park-fountain.html"
+      ],
+      "funFacts": [
+        {
+          "text": "The fountain was not bought from the Sears catalogue, and could not have been: it came from Janes, Beebe and Company.",
+          "kind": "fact",
+          "sourceUrl": "https://gosouthsavannah.com/historic-district-and-city/squares-and-parks/forsyth-park-fountain.html"
+        },
+        {
+          "text": "John Berendt lived in an apartment at the park's southwest corner while writing Midnight in the Garden of Good and Evil.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Forsyth_Park"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "How did Savannah order its fountain in 1858?",
+          "options": [
+            "From a catalogue, as Model No. 5",
+            "From a Paris sculptor",
+            "From a design competition"
+          ],
+          "answerIndex": 0,
+          "explanation": "The City says it was ordered from the Janes, Beebe & Co. catalog as 'Model #5'."
+        }
+      ]
+    }
+  ]
+}
