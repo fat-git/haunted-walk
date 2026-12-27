@@ -107,11 +107,31 @@
           "caption": "The Witch House (Jonathan Corwin House)"
         }
       }
+    },
+    {
+      "id": "charleston-sc",
+      "name": "Charleston",
+      "defaultTour": "charleston-sc-ghosts",
+      "description": "A self-guided walk from the Battery to the old churchyards of Charleston's historic district, with documented history first and the ghost stories told along the way clearly labelled as legends.",
+      "card": {
+        "hook": "Pirates hanged at White Point, a dungeon under the Exchange, and churchyard legends.",
+        "stops": 12,
+        "distanceKm": 3.2,
+        "distanceMi": 2.0,
+        "minutes": 65,
+        "image": {
+          "src": "card.jpg",
+          "alt": "Old headstones and a cross in St. Philip's churchyard, Charleston, beneath the sprawling branches of a live oak",
+          "credit": "Brian Stansberry",
+          "license": "CC-BY-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint-philips-church-cemetery-sc1.jpg",
+          "caption": "St. Philip's Church"
+        }
+      }
     }
   ],
   "offline": [
     "savannah-ga",
-    "charleston-sc",
     "san-antonio",
     "washington-dc-georgetown",
     "gettysburg-borough"

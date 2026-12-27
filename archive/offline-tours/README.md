@@ -6,8 +6,8 @@ not verifiable: `salem-ma`, `savannah-ga`, `charleston-sc`, `san-antonio`.
 `washington-dc-georgetown` and `gettysburg-borough` followed in FAT-246 after
 the six-city audit found the same problems (stops 340-930 m from the landmark, viewpoints on the landmark
 instead of a sidewalk, invented history, filler and unsourced legends).
-`salem-ma` has since been rebuilt from scratch (FAT-241) and its old copy
-removed from here; the others are still waiting.
+`salem-ma` (FAT-241) and `charleston-sc` (FAT-243) have since been rebuilt
+from scratch and their old copies removed from here; the others are still waiting.
 
 Nothing in this directory is built, validated, precached or deployed: Vite only
 ships `public/`, and `npm run validate:tours` / `routes:check` only read
