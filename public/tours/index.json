@@ -107,13 +107,28 @@
           "caption": "The Witch House (Jonathan Corwin House)"
         }
       }
+    },
+    {
+      "id": "gettysburg-borough",
+      "name": "Gettysburg Borough",
+      "defaultTour": "gettysburg-borough-ghosts",
+      "description": "A self-guided evening walk through Gettysburg borough's documented history and the ghost legends attached to it, staying on public sidewalks and out of the National Military Park.",
+      "card": {
+        "hook": "Pennsylvania Hall, Lincoln Square, and the ghost legends of Gettysburg's streets.",
+        "stops": 10,
+        "distanceKm": 2.3,
+        "distanceMi": 1.4,
+        "minutes": 40,
+        "image": {
+          "src": "card.jpg",
+          "alt": "Pennsylvania Hall (Old Dorm) on North Washington Street beside the Gettysburg College campus, viewed from the public sidewalk.",
+          "credit": "Frederick Tilberg",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pennsylvania Hall, Gettysburg College.jpg",
+          "caption": "Pennsylvania Hall (Old Dorm)"
+        }
+      }
     }
   ],
-  "offline": [
-    "savannah-ga",
-    "charleston-sc",
-    "san-antonio",
-    "washington-dc-georgetown",
-    "gettysburg-borough"
-  ]
+  "offline": ["savannah-ga", "charleston-sc", "san-antonio", "washington-dc-georgetown"]
 }
