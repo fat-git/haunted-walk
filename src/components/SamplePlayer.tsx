@@ -185,7 +185,7 @@ export function SamplePlayer({
 
       <p id="sample-note" className="sample-note">
         {narratorReady
-          ? 'Plays the Haunted Walk narrator. No location or sign-up needed.'
+          ? 'Plays the Haunted Sidewalks narrator. No location or sign-up needed.'
           : speechSupported
             ? 'Plays here with your phone’s voice. No location or sign-up needed.'
             : 'This browser can’t speak, so here is the text. Narration needs Safari (iOS) or Chrome (Android).'}

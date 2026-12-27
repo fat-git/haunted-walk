@@ -1,4 +1,4 @@
-# Haunted Walk
+# Haunted Sidewalks
 
 A mobile-first progressive web app that replaces a guided walking ghost tour. You open it
 on your phone, it shows the route, walks you to the next stop, and when you get within

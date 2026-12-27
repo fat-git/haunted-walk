@@ -1,5 +1,5 @@
 /**
- * Pre-recorded "Haunted Walk narrator" audio (FAT-227).
+ * Pre-recorded "Haunted Sidewalks narrator" audio (FAT-227).
  *
  * Cities can ship one audio file per narration sentence, rendered offline by
  * scripts/render-narration.mjs (see docs/NARRATION_AUDIO.md). This module finds
@@ -23,7 +23,7 @@ import { withBase } from './url'
 export const NARRATOR_VOICE_URI = 'haunted-walk:narrator'
 
 /** Picker label for the pre-recorded narrator. */
-export const NARRATOR_VOICE_LABEL = 'Haunted Walk narrator (recommended)'
+export const NARRATOR_VOICE_LABEL = 'Haunted Sidewalks narrator (recommended)'
 
 /** Shape of public/tours/<city>/audio/manifest.json. */
 export interface AudioManifest {
@@ -290,7 +290,7 @@ export function runNarratorCheck(
   return new Promise((resolve) => {
     const result = {
       voiceCount,
-      voiceName: 'Haunted Walk narrator',
+      voiceName: 'Haunted Sidewalks narrator',
       started: false,
       ended: false,
       error: null as string | null,

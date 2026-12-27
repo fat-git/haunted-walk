@@ -182,8 +182,8 @@ export default defineConfig({
       // the generated manifest.webmanifest is added to precache by the plugin.
       manifest: {
         id: BASE_PATH,
-        name: 'Haunted Walk',
-        short_name: 'Haunted Walk',
+        name: 'Haunted Sidewalks',
+        short_name: 'Haunted Sidewalks',
         description:
           'Mobile-first self-guided ghost tour: GPS route, walking directions, and narration that starts at each stop.',
         start_url: BASE_PATH,
