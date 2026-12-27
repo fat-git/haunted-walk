@@ -14,7 +14,7 @@ import type { Tour } from '../types/tour'
 
 const TOUR: Tour = JSON.parse(
   readFileSync(
-    new URL('../../public/tours/gettysburg-borough/tour.json', import.meta.url),
+    new URL('../../public/tours/new-orleans-fq/tour.json', import.meta.url),
     'utf8',
   ),
 )

@@ -10,12 +10,17 @@ import {
   cityRoot,
   fillTemplate,
   loadCityData,
+  NOT_FOUND_PATH,
+  notFoundHead,
+  notFoundRoot,
   sharePhotoCredit,
   startHead,
   startRoot,
+  stripAppScripts,
 } from './scripts/seo-pages.mjs'
 import { buildRedirectsFile } from './scripts/offline-redirects.mjs'
 import {
+  APP_NAVIGATION_ALLOWLIST,
   OSM_TILES_CACHE,
   RETIRE_SCRIPT,
   TOUR_AUDIO_CACHE,
@@ -30,6 +35,17 @@ import {
  * PWA 404s on reload.
  */
 const BASE_PATH = '/'
+
+/**
+ * FAT-250: the URL the service worker precaches the app shell under and
+ * answers every navigation with. It must be a URL that Cloudflare Pages
+ * serves with a plain 200: Pages answers `/index.html` with a 308 to `/`, and
+ * if the precached copy is ever missing, Workbox falls back to fetching the
+ * bound URL from the network. A redirected response to a navigation is a
+ * network error in Chrome (ERR_FAILED), so with `/index.html` every city link
+ * (`/tours/<id>/`, `/?city=<id>`) broke while `/` still loaded.
+ */
+const APP_SHELL_URL = BASE_PATH
 
 /**
  * The first city in the shipped registry is the pilot/default city. Its
@@ -132,6 +148,12 @@ function seoPagesPlugin(): Plugin {
         )
       }
       writeFileSync(join(outDir, 'sitemap.xml'), buildSitemap(cityData))
+      // FAT-217: with a top-level 404.html, Cloudflare Pages returns a real
+      // 404 for unknown paths instead of the start page with 200.
+      writeFileSync(
+        join(outDir, NOT_FOUND_PATH.slice(1)),
+        stripAppScripts(fillTemplate(template, notFoundHead(), notFoundRoot(cityData))),
+      )
       // FAT-240: redirect every URL of an offline city (see the script).
       const registry = JSON.parse(
         readFileSync(join(config.publicDir, 'tours', 'index.json'), 'utf8'),
@@ -211,9 +233,22 @@ export default defineConfig({
         // Pre-rendered city pages (FAT-213) are for crawlers and link
         // previews; once the service worker is installed, the app shell
         // below serves those URLs and reads the city from the path.
-        globIgnores: ['tours/**/index.html'],
-        navigateFallback: '/index.html',
-        navigateFallbackAllowlist: [/^\//],
+        // The 404 page (FAT-217) is only ever served by Cloudflare Pages.
+        globIgnores: ['tours/**/index.html', '404.html'],
+        // FAT-250: precache the root index.html under APP_SHELL_URL (see
+        // above) and serve navigations from that entry.
+        manifestTransforms: [
+          (entries) => ({
+            manifest: entries.map((entry) =>
+              entry.url === 'index.html' ? { ...entry, url: APP_SHELL_URL } : entry,
+            ),
+            warnings: [],
+          }),
+        ],
+        navigateFallback: APP_SHELL_URL,
+        // FAT-217: only real app routes get the app shell; any other path
+        // goes to the network and gets the 404 page.
+        navigateFallbackAllowlist: APP_NAVIGATION_ALLOWLIST,
         cleanupOutdatedCaches: true,
         // autoUpdate already makes a new worker skip waiting; state it so a
         // returning visitor's old worker is replaced on the next load.
