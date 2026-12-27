@@ -88,8 +88,8 @@
     {
       "id": "marie-laveau-house-site",
       "name": "Marie Laveau's House Site",
-      "lat": 29.9609227,
-      "lon": -90.0671533,
+      "lat": 29.960963,
+      "lon": -90.06713,
       "address": "1020 St Ann St, New Orleans, LA 70116",
       "viewpoint": {
         "lat": 29.960963,
@@ -161,8 +161,8 @@
     {
       "id": "lalaurie-mansion",
       "name": "LaLaurie Mansion",
-      "lat": 29.9618451,
-      "lon": -90.061212,
+      "lat": 29.961889,
+      "lon": -90.061252,
       "address": "1140 Royal St, New Orleans, LA 70116",
       "viewpoint": {
         "lat": 29.961889,
@@ -236,8 +236,8 @@
     {
       "id": "lafittes-blacksmith-shop",
       "name": "Lafitte's Blacksmith Shop",
-      "lat": 29.9610508,
-      "lon": -90.0635754,
+      "lat": 29.961016,
+      "lon": -90.06356,
       "address": "941 Bourbon St, New Orleans, LA 70116",
       "viewpoint": {
         "lat": 29.961016,
@@ -310,8 +310,8 @@
     {
       "id": "andrew-jackson-hotel",
       "name": "The Andrew Jackson Hotel",
-      "lat": 29.9601398,
-      "lon": -90.0630421,
+      "lat": 29.960067,
+      "lon": -90.062935,
       "address": "919 Royal St, New Orleans, LA 70116",
       "viewpoint": {
         "lat": 29.960067,
@@ -557,8 +557,8 @@
     {
       "id": "french-opera-house-site",
       "name": "The French Opera House Site",
-      "lat": 29.9577497,
-      "lon": -90.066653,
+      "lat": 29.957913,
+      "lon": -90.06633,
       "address": "541 Bourbon St, New Orleans, LA 70130",
       "viewpoint": {
         "lat": 29.957913,
@@ -708,8 +708,8 @@
     {
       "id": "old-absinthe-house",
       "name": "The Old Absinthe House",
-      "lat": 29.9553574,
-      "lon": -90.0684677,
+      "lat": 29.955394,
+      "lon": -90.068516,
       "address": "240 Bourbon St, New Orleans, LA 70130",
       "viewpoint": {
         "lat": 29.955394,
