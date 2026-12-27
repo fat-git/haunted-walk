@@ -44,27 +44,6 @@
     }
   },
   {
-    "id": "salem-ma",
-    "name": "Salem Ghosts",
-    "defaultTour": "salem-ma-ghosts",
-    "description": "A self-guided walking tour of documented 1692 witch trial history and the ghost legends attached to downtown Salem.",
-    "card": {
-      "hook": "Walk the real 1692 witch-trial sites and the legends that grew around them.",
-      "stops": 9,
-      "distanceKm": 7.5,
-      "distanceMi": 4.7,
-      "minutes": 105,
-      "image": {
-        "src": "card.jpg",
-        "alt": "The Witch House in Salem: a dark grey 17th-century timber house with three steep gables and diamond-pane windows",
-        "credit": "RoastedGarlic2018",
-        "license": "CC-BY-SA-4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Witch_House,_Salem_MA.jpg",
-        "caption": "Witch House"
-      }
-    }
-  },
-  {
     "id": "san-antonio",
     "name": "San Antonio Ghosts",
     "defaultTour": "san-antonio-ghosts",

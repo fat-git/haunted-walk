@@ -542,7 +542,7 @@ describe('offline cities (FAT-240)', () => {
   }
 
   it('accepts a list of kebab-case ids that are not live cities', () => {
-    expect(withOffline(['salem-ma', 'san-antonio'])).toEqual([])
+    expect(withOffline(['savannah-ga', 'san-antonio'])).toEqual([])
     expect(withOffline(undefined)).toEqual([])
   })
 
