@@ -19,6 +19,7 @@ import { readFileSync } from 'node:fs'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { StartScreen } from './StartScreen'
 import { OFFLINE_CITY_MESSAGE } from '../lib/loadTour'
+import { OFFLINE_NOTE } from '../lib/cityCard'
 import type { Tour, CityEntry, CityRegistry } from '../types/tour'
 
 const TOUR: Tour = JSON.parse(
@@ -144,9 +145,17 @@ describe('StartScreen first impression (FAT-214)', () => {
   it('has one page heading and a trust line', () => {
     expect(markup.match(/<h1[ >]/g)).toHaveLength(1)
     expect(markup).toContain('aria-label="About this app"')
-    for (const point of ['Free', 'No account', 'Works offline', 'No ad tracking']) {
+    for (const point of [
+      'Free',
+      'No account',
+      'Offline once started',
+      'No ad tracking',
+    ]) {
       expect(markup).toContain(`<li>${point}</li>`)
     }
+    expect(markup).not.toContain('Works offline')
+    // FAT-249: the chip's caveats are spelled out under the Start button.
+    expect(markup).toContain(OFFLINE_NOTE)
   })
 
   it('features the selected city with photo, hook, walk numbers and credit', () => {
