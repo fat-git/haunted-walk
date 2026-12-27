@@ -149,7 +149,27 @@
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Stone_House_-_Washington%2C_D.C.jpg"
         }
       }
+    },
+    {
+      "id": "san-antonio",
+      "name": "San Antonio Ghosts",
+      "defaultTour": "san-antonio-ghosts",
+      "description": "A self-guided walking ghost tour through the legends and documented history of downtown San Antonio, staying on public sidewalks.",
+      "card": {
+        "hook": "The Alamo, the Menger Hotel, and the ghost legends of downtown San Antonio.",
+        "stops": 10,
+        "distanceKm": 2.4,
+        "distanceMi": 1.5,
+        "minutes": 45,
+        "image": {
+          "src": "card.jpg",
+          "alt": "The Alamo chapel facade seen from the public sidewalk on Alamo Plaza in San Antonio.",
+          "credit": "Daniel Schwen",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alamo_pano.jpg"
+        }
+      }
     }
   ],
-  "offline": ["savannah-ga", "charleston-sc", "san-antonio"]
+  "offline": ["savannah-ga", "charleston-sc"]
 }
