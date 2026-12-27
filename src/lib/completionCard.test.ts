@@ -9,7 +9,7 @@ describe('completionCardContent', () => {
       tourName: 'Salem Witch Trials Walk',
       rank: 'Spirit walker',
       date: new Date(2026, 11, 24),
-      site: 'chickennuggets.win',
+      site: 'hauntedsidewalks.com',
     })
     expect(`${content.lead} ${content.cityName}`).toBe(
       'I walked all 9 stops of Salem, Massachusetts',

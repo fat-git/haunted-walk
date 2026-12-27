@@ -149,7 +149,7 @@ function cityPage(data) {
       <h1>${escapeHtml(shortCityName(data.city))}</h1>
       <div class="sub">Free self-guided ghost walk. GPS route and narration at every stop.</div>
       <div class="facts">${escapeHtml(factsLine(data))}</div>
-      <div class="foot"><span>chickennuggets.win</span><span>${credit}</span></div>
+      <div class="foot"><span>hauntedsidewalks.com</span><span>${credit}</span></div>
     </div>
     <div class="art">${art}</div>
   </body></html>`
@@ -179,7 +179,7 @@ function sitePage(cityData) {
       <div class="brand">${SITE_NAME}</div>
       <h1>Free self-guided ghost walks</h1>
       <div class="cities">${names}</div>
-      <div class="foot"><span>chickennuggets.win</span><span>Photo: ${escapeHtml(image.credit)}, ${escapeHtml(image.license)}</span></div>
+      <div class="foot"><span>hauntedsidewalks.com</span><span>Photo: ${escapeHtml(image.credit)}, ${escapeHtml(image.license)}</span></div>
     </div>
     <div class="art"><img src="${photoDataUri(photo.city, photo.src)}" alt="" /></div>
   </body></html>`

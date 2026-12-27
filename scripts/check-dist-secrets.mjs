@@ -20,7 +20,7 @@
 import { readdirSync, readFileSync, statSync, existsSync } from 'node:fs'
 import { join, relative } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { checkMatchers } from './sw-matchers.mjs'
+import { checkMatchers, checkNavigationFallback } from './sw-matchers.mjs'
 import { RETIRED_CACHES, RETIRE_SCRIPT } from './sw-caches.mjs'
 
 const DIST = 'dist'
@@ -189,14 +189,46 @@ export function checkManifest(manifest) {
 }
 
 /**
+ * FAT-250: navigations are answered from the precached app shell, bound with
+ * createHandlerBoundToURL. If that precache entry is ever missing, Workbox
+ * fetches the bound URL from the network instead. Cloudflare Pages answers
+ * `/index.html` (and any `*.html`) with a 308, and Chrome rejects a
+ * redirected response to a navigation with ERR_FAILED, so the bound URL must
+ * be one Pages serves directly: `/` (precached as url:"/").
+ */
+export function checkAppShell(sw) {
+  const failures = []
+  const bound = [...sw.matchAll(/createHandlerBoundToURL\("([^"]*)"\)/g)].map((m) => m[1])
+  if (bound.length !== 1) {
+    failures.push(
+      `service worker must answer navigations from exactly one precached app shell (found ${bound.length})`,
+    )
+    return failures
+  }
+  const [url] = bound
+  if (url !== '/') {
+    failures.push(
+      `service worker navigation fallback is "${url}", not "/"; Cloudflare Pages redirects it, so a precache miss turns every city link into ERR_FAILED`,
+    )
+  }
+  if (!sw.includes(`url:"${url}"`)) {
+    failures.push(`service worker navigation fallback "${url}" is not precached`)
+  }
+  if (sw.includes('url:"index.html"')) {
+    failures.push(
+      'service worker precaches index.html under its own URL; precache it as "/" (FAT-250)',
+    )
+  }
+  return failures
+}
+
+/**
  * Check the service worker source for required/forbidden content. Returns
  * failure messages.
  */
 export function checkServiceWorker(sw) {
   const failures = []
-  if (!sw.includes('index.html')) {
-    failures.push('service worker precache does not include index.html')
-  }
+  failures.push(...checkAppShell(sw))
   if (!sw.includes('osm-tiles')) {
     failures.push('service worker has no runtime cache for OpenStreetMap tiles')
   }
@@ -238,6 +270,11 @@ export function checkServiceWorker(sw) {
   }
   if (!sw.includes(`importScripts("${RETIRE_SCRIPT}")`)) {
     failures.push(`service worker does not import ${RETIRE_SCRIPT}`)
+  }
+  // FAT-217: the app shell must only answer real app routes, so unknown paths
+  // reach the network and get the 404 page.
+  for (const problem of checkNavigationFallback(sw)) {
+    failures.push(`service worker: ${problem}`)
   }
   for (const name of RETIRED_CACHES) {
     if (sw.includes(`cacheName:"${name}"`)) {
@@ -287,7 +324,7 @@ export function checkRetireScript(source) {
   return failures
 }
 
-const SITE_ORIGIN = 'https://chickennuggets.win'
+const SITE_ORIGIN = 'https://hauntedsidewalks.com'
 
 /**
  * FAT-213: every crawlable page (start page and each /tours/<id>/ page) must
@@ -312,6 +349,28 @@ export function checkSeoPage(html, path) {
   }
   if (html.includes('<!--seo:')) failures.push(`${where}: unfilled seo placeholder`)
   for (const message of checkCSP(html)) failures.push(`${where}: ${message}`)
+  return failures
+}
+
+/**
+ * FAT-217: dist/404.html is what Cloudflare Pages serves, with status 404, for
+ * any unknown path. It must say "not found", stay out of search results, keep
+ * the CSP, and not boot the app (React would replace the text with the start
+ * screen).
+ */
+export function checkNotFoundPage(html) {
+  const failures = []
+  if (!/<h1>Page not found<\/h1>/.test(html))
+    failures.push('404.html: no "Page not found" heading')
+  if (!html.includes('<meta name="robots" content="noindex" />')) {
+    failures.push('404.html: missing robots noindex')
+  }
+  if (html.includes('rel="canonical"'))
+    failures.push('404.html: must not have a canonical URL')
+  if (/<script\b/.test(html)) failures.push('404.html: must not load the app script')
+  if (!html.includes('href="/"')) failures.push('404.html: no link to the start page')
+  if (html.includes('<!--seo:')) failures.push('404.html: unfilled seo placeholder')
+  for (const message of checkCSP(html)) failures.push(`404.html: ${message}`)
   return failures
 }
 
@@ -413,6 +472,15 @@ function main() {
   }
   if (!existsSync(join(DIST, 'og', 'site.jpg'))) {
     failures.push('check-dist: og/site.jpg share image is missing')
+  }
+
+  const notFoundPath = join(DIST, '404.html')
+  if (!existsSync(notFoundPath)) {
+    failures.push('check-dist: dist/404.html is missing (unknown URLs would return 200)')
+  } else {
+    for (const message of checkNotFoundPage(readFileSync(notFoundPath, 'utf8'))) {
+      failures.push(`check-dist: ${message}`)
+    }
   }
 
   const sitemapPath = join(DIST, 'sitemap.xml')

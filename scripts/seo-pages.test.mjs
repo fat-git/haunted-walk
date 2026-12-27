@@ -9,11 +9,14 @@ import {
   escapeHtml,
   fillTemplate,
   loadCityData,
+  notFoundHead,
+  notFoundRoot,
   sharePhotoCredit,
   siteDescription,
   startHead,
   startRoot,
   storyExcerpt,
+  stripAppScripts,
   walkStats,
 } from './seo-pages.mjs'
 
@@ -80,13 +83,13 @@ describe('page heads', () => {
   it('uses absolute image and canonical URLs on city pages', () => {
     const head = cityHead(DATA)
     expect(head).toContain(
-      '<meta property="og:image" content="https://chickennuggets.win/og/alpha.jpg" />',
+      '<meta property="og:image" content="https://hauntedsidewalks.com/og/alpha.jpg" />',
     )
     expect(head).toContain(
-      '<meta name="twitter:image" content="https://chickennuggets.win/og/alpha.jpg" />',
+      '<meta name="twitter:image" content="https://hauntedsidewalks.com/og/alpha.jpg" />',
     )
     expect(head).toContain(
-      '<link rel="canonical" href="https://chickennuggets.win/tours/alpha/" />',
+      '<link rel="canonical" href="https://hauntedsidewalks.com/tours/alpha/" />',
     )
     expect(head).toContain('<title>Alpha ghost walk: free self-guided tour')
   })
@@ -94,7 +97,9 @@ describe('page heads', () => {
   it('names every city in the site description', () => {
     const second = { ...DATA, city: { ...DATA.city, id: 'beta', name: 'Beta Town' } }
     expect(siteDescription([DATA, second])).toContain('2 cities: Alpha and Beta Town.')
-    expect(startHead([DATA, second])).toContain('https://chickennuggets.win/og/site.jpg')
+    expect(startHead([DATA, second])).toContain(
+      'https://hauntedsidewalks.com/og/site.jpg',
+    )
   })
 })
 
@@ -109,6 +114,29 @@ describe('page bodies', () => {
 
   it('links every city from the start page', () => {
     expect(startRoot([DATA])).toContain('<a href="/tours/alpha/">Alpha Ghosts</a>')
+  })
+})
+
+describe('404 page (FAT-217)', () => {
+  it('says not found, is noindex and links every city and the start page', () => {
+    expect(notFoundHead()).toContain('<meta name="robots" content="noindex" />')
+    expect(notFoundHead()).not.toContain('canonical')
+    const root = notFoundRoot([DATA])
+    expect(root).toContain('<h1>Page not found</h1>')
+    expect(root).toContain('<a href="/tours/alpha/">Alpha Ghosts</a>')
+    expect(root).toContain('<a href="/">Go to the start page</a>')
+  })
+
+  it('drops the app script and preloads but keeps the stylesheet', () => {
+    const html = `<head>
+    <link rel="stylesheet" crossorigin href="/assets/index.css">
+    <link rel="modulepreload" crossorigin href="/assets/vendor.js">
+    <script type="module" crossorigin src="/assets/index.js"></script>
+  </head>`
+    const out = stripAppScripts(html)
+    expect(out).not.toContain('<script')
+    expect(out).not.toContain('modulepreload')
+    expect(out).toContain('<link rel="stylesheet" crossorigin href="/assets/index.css">')
   })
 })
 
@@ -128,8 +156,8 @@ describe('fillTemplate', () => {
 describe('buildSitemap', () => {
   it('lists the start page and every city page with absolute URLs', () => {
     const xml = buildSitemap([DATA])
-    expect(xml).toContain('<loc>https://chickennuggets.win/</loc>')
-    expect(xml).toContain('<loc>https://chickennuggets.win/tours/alpha/</loc>')
+    expect(xml).toContain('<loc>https://hauntedsidewalks.com/</loc>')
+    expect(xml).toContain('<loc>https://hauntedsidewalks.com/tours/alpha/</loc>')
     expect(xml.startsWith('<?xml')).toBe(true)
   })
 })

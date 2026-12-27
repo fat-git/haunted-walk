@@ -14,9 +14,9 @@
 import { withBase } from './url'
 
 /** The production origin; used when the page origin is unavailable. */
-export const SITE_ORIGIN = 'https://chickennuggets.win'
+export const SITE_ORIGIN = 'https://hauntedsidewalks.com'
 
-/** Absolute URL of a city's share page, e.g. https://chickennuggets.win/tours/salem-ma/ */
+/** Absolute URL of a city's share page, e.g. https://hauntedsidewalks.com/tours/salem-ma/ */
 export function cityShareUrl(
   cityId: string,
   origin: string = currentOrigin(),

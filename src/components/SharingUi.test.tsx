@@ -13,7 +13,7 @@ import type { CityEntry, Tour } from '../types/tour'
 const payload = {
   title: 'Haunted Walk: Salem',
   text: 'Stop 1 of 9',
-  url: 'https://chickennuggets.win/tours/salem-ma/',
+  url: 'https://hauntedsidewalks.com/tours/salem-ma/',
 }
 
 describe('ShareButton', () => {

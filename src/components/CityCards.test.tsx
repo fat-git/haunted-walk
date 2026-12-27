@@ -59,11 +59,12 @@ function buttons(node: ReactNode): ReactElement<ButtonProps>[] {
 }
 
 describe('CityCards (FAT-214)', () => {
-  it('ships a card for each of the 6 live cities and none for an offline one', () => {
-    expect(CITIES).toHaveLength(6)
-    expect(render().match(/class="city-card( selected)?"/g)).toHaveLength(6)
-    // FAT-240: these four are offline until their tours are rebuilt.
-    for (const id of ['salem-ma', 'savannah-ga', 'charleston-sc', 'san-antonio']) {
+  it('ships a card for each of the 8 live cities and none for an offline one', () => {
+    expect(CITIES).toHaveLength(8)
+    expect(render().match(/class="city-card( selected)?"/g)).toHaveLength(8)
+    // FAT-240 / FAT-246: offline until their tours are rebuilt.
+    // Salem came back in FAT-241. Georgetown came back in FAT-232.
+    for (const id of ['savannah-ga', 'charleston-sc']) {
       expect(CITIES.some((city) => city.id === id)).toBe(false)
     }
   })
@@ -127,8 +128,8 @@ describe('CityCards (FAT-214)', () => {
     const tree = CityCards({ cities: CITIES, selectedCityId: CITIES[0].id, onSelect })
     const cardButtons = buttons(tree)
     expect(cardButtons).toHaveLength(CITIES.length)
-    cardButtons[4].props.onClick!()
-    expect(onSelect).toHaveBeenCalledWith(CITIES[4].id)
+    cardButtons[3].props.onClick!()
+    expect(onSelect).toHaveBeenCalledWith(CITIES[3].id)
     cardButtons[0].props.onClick!()
     expect(onSelect).toHaveBeenLastCalledWith(CITIES[0].id)
   })

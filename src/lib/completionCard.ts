@@ -18,7 +18,7 @@ export interface CompletionCardContent {
   rank: string
   /** "December 24, 2026" */
   date: string
-  /** "chickennuggets.win" */
+  /** "hauntedsidewalks.com" */
   site: string
 }
 
