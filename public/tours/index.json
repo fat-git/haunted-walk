@@ -74,9 +74,9 @@
         "hook": "Room 441 at the Congress Plaza, and the alley Chicagoans call Death Alley.",
         "afterDark": true,
         "stops": 7,
-        "distanceKm": 2.4,
-        "distanceMi": 1.5,
-        "minutes": 40,
+        "distanceKm": 1.9,
+        "distanceMi": 1.2,
+        "minutes": 35,
         "image": {
           "src": "card.jpg",
           "alt": "The Chicago Theatre's glowing vertical CHICAGO sign and lit marquee on State Street at night, with the L tracks behind",
