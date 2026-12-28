@@ -38,7 +38,7 @@ function ErrorScreen({ message }: { message: string }) {
       <main className="shell">
         <header className="masthead">
           <p className="eyebrow">Self-guided ghost tour</p>
-          <h1>Haunted Walk</h1>
+          <h1>Haunted Sidewalks</h1>
         </header>
         <section className="card" role="alert">
           <h2>Failed to load tour</h2>
@@ -62,7 +62,7 @@ function LoadingScreen() {
       <main className="shell">
         <header className="masthead">
           <p className="eyebrow">Self-guided ghost tour</p>
-          <h1>Haunted Walk</h1>
+          <h1>Haunted Sidewalks</h1>
         </header>
         <section className="card">
           <p className="status">
@@ -398,7 +398,7 @@ function TourApp({
                   label="Share this stop"
                   className="btn btn-secondary share-stop-btn"
                   payload={{
-                    title: `Haunted Walk: ${city.name}`,
+                    title: `Haunted Sidewalks: ${city.name}`,
                     text: stopShareText(
                       currentStop.name,
                       currentStopIndex + 1,

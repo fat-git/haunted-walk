@@ -361,7 +361,7 @@ bundle.
 
 ## 4b. Render the narrator audio
 
-The app plays pre-recorded narration from the Haunted Walk narrator voice and
+The app plays pre-recorded narration from the Haunted Sidewalks narrator voice and
 falls back to the visitor's device voice (Web Speech) when a city has no audio.
 A new city therefore works without this step, but it should not ship without it:
 
