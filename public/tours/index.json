@@ -95,8 +95,8 @@
       "card": {
         "hook": "The jails, judges and graves of 1692, and which famous stories are only legends.",
         "stops": 8,
-        "distanceKm": 2.6,
-        "distanceMi": 1.6,
+        "distanceKm": 2.8,
+        "distanceMi": 1.7,
         "minutes": 50,
         "image": {
           "src": "card.jpg",

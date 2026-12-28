@@ -95,6 +95,9 @@ export const UNMARKED_CROSSING_PENALTY_M = 150
 /** `access` values that keep a bridge open to the walking public. */
 const PUBLIC_ACCESS = new Set(['yes', 'permissive', 'designated', 'public'])
 
+/** Pedestrian-only way classes (sidewalks, paths, stairs, plazas). */
+const PEDESTRIAN_WAYS = new Set(['footway', 'path', 'steps', 'pedestrian'])
+
 /** `parking=*` values that mark a way as part of a parking structure. */
 const PARKING_STRUCTURES = new Set(['multi-storey', 'underground', 'rooftop'])
 
@@ -118,6 +121,18 @@ function isNonPublicStructure(tags) {
   // building, and service ways covered by one.
   if (tags.tunnel === 'building_passage') return true
   if (highway === 'service' && tags.covered === 'yes') return true
+  // Pedestrian tunnels: underground walkways such as Chicago's Pedway and
+  // station underpasses, which run through stations and basements and may
+  // close or sit inside fare control. A walker on a tour stays on the street.
+  // A way tagged as a street sidewalk passing under a structure (e.g. under
+  // an elevated station) is still the sidewalk.
+  if (
+    PEDESTRIAN_WAYS.has(highway) &&
+    typeof tags.tunnel === 'string' &&
+    tags.tunnel !== 'no' &&
+    tags.footway !== 'sidewalk'
+  )
+    return true
 
   // Parking garages: aisles, any way tagged as part of a parking structure,
   // and service-road decks above ground that are not tagged as bridges.

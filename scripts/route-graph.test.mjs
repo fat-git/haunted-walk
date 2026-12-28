@@ -182,6 +182,20 @@ describe('isWalkableWay: non-public structures (FAT-291)', () => {
     ).toBe(false)
   })
 
+  it('rejects pedestrian tunnels but keeps a sidewalk passing under a structure', () => {
+    // State St underpass: stairs and footways down into the Pedway/station level.
+    expect(walkable({ highway: 'footway', tunnel: 'yes', layer: '-1' })).toBe(false)
+    expect(walkable({ highway: 'steps', tunnel: 'yes', layer: '-1' })).toBe(false)
+    expect(walkable({ highway: 'footway', tunnel: 'covered' })).toBe(false)
+    expect(walkable({ highway: 'footway', tunnel: 'no' })).toBe(true)
+    // Adams/Wabash: the street sidewalk under the elevated station.
+    expect(
+      walkable({ highway: 'footway', footway: 'sidewalk', tunnel: 'yes', layer: '-1' }),
+    ).toBe(true)
+    // A road tunnel is not a pedestrian tunnel; it stays a street.
+    expect(walkable({ highway: 'service', tunnel: 'yes', layer: '-1' })).toBe(true)
+  })
+
   it('rejects parking-garage ways', () => {
     expect(walkable({ highway: 'service', service: 'parking_aisle' })).toBe(false)
     expect(walkable({ highway: 'service', service: 'parking_aisle', layer: '1' })).toBe(
