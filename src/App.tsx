@@ -26,6 +26,7 @@ import {
 } from './lib/installPrompt'
 import type { TourPhase } from './hooks/useTour'
 import { useTour } from './hooks/useTour'
+import { useTourHistory } from './hooks/useTourHistory'
 import { NarrationEngine } from './lib/narration'
 import { cityIdFromLocation, loadTour, type LoadTourResult } from './lib/loadTour'
 import type { Tour, CityRegistry, CityEntry } from './types/tour'
@@ -46,10 +47,6 @@ function ErrorScreen({ message }: { message: string }) {
         </section>
       </main>
       <footer className="footer">
-        <p>
-          No accounts, no analytics. Your position stays on your device; map tiles come
-          from OpenStreetMap, which sees the area you view.
-        </p>
         <p>
           Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>{' '}
           contributors, available under the Open Database License.
@@ -75,10 +72,6 @@ function LoadingScreen() {
         </section>
       </main>
       <footer className="footer">
-        <p>
-          No accounts, no analytics. Your position stays on your device; map tiles come
-          from OpenStreetMap, which sees the area you view.
-        </p>
         <p>
           Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>{' '}
           contributors, available under the Open Database License.
@@ -322,6 +315,23 @@ function TourApp({
     stopTour()
   }
 
+  // FAT-271: browser Back during a tour stays in the app. Mid-walk it opens
+  // the same "End tour" confirmation; from the GPS explainer or the
+  // completion screen nothing is lost, so it goes straight to the start
+  // screen.
+  useTourHistory(phase, {
+    onBackWhileWalking: () => {
+      setStopsOpen(false)
+      setEndTourConfirming(true)
+      window.scrollTo?.({ top: 0 })
+    },
+    onBackExit: () => {
+      setEndTourConfirming(false)
+      setStopsOpen(false)
+      stopTour()
+    },
+  })
+
   // FAT-215: "Try another city" from the completion screen goes back to
   // the start screen with that city selected.
   const handleTryCity = (cityId: string) => {
@@ -504,10 +514,6 @@ function TourApp({
       </main>
 
       <footer className="footer">
-        <p>
-          No accounts, no analytics. Your position stays on your device; map tiles come
-          from OpenStreetMap, which sees the area you view.
-        </p>
         <p>
           Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>{' '}
           contributors, available under the Open Database License.

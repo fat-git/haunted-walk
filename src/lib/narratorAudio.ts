@@ -199,6 +199,30 @@ export async function downloadCityAudio(
   return done
 }
 
+/**
+ * FAT-249: fetch just the city's data files (registry, tour, route, audio
+ * manifest) so the service worker caches them and the tour reopens offline
+ * even when no narrator audio is downloaded (device voice chosen, Save-Data
+ * on, or a city without recordings). A few small JSON files, all fetched on
+ * the first visit already, so this runs regardless of Save-Data. Failures are
+ * ignored: the walker is still online-only, as before.
+ */
+export async function cacheCityData(
+  cityId: string,
+  options: { signal?: AbortSignal } = {},
+  fetchImpl: typeof fetch = fetch,
+): Promise<void> {
+  for (const url of cityDataUrls(cityId)) {
+    if (options.signal?.aborted) return
+    try {
+      const response = await fetchImpl(url, { signal: options.signal })
+      if (response.ok) await response.arrayBuffer()
+    } catch {
+      if (options.signal?.aborted) return
+    }
+  }
+}
+
 /** True when the visitor asked the browser to save data. */
 export function saveDataRequested(): boolean {
   const connection = (navigator as Navigator & { connection?: { saveData?: boolean } })
