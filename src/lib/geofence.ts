@@ -88,13 +88,21 @@ export function createStopGeofence(
   }
 }
 
-/** Replace `target`'s contents with one fresh geofence per stop. */
+/**
+ * Replace `target`'s contents with one fresh geofence per stop.
+ *
+ * Each geofence is centred on the stop's `viewpoint` (the public sidewalk
+ * spot the walker is routed to), not on the landmark's `lat`/`lon`. A
+ * viewpoint can sit 100+ m from a large landmark's coordinates; centring on
+ * the landmark meant a walker standing at the viewpoint never triggered
+ * narration (FAT-267). The distance readout comes from the same geofence, so
+ * it also measures to the viewpoint.
+ */
 export function rebuildStopGeofences(
   target: Map<string, StopGeofence>,
   stops: ReadonlyArray<{
     id: string
-    lat: number
-    lon: number
+    viewpoint: GeoPoint
     geofenceRadiusM: number
   }>,
 ): void {
@@ -104,7 +112,7 @@ export function rebuildStopGeofences(
       stop.id,
       createStopGeofence(
         stop.id,
-        { lat: stop.lat, lon: stop.lon },
+        { lat: stop.viewpoint.lat, lon: stop.viewpoint.lon },
         stop.geofenceRadiusM,
         stop.geofenceRadiusM + 15,
       ),

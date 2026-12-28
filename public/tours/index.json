@@ -30,9 +30,9 @@
       "card": {
         "hook": "The Capitol's architect sealed in its own wall, the Ryman, and Broadway's true history.",
         "stops": 8,
-        "distanceKm": 2.5,
-        "distanceMi": 1.5,
-        "minutes": 40,
+        "distanceKm": 1.7,
+        "distanceMi": 1.1,
+        "minutes": 35,
         "image": {
           "src": "card.jpg",
           "alt": "Floodlit Tennessee State Capitol seen from above at night, with Nashville's city lights stretching to the horizon",
@@ -52,7 +52,7 @@
         "hook": "Judges who never left Old City Hall, and a theatre's dark upper house.",
         "afterDark": true,
         "stops": 10,
-        "distanceKm": 2.7,
+        "distanceKm": 2.8,
         "distanceMi": 1.7,
         "minutes": 50,
         "image": {
