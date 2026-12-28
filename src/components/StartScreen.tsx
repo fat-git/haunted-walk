@@ -45,7 +45,7 @@ import {
   type CityNarratorAudio,
 } from '../lib/narratorAudio'
 import { CityCards, PhotoCredit } from './CityCards'
-import { TRUST_POINTS, formatCardStats } from '../lib/cityCard'
+import { OFFLINE_NOTE, TRUST_POINTS, formatCardStats } from '../lib/cityCard'
 import { SamplePlayer } from './SamplePlayer'
 
 interface StartScreenProps {
@@ -288,6 +288,7 @@ export function StartScreen({
           <p className="start-hint">
             Next: a short safety note, then you choose whether to share your location.
           </p>
+          <p className="start-hint offline-note">{OFFLINE_NOTE}</p>
         </div>
       </section>
 
