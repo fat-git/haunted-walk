@@ -18,25 +18,27 @@
         "description": "Public sidewalk on the Basin Street frontage across from the cemetery wall; view-from-outside only, the walker never crosses Basin Street."
       },
       "geofenceRadiusM": 30,
-      "narration": "You are standing outside St. Louis Cemetery No. 1, the oldest surviving cemetery in New Orleans. It opened in 1789, then outside the city limits, replacing the older St. Peter burial ground after the city was redesigned following the fire of 1788. The tombs beyond this wall are above-ground vaults, a burial form associated with the city's French and Spanish heritage and its high water table. The cemetery is still in use, and it is also the resting place of Marie Laveau, the nineteenth-century Vodou practitioner often called the Voodoo Queen. Legend says that Laveau's spirit still answers petitions at her family tomb, and visitors once marked the tomb with Xs, knocked, and made wishes. Those marks damaged the brick, and today the cemetery is open only to approved guided tours. We are not going inside. From this public sidewalk you can see the whitewashed tombs and the wall vaults without crossing the gate. Treat what follows as legend, not verified fact: some tour guides say the cemetery's dead walk among the tombs at night. The historical record tells us the cemetery is real, Laveau was buried here, and the above-ground tombs were built for a wet, low-lying city. The ghost stories belong to the city's folklore.",
+      "narration": "You are standing outside St. Louis Cemetery No. 1, the oldest surviving cemetery in New Orleans. It opened in 1789, then outside the city limits, replacing the older St. Peter burial ground after the city was redesigned following the fire of 1788. The tombs beyond this wall are above-ground vaults, a burial form associated with the city's French and Spanish heritage and its high water table. The cemetery is still in use, and it is also the resting place of Marie Laveau, the nineteenth-century Vodou practitioner often called the Voodoo Queen. Legend says that Laveau's spirit still answers petitions at her family tomb. Devotees leave offerings, knock three times on the slab, and mark the tomb with Xs; those marks have damaged it, and today the cemetery is open only to approved guided tours. We are not going inside. From this public sidewalk you look across at the high brick walls; the wall vaults line their inner side, out of sight from here. Treat what follows as legend, not verified fact: one ghost-tour company says visitors have reported seeing Marie Laveau's ghost walking through the tombs. The historical record tells us the cemetery is real, Laveau was buried here, and the above-ground tombs were built for a wet, low-lying city. The ghost stories belong to the city's folklore.",
       "legendLabel": "Legend",
       "sources": [
         "https://neworleanshistorical.org/items/show/1612",
-        "https://en.wikipedia.org/wiki/St._Louis_Cemetery_No._1"
+        "https://en.wikipedia.org/wiki/St._Louis_Cemetery_No._1",
+        "https://64parishes.org/entry/st-louis-cemetery-no-1-no-2-and-no-3",
+        "https://ghostcitytours.com/new-orleans/haunted-new-orleans/haunted-cemeteries/st-louis-cemetery/"
       ],
       "funFacts": [
         {
-          "text": "St. Louis Cemetery No. 1 opened in 1789, then outside the city limits, replacing the older St. Peter burial ground after the 1788 fire.",
+          "text": "St. Louis Cemetery No. 1 opened in 1789, replacing the older St. Peter Cemetery after the city was redesigned following the 1788 fire.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/St._Louis_Cemetery_No._1"
+        },
+        {
+          "text": "In early New Orleans, above-ground tombs reflected the city's French and Spanish heritage, and their continued use was probably a result of periodic flooding.",
           "kind": "fact",
           "sourceUrl": "https://64parishes.org/entry/st-louis-cemetery-no-1-no-2-and-no-3"
         },
         {
-          "text": "The tombs beyond the wall are above-ground vaults, a burial form associated with the city's French and Spanish heritage and its high water table.",
-          "kind": "fact",
-          "sourceUrl": "https://nolacatholiccemeteries.org/st-louis-cemetery-1"
-        },
-        {
-          "text": "Legend says Marie Laveau's spirit still answers petitions at her family tomb, and visitors once marked the tomb with Xs and made wishes.",
+          "text": "Legend says Marie Laveau's spirit still answers petitions at her family tomb, where devotees leave offerings and mark Xs.",
           "kind": "legend",
           "sourceUrl": "https://neworleanshistorical.org/items/show/1612"
         }
@@ -46,7 +48,7 @@
           "question": "In what year did St. Louis Cemetery No. 1 open?",
           "options": ["1765", "1789", "1803", "1815"],
           "answerIndex": 1,
-          "explanation": "The cemetery opened in 1789 after the 1788 fire led the city to redesign its burial grounds."
+          "explanation": "The cemetery opened in 1789, replacing the older St. Peter Cemetery after the city was redesigned following the 1788 fire."
         },
         {
           "question": "Why are the tombs built above ground?",
@@ -61,10 +63,10 @@
         }
       ],
       "extraStory": {
-        "text": "The cemetery opened in 1789, outside the city limits of the time, after the fire of 1788 forced the city to redesign its burial grounds. The tombs you can see beyond the wall are above-ground vaults, a burial form tied to the city's French and Spanish heritage and its high water table. Marie Laveau, the nineteenth-century Vodou practitioner often called the Voodoo Queen, is buried here. Visitors once marked her family tomb with Xs, knocked, and made wishes, and those marks damaged the brick. Today the cemetery is open only to approved guided tours, so we do not go inside. From the public sidewalk you can see the whitewashed tombs and wall vaults without crossing the gate."
+        "text": "The cemetery opened in 1789, outside the city limits of the time, replacing the older St. Peter Cemetery after the city was redesigned following the fire of 1788. The tombs beyond the wall are above-ground vaults, a burial form tied to the city's French and Spanish heritage and its high water table. Marie Laveau, the nineteenth-century Vodou practitioner often called the Voodoo Queen, is buried here. Devotees still leave offerings, knock three times on the slab, and mark her family tomb with Xs, and those marks have damaged it. Today the cemetery is open only to approved guided tours, so we do not go inside. From the public sidewalk you look across at the high brick walls; the wall vaults line their inner side."
       },
       "challenge": "Count how many whitewashed tombs you can see from the sidewalk without crossing the gate.",
-      "lookFor": "Look for the wall vaults built into the cemetery wall facing Basin Street.",
+      "lookFor": "Look across Basin Street at the high brick wall that encloses the cemetery; the wall vaults are on its inner side.",
       "discuss": "Why might a wet, low-lying city choose above-ground burial?",
       "images": [
         {
@@ -86,14 +88,14 @@
     {
       "id": "marie-laveau-house-site",
       "name": "Marie Laveau's House Site",
-      "lat": 29.9609227,
-      "lon": -90.0671533,
+      "lat": 29.960963,
+      "lon": -90.06713,
       "address": "1020 St Ann St, New Orleans, LA 70116",
       "viewpoint": {
-        "lat": 29.96094,
-        "lon": -90.06715,
+        "lat": 29.960963,
+        "lon": -90.06713,
         "access": "public-sidewalk",
-        "description": "Public sidewalk on St. Ann Street at the 1000 block, where the Laveau cottage stood."
+        "description": "Public sidewalk on St. Ann Street in front of number 1020, in the 1000 block where the Laveau cottage stood."
       },
       "geofenceRadiusM": 30,
       "narration": "You are standing on St. Ann Street, near the ground where Marie Laveau's house once stood. Marie Catherine Laveau was born a free woman of color in New Orleans in 1801, and in time she became the most famous Voodoo practitioner in the city. The documentary record shows a working woman: a hairdresser to wealthy families, an herbalist who nursed the sick during the yellow-fever epidemic of 1878, a midwife, and a Catholic who visited condemned prisoners in their last days. According to that record, her home here on St. Ann Street was one of the three places where she received people, alongside Congo Square and the shore of Lake Pontchartrain. The cottage on this lot was demolished in 1903. Legend says she won this house through a courtroom favor: a wealthy man promised her a home on St. Ann Street if she could free his son, who was on trial. She prayed for weeks with hot guinea peppers held in her mouth, then slipped the peppers beneath the judge's seat, and the young man was cleared. Treat that as folklore: it is a story told about her, not a verified record. What is documented is her life, her death in 1881, and her tomb in St. Louis Cemetery No. 1, where this tour began. Stay on the public sidewalk — the lot holds newer buildings now, and the legend outlived the house.",
@@ -127,12 +129,12 @@
         {
           "text": "The documentary record shows Laveau as a hairdresser, herbalist, midwife, and Catholic who nursed the sick during the 1878 yellow-fever epidemic.",
           "kind": "fact",
-          "sourceUrl": "https://neworleanshistorical.org/items/show/1610"
+          "sourceUrl": "https://en.wikipedia.org/wiki/Marie_Laveau"
         },
         {
           "text": "Legend says she won this house through a courtroom favor, praying with hot guinea peppers and slipping them beneath the judge's seat.",
           "kind": "legend",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Marie_Laveau"
+          "sourceUrl": "https://neworleanshistorical.org/items/show/1610"
         }
       ],
       "quizzes": [
@@ -140,7 +142,7 @@
           "question": "What year was Marie Laveau born?",
           "options": ["1797", "1801", "1812", "1820"],
           "answerIndex": 1,
-          "explanation": "Marie Laveau was born a free woman of color in New Orleans in 1801."
+          "explanation": "Records show Marie Laveau was born a free woman of color in New Orleans in 1801, though popular sources often give 1794."
         },
         {
           "question": "When was the cottage on this lot demolished?",
@@ -152,29 +154,30 @@
       "extraStory": {
         "text": "Marie Laveau was born a free woman of color in New Orleans in 1801 and became the most famous Voodoo practitioner in the city. The documentary record shows a working woman: a hairdresser to wealthy families, an herbalist who nursed the sick during the yellow-fever epidemic of 1878, a midwife, and a Catholic who visited condemned prisoners in their last days. Her home here on St. Ann Street was one of the three places where she received people, alongside Congo Square and the shore of Lake Pontchartrain. The cottage on this lot was demolished in 1903. What is documented is her life, her death in 1881, and her tomb in St. Louis Cemetery No. 1."
       },
-      "challenge": "Find the historical marker for Marie Laveau's former home on St. Ann Street.",
+      "challenge": "Find number 1020 St. Ann Street, the building that marks the approximate site of the Laveau cottage.",
       "lookFor": "Look for newer buildings now standing on the lot where the Laveau cottage once stood.",
       "discuss": "How does calling Marie Laveau a Voodoo Queen both honor and simplify her documented life?"
     },
     {
       "id": "lalaurie-mansion",
       "name": "LaLaurie Mansion",
-      "lat": 29.9618451,
-      "lon": -90.061212,
+      "lat": 29.961889,
+      "lon": -90.061252,
       "address": "1140 Royal St, New Orleans, LA 70116",
       "viewpoint": {
-        "lat": 29.96186,
-        "lon": -90.06121,
+        "lat": 29.961889,
+        "lon": -90.061252,
         "access": "public-sidewalk",
-        "description": "Public sidewalk on Royal Street in front of 1140."
+        "description": "Public sidewalk on Royal Street in front of 1140, just outside the mansion's facade."
       },
       "geofenceRadiusM": 30,
-      "narration": "The tall house at 1140 Royal Street is the most famous haunted address in New Orleans, and its true history is grim enough that the truth needs no decoration. In April of 1834, a fire broke out in the mansion of Delphine LaLaurie, a wealthy society woman at the center of Creole high life. Rescuers who came to fight the fire found enslaved people locked in the attic, bound and showing signs of long abuse — a contemporary newspaper account describes seven of them, horribly mutilated. The city answered with fury: a crowd of thousands gathered, and the mansion was ransacked. Delphine LaLaurie escaped, and is believed to have fled to Paris. The house standing today was built in 1838. That is the documented history, and it is well documented. Everything above it is folklore. Legend says screams still echo on Royal Street and that the ghosts of the abused pace the balconies. Writers and films have added details over the years, which is exactly why the legend label on this stop matters. The mansion is a private residence today. We stop on the public sidewalk of Royal Street, look up at the ironwork, and keep the line between the fire of 1834 and everything the storytellers built on top of it.",
+      "narration": "The tall house at 1140 Royal Street is commonly called the Haunted House, and its true history is grim enough that the truth needs no decoration. In April of 1834, a fire broke out in the mansion of Delphine LaLaurie, a wealthy woman of the powerful Macarty family. Rescuers who came to fight the fire found enslaved people bound in the attic, showing signs of long abuse — a contemporary newspaper account describes seven of them, horribly mutilated. The city answered with fury: according to The Bee, a crowd of 4,000 people gathered at the Cabildo, and neighbors ransacked the mansion. Delphine LaLaurie escaped, and is believed to have fled to Paris. The house standing today was built in 1838. That is the documented history. What follows is folklore. Legend says the screams of her victims can still be heard at night, and that apparitions of enslaved people, some in chains, walk the property. Writers, and later television, have added details over the years. The mansion is a private residence today. We stop on the public sidewalk of Royal Street, look up at the ironwork, and keep the line between the fire of 1834 and everything the storytellers built on top of it.",
       "legendLabel": "Legend",
       "sources": [
         "https://neworleanshistorical.org/items/show/1492",
         "https://64parishes.org/entry/delphine-lalaurie",
-        "https://en.wikipedia.org/wiki/Delphine_LaLaurie"
+        "https://en.wikipedia.org/wiki/Delphine_LaLaurie",
+        "https://www.legendsofamerica.com/lalaurie-mansion/"
       ],
       "images": [
         {
@@ -194,19 +197,19 @@
       ],
       "funFacts": [
         {
-          "text": "In April 1834 a fire broke out at Delphine LaLaurie's mansion, and rescuers found enslaved people locked in the attic, bound and showing signs of long abuse.",
+          "text": "On April 10, 1834, a fire at Delphine LaLaurie's mansion revealed seven enslaved people who had been starved, tortured, and chained.",
           "kind": "fact",
           "sourceUrl": "https://64parishes.org/entry/delphine-lalaurie"
         },
         {
-          "text": "A crowd of thousands gathered and ransacked the mansion; Delphine LaLaurie escaped and is believed to have fled to Paris.",
+          "text": "Neighbors ransacked the mansion, and The Bee reported a crowd of 4,000 at the Cabildo; Delphine LaLaurie escaped and later settled in Paris.",
           "kind": "fact",
           "sourceUrl": "https://neworleanshistorical.org/items/show/1492"
         },
         {
-          "text": "Legend says screams still echo on Royal Street and that the ghosts of the abused pace the balconies.",
+          "text": "Legend says the screams of her victims can still be heard at night and that apparitions of enslaved people walk the property.",
           "kind": "legend",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Delphine_LaLaurie"
+          "sourceUrl": "https://www.legendsofamerica.com/lalaurie-mansion/"
         }
       ],
       "quizzes": [
@@ -224,7 +227,7 @@
         }
       ],
       "extraStory": {
-        "text": "The tall house at 1140 Royal Street is the most famous haunted address in New Orleans, and its true history is grim enough that the truth needs no decoration. Delphine LaLaurie was a wealthy society woman at the center of Creole high life. After the fire of 1834, a crowd of thousands gathered and the mansion was ransacked, while LaLaurie escaped and is believed to have fled to Paris. The house standing today was built in 1838. That is the documented history, and it is well documented. Everything above it is folklore. Writers and films have added details over the years, which is exactly why the legend label on this stop matters. The mansion is a private residence today, so we stop on the public sidewalk of Royal Street and keep the line between the fire of 1834 and everything the storytellers built on top of it."
+        "text": "The tall house at 1140 Royal Street is commonly called the Haunted House, and its true history is grim enough that the truth needs no decoration. Delphine LaLaurie was a wealthy woman of the powerful Macarty family. After the fire of 1834, according to The Bee, a crowd of 4,000 people gathered at the Cabildo and neighbors ransacked the mansion, while LaLaurie escaped and is believed to have fled to Paris. The house standing today was built in 1838. That is the documented history; the ghost stories told about the house are folklore, and writers, and later television, have added details over the years. The mansion is a private residence today, so we stop on the public sidewalk of Royal Street and keep the line between the fire of 1834 and everything the storytellers built on top of it."
       },
       "challenge": "Find the ironwork gallery on the mansion and note how many windows face Royal Street.",
       "lookFor": "Look up at the wrought-iron balconies above the public sidewalk on Royal Street.",
@@ -233,26 +236,27 @@
     {
       "id": "lafittes-blacksmith-shop",
       "name": "Lafitte's Blacksmith Shop",
-      "lat": 29.9610508,
-      "lon": -90.0635754,
+      "lat": 29.961016,
+      "lon": -90.06356,
       "address": "941 Bourbon St, New Orleans, LA 70116",
       "viewpoint": {
-        "lat": 29.96103,
-        "lon": -90.06358,
+        "lat": 29.961016,
+        "lon": -90.06356,
         "access": "public-sidewalk",
-        "description": "Public sidewalk on Bourbon Street in front of 941, at the bar's entrance."
+        "description": "Public sidewalk on Bourbon Street in front of 941, near the St. Philip Street corner, just outside the bar."
       },
       "geofenceRadiusM": 30,
-      "narration": "This low slate-roofed building at 941 Bourbon Street is one of the oldest surviving structures in the French Quarter. The documentary record dates it between 1772 and 1791, which makes it older than the American flag over New Orleans, and in 1970 the federal government listed it as a National Historic Landmark. Today it is a bar called Lafitte's Blacksmith Shop. Legend says the name is literal: that Jean Lafitte, the privateer and smuggler whose name is all over this city's stories, kept this shop as a front — hammering iron by day, running contraband by night. It is a wonderful story, and it is folklore. A historian who searched the property records of the period found no Lafitte connected to this building at all. What the record gives us is an exceptionally old building that picked up a pirate's name somewhere along the way and kept it, because the name fits the candlelight and the shadowed corners. People tell ghost stories about the bar too, and a place with this much legend attached was always going to collect them. The documented facts are the building's age and the legend's persistence; the rest belongs to folklore. We stay on the public sidewalk. The bar is a business — go in if you choose, but listen from the street.",
+      "narration": "This low, one-story building at 941 Bourbon Street, with its flared hipped roof, is one of the oldest surviving structures in the French Quarter. The documentary record dates it between 1772 and 1791, which makes it older than the American flag over New Orleans, and in 1970 the federal government listed it as a National Historic Landmark. Today it is a bar called Lafitte's Blacksmith Shop. Legend says the name is literal: that Jean Lafitte, the privateer and smuggler whose name is all over this city's stories, kept this shop as a front — hammering iron by day, running contraband by night. It is a wonderful story, and it is folklore. A historian who searched the property records of the period found no Lafitte connected to this building at all. What the record gives us is an exceptionally old building that picked up a pirate's name somewhere along the way and kept it. The documented facts are the building's age and the legend's persistence; the rest belongs to folklore. The bar is a business — go in if you choose, but listen from the public sidewalk.",
       "legendLabel": "Local legend",
       "sources": [
         "https://neworleanshistorical.org/items/show/616",
-        "https://en.wikipedia.org/wiki/Lafitte%27s_Blacksmith_Shop"
+        "https://en.wikipedia.org/wiki/Lafitte%27s_Blacksmith_Shop",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/70000255_text"
       ],
       "images": [
         {
           "src": "images/lafittes-blacksmith-shop-1.jpg",
-          "alt": "Lafitte's Blacksmith Shop at 941 Bourbon Street, New Orleans - exterior corner view of the historic slate-roofed building.",
+          "alt": "Lafitte's Blacksmith Shop at 941 Bourbon Street, New Orleans - exterior corner view of the historic one-story building.",
           "credit": "Jeremy Thompson",
           "license": "CC-BY-4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lafitte's_Blacksmith_Shop_bar,_New_Orleans_November_2025_-_exterior,_corner_sign.jpg"
@@ -279,15 +283,15 @@
         {
           "text": "Legend says Jean Lafitte kept this shop as a front, hammering iron by day and running contraband by night.",
           "kind": "legend",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Lafitte%27s_Blacksmith_Shop"
+          "sourceUrl": "https://neworleanshistorical.org/items/show/616"
         }
       ],
       "quizzes": [
         {
-          "question": "What is the oldest date in the documentary record for this building?",
-          "options": ["1762", "1772", "1791", "1801"],
+          "question": "Between which years was this building constructed, according to the historical record?",
+          "options": ["1722 and 1732", "1772 and 1791", "1803 and 1815", "1820 and 1840"],
           "answerIndex": 1,
-          "explanation": "The documentary record dates the building between 1772 and 1791."
+          "explanation": "New Orleans Historical and the National Park Service landmark record date its construction to between 1772 and 1791."
         },
         {
           "question": "When was the building listed as a National Historic Landmark?",
@@ -297,30 +301,33 @@
         }
       ],
       "extraStory": {
-        "text": "This low slate-roofed building at 941 Bourbon Street is one of the oldest surviving structures in the French Quarter. The documentary record dates it between 1772 and 1791, which makes it older than the American flag over New Orleans, and in 1970 the federal government listed it as a National Historic Landmark. Today it is a bar called Lafitte's Blacksmith Shop. Legend says the name is literal: that Jean Lafitte, the privateer and smuggler, kept this shop as a front, hammering iron by day and running contraband by night. It is a wonderful story, and it is folklore. A historian who searched the property records of the period found no Lafitte connected to this building at all. What the record gives us is an exceptionally old building that picked up a pirate's name and kept it, because the name fits the candlelight and the shadowed corners."
+        "text": "This low, one-story building at 941 Bourbon Street, with its flared hipped roof, is one of the oldest surviving structures in the French Quarter. The documentary record dates it between 1772 and 1791, which makes it older than the American flag over New Orleans, and in 1970 the federal government listed it as a National Historic Landmark. Today it is a bar called Lafitte's Blacksmith Shop. Legend says the name is literal: that Jean Lafitte, the privateer and smuggler, kept this shop as a front, hammering iron by day and running contraband by night. It is a wonderful story, and it is folklore. A historian who searched the property records of the period found no Lafitte connected to this building at all. What the record gives us is an exceptionally old building that picked up a pirate's name and kept it."
       },
-      "challenge": "Count the slates you can make out on the old roof from the sidewalk.",
-      "lookFor": "Look for the low slate roof and the corner entrance at 941 Bourbon Street.",
+      "challenge": "Count the dormer windows on the roof from the sidewalk.",
+      "lookFor": "Look for the flared hipped roof and the corner entrance at 941 Bourbon Street.",
       "discuss": "Why do you think a pirate's name stuck to a building with no documented Lafitte connection?"
     },
     {
       "id": "andrew-jackson-hotel",
       "name": "The Andrew Jackson Hotel",
-      "lat": 29.9598944,
-      "lon": -90.0631532,
+      "lat": 29.960067,
+      "lon": -90.062935,
       "address": "919 Royal St, New Orleans, LA 70116",
       "viewpoint": {
-        "lat": 29.95989,
-        "lon": -90.06318,
+        "lat": 29.960067,
+        "lon": -90.062935,
         "access": "public-sidewalk",
-        "description": "Public sidewalk on Royal Street in front of 919."
+        "description": "Public sidewalk on Royal Street directly in front of the Andrew Jackson Hotel at 919."
       },
       "geofenceRadiusM": 30,
-      "narration": "Across Royal Street, at number 919, stands the Andrew Jackson Hotel, and the ground behind its wrought-iron gallery has stacked up more than one hard history. In 1792, under the Spanish colonial government, the site opened as a boarding school and orphanage for boys whose parents had died in the yellow-fever epidemics. In the great fire of 1794 that consumed much of the Quarter, the orphanage burned with five young boys inside. Afterward, the law took over: a United States federal courthouse stood on this site, and this is the courthouse that fined General Andrew Jackson one thousand dollars for contempt of court in 1815. Jackson had put the city under martial law during the British invasion, kept it standing after his victory at the Battle of New Orleans, arrested a state legislator who objected, and jailed the judge who ordered the man freed. When the general finally lifted martial law, the judge fined him, and Jackson paid. The courthouse later came down, and the hotel building went up in 1890; it is listed on the National Register of Historic Places. Then the ghosts — and these the hotel tells you itself, inviting you to decide: a young ghost called Armand who wakes guests with laughter or pushes them out of bed; the orphanage's caretaker, still smoothing pillows; and the general himself, striding the hallways. That is the hotel's own legend, told by the hotel. We stay on the public sidewalk.",
+      "narration": "Here at number 919 Royal Street stands the Andrew Jackson Hotel, and the ground behind its wrought-iron gallery has stacked up more than one hard history. The hotel's own history says that in 1792, under the Spanish colonial government, the site became a boarding school and orphanage for boys orphaned by yellow fever, and that it burned with five young boys inside in the great fire of 1794. Later the law took over: from 1812 to 1823 the federal district court sat at 919 Royal, and this is the court that fined General Andrew Jackson one thousand dollars for contempt of court in 1815. Jackson had put the city under martial law during the British invasion, kept it standing after his victory at the Battle of New Orleans, arrested a state legislator who objected, and jailed the judge who ordered the man freed. When the general finally lifted martial law, the judge fined him, and Jackson paid. The courthouse later came down, and according to the hotel the present building went up in 1890. Then the ghosts — and these the hotel tells you itself, inviting you to decide: a young ghost called Armand who wakes guests with laughter or pushes them out of bed; the orphanage's caretaker, still smoothing pillows; and the general himself, striding the hallways. That is the hotel's own legend, told by the hotel. We stay on the public sidewalk.",
       "legendLabel": "Local legend",
       "sources": [
         "https://www.andrewjacksonhotel.com/about-us",
-        "https://en.wikipedia.org/wiki/Legal_affairs_of_Andrew_Jackson"
+        "https://en.wikipedia.org/wiki/Legal_affairs_of_Andrew_Jackson",
+        "https://www.laed.uscourts.gov/node/1148",
+        "https://en.wikipedia.org/wiki/Louis_Louaillier",
+        "https://en.wikipedia.org/wiki/Dominic_A._Hall"
       ],
       "images": [
         {
@@ -340,32 +347,32 @@
       ],
       "funFacts": [
         {
-          "text": "In 1792, under the Spanish colonial government, the site opened as a boarding school and orphanage for boys orphaned by yellow-fever epidemics.",
-          "kind": "fact",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Legal_affairs_of_Andrew_Jackson"
-        },
-        {
-          "text": "In the fire of 1794, the orphanage burned with five young boys inside.",
+          "text": "The hotel's own history says that in 1792, under the Spanish colonial government, the site opened as a boarding school and orphanage for boys orphaned by yellow fever.",
           "kind": "fact",
           "sourceUrl": "https://www.andrewjacksonhotel.com/about-us"
         },
         {
-          "text": "A federal courthouse here fined General Andrew Jackson one thousand dollars for contempt of court in 1815.",
+          "text": "According to the hotel, the orphanage burned in the fire of 1794 with five young boys inside.",
           "kind": "fact",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Legal_affairs_of_Andrew_Jackson"
+          "sourceUrl": "https://www.andrewjacksonhotel.com/about-us"
+        },
+        {
+          "text": "From 1812 to 1823 the federal district court sat at 919 Royal; its judge fined General Andrew Jackson one thousand dollars for contempt of court in 1815.",
+          "kind": "fact",
+          "sourceUrl": "https://www.laed.uscourts.gov/node/1148"
         }
       ],
       "quizzes": [
         {
-          "question": "What stood on this site in 1792?",
+          "question": "Which court sat at 919 Royal Street from 1812 to 1823?",
           "options": [
-            "A hotel",
-            "A boarding school and orphanage",
-            "A courthouse",
-            "A tavern"
+            "The Spanish Cabildo",
+            "The federal district court",
+            "The Louisiana Supreme Court",
+            "A military tribunal"
           ],
           "answerIndex": 1,
-          "explanation": "In 1792 the site opened as a boarding school and orphanage for boys."
+          "explanation": "Between 1812 and 1823 the federal district court in New Orleans sat at 919 Royal Street; its building is now demolished."
         },
         {
           "question": "How much was Andrew Jackson fined for contempt of court?",
@@ -376,11 +383,11 @@
             "Five thousand dollars"
           ],
           "answerIndex": 2,
-          "explanation": "The courthouse fined Jackson one thousand dollars for contempt of court in 1815."
+          "explanation": "The federal district court fined Jackson one thousand dollars for contempt of court in 1815."
         }
       ],
       "extraStory": {
-        "text": "The ground behind the hotel's wrought-iron gallery has stacked up more than one hard history. In 1792, under the Spanish colonial government, the site opened as a boarding school and orphanage for boys whose parents had died in the yellow-fever epidemics. In the great fire of 1794 that consumed much of the Quarter, the orphanage burned with five young boys inside. Afterward, a United States federal courthouse stood here, and this is where General Andrew Jackson was fined one thousand dollars for contempt of court in 1815, after he kept the city under martial law during the British invasion. The courthouse later came down, and the hotel building went up in 1890."
+        "text": "The ground behind the hotel's wrought-iron gallery has stacked up more than one hard history. According to the hotel, in 1792, under the Spanish colonial government, the site opened as a boarding school and orphanage for boys whose parents had died in the yellow-fever epidemics. The hotel says the orphanage burned with five young boys inside in the great fire of 1794, which consumed much of the Quarter. Later, from 1812 to 1823, the federal district court sat here, and this is the court where General Andrew Jackson was fined one thousand dollars for contempt of court in 1815, after he kept the city under martial law during the British invasion. The courthouse later came down, and the hotel says the present building went up in 1890."
       },
       "challenge": "Count the bays of the wrought-iron gallery facing Royal Street from the sidewalk.",
       "lookFor": "Look for the wrought-iron gallery at 919 Royal Street.",
@@ -391,7 +398,7 @@
       "name": "Pirate's Alley",
       "lat": 29.95799,
       "lon": -90.06405,
-      "address": "Pirate's Alley (near 615 St Peter St), New Orleans, LA 70116",
+      "address": "Pirate's Alley, between Chartres and Royal Streets, New Orleans, LA 70116",
       "viewpoint": {
         "lat": 29.95799,
         "lon": -90.06405,
@@ -399,7 +406,7 @@
         "description": "Midway along Pirate's Alley itself, the public pedestrian way between the St. Louis Cathedral and the Cabildo."
       },
       "geofenceRadiusM": 30,
-      "narration": "This narrow brick channel between St. Louis Cathedral and the Cabildo has carried more than one name. On the old maps it is Orleans Alley; the name Pirate's Alley came later, and it is built on legend. The story says pirates rowed up from the river and slipped down this passage into town, and that smugglers and criminals were marched along it to the Spanish prison that once stood behind the Cabildo. There is real history braided into that tale: a prison — the Calabozo — did stand on this block, and in 1814 it held Pierre Lafitte, brother of the famous Jean, in chains. He escaped on the sixth of September, 1814, and later served with the American forces at the Battle of New Orleans. The prison was demolished in 1837, and the Arsenal standing behind the Cabildo today took its place. The pirate part — the midnight rowboats, the smugglers' shortcut — is folklore, the kind that ends up naming streets. The alley's documented fame is literary: in 1925 the novelist William Faulkner lived in a first-floor apartment at number 624, halfway down this passage, during a short stay in New Orleans that shaped his later work. Walk its single block from Chartres to Royal — it is a public way — and enjoy what it really is: an ordinary alley wearing a pirate's name, because a good story beat the paperwork.",
+      "narration": "This narrow brick channel between St. Louis Cathedral and the Cabildo has carried more than one name. On the old maps it is Orleans Alley; the name Pirate's Alley came later, and it is built on legend. The story says pirates rowed up from the river and slipped down this passage into town, and that smugglers and criminals were marched along it to the Spanish prison that once stood behind the Cabildo. There is real history braided into that tale: a prison — the Calabozo — did stand on this block, and in 1814 it held Pierre Lafitte, brother of the famous Jean, in chains. He escaped on the sixth of September, 1814, and later served with the American forces at the Battle of New Orleans. The prison was demolished in 1837, and the Arsenal standing behind the Cabildo today took its place. The pirate part — the midnight rowboats, the smugglers' shortcut — is folklore, the kind that ends up naming streets. The alley's documented fame is literary: in 1925 the novelist William Faulkner lived in a first-floor apartment at number 624, on this passage, during a short stay in New Orleans that shaped his later work. Walk its single block from Chartres to Royal — it is a public way — and enjoy what it really is: an ordinary alley wearing a pirate's name, because a good story beat the paperwork.",
       "legendLabel": "Local legend",
       "sources": [
         "https://neworleanshistorical.org/items/show/516",
@@ -430,12 +437,12 @@
         {
           "text": "A prison called the Calabozo stood on this block; in 1814 it held Pierre Lafitte in chains until he escaped on September 6.",
           "kind": "fact",
-          "sourceUrl": "https://neworleanshistorical.org/items/show/1396"
+          "sourceUrl": "https://neworleanshistorical.org/items/show/516"
         },
         {
-          "text": "In 1925 the novelist William Faulkner lived in a first-floor apartment at number 624, halfway down this passage.",
+          "text": "In 1925 the novelist William Faulkner lived for about six months in a first-floor apartment at number 624 Pirate's Alley.",
           "kind": "fact",
-          "sourceUrl": "https://neworleanshistorical.org/items/show/516"
+          "sourceUrl": "https://neworleanshistorical.org/items/show/1396"
         }
       ],
       "quizzes": [
@@ -467,7 +474,7 @@
       },
       "challenge": "Walk the single block from Chartres to Royal and name the building on each side.",
       "lookFor": "Look for the plaque marking William Faulkner's 1925 apartment at 624 Pirate's Alley.",
-      "discuss": "How does a nickname on old maps become accepted history?"
+      "discuss": "How does a nickname end up replacing the name on the old maps?"
     },
     {
       "id": "napoleon-house",
@@ -482,7 +489,7 @@
         "description": "Public sidewalk on Chartres Street in front of 500, facing the stucco facade."
       },
       "geofenceRadiusM": 30,
-      "narration": "This pale stucco house at 500 Chartres Street is called the Napoleon House, and it carries one of the Quarter's favorite legends. The building dates to the 1790s, and its best-remembered owner is Nicholas Girod, an early mayor of New Orleans. Legend says Girod meant the house as a refuge for Napoleon Bonaparte: that after the emperor's defeat and exile, the mayor offered this residence to him, and that New Orleans privateers — the Lafitte brothers among them, so the story goes — would sail south and bring the emperor home to Chartres Street. It never happened. Napoleon died on the remote island of Saint Helena in 1821, and no emperor ever crossed this threshold. Historians treat the rescue plot as exactly that — a plot, a story told and retold until it stuck to the walls. The name stuck too, and the house has served drinks under it for generations. What is documented is the house's age, Girod's ownership, and the emperor's death in 1821; the rescue belongs to folklore. You are on the public sidewalk of Chartres Street. The front room glows warmly at dusk. Napoleon never sat there — the legend is the only part of him that ever arrived.",
+      "narration": "This pale stucco house at 500 Chartres Street is called the Napoleon House, and it carries one of the Quarter's favorite legends. The building is dated to 1794 and was enlarged in 1814, and its best-remembered owner is Nicholas Girod, an early mayor of New Orleans. Legend says Girod meant the house as a refuge for Napoleon Bonaparte: that after the emperor's defeat and exile, the mayor offered this residence to him, and that New Orleans privateers — Jean Lafitte and Dominique You among them, so the story goes — would sail south and bring the emperor home to Chartres Street. It never happened. Napoleon died on the remote island of Saint Helena in 1821, and no emperor ever crossed this threshold. New Orleans Historical calls the rescue plot a popular legend — a story told and retold until it stuck to the walls. The name stuck too, and the house has served drinks under it for generations. What is documented is the house's age, Girod's ownership, and the emperor's death in 1821; the rescue belongs to folklore. You are on the public sidewalk of Chartres Street. Napoleon never sat there — the legend is the only part of him that ever arrived.",
       "legendLabel": "Legend",
       "sources": [
         "https://neworleanshistorical.org/items/show/263",
@@ -506,14 +513,14 @@
       ],
       "funFacts": [
         {
-          "text": "The building dates to the 1790s, and its best-remembered owner is Nicholas Girod, an early mayor of New Orleans.",
+          "text": "The building is dated to 1794 and was enlarged in 1814; its best-remembered owner is Nicholas Girod, an early mayor of New Orleans.",
           "kind": "fact",
           "sourceUrl": "https://en.wikipedia.org/wiki/Napoleon_House"
         },
         {
           "text": "Napoleon died on the remote island of Saint Helena in 1821, and no emperor ever crossed this threshold.",
           "kind": "fact",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Napoleon_House"
+          "sourceUrl": "https://neworleanshistorical.org/items/show/263"
         },
         {
           "text": "Legend says Girod meant the house as a refuge for Napoleon, and privateers would sail south to bring him home to Chartres Street.",
@@ -541,30 +548,30 @@
         }
       ],
       "extraStory": {
-        "text": "This pale stucco house at 500 Chartres Street is called the Napoleon House, and it carries one of the Quarter's favorite legends. The building dates to the 1790s, and its best-remembered owner is Nicholas Girod, an early mayor of New Orleans. Legend says Girod meant the house as a refuge for Napoleon Bonaparte: that after the emperor's defeat and exile, the mayor offered this residence to him, and that New Orleans privateers would sail south and bring the emperor home to Chartres Street. It never happened. Napoleon died on the remote island of Saint Helena in 1821, and no emperor ever crossed this threshold. The name stuck, and the house has served drinks under it for generations."
+        "text": "This pale stucco house at 500 Chartres Street is called the Napoleon House, and it carries one of the Quarter's favorite legends. The building is dated to 1794 and was enlarged in 1814, and its best-remembered owner is Nicholas Girod, an early mayor of New Orleans. Legend says Girod meant the house as a refuge for Napoleon Bonaparte: that after the emperor's defeat and exile, the mayor offered this residence to him, and that New Orleans privateers would sail south and bring the emperor home to Chartres Street. It never happened. Napoleon died on the remote island of Saint Helena in 1821, and no emperor ever crossed this threshold. The name stuck, and the house has served drinks under it for generations."
       },
-      "challenge": "Note the color of the front door and the age of the stucco from the sidewalk.",
+      "challenge": "Look up and try to spot the octagonal cupola on the roof.",
       "lookFor": "Look for the pale stucco facade and the doorway at 500 Chartres Street.",
       "discuss": "Why does a legend that never happened still shape how we see a building?"
     },
     {
       "id": "french-opera-house-site",
       "name": "The French Opera House Site",
-      "lat": 29.95782,
-      "lon": -90.06628,
+      "lat": 29.957913,
+      "lon": -90.06633,
       "address": "541 Bourbon St, New Orleans, LA 70130",
       "viewpoint": {
-        "lat": 29.95782,
-        "lon": -90.06628,
+        "lat": 29.957913,
+        "lon": -90.06633,
         "access": "public-sidewalk",
-        "description": "Public sidewalk on Bourbon Street at the Toulouse Street corner, across from the hotel that now occupies the former opera house site."
+        "description": "Public sidewalk on Bourbon Street in the 600 block, just across Toulouse Street from the hotel that now occupies the former opera house site."
       },
       "geofenceRadiusM": 30,
-      "narration": "This corner of Bourbon and Toulouse Streets was once the site of the French Opera House, for sixty years one of the cultural centers of New Orleans. The building opened in 1859, designed by James Gallier Jr., and it hosted opera, Carnival balls, and society events. For many Creole families it was the heart of the Quarter's social life. On the night of December 3, 1919, after a rehearsal of Carmen, a fire broke out. By morning the opera house was in ruins. The Times-Picayune wrote that the heart of the old French Quarter had stopped beating. A hotel stands on the corner now. We have found no documented haunting for this spot, so we leave the ghosts out and keep what is on the record: the fire, the loss, and the role the opera house played in the life of the city. We are viewing the corner from the public sidewalk, so please do not go inside the hotel. Look at the ordinary corner and imagine the grand hall that once filled it, lit for a performance, with the whole Quarter arriving in evening dress.",
+      "narration": "The corner across Toulouse Street from you, at Bourbon, was once the site of the French Opera House, for sixty years one of the cultural centers of New Orleans. The building opened in 1859, designed by James Gallier Jr., and it hosted opera, Carnival balls, and society events. For many Creole families it was the heart of the Quarter's social life. On the night of December 3, 1919, after a rehearsal of Carmen, a fire broke out. By morning the opera house was in ruins. The Times-Picayune wrote that the heart of the old French Quarter had stopped beating. A hotel stands on the corner now. We have found no documented haunting for this spot, so we leave the ghosts out and keep what is on the record: the fire, the loss, and the role the opera house played in the life of the city. We are viewing the corner from the public sidewalk, so please do not go inside the hotel. Look at the ordinary corner and imagine the grand hall that once filled it, lit for a performance, with the whole Quarter arriving in evening dress.",
       "sources": [
         "https://neworleanshistorical.org/items/show/260",
         "https://hgghh.org/exhibitions/french-opera-house",
-        "https://acloserwalknola.com/places/french-opera-house"
+        "https://acloserwalknola.com/places/french-opera-house/"
       ],
       "images": [
         {
@@ -591,12 +598,12 @@
         {
           "text": "On the night of December 3, 1919, after a rehearsal of Carmen, a fire broke out and by morning the opera house was in ruins.",
           "kind": "fact",
-          "sourceUrl": "https://neworleanshistorical.org/items/show/260"
+          "sourceUrl": "https://hgghh.org/exhibitions/french-opera-house"
         },
         {
           "text": "The Times-Picayune wrote after the fire that the heart of the old French Quarter had stopped beating.",
           "kind": "fact",
-          "sourceUrl": "https://acloserwalknola.com/places/french-opera-house"
+          "sourceUrl": "https://acloserwalknola.com/places/french-opera-house/"
         }
       ],
       "quizzes": [
@@ -614,10 +621,10 @@
         }
       ],
       "extraStory": {
-        "text": "This corner of Bourbon and Toulouse Streets was once the site of the French Opera House, for sixty years one of the cultural centers of New Orleans. The building opened in 1859, designed by James Gallier Jr., and it hosted opera, Carnival balls, and society events. For many Creole families it was the heart of the Quarter's social life. On the night of December 3, 1919, after a rehearsal of Carmen, a fire broke out. By morning the opera house was in ruins. A hotel stands on the corner now. We have found no documented haunting for this spot, so we leave the ghosts out and keep what is on the record: the fire, the loss, and the role the opera house played in the life of the city."
+        "text": "The corner across Toulouse Street from you, at Bourbon, was once the site of the French Opera House, for sixty years one of the cultural centers of New Orleans. The building opened in 1859, designed by James Gallier Jr., and it hosted opera, Carnival balls, and society events. For many Creole families it was the heart of the Quarter's social life. On the night of December 3, 1919, after a rehearsal of Carmen, a fire broke out. By morning the opera house was in ruins. A hotel stands on the corner now. We have found no documented haunting for this spot, so we leave the ghosts out and keep what is on the record: the fire, the loss, and the role the opera house played in the life of the city."
       },
       "challenge": "Find the corner building now standing on the former opera house site.",
-      "lookFor": "Look at the hotel that now occupies the corner of Bourbon and Toulouse Streets.",
+      "lookFor": "Look across Toulouse Street at the hotel that now occupies the corner of Bourbon and Toulouse Streets.",
       "discuss": "What is lost when a city's cultural center burns down?"
     },
     {
@@ -633,7 +640,7 @@
         "description": "Public sidewalk on Conti Street in front of 535."
       },
       "geofenceRadiusM": 30,
-      "narration": "This stretch of Conti Street hides the address behind one of the most famous songs in American music. In 1821, an advertisement in the Louisiana Gazette announced the Rising Sun Hotel here at 535 Conti, promising the best entertainment the house had enjoyed for twenty years past. The hotel burned to the ground in 1822, and a later building on the lot suffered another fire late in the century. In 2005, archaeologists excavated the site — the parking garage then occupying it — and pulled burned glassware, jewelry, and a striking number of small rouge pots out of the 1822 fire layer. The rouge pots suggested a brothel, and the story caught on. Here is the honest state of the evidence: the Rising Sun Hotel on Conti Street is real and documented, but the claim that it inspired the song 'The House of the Rising Sun' is legend. The song is far older than any New Orleans story about it — musicologists trace it to English and Appalachian folk traditions, its authorship is unknown, and 'Rising Sun' was simply a common name for taverns on both sides of the Atlantic. The Animals carried their version to number one in 1964, and the Conti Street hotel is one of several places the legend names. So: a documented hotel, a documented fire, a documented excavation — and a legend wearing the melody. Stand on the public sidewalk of Conti Street and let the chorus do the rest.",
+      "narration": "This stretch of Conti Street hides the address behind one of the most famous songs in American music. In 1821, an advertisement in the Louisiana Gazette announced the Rising Sun Hotel here at 535 Conti, promising the best entertainment the house had enjoyed for twenty years past. The hotel burned to the ground in 1822, and a later building on the lot suffered another fire late in the century. In 2005, archaeologists excavated the site — the parking garage then occupying it — and pulled burned glassware, jewelry, and a striking number of small rouge pots out of the 1822 fire layer. The rouge pots suggested a brothel to some, but the researchers noted that in the 1820s rouge was as associated with single men and dandyism as with women, and no other evidence confirms one. Here is the honest state of the evidence: the Rising Sun Hotel on Conti Street is real and documented, but the claim that it inspired the song 'The House of the Rising Sun' is legend. The song is far older than any New Orleans story about it — it has roots in English folk balladry, its authorship is unknown, and 'Rising Sun' was simply a common name for taverns in the eighteenth and nineteenth centuries. The Animals carried their version to number one in 1964, and the Conti Street hotel is one of several places the legend names. So: a documented hotel, a documented fire, a documented excavation — and a legend wearing the melody. Listen from the public sidewalk of Conti Street.",
       "legendLabel": "Local legend",
       "sources": [
         "https://neworleanshistorical.org/items/show/1281",
@@ -676,9 +683,9 @@
         }
       ],
       "extraStory": {
-        "text": "This stretch of Conti Street hides the address behind one of the most famous songs in American music. In 1821 an advertisement in the Louisiana Gazette announced the Rising Sun Hotel here at 535 Conti, promising the best entertainment the house had enjoyed for twenty years past. The hotel burned to the ground in 1822, and a later building on the lot suffered another fire late in the century. In 2005 archaeologists excavated the site and pulled burned glassware, jewelry, and a striking number of small rouge pots out of the 1822 fire layer. The rouge pots suggested a brothel, and the story caught on. The claim that this hotel inspired the song is legend: the song is far older, its authorship is unknown, and Rising Sun was a common tavern name."
+        "text": "This stretch of Conti Street hides the address behind one of the most famous songs in American music. In 1821 an advertisement in the Louisiana Gazette announced the Rising Sun Hotel here at 535 Conti, promising the best entertainment the house had enjoyed for twenty years past. The hotel burned to the ground in 1822, and a later building on the lot suffered another fire late in the century. In 2005 archaeologists excavated the site and pulled burned glassware, jewelry, and a striking number of small rouge pots out of the 1822 fire layer. The rouge pots suggested a brothel to some, but no other evidence confirms one. The claim that this hotel inspired the song is legend: the song is far older, its authorship is unknown, and Rising Sun was a common name for taverns in that era."
       },
-      "challenge": "Find the parking garage now standing on the old hotel lot at 535 Conti.",
+      "challenge": "Find number 535 Conti Street, where the Rising Sun Hotel stood; the lot is now part of the Historic New Orleans Collection.",
       "lookFor": "Look for the lot at 535 Conti Street where the hotel once stood.",
       "discuss": "Why does a famous song attach itself to a particular address, even without proof?",
       "images": [
@@ -701,17 +708,17 @@
     {
       "id": "old-absinthe-house",
       "name": "The Old Absinthe House",
-      "lat": 29.9553574,
-      "lon": -90.0684677,
+      "lat": 29.955394,
+      "lon": -90.068516,
       "address": "240 Bourbon St, New Orleans, LA 70130",
       "viewpoint": {
-        "lat": 29.95537,
-        "lon": -90.06848,
+        "lat": 29.955394,
+        "lon": -90.068516,
         "access": "public-sidewalk",
-        "description": "Public sidewalk at the Bourbon and Bienville corner, outside 240 Bourbon."
+        "description": "Public sidewalk on Bourbon Street outside 240 Bourbon, at the Bienville Street corner."
       },
       "geofenceRadiusM": 30,
-      "narration": "On the corner of Bourbon and Bienville stands a plain two-story stucco building that carries one of the great legends of the Battle of New Orleans. The building itself is genuinely old: it was completed around 1806, first used as a grocery, with the ground floor running as a bar by the 1830s. By 1869 it advertised itself as the Absinthe House, and around 1870 its bartender, Cayetano Ferrer, helped make it famous for a single drink — the absinthe frappe, absinthe and sugar water, which regulars called the green monster. In 1912 the United States government banned the importation and sale of absinthe, and newspapers called the ban the house's death knell. The legend, though, is older than all of that: that in the weeks before the Battle of New Orleans, General Andrew Jackson met the privateer Jean Lafitte in a secret chamber on the second floor of this building to plan the city's defense. In 1950 the bar installed a plaque saying so. In 1951 a rival saloon on Chartres Street went to court over the right to claim the same meeting, and a Civil District Court judge dismissed the case with a line worth keeping: 'Legend means nothing more than hearsay or a story handed down from the past.' That is exactly how we tell it here — the meeting is legend, the drinking history is documented. You are on the public sidewalk; the plaque and the bar are inside.",
+      "narration": "On the corner of Bourbon and Bienville stands a plain two-story stucco building that carries one of the great legends of the Battle of New Orleans. The building itself is genuinely old: it was completed around 1806, first used as a grocery, with the ground floor running as a bar by the 1830s. By 1869 it advertised itself as the Absinthe House, and around 1870 it hired bartender Cayetano Ferrer, who helped it earn its reputation. In the nineteenth century the house became famous for the absinthe frappe — absinthe and sugar water, also known as the green monster. In 1912 the United States government banned the importation and sale of absinthe, and newspapers called the ban the house's death knell. The building's great legend is that before the Battle of New Orleans, General Andrew Jackson met the privateer Jean Lafitte in a secret chamber on the second floor of this building to plan the city's defense. In 1950 the bar installed a plaque saying so. In 1951 a rival saloon on Chartres Street went to court over the right to claim the same meeting, and a Civil District Court judge dismissed the case with a line worth keeping: 'Legend means nothing more than hearsay or a story handed down from the past.' That is exactly how we tell it here — the meeting is legend, the drinking history is documented. You are on the public sidewalk; the bar is a business, so listen from the street.",
       "legendLabel": "Local legend",
       "sources": [
         "https://neworleanshistorical.org/items/show/619",
@@ -737,17 +744,17 @@
         {
           "text": "The building was completed around 1806, first used as a grocery, with the ground floor running as a bar by the 1830s.",
           "kind": "fact",
-          "sourceUrl": "https://neworleanshistorical.org/items/show/619"
+          "sourceUrl": "https://en.wikipedia.org/wiki/Old_Absinthe_House"
         },
         {
-          "text": "Around 1870 its bartender Cayetano Ferrer helped make it famous for the absinthe frappe, which regulars called the green monster.",
+          "text": "In the nineteenth century the house became famous for the absinthe frappe, absinthe and sugar water also known as the green monster.",
           "kind": "fact",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Old_Absinthe_House"
+          "sourceUrl": "https://neworleanshistorical.org/items/show/619"
         },
         {
           "text": "Legend says General Andrew Jackson met Jean Lafitte in a secret chamber upstairs to plan the city's defense before the Battle of New Orleans.",
           "kind": "legend",
-          "sourceUrl": "https://en.wikipedia.org/wiki/Old_Absinthe_House"
+          "sourceUrl": "https://neworleanshistorical.org/items/show/619"
         }
       ],
       "quizzes": [
@@ -758,7 +765,7 @@
           "explanation": "By 1869 it advertised itself as the Absinthe House."
         },
         {
-          "question": "What did regulars call the absinthe frappe?",
+          "question": "What was the absinthe frappe also known as?",
           "options": [
             "The green fairy",
             "The green monster",
@@ -766,13 +773,13 @@
             "The green hour"
           ],
           "answerIndex": 1,
-          "explanation": "Regulars called the absinthe frappe the green monster."
+          "explanation": "The absinthe frappe, a mixture of absinthe and sugar water, was also known as the green monster."
         }
       ],
       "extraStory": {
-        "text": "On the corner of Bourbon and Bienville stands a plain two-story stucco building that carries one of the great legends of the Battle of New Orleans. The building itself is genuinely old: it was completed around 1806, first used as a grocery, with the ground floor running as a bar by the 1830s. By 1869 it advertised itself as the Absinthe House, and around 1870 its bartender, Cayetano Ferrer, helped make it famous for the absinthe frappe, which regulars called the green monster. In 1912 the United States banned the importation and sale of absinthe. The legend is older: that General Andrew Jackson met Jean Lafitte in a secret chamber upstairs to plan the city's defense. A 1951 court dismissed a rival claim with the line that legend means nothing more than hearsay handed down from the past."
+        "text": "On the corner of Bourbon and Bienville stands a plain two-story stucco building that carries one of the great legends of the Battle of New Orleans. The building itself is genuinely old: it was completed around 1806, first used as a grocery, with the ground floor running as a bar by the 1830s. By 1869 it advertised itself as the Absinthe House, and around 1870 it hired bartender Cayetano Ferrer, who helped it earn its reputation. The house became famous for the absinthe frappe, also known as the green monster. In 1912 the United States banned the importation and sale of absinthe. The legend: that General Andrew Jackson met Jean Lafitte in a secret chamber upstairs to plan the city's defense. A 1951 court dismissed a rival claim with the line that legend means nothing more than hearsay handed down from the past."
       },
-      "challenge": "Read the plaque outside the bar and note the year it was installed.",
+      "challenge": "Find the Bienville Street side of the building and count its upper-floor windows.",
       "lookFor": "Look at the plain two-story stucco corner building at 240 Bourbon.",
       "discuss": "When a bar installs a plaque for a legend, does that make the legend feel true?"
     }
