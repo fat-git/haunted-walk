@@ -10,7 +10,8 @@ The invariants this runbook protects:
 
 - **No runtime API calls and no API keys.** Routing is computed at build time
   and committed (`public/tours/<city>/route.geojson`). The app only ever talks
-  to its own origin and OpenStreetMap tile servers.
+  to its own origin, OpenStreetMap tile servers, and the Cloudflare Web Analytics
+  beacon.
 - **The build gates deploy.** `npm run build` runs `routes:check` (the
   committed route must byte-match a fresh computation over the committed OSM
   snapshot), `validate:tours`, `tsc`, and Vite; CI adds lint, format, tests,
@@ -114,7 +115,7 @@ rows below are a worked example.
 
 Then in a browser: DevTools → Application shows the service worker registered
 at scope `/haunted-walk/`, and the map draws the route with OSM tiles (the CSP
-allows only `tile.openstreetmap.org`).
+allows map tiles only from `tile.openstreetmap.org`).
 
 Verified 2026-11-15 against the live site: all required URLs 200;
 `route.geojson` `metadata.status` = `computed`.

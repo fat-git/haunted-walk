@@ -45,7 +45,7 @@ import {
   type CityNarratorAudio,
 } from '../lib/narratorAudio'
 import { CityCards, PhotoCredit } from './CityCards'
-import { TRUST_POINTS, formatCardStats } from '../lib/cityCard'
+import { OFFLINE_NOTE, TRUST_POINTS, formatCardStats } from '../lib/cityCard'
 import { SamplePlayer } from './SamplePlayer'
 
 interface StartScreenProps {
@@ -208,7 +208,7 @@ export function StartScreen({
         </div>
         <div className="hero-copy">
           <p className="eyebrow">Self-guided ghost walks</p>
-          <h1>Haunted Walk</h1>
+          <h1>Haunted Sidewalks</h1>
           <p className="lede">
             Walk real streets after dark while your phone tells the history and the ghost
             stories at each stop.
@@ -288,6 +288,7 @@ export function StartScreen({
           <p className="start-hint">
             Next: a short safety note, then you choose whether to share your location.
           </p>
+          <p className="start-hint offline-note">{OFFLINE_NOTE}</p>
         </div>
       </section>
 
@@ -449,7 +450,7 @@ export function StartScreen({
 
             <p className="voice-settings-hint">
               {narrator
-                ? 'The Haunted Walk narrator is a recorded voice and sounds the same on every phone. '
+                ? 'The Haunted Sidewalks narrator is a recorded voice and sounds the same on every phone. '
                 : ''}
               Tip: the best-sounding voices are iPhone “Ava (Premium)” or “Siri” (download
               free in Settings › Accessibility › Spoken Content › Voices), Android “Google

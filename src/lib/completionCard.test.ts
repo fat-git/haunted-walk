@@ -44,6 +44,6 @@ describe('wrapText', () => {
 
 describe('cardFileName', () => {
   it('names the PNG after the city', () => {
-    expect(cardFileName('salem-ma')).toBe('haunted-walk-salem-ma.png')
+    expect(cardFileName('salem-ma')).toBe('haunted-sidewalks-salem-ma.png')
   })
 })
