@@ -6,6 +6,7 @@ import {
   calculateNarrationSeconds,
   LEGEND_LABELS,
   MAX_CARD_HOOK_CHARS,
+  pointDistanceMeters,
   validateCityCard,
   validateCityRegistry,
   validateImages,
@@ -103,6 +104,43 @@ describe('required stop data', () => {
     const errors = validateTour(broken, tourOptions)
 
     expect(errors.some((error) => error.includes('narration'))).toBe(true)
+  })
+})
+
+describe('geofence clearance (FAT-267)', () => {
+  it('passes the shipped New Orleans spacing', () => {
+    expect(validateTour(tour, tourOptions).filter((e) => e.includes('geofence'))).toEqual(
+      [],
+    )
+  })
+
+  it('rejects a geofence that reaches the previous stop viewpoint', () => {
+    const broken = clone(tour)
+    const gapM = pointDistanceMeters(broken.stops[0].viewpoint, broken.stops[1].viewpoint)
+    broken.stops[1].geofenceRadiusM = Math.ceil(gapM)
+
+    const errors = validateTour(broken, tourOptions)
+
+    expect(
+      errors.some(
+        (error) =>
+          error.startsWith('tour.stops[1].geofenceRadiusM:') &&
+          error.includes("previous stop's viewpoint"),
+      ),
+    ).toBe(true)
+  })
+
+  it('measures from the viewpoint, not the landmark', () => {
+    const broken = clone(tour)
+    // Landmark coordinates far from everything; the viewpoint is unchanged.
+    broken.stops[1].lat = broken.stops[0].viewpoint.lat
+    broken.stops[1].lon = broken.stops[0].viewpoint.lon
+
+    const errors = validateTour(broken, tourOptions)
+
+    expect(errors.some((error) => error.includes("previous stop's viewpoint"))).toBe(
+      false,
+    )
   })
 })
 

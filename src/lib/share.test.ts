@@ -15,7 +15,7 @@ import {
 } from './share'
 
 const payload = {
-  title: 'Haunted Walk: Salem',
+  title: 'Haunted Sidewalks: Salem',
   text: 'I walked all 9 stops of Salem.',
   url: 'https://hauntedsidewalks.com/tours/salem-ma/',
 }
