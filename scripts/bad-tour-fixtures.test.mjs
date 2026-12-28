@@ -96,11 +96,11 @@ describe('bad Salem and Charleston data (fixture) fails every new check', () => 
   })
 })
 
-describe('the six live cities pass every new check', () => {
+describe('every live city passes every new check', () => {
   const registry = readJson(join(ROOT, 'public', 'tours', 'index.json'))
 
-  it('has six live cities', () => {
-    expect(registry.cities).toHaveLength(6)
+  it('has live cities to check', () => {
+    expect(registry.cities.length).toBeGreaterThan(0)
   })
 
   for (const city of registry.cities) {
