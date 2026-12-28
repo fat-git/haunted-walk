@@ -276,8 +276,8 @@ to add a stop or move a viewpoint.
 
 Check leg length after computing the route: each entry in
 `route.geojson.metadata.maneuvers` is one leg, and its `distanceM` is the leg
-length in metres. Run `npm run routes:check` to prove the committed route still
-matches a fresh computation over the committed OSM way snapshot.
+length in metres. Run `npm run routes:check -- <city-id>` to prove the committed
+route still matches a fresh computation over the committed OSM way snapshot.
 
 ### Sources
 
@@ -302,9 +302,18 @@ route bytes.
 Then compute the route:
 
 ```sh
-npm run routes:compute          # writes public/tours/<city>/route.geojson
-npm run routes:check            # proves the committed file matches a fresh computation
+npm run routes:compute -- <city-id>   # writes public/tours/<city-id>/route.geojson
+npm run routes:check -- <city-id>     # proves that city's committed file matches a fresh computation
+npm run routes:check                  # checks every live city in public/tours/index.json
 ```
+
+With no city id, both commands process **every live city** — each `id` in
+`cities[]` of `public/tours/index.json`, in registry order. Cities listed under
+`offline` are skipped, since they have no tour directory. A run reports every
+failing city, not just the first, and exits non-zero if any city fails. So a
+plain `npm run routes:compute` rewrites every live city's route; pass the city id
+when you only mean to touch yours. A city id must be lowercase letters, digits
+and hyphens, the same rule as the tour schema.
 
 `scripts/compute-routes.mjs` walks each leg between consecutive stops' viewpoints
 over public walkable ways only (sidewalks, footways, pedestrian ways, steps, and
@@ -353,8 +362,10 @@ Rules the validator enforces:
 - `metadata.status` is `placeholder` or `computed`. A placeholder must include a
   `note` saying what will replace it.
 
-`npm run build` runs `routes:check` first, so a stale or hand-edited route file
-fails the build until it is recomputed and committed. Do not commit a live API
+`npm run build` (and so CI and deploy) runs `routes:check` with no city id
+first, so a stale, hand-edited or missing route file **in any live city** fails
+the build until it is recomputed and committed. Once your city has its line in
+`public/tours/index.json`, its route is checked on every build. Do not commit a live API
 key or a client-side routing call. If a routing source needs a key, the key
 belongs in the build environment or local tooling, never in the repo or the
 bundle.
