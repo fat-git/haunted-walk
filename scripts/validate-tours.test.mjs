@@ -3,7 +3,7 @@ import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { tmpdir } from 'node:os'
 import { fileURLToPath } from 'node:url'
-import { validateStopImages } from './validate-tours.mjs'
+import { checkLiveCityApprovals, validateStopImages } from './validate-tours.mjs'
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const FIXTURE = readFileSync(join(ROOT, 'scripts', '__fixtures__', 'stop-photo.png'))
@@ -89,5 +89,29 @@ describe('validateStopImages (build-time filesystem rules)', () => {
     expect(
       errors.some((error) => error.includes('relative path inside the tour folder')),
     ).toBe(true)
+  })
+})
+
+describe('checkLiveCityApprovals (FAT-282)', () => {
+  it('accepts approved live cities with no archive copy', () => {
+    expect(checkLiveCityApprovals(['salem-ma'], ['salem-ma'], ['savannah-ga'])).toEqual(
+      [],
+    )
+  })
+
+  it('fails a live city with no owner approval', () => {
+    const errors = checkLiveCityApprovals(['san-antonio'], ['salem-ma'], [])
+    expect(errors).toHaveLength(1)
+    expect(errors[0]).toContain('"san-antonio" is live but has no owner approval')
+  })
+
+  it('fails a live city that is still in archive/offline-tours (PRs #99-#101)', () => {
+    const errors = checkLiveCityApprovals(
+      ['gettysburg-borough'],
+      ['gettysburg-borough'],
+      ['gettysburg-borough'],
+    )
+    expect(errors).toHaveLength(1)
+    expect(errors[0]).toContain('archive/offline-tours/gettysburg-borough/ still exists')
   })
 })
