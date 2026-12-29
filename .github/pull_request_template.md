@@ -29,6 +29,23 @@
   a file that looks odd for a reason. "None" is a valid answer.
 -->
 
+## Claims check
+
+<!--
+  Required if this PR changes public/tours/*/tour.json or public/tours/index.json
+  (the "claims review" CI check reads this section). Otherwise delete the section.
+
+  One row per claim (history, sighting, date, name, address) that this PR adds or
+  changes. A reviewer who is NOT the author opens each source, reads it, and fills
+  in "Checked by" and "Result": supported, or cut (the claim was removed).
+-->
+
+Author: <who wrote or edited the content>
+
+| Stop      | Claim   | Source        | Checked by | Result            |
+| --------- | ------- | ------------- | ---------- | ----------------- |
+| <stop-id> | <claim> | <https://...> | <reviewer> | <supported / cut> |
+
 ## Checks
 
 - [ ] Branch is named `feature/<issue-id>-short-name` or `fix/<issue-id>-short-name`
@@ -37,6 +54,7 @@
 - [ ] No new network call to a keyed or paid service; the `$0`-cost and no-keys-in-the-browser constraints still hold
 - [ ] Any new dependency is justified above
 - [ ] CI is green
+- [ ] Tour content only: every claim row is signed off by someone other than the author
 
 ## Sign-off
 

@@ -36,7 +36,7 @@
     }
   },
   "osm3s": {
-    "timestamp_osm_base": "2026-12-27T11:19:06Z",
+    "timestamp_osm_base": "2026-12-28T20:36:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -405,6 +405,106 @@
     },
     {
       "type": "way",
+      "id": 234731537,
+      "bounds": {
+        "minlat": 38.904195,
+        "minlon": -77.0687223,
+        "maxlat": 38.9044789,
+        "maxlon": -77.0605756
+      },
+      "nodes": [
+        2428738535,
+        1512668346,
+        1512668342,
+        1512668341,
+        1512668345,
+        1512668344,
+        1512668340,
+        1512668324,
+        1512668317,
+        1512668316,
+        1512668321,
+        1512668320,
+        1512668318,
+        1512668310,
+        1512668309,
+        358958293
+      ],
+      "geometry": [
+        {
+          "lat": 38.9044789,
+          "lon": -77.0687223
+        },
+        {
+          "lat": 38.9044485,
+          "lon": -77.068541
+        },
+        {
+          "lat": 38.9044348,
+          "lon": -77.0683723
+        },
+        {
+          "lat": 38.9044328,
+          "lon": -77.0681734
+        },
+        {
+          "lat": 38.9044446,
+          "lon": -77.06788
+        },
+        {
+          "lat": 38.9044406,
+          "lon": -77.0677
+        },
+        {
+          "lat": 38.9044269,
+          "lon": -77.0675565
+        },
+        {
+          "lat": 38.9042643,
+          "lon": -77.0662748
+        },
+        {
+          "lat": 38.9042437,
+          "lon": -77.0660847
+        },
+        {
+          "lat": 38.9042359,
+          "lon": -77.0658732
+        },
+        {
+          "lat": 38.9042565,
+          "lon": -77.063631
+        },
+        {
+          "lat": 38.9042545,
+          "lon": -77.0633855
+        },
+        {
+          "lat": 38.9042506,
+          "lon": -77.0631488
+        },
+        {
+          "lat": 38.9042006,
+          "lon": -77.0613195
+        },
+        {
+          "lat": 38.9041967,
+          "lon": -77.0609922
+        },
+        {
+          "lat": 38.904195,
+          "lon": -77.0605756
+        }
+      ],
+      "tags": {
+        "disused": "yes",
+        "name": "Chesapeake and Ohio Canal",
+        "source": "USGS Ortho",
+        "waterway": "canal"
+      }
+    },
+    {
+      "type": "way",
       "id": 24792783,
       "bounds": {
         "minlat": 38.9052514,
@@ -447,6 +547,42 @@
         "tiger:name_type": "St",
         "tiger:zip_left": "20007",
         "tiger:zip_right": "20007"
+      }
+    },
+    {
+      "type": "way",
+      "id": 250470751,
+      "bounds": {
+        "minlat": 38.9054161,
+        "minlon": -77.0701599,
+        "maxlat": 38.9056219,
+        "maxlon": -77.0701521
+      },
+      "nodes": [
+        2569037594,
+        1021653203
+      ],
+      "geometry": [
+        {
+          "lat": 38.9056219,
+          "lon": -77.0701599
+        },
+        {
+          "lat": 38.9054161,
+          "lon": -77.0701521
+        }
+      ],
+      "tags": {
+        "foot": "permissive",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "lit": "yes",
+        "name": "Exorcist Steps",
+        "ramp": "no",
+        "step_count": "75",
+        "wikidata": "Q5420664",
+        "wikipedia": "en:Exorcist steps"
       }
     },
     {
@@ -798,517 +934,6 @@
     },
     {
       "type": "way",
-      "id": 66346595,
-      "bounds": {
-        "minlat": 38.9046771,
-        "minlon": -77.0677305,
-        "maxlat": 38.9049627,
-        "maxlon": -77.0673358
-      },
-      "nodes": [
-        804074946,
-        804053360,
-        804073952,
-        804048565,
-        804049659,
-        804052519,
-        804050707,
-        804069943,
-        804051378,
-        804049972,
-        9533305247,
-        804074946
-      ],
-      "geometry": [
-        {
-          "lat": 38.9049627,
-          "lon": -77.0673485
-        },
-        {
-          "lat": 38.9046878,
-          "lon": -77.0673358
-        },
-        {
-          "lat": 38.9046771,
-          "lon": -77.0677177
-        },
-        {
-          "lat": 38.9049543,
-          "lon": -77.0677305
-        },
-        {
-          "lat": 38.9049574,
-          "lon": -77.0676202
-        },
-        {
-          "lat": 38.9049416,
-          "lon": -77.0676194
-        },
-        {
-          "lat": 38.9049423,
-          "lon": -77.0675894
-        },
-        {
-          "lat": 38.90489,
-          "lon": -77.0675871
-        },
-        {
-          "lat": 38.9048909,
-          "lon": -77.067562
-        },
-        {
-          "lat": 38.9049621,
-          "lon": -77.0675633
-        },
-        {
-          "lat": 38.9049622,
-          "lon": -77.0675379
-        },
-        {
-          "lat": 38.9049627,
-          "lon": -77.0673485
-        }
-      ],
-      "tags": {
-        "addr:city": "Washington",
-        "addr:housenumber": "3350",
-        "addr:postcode": "20007",
-        "addr:state": "DC",
-        "addr:street": "M Street Northwest",
-        "contact:email": "emb_us@mfa.gov.ua",
-        "contact:fax": "+1-202-333-0817",
-        "contact:phone": "+1-202-349-2963",
-        "contact:website": "https://usa.mfa.gov.ua/",
-        "country": "UA",
-        "diplomatic": "embassy",
-        "embassy": "yes",
-        "name": "Embassy of Ukraine",
-        "name:de": "Botschaft der Ukraine",
-        "name:en": "Embassy of Ukraine",
-        "name:es": "Embajada de Ucrania",
-        "name:fr": "Ambassade d'Ukraine",
-        "name:pt": "Embaixada da Ucr\u00e2nia",
-        "name:sv": "Ukrainas ambassad",
-        "name:tr": "Ukrayna B\u00fcy\u00fckel\u00e7ili\u011fi",
-        "name:uk": "\u041f\u043e\u0441\u043e\u043b\u044c\u0441\u0442\u0432\u043e \u0423\u043a\u0440\u0430\u0457\u043d\u0438",
-        "office": "diplomatic",
-        "official_name": "Embassy of Ukraine in the United States of America",
-        "official_name:en": "Embassy of Ukraine in the United States of America",
-        "official_name:sv": "Ukrainas ambassad i Amerikas f\u00f6renta stater",
-        "official_name:tr": "Ukrayna'n\u0131n Amerika Birle\u015fik Devletleri B\u00fcy\u00fckel\u00e7ili\u011fi",
-        "target": "US;AG;TT;OSA",
-        "wikidata": "Q4374071"
-      }
-    },
-    {
-      "type": "way",
-      "id": 66347786,
-      "bounds": {
-        "minlat": 38.9098245,
-        "minlon": -77.0689219,
-        "maxlat": 38.9099306,
-        "maxlon": -77.0686688
-      },
-      "nodes": [
-        804047548,
-        804051984,
-        804070259,
-        804047602,
-        804047548
-      ],
-      "geometry": [
-        {
-          "lat": 38.9098245,
-          "lon": -77.0689189
-        },
-        {
-          "lat": 38.9099261,
-          "lon": -77.0689219
-        },
-        {
-          "lat": 38.9099306,
-          "lon": -77.0686718
-        },
-        {
-          "lat": 38.909829,
-          "lon": -77.0686688
-        },
-        {
-          "lat": 38.9098245,
-          "lon": -77.0689189
-        }
-      ],
-      "tags": {
-        "addr:city": "Washington",
-        "addr:housenumber": "1537",
-        "addr:postcode": "20007",
-        "addr:state": "DC",
-        "addr:street": "35th St NW",
-        "building": "yes",
-        "dataset": "buildings",
-        "dcgis:captureyear": "19990331",
-        "dcgis:gis_id": "90667",
-        "description": "Library for the deaf started by famed inventor of many things, especially the telegraph and telephone, Alexander Graham Bell.",
-        "historic": "building",
-        "name": "Volta Bureau",
-        "source": "dcgis",
-        "start_date": "1893",
-        "website": "https://www.nps.gov/places/volta-bureau.htm",
-        "wikidata": "Q7940714",
-        "wikimedia_commons": "Category:Volta Laboratory and Bureau",
-        "wikipedia": "en:Volta Laboratory and Bureau"
-      }
-    },
-    {
-      "type": "way",
-      "id": 66348333,
-      "bounds": {
-        "minlat": 38.905456,
-        "minlon": -77.0682972,
-        "maxlat": 38.9058449,
-        "maxlon": -77.067937
-      },
-      "nodes": [
-        804064596,
-        804075015,
-        804063363,
-        804073576,
-        804065675,
-        804066223,
-        804049696,
-        804073672,
-        804048215,
-        804064115,
-        804055782,
-        804056692,
-        804069259,
-        804075138,
-        804074935,
-        804048023,
-        804053191,
-        804071989,
-        804069004,
-        804075412,
-        804047942,
-        804064596
-      ],
-      "geometry": [
-        {
-          "lat": 38.9056974,
-          "lon": -77.0682911
-        },
-        {
-          "lat": 38.9057759,
-          "lon": -77.068294
-        },
-        {
-          "lat": 38.9057761,
-          "lon": -77.0682847
-        },
-        {
-          "lat": 38.9057948,
-          "lon": -77.0682853
-        },
-        {
-          "lat": 38.9057946,
-          "lon": -77.068296
-        },
-        {
-          "lat": 38.9058291,
-          "lon": -77.0682972
-        },
-        {
-          "lat": 38.9058293,
-          "lon": -77.0682864
-        },
-        {
-          "lat": 38.9058373,
-          "lon": -77.0682867
-        },
-        {
-          "lat": 38.9058411,
-          "lon": -77.0681141
-        },
-        {
-          "lat": 38.9058449,
-          "lon": -77.0679405
-        },
-        {
-          "lat": 38.9057474,
-          "lon": -77.067937
-        },
-        {
-          "lat": 38.9057473,
-          "lon": -77.0679442
-        },
-        {
-          "lat": 38.9056896,
-          "lon": -77.067942
-        },
-        {
-          "lat": 38.9056894,
-          "lon": -77.0679485
-        },
-        {
-          "lat": 38.9054572,
-          "lon": -77.0679401
-        },
-        {
-          "lat": 38.905456,
-          "lon": -77.0679946
-        },
-        {
-          "lat": 38.9056885,
-          "lon": -77.0680031
-        },
-        {
-          "lat": 38.905688,
-          "lon": -77.0680283
-        },
-        {
-          "lat": 38.9056829,
-          "lon": -77.0680282
-        },
-        {
-          "lat": 38.9056795,
-          "lon": -77.0681866
-        },
-        {
-          "lat": 38.9056997,
-          "lon": -77.0681873
-        },
-        {
-          "lat": 38.9056974,
-          "lon": -77.0682911
-        }
-      ],
-      "tags": {
-        "addr:housenumber": "3400",
-        "addr:state": "DC",
-        "addr:street": "Prospect Street Northwest",
-        "building": "yes",
-        "dataset": "buildings",
-        "dcgis:captureyear": "19990331",
-        "dcgis:gis_id": "158127",
-        "dcgis:lot": "0063",
-        "dcgis:square": "1204",
-        "ele": "31",
-        "gnis:feature_id": "531529",
-        "name": "Halcyon House",
-        "source": "USGS Geonames",
-        "wikidata": "Q5641212",
-        "wikimedia_commons": "File:Halcyon House Georgetown - Washington D.C. (53839612605).jpg",
-        "wikipedia": "en:Halcyon House"
-      }
-    },
-    {
-      "type": "way",
-      "id": 66693149,
-      "bounds": {
-        "minlat": 38.905327,
-        "minlon": -77.0604172,
-        "maxlat": 38.9054512,
-        "maxlon": -77.0603058
-      },
-      "nodes": [
-        12081780919,
-        806608043,
-        806613700,
-        806608841,
-        611467780,
-        806600818,
-        12081780919
-      ],
-      "geometry": [
-        {
-          "lat": 38.9053869,
-          "lon": -77.0603408
-        },
-        {
-          "lat": 38.9053873,
-          "lon": -77.0603068
-        },
-        {
-          "lat": 38.9053282,
-          "lon": -77.0603058
-        },
-        {
-          "lat": 38.905327,
-          "lon": -77.060415
-        },
-        {
-          "lat": 38.9054503,
-          "lon": -77.0604172
-        },
-        {
-          "lat": 38.9054512,
-          "lon": -77.060342
-        },
-        {
-          "lat": 38.9053869,
-          "lon": -77.0603408
-        }
-      ],
-      "tags": {
-        "addr:city": "Washington",
-        "addr:country": "US",
-        "addr:housenumber": "3051",
-        "addr:postcode": "20007",
-        "addr:state": "DC",
-        "addr:street": "M Street Northwest",
-        "building": "detached",
-        "dcgis:captureyear": "19990331",
-        "dcgis:gis_id": "15706",
-        "fee": "no",
-        "gnis:feature_id": "531571",
-        "historic": "house",
-        "museum": "history",
-        "name": "Old Stone House",
-        "opening_hours": "Mo,Th,Fr 12:00-19:00; Sa,Su 11:00-19:00",
-        "tourism": "museum",
-        "website": "https://www.nps.gov/places/old-stone-house.htm",
-        "wikidata": "Q7085121",
-        "wikipedia": "en:Old Stone House (Washington, D.C.)"
-      }
-    },
-    {
-      "type": "way",
-      "id": 234731537,
-      "bounds": {
-        "minlat": 38.904195,
-        "minlon": -77.0687223,
-        "maxlat": 38.9044789,
-        "maxlon": -77.0605756
-      },
-      "nodes": [
-        2428738535,
-        1512668346,
-        1512668342,
-        1512668341,
-        1512668345,
-        1512668344,
-        1512668340,
-        1512668324,
-        1512668317,
-        1512668316,
-        1512668321,
-        1512668320,
-        1512668318,
-        1512668310,
-        1512668309,
-        358958293
-      ],
-      "geometry": [
-        {
-          "lat": 38.9044789,
-          "lon": -77.0687223
-        },
-        {
-          "lat": 38.9044485,
-          "lon": -77.068541
-        },
-        {
-          "lat": 38.9044348,
-          "lon": -77.0683723
-        },
-        {
-          "lat": 38.9044328,
-          "lon": -77.0681734
-        },
-        {
-          "lat": 38.9044446,
-          "lon": -77.06788
-        },
-        {
-          "lat": 38.9044406,
-          "lon": -77.0677
-        },
-        {
-          "lat": 38.9044269,
-          "lon": -77.0675565
-        },
-        {
-          "lat": 38.9042643,
-          "lon": -77.0662748
-        },
-        {
-          "lat": 38.9042437,
-          "lon": -77.0660847
-        },
-        {
-          "lat": 38.9042359,
-          "lon": -77.0658732
-        },
-        {
-          "lat": 38.9042565,
-          "lon": -77.063631
-        },
-        {
-          "lat": 38.9042545,
-          "lon": -77.0633855
-        },
-        {
-          "lat": 38.9042506,
-          "lon": -77.0631488
-        },
-        {
-          "lat": 38.9042006,
-          "lon": -77.0613195
-        },
-        {
-          "lat": 38.9041967,
-          "lon": -77.0609922
-        },
-        {
-          "lat": 38.904195,
-          "lon": -77.0605756
-        }
-      ],
-      "tags": {
-        "disused": "yes",
-        "name": "Chesapeake and Ohio Canal",
-        "source": "USGS Ortho",
-        "waterway": "canal"
-      }
-    },
-    {
-      "type": "way",
-      "id": 250470751,
-      "bounds": {
-        "minlat": 38.9054161,
-        "minlon": -77.0701599,
-        "maxlat": 38.9056219,
-        "maxlon": -77.0701521
-      },
-      "nodes": [
-        2569037594,
-        1021653203
-      ],
-      "geometry": [
-        {
-          "lat": 38.9056219,
-          "lon": -77.0701599
-        },
-        {
-          "lat": 38.9054161,
-          "lon": -77.0701521
-        }
-      ],
-      "tags": {
-        "foot": "permissive",
-        "handrail": "yes",
-        "highway": "steps",
-        "incline": "down",
-        "lit": "yes",
-        "name": "Exorcist Steps",
-        "ramp": "no",
-        "step_count": "75",
-        "wikidata": "Q5420664",
-        "wikipedia": "en:Exorcist steps"
-      }
-    },
-    {
-      "type": "way",
       "id": 444583709,
       "bounds": {
         "minlat": 38.9068179,
@@ -1641,6 +1266,381 @@
         "name": "Healy Hall",
         "operator": "Georgetown University",
         "wikidata": "Q4269513"
+      }
+    },
+    {
+      "type": "way",
+      "id": 66346595,
+      "bounds": {
+        "minlat": 38.9046771,
+        "minlon": -77.0677305,
+        "maxlat": 38.9049627,
+        "maxlon": -77.0673358
+      },
+      "nodes": [
+        804074946,
+        804053360,
+        804073952,
+        804048565,
+        804049659,
+        804052519,
+        804050707,
+        804069943,
+        804051378,
+        804049972,
+        9533305247,
+        804074946
+      ],
+      "geometry": [
+        {
+          "lat": 38.9049627,
+          "lon": -77.0673485
+        },
+        {
+          "lat": 38.9046878,
+          "lon": -77.0673358
+        },
+        {
+          "lat": 38.9046771,
+          "lon": -77.0677177
+        },
+        {
+          "lat": 38.9049543,
+          "lon": -77.0677305
+        },
+        {
+          "lat": 38.9049574,
+          "lon": -77.0676202
+        },
+        {
+          "lat": 38.9049416,
+          "lon": -77.0676194
+        },
+        {
+          "lat": 38.9049423,
+          "lon": -77.0675894
+        },
+        {
+          "lat": 38.90489,
+          "lon": -77.0675871
+        },
+        {
+          "lat": 38.9048909,
+          "lon": -77.067562
+        },
+        {
+          "lat": 38.9049621,
+          "lon": -77.0675633
+        },
+        {
+          "lat": 38.9049622,
+          "lon": -77.0675379
+        },
+        {
+          "lat": 38.9049627,
+          "lon": -77.0673485
+        }
+      ],
+      "tags": {
+        "addr:city": "Washington",
+        "addr:housenumber": "3350",
+        "addr:postcode": "20007",
+        "addr:state": "DC",
+        "addr:street": "M Street Northwest",
+        "contact:email": "emb_us@mfa.gov.ua",
+        "contact:fax": "+1-202-333-0817",
+        "contact:phone": "+1-202-349-2963",
+        "contact:website": "https://usa.mfa.gov.ua/",
+        "country": "UA",
+        "diplomatic": "embassy",
+        "embassy": "yes",
+        "name": "Embassy of Ukraine",
+        "name:de": "Botschaft der Ukraine",
+        "name:en": "Embassy of Ukraine",
+        "name:es": "Embajada de Ucrania",
+        "name:fr": "Ambassade d'Ukraine",
+        "name:pt": "Embaixada da Ucrânia",
+        "name:sv": "Ukrainas ambassad",
+        "name:tr": "Ukrayna Büyükelçiliği",
+        "name:uk": "Посольство України",
+        "office": "diplomatic",
+        "official_name": "Embassy of Ukraine in the United States of America",
+        "official_name:en": "Embassy of Ukraine in the United States of America",
+        "official_name:sv": "Ukrainas ambassad i Amerikas förenta stater",
+        "official_name:tr": "Ukrayna'nın Amerika Birleşik Devletleri Büyükelçiliği",
+        "target": "US;AG;TT;OSA",
+        "wikidata": "Q4374071"
+      }
+    },
+    {
+      "type": "way",
+      "id": 66347786,
+      "bounds": {
+        "minlat": 38.9098245,
+        "minlon": -77.0689219,
+        "maxlat": 38.9099306,
+        "maxlon": -77.0686688
+      },
+      "nodes": [
+        804047548,
+        804051984,
+        804070259,
+        804047602,
+        804047548
+      ],
+      "geometry": [
+        {
+          "lat": 38.9098245,
+          "lon": -77.0689189
+        },
+        {
+          "lat": 38.9099261,
+          "lon": -77.0689219
+        },
+        {
+          "lat": 38.9099306,
+          "lon": -77.0686718
+        },
+        {
+          "lat": 38.909829,
+          "lon": -77.0686688
+        },
+        {
+          "lat": 38.9098245,
+          "lon": -77.0689189
+        }
+      ],
+      "tags": {
+        "addr:city": "Washington",
+        "addr:housenumber": "1537",
+        "addr:postcode": "20007",
+        "addr:state": "DC",
+        "addr:street": "35th St NW",
+        "building": "yes",
+        "dataset": "buildings",
+        "dcgis:captureyear": "19990331",
+        "dcgis:gis_id": "90667",
+        "description": "Library for the deaf started by famed inventor of many things, especially the telegraph and telephone, Alexander Graham Bell.",
+        "historic": "building",
+        "name": "Volta Bureau",
+        "source": "dcgis",
+        "start_date": "1893",
+        "website": "https://www.nps.gov/places/volta-bureau.htm",
+        "wikidata": "Q7940714",
+        "wikimedia_commons": "Category:Volta Laboratory and Bureau",
+        "wikipedia": "en:Volta Laboratory and Bureau"
+      }
+    },
+    {
+      "type": "way",
+      "id": 66348333,
+      "bounds": {
+        "minlat": 38.905456,
+        "minlon": -77.0682972,
+        "maxlat": 38.9058449,
+        "maxlon": -77.067937
+      },
+      "nodes": [
+        804064596,
+        804075015,
+        804063363,
+        804073576,
+        804065675,
+        804066223,
+        804049696,
+        804073672,
+        804048215,
+        804064115,
+        804055782,
+        804056692,
+        804069259,
+        804075138,
+        804074935,
+        804048023,
+        804053191,
+        804071989,
+        804069004,
+        804075412,
+        804047942,
+        804064596
+      ],
+      "geometry": [
+        {
+          "lat": 38.9056974,
+          "lon": -77.0682911
+        },
+        {
+          "lat": 38.9057759,
+          "lon": -77.068294
+        },
+        {
+          "lat": 38.9057761,
+          "lon": -77.0682847
+        },
+        {
+          "lat": 38.9057948,
+          "lon": -77.0682853
+        },
+        {
+          "lat": 38.9057946,
+          "lon": -77.068296
+        },
+        {
+          "lat": 38.9058291,
+          "lon": -77.0682972
+        },
+        {
+          "lat": 38.9058293,
+          "lon": -77.0682864
+        },
+        {
+          "lat": 38.9058373,
+          "lon": -77.0682867
+        },
+        {
+          "lat": 38.9058411,
+          "lon": -77.0681141
+        },
+        {
+          "lat": 38.9058449,
+          "lon": -77.0679405
+        },
+        {
+          "lat": 38.9057474,
+          "lon": -77.067937
+        },
+        {
+          "lat": 38.9057473,
+          "lon": -77.0679442
+        },
+        {
+          "lat": 38.9056896,
+          "lon": -77.067942
+        },
+        {
+          "lat": 38.9056894,
+          "lon": -77.0679485
+        },
+        {
+          "lat": 38.9054572,
+          "lon": -77.0679401
+        },
+        {
+          "lat": 38.905456,
+          "lon": -77.0679946
+        },
+        {
+          "lat": 38.9056885,
+          "lon": -77.0680031
+        },
+        {
+          "lat": 38.905688,
+          "lon": -77.0680283
+        },
+        {
+          "lat": 38.9056829,
+          "lon": -77.0680282
+        },
+        {
+          "lat": 38.9056795,
+          "lon": -77.0681866
+        },
+        {
+          "lat": 38.9056997,
+          "lon": -77.0681873
+        },
+        {
+          "lat": 38.9056974,
+          "lon": -77.0682911
+        }
+      ],
+      "tags": {
+        "addr:housenumber": "3400",
+        "addr:state": "DC",
+        "addr:street": "Prospect Street Northwest",
+        "building": "yes",
+        "dataset": "buildings",
+        "dcgis:captureyear": "19990331",
+        "dcgis:gis_id": "158127",
+        "dcgis:lot": "0063",
+        "dcgis:square": "1204",
+        "ele": "31",
+        "gnis:feature_id": "531529",
+        "name": "Halcyon House",
+        "source": "USGS Geonames",
+        "wikidata": "Q5641212",
+        "wikimedia_commons": "File:Halcyon House Georgetown - Washington D.C. (53839612605).jpg",
+        "wikipedia": "en:Halcyon House"
+      }
+    },
+    {
+      "type": "way",
+      "id": 66693149,
+      "bounds": {
+        "minlat": 38.905327,
+        "minlon": -77.0604172,
+        "maxlat": 38.9054512,
+        "maxlon": -77.0603058
+      },
+      "nodes": [
+        12081780919,
+        806608043,
+        806613700,
+        806608841,
+        611467780,
+        806600818,
+        12081780919
+      ],
+      "geometry": [
+        {
+          "lat": 38.9053869,
+          "lon": -77.0603408
+        },
+        {
+          "lat": 38.9053873,
+          "lon": -77.0603068
+        },
+        {
+          "lat": 38.9053282,
+          "lon": -77.0603058
+        },
+        {
+          "lat": 38.905327,
+          "lon": -77.060415
+        },
+        {
+          "lat": 38.9054503,
+          "lon": -77.0604172
+        },
+        {
+          "lat": 38.9054512,
+          "lon": -77.060342
+        },
+        {
+          "lat": 38.9053869,
+          "lon": -77.0603408
+        }
+      ],
+      "tags": {
+        "addr:city": "Washington",
+        "addr:country": "US",
+        "addr:housenumber": "3051",
+        "addr:postcode": "20007",
+        "addr:state": "DC",
+        "addr:street": "M Street Northwest",
+        "building": "detached",
+        "dcgis:captureyear": "19990331",
+        "dcgis:gis_id": "15706",
+        "fee": "no",
+        "gnis:feature_id": "531571",
+        "historic": "house",
+        "museum": "history",
+        "name": "Old Stone House",
+        "opening_hours": "Mo,Th,Fr 12:00-19:00; Sa,Su 11:00-19:00",
+        "tourism": "museum",
+        "website": "https://www.nps.gov/places/old-stone-house.htm",
+        "wikidata": "Q7085121",
+        "wikipedia": "en:Old Stone House (Washington, D.C.)"
       }
     }
   ]
