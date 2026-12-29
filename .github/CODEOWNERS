@@ -4,3 +4,4 @@
 /.github/workflows/**      @fat-git
 /.github/dependabot.yml    @fat-git
 /scripts/check-dist-secrets.mjs @fat-git
+/docs/live-cities.json      @fat-git
