@@ -1,0 +1,724 @@
+{
+  "city": "gettysburg-borough",
+  "stops": {
+    "pennsylvania-hall": {
+      "osm": "way/777729852"
+    },
+    "lincoln-square": {
+      "osm": "way/298953822"
+    },
+    "david-wills-house": {
+      "osm": "way/803578269"
+    },
+    "christ-lutheran-church": {
+      "osm": "way/369320729"
+    },
+    "adams-county-courthouse": {
+      "osm": "way/776604892"
+    },
+    "shriver-house-museum": {
+      "osm": "way/451729114"
+    },
+    "farnsworth-house-inn": {
+      "osm": "way/451707951"
+    },
+    "jennie-wade-house": {
+      "osm": "way/369365253"
+    },
+    "dobbin-house-tavern": {
+      "osm": "way/817733974"
+    },
+    "evergreen-cemetery-gatehouse": {
+      "osm": "way/778778066"
+    }
+  },
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-25T19:53:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "way",
+      "id": 298953822,
+      "bounds": {
+        "minlat": 39.8305937,
+        "minlon": -77.2315275,
+        "maxlat": 39.8312211,
+        "maxlon": -77.2306979
+      },
+      "nodes": [
+        9831919606,
+        9831728526,
+        9831757969,
+        9770354728,
+        9831919606
+      ],
+      "geometry": [
+        {
+          "lat": 39.8312211,
+          "lon": -77.2307084
+        },
+        {
+          "lat": 39.8312179,
+          "lon": -77.2315275
+        },
+        {
+          "lat": 39.8305937,
+          "lon": -77.2315178
+        },
+        {
+          "lat": 39.8305946,
+          "lon": -77.2306979
+        },
+        {
+          "lat": 39.8312211,
+          "lon": -77.2307084
+        }
+      ],
+      "tags": {
+        "area": "yes",
+        "historic": "hollow_way",
+        "inscription": "The famous Gettysburg Lincoln Square.",
+        "name": "Lincoln Square",
+        "note": "Please do not label as a park The center of Lincoln Square isn't for pedestrians because of the heavy traffic."
+      }
+    },
+    {
+      "type": "way",
+      "id": 369320729,
+      "bounds": {
+        "minlat": 39.8304426,
+        "minlon": -77.2326132,
+        "maxlat": 39.8307536,
+        "maxlon": -77.2324313
+      },
+      "nodes": [
+        3731208605,
+        3731208587,
+        3731208557,
+        3731208548,
+        3731208605
+      ],
+      "geometry": [
+        {
+          "lat": 39.8307536,
+          "lon": -77.2326132
+        },
+        {
+          "lat": 39.8304426,
+          "lon": -77.2326132
+        },
+        {
+          "lat": 39.8304426,
+          "lon": -77.2324313
+        },
+        {
+          "lat": 39.8307536,
+          "lon": -77.2324313
+        },
+        {
+          "lat": 39.8307536,
+          "lon": -77.2326132
+        }
+      ],
+      "tags": {
+        "addr:city": "Gettysburg",
+        "addr:housenumber": "30",
+        "addr:state": "PA",
+        "addr:street": "Chambersburg Street",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "contact:facebook": "https://www.facebook.com/christgettysburg",
+        "contact:instagram": "https://www.instagram.com/christlutherangettysburg",
+        "denomination": "lutheran",
+        "name": "Christ Evangelical Lutheran Church",
+        "religion": "christian",
+        "website": "https://christgettysburg.org"
+      }
+    },
+    {
+      "type": "way",
+      "id": 369365253,
+      "bounds": {
+        "minlat": 39.823254,
+        "minlon": -77.230835,
+        "maxlat": 39.8233799,
+        "maxlon": -77.2307344
+      },
+      "nodes": [
+        3731601719,
+        3731610141,
+        3731601714,
+        3731601723,
+        3731601719
+      ],
+      "geometry": [
+        {
+          "lat": 39.823379,
+          "lon": -77.230835
+        },
+        {
+          "lat": 39.8233799,
+          "lon": -77.2307363
+        },
+        {
+          "lat": 39.8232549,
+          "lon": -77.2307344
+        },
+        {
+          "lat": 39.823254,
+          "lon": -77.2308331
+        },
+        {
+          "lat": 39.823379,
+          "lon": -77.230835
+        }
+      ],
+      "tags": {
+        "addr:city": "Gettysburg",
+        "addr:housenumber": "548",
+        "addr:postcode": "17325",
+        "addr:state": "PA",
+        "addr:street": "Baltimore Street",
+        "building": "yes",
+        "historic": "building",
+        "name": "Jennie Wade House Museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 451707951,
+      "bounds": {
+        "minlat": 39.8256019,
+        "minlon": -77.2315294,
+        "maxlat": 39.825688,
+        "maxlon": -77.231233
+      },
+      "nodes": [
+        4485288353,
+        4485288354,
+        4485288348,
+        4485288347,
+        4485288350,
+        4485288349,
+        4485288352,
+        4485288351,
+        4485288353
+      ],
+      "geometry": [
+        {
+          "lat": 39.825679,
+          "lon": -77.2315294
+        },
+        {
+          "lat": 39.825688,
+          "lon": -77.2312373
+        },
+        {
+          "lat": 39.8256047,
+          "lon": -77.231233
+        },
+        {
+          "lat": 39.8256019,
+          "lon": -77.2313237
+        },
+        {
+          "lat": 39.8256144,
+          "lon": -77.2313243
+        },
+        {
+          "lat": 39.8256099,
+          "lon": -77.2314663
+        },
+        {
+          "lat": 39.8256213,
+          "lon": -77.2314669
+        },
+        {
+          "lat": 39.8256195,
+          "lon": -77.2315263
+        },
+        {
+          "lat": 39.825679,
+          "lon": -77.2315294
+        }
+      ],
+      "tags": {
+        "addr:city": "Gettysburg",
+        "addr:housenumber": "401",
+        "addr:postcode": "17325",
+        "addr:state": "PA",
+        "addr:street": "Baltimore Street",
+        "building": "yes",
+        "check_date": "2024-09-04",
+        "guest_house": "bed_and_breakfast",
+        "name": "Farnsworth House Inn",
+        "phone": "+1 717-334-8838",
+        "tourism": "guest_house",
+        "website": "https://farnsworthhouseinn.com/accommodations/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 451729114,
+      "bounds": {
+        "minlat": 39.8265025,
+        "minlon": -77.2314062,
+        "maxlat": 39.8266046,
+        "maxlon": -77.2312091
+      },
+      "nodes": [
+        4485491473,
+        4485491474,
+        4485491468,
+        4485491467,
+        4485491469,
+        4485491470,
+        4485491472,
+        4485491471,
+        4485491473
+      ],
+      "geometry": [
+        {
+          "lat": 39.8266026,
+          "lon": -77.2314062
+        },
+        {
+          "lat": 39.8266046,
+          "lon": -77.2312109
+        },
+        {
+          "lat": 39.826504,
+          "lon": -77.2312091
+        },
+        {
+          "lat": 39.8265025,
+          "lon": -77.2313599
+        },
+        {
+          "lat": 39.8265361,
+          "lon": -77.2313605
+        },
+        {
+          "lat": 39.8265364,
+          "lon": -77.2313305
+        },
+        {
+          "lat": 39.8265562,
+          "lon": -77.2313308
+        },
+        {
+          "lat": 39.8265554,
+          "lon": -77.2314053
+        },
+        {
+          "lat": 39.8266026,
+          "lon": -77.2314062
+        }
+      ],
+      "tags": {
+        "addr:city": "Gettysburg",
+        "addr:housenumber": "309",
+        "addr:postcode": "17325",
+        "addr:state": "PA",
+        "addr:street": "Baltimore Street",
+        "building": "yes",
+        "check_date": "2024-09-04",
+        "fee": "yes",
+        "historic": "building",
+        "name": "Shriver House Museum",
+        "phone": "+1 717-337-2800",
+        "tourism": "museum",
+        "website": "https://shriverhouse.org"
+      }
+    },
+    {
+      "type": "way",
+      "id": 776604892,
+      "bounds": {
+        "minlat": 39.829415,
+        "minlon": -77.231741,
+        "maxlat": 39.8296526,
+        "maxlon": -77.2312862
+      },
+      "nodes": [
+        3090047116,
+        7246078625,
+        7246078626,
+        7246078627,
+        7246078628,
+        7246078629,
+        7246078630,
+        7246078631,
+        3090047116
+      ],
+      "geometry": [
+        {
+          "lat": 39.829415,
+          "lon": -77.2317399
+        },
+        {
+          "lat": 39.8294153,
+          "lon": -77.2316148
+        },
+        {
+          "lat": 39.8294679,
+          "lon": -77.2316151
+        },
+        {
+          "lat": 39.8294688,
+          "lon": -77.2312862
+        },
+        {
+          "lat": 39.8296135,
+          "lon": -77.2312868
+        },
+        {
+          "lat": 39.8296126,
+          "lon": -77.2316101
+        },
+        {
+          "lat": 39.8296526,
+          "lon": -77.2316103
+        },
+        {
+          "lat": 39.8296523,
+          "lon": -77.231741
+        },
+        {
+          "lat": 39.829415,
+          "lon": -77.2317399
+        }
+      ],
+      "tags": {
+        "addr:city": "Gettysburg",
+        "addr:housenumber": "117",
+        "addr:postcode": "17325",
+        "addr:state": "PA",
+        "addr:street": "Baltimore Street",
+        "amenity": "courthouse",
+        "building": "yes",
+        "name": "Adams County Courthouse",
+        "phone": "+1 717-334-6781",
+        "website": "http://www.adamscounty.us/Pages/default.aspx",
+        "wikidata": "Q4680325",
+        "wikipedia": "en:Adams County Courthouse (Pennsylvania)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 777729852,
+      "bounds": {
+        "minlat": 39.8348557,
+        "minlon": -77.234613,
+        "maxlat": 39.8351018,
+        "maxlon": -77.2339455
+      },
+      "nodes": [
+        7258134906,
+        7258134907,
+        7258134908,
+        7258134909,
+        7258134910,
+        7258134911,
+        7258134912,
+        7258134913,
+        7258134914,
+        7258134915,
+        7258134916,
+        7258134917,
+        7258134918,
+        7258134919,
+        7258134920,
+        7258134921,
+        7258134922,
+        7258134923,
+        7258134924,
+        7258134925,
+        7258134906
+      ],
+      "geometry": [
+        {
+          "lat": 39.8348557,
+          "lon": -77.2343858
+        },
+        {
+          "lat": 39.8348594,
+          "lon": -77.2341819
+        },
+        {
+          "lat": 39.8349145,
+          "lon": -77.2341836
+        },
+        {
+          "lat": 39.8349179,
+          "lon": -77.2339953
+        },
+        {
+          "lat": 39.8349475,
+          "lon": -77.2339962
+        },
+        {
+          "lat": 39.8349484,
+          "lon": -77.2339455
+        },
+        {
+          "lat": 39.8350172,
+          "lon": -77.2339476
+        },
+        {
+          "lat": 39.8350167,
+          "lon": -77.2339777
+        },
+        {
+          "lat": 39.8350468,
+          "lon": -77.2339786
+        },
+        {
+          "lat": 39.8350432,
+          "lon": -77.2341737
+        },
+        {
+          "lat": 39.8351018,
+          "lon": -77.2341755
+        },
+        {
+          "lat": 39.8350975,
+          "lon": -77.2344166
+        },
+        {
+          "lat": 39.8350342,
+          "lon": -77.2344147
+        },
+        {
+          "lat": 39.8350313,
+          "lon": -77.2345718
+        },
+        {
+          "lat": 39.8350082,
+          "lon": -77.2345711
+        },
+        {
+          "lat": 39.8350074,
+          "lon": -77.234613
+        },
+        {
+          "lat": 39.8349442,
+          "lon": -77.2346111
+        },
+        {
+          "lat": 39.834945,
+          "lon": -77.23457
+        },
+        {
+          "lat": 39.8349067,
+          "lon": -77.2345688
+        },
+        {
+          "lat": 39.83491,
+          "lon": -77.2343875
+        },
+        {
+          "lat": 39.8348557,
+          "lon": -77.2343858
+        }
+      ],
+      "tags": {
+        "building": "college",
+        "name": "Pennsylvania Hall",
+        "wikidata": "Q7163748"
+      }
+    },
+    {
+      "type": "way",
+      "id": 778778066,
+      "bounds": {
+        "minlat": 39.8207165,
+        "minlon": -77.2294011,
+        "maxlat": 39.8208473,
+        "maxlon": -77.2292545
+      },
+      "nodes": [
+        7271295144,
+        7271295145,
+        7271295146,
+        7271295147,
+        7271295144
+      ],
+      "geometry": [
+        {
+          "lat": 39.8208473,
+          "lon": -77.2293417
+        },
+        {
+          "lat": 39.820747,
+          "lon": -77.2292545
+        },
+        {
+          "lat": 39.8207165,
+          "lon": -77.2293139
+        },
+        {
+          "lat": 39.8208168,
+          "lon": -77.2294011
+        },
+        {
+          "lat": 39.8208473,
+          "lon": -77.2293417
+        }
+      ],
+      "tags": {
+        "building": "yes",
+        "historic": "city_gate",
+        "layer": "1",
+        "name": "Evergreen Cemetery Gatehouse"
+      }
+    },
+    {
+      "type": "way",
+      "id": 803578269,
+      "bounds": {
+        "minlat": 39.8307003,
+        "minlon": -77.2307001,
+        "maxlat": 39.8308285,
+        "maxlon": -77.2304299
+      },
+      "nodes": [
+        9770354729,
+        9770354730,
+        7516757342,
+        9831940653,
+        7516757357,
+        9770354729
+      ],
+      "geometry": [
+        {
+          "lat": 39.8307003,
+          "lon": -77.2306968
+        },
+        {
+          "lat": 39.8308285,
+          "lon": -77.2307001
+        },
+        {
+          "lat": 39.8308278,
+          "lon": -77.23043
+        },
+        {
+          "lat": 39.8307093,
+          "lon": -77.2304302
+        },
+        {
+          "lat": 39.830702,
+          "lon": -77.2304299
+        },
+        {
+          "lat": 39.8307003,
+          "lon": -77.2306968
+        }
+      ],
+      "tags": {
+        "addr:city": "Gettysburg",
+        "addr:housenumber": "8",
+        "addr:postcode": "17325",
+        "addr:state": "PA",
+        "addr:street": "Lincoln Square",
+        "building": "yes",
+        "check_date": "2023-11-07",
+        "fee": "no",
+        "historic": "building",
+        "museum": "history",
+        "name": "The David Wills House Museum",
+        "operator": "National Park Service",
+        "operator:type": "government",
+        "tourism": "museum",
+        "website": "https://www.nps.gov/places/david-wills-house.htm"
+      }
+    },
+    {
+      "type": "way",
+      "id": 817733974,
+      "bounds": {
+        "minlat": 39.822609,
+        "minlon": -77.2329067,
+        "maxlat": 39.8230003,
+        "maxlon": -77.2324618
+      },
+      "nodes": [
+        7636893473,
+        7636893474,
+        7636893475,
+        7636893476,
+        7636893477,
+        7636893478,
+        7636893479,
+        7636893480,
+        7636893481,
+        7636893473
+      ],
+      "geometry": [
+        {
+          "lat": 39.8230003,
+          "lon": -77.2326451
+        },
+        {
+          "lat": 39.8228115,
+          "lon": -77.2324618
+        },
+        {
+          "lat": 39.822609,
+          "lon": -77.2328152
+        },
+        {
+          "lat": 39.8227032,
+          "lon": -77.2329067
+        },
+        {
+          "lat": 39.8228484,
+          "lon": -77.2328091
+        },
+        {
+          "lat": 39.8228662,
+          "lon": -77.2327781
+        },
+        {
+          "lat": 39.8228757,
+          "lon": -77.2327873
+        },
+        {
+          "lat": 39.8229048,
+          "lon": -77.2327366
+        },
+        {
+          "lat": 39.8229325,
+          "lon": -77.2327635
+        },
+        {
+          "lat": 39.8230003,
+          "lon": -77.2326451
+        }
+      ],
+      "tags": {
+        "addr:city": "Gettysburg",
+        "addr:housenumber": "89",
+        "addr:postcode": "17325",
+        "addr:state": "PA",
+        "addr:street": "Steinwehr Avenue",
+        "amenity": "restaurant",
+        "building": "yes",
+        "check_date": "2024-09-04",
+        "contact:facebook": "https://www.facebook.com/dobbinhousetavern",
+        "cuisine": "american",
+        "heritage": "2",
+        "name": "Dobbin House",
+        "opening_hours": "11:30-21:00",
+        "phone": "+1 717-334-2100",
+        "ref:nrhp": "73001584",
+        "start_date": "1776",
+        "website": "https://www.dobbinhouse.com/",
+        "wikidata": "Q5286533",
+        "wikipedia": "en:Dobbin House Tavern"
+      }
+    }
+  ]
+}
