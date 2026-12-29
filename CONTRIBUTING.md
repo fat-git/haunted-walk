@@ -1,4 +1,4 @@
-# Contributing to Haunted Walk
+# Contributing to Haunted Sidewalks
 
 These rules apply to everyone with write access, human or agent. They exist so that work
 from several agents lands in one coherent `main` without anyone having to untangle it

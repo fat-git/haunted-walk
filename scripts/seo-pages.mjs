@@ -24,7 +24,7 @@ import { join } from 'node:path'
 
 /** The one production origin. Share/OG URLs must be absolute. */
 export const SITE_ORIGIN = 'https://hauntedsidewalks.com'
-export const SITE_NAME = 'Haunted Walk'
+export const SITE_NAME = 'Haunted Sidewalks'
 
 /** Share images are 1200x630 JPEGs committed under public/og/. */
 export const SHARE_IMAGE_WIDTH = 1200

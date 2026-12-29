@@ -98,7 +98,7 @@ export function CompletedScreen({
           label="Share"
           className="btn btn-primary"
           payload={{
-            title: `Haunted Walk: ${city.name}`,
+            title: `Haunted Sidewalks: ${city.name}`,
             text: shareText,
             url: cityShareUrl(city.id),
           }}
