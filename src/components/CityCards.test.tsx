@@ -63,8 +63,9 @@ describe('CityCards (FAT-214)', () => {
     // docs/live-cities.json lists every city the owner approved (FAT-282), so
     // adding a city doesn't mean editing a hard-coded count here.
     const approved = Object.keys(
-      JSON.parse(readFileSync(new URL('../../docs/live-cities.json', import.meta.url), 'utf8'))
-        .cities,
+      JSON.parse(
+        readFileSync(new URL('../../docs/live-cities.json', import.meta.url), 'utf8'),
+      ).cities,
     )
     expect(CITIES.map((city) => city.id).sort()).toEqual([...approved].sort())
     expect(render().match(/class="city-card( selected)?"/g)).toHaveLength(approved.length)
