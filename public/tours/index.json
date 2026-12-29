@@ -128,6 +128,27 @@
           "caption": "St. Philip's Church"
         }
       }
+    },
+    {
+      "id": "san-francisco",
+      "name": "San Francisco Barbary Coast",
+      "defaultTour": "barbary-coast-ghosts",
+      "description": "A self-guided walk through Gold Rush ships, vigilante history and Barbary Coast legends in San Francisco",
+      "card": {
+        "hook": "Gold Rush ships buried under the streets, vigilante gallows and Barbary Coast tales.",
+        "stops": 10,
+        "distanceKm": 2.4,
+        "distanceMi": 1.5,
+        "minutes": 45,
+        "image": {
+          "src": "card.jpg",
+          "alt": "The copper-green Sentinel Building with its domed cupola in front of the white Transamerica Pyramid under a blue sky",
+          "credit": "The wub",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Columbus_Tower_and_Transamerica_Pyramid,_San_Francisco_2023-07-20_(1).jpg",
+          "caption": "Sentinel Building and Transamerica Pyramid"
+        }
+      }
     }
   ],
   "offline": [
