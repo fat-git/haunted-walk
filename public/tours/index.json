@@ -107,69 +107,13 @@
           "caption": "The Witch House (Jonathan Corwin House)"
         }
       }
-    },
-    {
-      "id": "gettysburg-borough",
-      "name": "Gettysburg Borough",
-      "defaultTour": "gettysburg-borough-ghosts",
-      "description": "A self-guided evening walk through Gettysburg borough's documented history and the ghost legends attached to it, staying on public sidewalks and out of the National Military Park.",
-      "card": {
-        "hook": "Pennsylvania Hall, Lincoln Square, and the ghost legends of Gettysburg's streets.",
-        "stops": 10,
-        "distanceKm": 2.3,
-        "distanceMi": 1.4,
-        "minutes": 40,
-        "image": {
-          "src": "card.jpg",
-          "alt": "Pennsylvania Hall (Old Dorm) on North Washington Street beside the Gettysburg College campus, viewed from the public sidewalk.",
-          "credit": "Frederick Tilberg",
-          "license": "PD",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pennsylvania Hall, Gettysburg College.jpg",
-          "caption": "Pennsylvania Hall (Old Dorm)"
-        }
-      }
-    },
-    {
-      "id": "washington-dc-georgetown",
-      "name": "Georgetown Ghosts",
-      "defaultTour": "washington-dc-georgetown-ghosts",
-      "description": "A self-guided walking tour of Georgetown's documented history and the ghost legends attached to it, staying on public sidewalks.",
-      "card": {
-        "hook": "Ten stops through Georgetown's history and legends, all on public sidewalks.",
-        "afterDark": false,
-        "stops": 10,
-        "distanceKm": 3.8,
-        "distanceMi": 2.4,
-        "minutes": 60,
-        "image": {
-          "src": "card.jpg",
-          "alt": "Old Stone House on M Street NW, the oldest structure still standing in Washington DC",
-          "credit": "APK",
-          "license": "CC-BY-SA-4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Stone_House_-_Washington%2C_D.C.jpg"
-        }
-      }
-    },
-    {
-      "id": "san-antonio",
-      "name": "San Antonio Ghosts",
-      "defaultTour": "san-antonio-ghosts",
-      "description": "A self-guided walking ghost tour through the legends and documented history of downtown San Antonio, staying on public sidewalks.",
-      "card": {
-        "hook": "The Alamo, the Menger Hotel, and the ghost legends of downtown San Antonio.",
-        "stops": 10,
-        "distanceKm": 2.4,
-        "distanceMi": 1.5,
-        "minutes": 45,
-        "image": {
-          "src": "card.jpg",
-          "alt": "The Alamo chapel facade seen from the public sidewalk on Alamo Plaza in San Antonio.",
-          "credit": "Daniel Schwen",
-          "license": "CC-BY-SA-4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alamo_pano.jpg"
-        }
-      }
     }
   ],
-  "offline": ["savannah-ga", "charleston-sc"]
+  "offline": [
+    "savannah-ga",
+    "charleston-sc",
+    "san-antonio",
+    "washington-dc-georgetown",
+    "gettysburg-borough"
+  ]
 }

@@ -443,5 +443,10 @@ If a shipped tour turns out to be wrong, pull it rather than patch it live:
    the new worker activates. The app never opens a city missing from the
    current registry, even if its data is still cached.
 
-Bringing it back is the reverse: restore the directory and registry entry,
-remove the id from `offline`, and regenerate the share images.
+Bringing it back needs the owner's approval first (FAT-282): an offline tour is
+rebuilt to the content standard, reviewed, and approved before it goes live
+again. The Chief of Staff records the approval in `docs/live-cities.json`. Then
+restore the directory and registry entry, remove the id from `offline`, delete
+`archive/offline-tours/<city>/`, and regenerate the share images.
+`npm run validate:tours` fails if a live city is missing from
+`docs/live-cities.json` or still has an archive folder.
