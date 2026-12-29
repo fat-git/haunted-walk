@@ -30,9 +30,9 @@
       "card": {
         "hook": "The Capitol's architect sealed in its own wall, the Ryman, and Broadway's true history.",
         "stops": 8,
-        "distanceKm": 2.5,
-        "distanceMi": 1.5,
-        "minutes": 40,
+        "distanceKm": 1.7,
+        "distanceMi": 1.1,
+        "minutes": 35,
         "image": {
           "src": "card.jpg",
           "alt": "Floodlit Tennessee State Capitol seen from above at night, with Nashville's city lights stretching to the horizon",
@@ -52,7 +52,7 @@
         "hook": "Judges who never left Old City Hall, and a theatre's dark upper house.",
         "afterDark": true,
         "stops": 10,
-        "distanceKm": 2.7,
+        "distanceKm": 2.8,
         "distanceMi": 1.7,
         "minutes": 50,
         "image": {
@@ -74,9 +74,9 @@
         "hook": "Room 441 at the Congress Plaza, and the alley Chicagoans call Death Alley.",
         "afterDark": true,
         "stops": 7,
-        "distanceKm": 2.4,
-        "distanceMi": 1.5,
-        "minutes": 40,
+        "distanceKm": 1.9,
+        "distanceMi": 1.2,
+        "minutes": 35,
         "image": {
           "src": "card.jpg",
           "alt": "The Chicago Theatre's glowing vertical CHICAGO sign and lit marquee on State Street at night, with the L tracks behind",
@@ -109,6 +109,27 @@
       }
     },
     {
+      "id": "charleston-sc",
+      "name": "Charleston",
+      "defaultTour": "charleston-sc-ghosts",
+      "description": "A self-guided walk from the Battery to the old churchyards of Charleston's historic district, with documented history first and the ghost stories told along the way clearly labelled as legends.",
+      "card": {
+        "hook": "Pirates hanged at White Point, a dungeon under the Exchange, and churchyard legends.",
+        "stops": 12,
+        "distanceKm": 3.2,
+        "distanceMi": 2.0,
+        "minutes": 65,
+        "image": {
+          "src": "card.jpg",
+          "alt": "Old headstones and a cross in St. Philip's churchyard, Charleston, beneath the sprawling branches of a live oak",
+          "credit": "Brian Stansberry",
+          "license": "CC-BY-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint-philips-church-cemetery-sc1.jpg",
+          "caption": "St. Philip's Church"
+        }
+      }
+    },
+    {
       "id": "washington-dc-georgetown",
       "name": "Georgetown (Washington, DC)",
       "defaultTour": "washington-dc-georgetown-history-and-legends",
@@ -130,5 +151,5 @@
       }
     }
   ],
-  "offline": ["savannah-ga", "charleston-sc", "san-antonio", "gettysburg-borough"]
+  "offline": ["savannah-ga", "san-antonio", "gettysburg-borough"]
 }

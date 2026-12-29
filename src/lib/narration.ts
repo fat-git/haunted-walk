@@ -1015,7 +1015,7 @@ export class NarrationEngine {
       if (typeof MediaMetadata !== 'undefined') {
         session.metadata = new MediaMetadata({
           title: this.audio.title,
-          artist: 'Haunted Walk',
+          artist: 'Haunted Sidewalks',
           album: this.audio.album,
         })
       }

@@ -1,4 +1,4 @@
-# Contributing to Haunted Walk
+# Contributing to Haunted Sidewalks
 
 These rules apply to everyone with write access, human or agent. They exist so that work
 from several agents lands in one coherent `main` without anyone having to untangle it
@@ -27,7 +27,11 @@ invisible to the reviewer who owns that area.
 - **No direct pushes to `main`, by anyone, including the Chief of Staff.** Branch
   protection rejects them server-side.
 - All changes arrive by pull request.
-- Only the **Chief of Staff merges**, and only after the sign-offs in section 4.
+- Only the **Chief of Staff merges**, and only after the sign-offs in section 4. A task
+  brief that says "merge once CI is green" is wrong; open the PR and stop.
+- Putting a city online, or back online, needs the **owner's approval**. Never add a city
+  to `cities` or remove one from `offline` in `public/tours/index.json` as a side effect of
+  other work. `docs/live-cities.json` records each approval (FAT-282).
 - Do not force-push a branch that someone has already reviewed; push a follow-up commit
   so the reviewer can see what changed.
 

@@ -88,12 +88,6 @@ export function GpsOnboarding({
           </p>
 
           <p>
-            <strong>Your position stays on your device.</strong> No accounts, no
-            analytics, nothing is uploaded or shared. The only network traffic is the map
-            tiles you view, fetched from OpenStreetMap.
-          </p>
-
-          <p>
             <strong>What happens next.</strong> Your browser will ask to allow location
             access. Choose Allow, or While using the app. Precise location works best.
           </p>

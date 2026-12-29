@@ -126,7 +126,7 @@ is the walking order.
 | `lat`, `lon`      | The stop's mapped location, named `lat`/`lon` (not GeoJSON order).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | `address`         | A real street address. Do not invent one.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | `viewpoint`       | Object with `lat`, `lon`, `access`, and `description`. See below.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| `geofenceRadiusM` | Number greater than 0 and at most 500. The pilot uses ~30 m.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| `geofenceRadiusM` | Number greater than 0 and at most 500, measured from the `viewpoint` (not the landmark). The pilot uses ~30 m. It must end at least 5 m short of the previous stop's viewpoint.                                                                                                                                                                                                                                                                                                                                                                                                      |
 | `narration`       | 60-120 seconds at 150 words per minute, i.e. roughly 150-300 words.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | `legendLabel`     | Optional. `"Legend"` or `"Local legend"`; omit the field when no legend is told at this stop. A stop that narrates a legend MUST carry a label, and the narration must frame it as a story.                                                                                                                                                                                                                                                                                                                                                                                          |
 | `sources`         | At least one absolute `http(s)` URL. Every historical claim and reported sighting needs a source.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
@@ -194,7 +194,12 @@ Each image must be at most 150 KB and use one of `.jpg`, `.jpeg`, `.png`, `.webp
 ### Viewpoints are public sidewalks
 
 `viewpoint` is where the app routes the walker and where the geofence is
-centred. It must be a **public sidewalk position outside the site**: never
+centred: narration auto-starts within `geofenceRadiusM` of the viewpoint, and
+the "N m to" readout measures to it. The landmark's own `lat`/`lon` only places
+the map marker, so a large building or park can have its coordinates well
+away from the viewpoint without changing the radius.
+
+The viewpoint must be a **public sidewalk position outside the site**: never
 private property, never a doorway or lobby, and never inside a closed cemetery,
 museum, courtyard, or building.
 
@@ -271,8 +276,8 @@ to add a stop or move a viewpoint.
 
 Check leg length after computing the route: each entry in
 `route.geojson.metadata.maneuvers` is one leg, and its `distanceM` is the leg
-length in metres. Run `npm run routes:check` to prove the committed route still
-matches a fresh computation over the committed OSM way snapshot.
+length in metres. Run `npm run routes:check -- <city-id>` to prove the committed
+route still matches a fresh computation over the committed OSM way snapshot.
 
 ### Sources
 
@@ -297,9 +302,18 @@ route bytes.
 Then compute the route:
 
 ```sh
-npm run routes:compute          # writes public/tours/<city>/route.geojson
-npm run routes:check            # proves the committed file matches a fresh computation
+npm run routes:compute -- <city-id>   # writes public/tours/<city-id>/route.geojson
+npm run routes:check -- <city-id>     # proves that city's committed file matches a fresh computation
+npm run routes:check                  # checks every live city in public/tours/index.json
 ```
+
+With no city id, both commands process **every live city** — each `id` in
+`cities[]` of `public/tours/index.json`, in registry order. Cities listed under
+`offline` are skipped, since they have no tour directory. A run reports every
+failing city, not just the first, and exits non-zero if any city fails. So a
+plain `npm run routes:compute` rewrites every live city's route; pass the city id
+when you only mean to touch yours. A city id must be lowercase letters, digits
+and hyphens, the same rule as the tour schema.
 
 `scripts/compute-routes.mjs` walks each leg between consecutive stops' viewpoints
 over public walkable ways only (sidewalks, footways, pedestrian ways, steps, and
@@ -348,15 +362,17 @@ Rules the validator enforces:
 - `metadata.status` is `placeholder` or `computed`. A placeholder must include a
   `note` saying what will replace it.
 
-`npm run build` runs `routes:check` first, so a stale or hand-edited route file
-fails the build until it is recomputed and committed. Do not commit a live API
+`npm run build` (and so CI and deploy) runs `routes:check` with no city id
+first, so a stale, hand-edited or missing route file **in any live city** fails
+the build until it is recomputed and committed. Once your city has its line in
+`public/tours/index.json`, its route is checked on every build. Do not commit a live API
 key or a client-side routing call. If a routing source needs a key, the key
 belongs in the build environment or local tooling, never in the repo or the
 bundle.
 
 ## 4b. Render the narrator audio
 
-The app plays pre-recorded narration from the Haunted Walk narrator voice and
+The app plays pre-recorded narration from the Haunted Sidewalks narrator voice and
 falls back to the visitor's device voice (Web Speech) when a city has no audio.
 A new city therefore works without this step, but it should not ship without it:
 
@@ -438,5 +454,10 @@ If a shipped tour turns out to be wrong, pull it rather than patch it live:
    the new worker activates. The app never opens a city missing from the
    current registry, even if its data is still cached.
 
-Bringing it back is the reverse: restore the directory and registry entry,
-remove the id from `offline`, and regenerate the share images.
+Bringing it back needs the owner's approval first (FAT-282): an offline tour is
+rebuilt to the content standard, reviewed, and approved before it goes live
+again. The Chief of Staff records the approval in `docs/live-cities.json`. Then
+restore the directory and registry entry, remove the id from `offline`, delete
+`archive/offline-tours/<city>/`, and regenerate the share images.
+`npm run validate:tours` fails if a live city is missing from
+`docs/live-cities.json` or still has an archive folder.

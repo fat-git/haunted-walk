@@ -17,6 +17,8 @@ import { validateCityAudio } from './narration-audio.mjs'
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const TOURS_DIR = join(ROOT, 'public', 'tours')
 const REGISTRY_PATH = join(TOURS_DIR, 'index.json')
+const LIVE_CITIES_PATH = join(ROOT, 'docs', 'live-cities.json')
+const OFFLINE_ARCHIVE_DIR = join(ROOT, 'archive', 'offline-tours')
 
 // 150 KB, matching the stop-image data contract.
 const MAX_IMAGE_SIZE_BYTES = 150 * 1024
@@ -122,6 +124,41 @@ export function checkCityCard(city, cityDir, tour, route, errors) {
   }
 }
 
+/**
+ * FAT-282: a city may only be live if the owner approved putting it online
+ * (recorded in docs/live-cities.json), and never while its old copy is still in
+ * archive/offline-tours/. PRs #99-#101 copied three offline tours back from the
+ * archive and relisted them without approval; both rules would have failed
+ * that build.
+ */
+export function checkLiveCityApprovals(liveIds, approvedIds, archivedIds) {
+  const errors = []
+  const approved = new Set(approvedIds)
+  const archived = new Set(archivedIds)
+  for (const id of liveIds) {
+    if (!approved.has(id)) {
+      errors.push(
+        `public/tours/index.json: "${id}" is live but has no owner approval in docs/live-cities.json. ` +
+          "Putting a city online (or back online) needs the owner's approval; only the Chief of Staff records it.",
+      )
+    }
+    if (archived.has(id)) {
+      errors.push(
+        `public/tours/index.json: "${id}" is live but archive/offline-tours/${id}/ still exists. ` +
+          'An offline tour is rebuilt, not copied back; delete the archive folder as part of the approved relaunch.',
+      )
+    }
+  }
+  return errors
+}
+
+function listDirectories(dir) {
+  if (!existsSync(dir)) return []
+  return readdirSync(dir, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name)
+}
+
 function main() {
   const errors = []
   const summary = []
@@ -135,6 +172,15 @@ function main() {
 
   const registeredCityIds = new Set(
     cities.filter((city) => typeof city?.id === 'string').map((city) => city.id),
+  )
+
+  const liveCities = readJson(LIVE_CITIES_PATH, 'docs/live-cities.json', errors)
+  errors.push(
+    ...checkLiveCityApprovals(
+      [...registeredCityIds],
+      Object.keys(liveCities?.cities ?? {}),
+      listDirectories(OFFLINE_ARCHIVE_DIR),
+    ),
   )
 
   if (existsSync(TOURS_DIR)) {

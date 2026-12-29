@@ -13,7 +13,7 @@ interface InstallPromptProps {
   onDismiss: () => void
 }
 
-export const INSTALL_PROMPT_TITLE = 'Keep Haunted Walk on your home screen'
+export const INSTALL_PROMPT_TITLE = 'Keep Haunted Sidewalks on your home screen'
 
 export function InstallPrompt({ open, mode, onInstall, onDismiss }: InstallPromptProps) {
   if (!open || mode === 'none') return null

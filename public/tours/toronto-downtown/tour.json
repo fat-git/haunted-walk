@@ -18,20 +18,21 @@
         "description": "Public sidewalk on the north side of Queen Street West, outside the iron fence and gates of the Osgoode Hall grounds."
       },
       "geofenceRadiusM": 30,
-      "narration": "Start on the Queen Street sidewalk, outside the iron fence. Work on Osgoode Hall began in 1829, and the building carries the name of William Osgoode, the first chief justice of Upper Canada; it is the home of the Law Society of Ontario and its Great Library. Everything on this walk happens from the public sidewalk. The lawn beyond this fence, and the courtrooms and library inside, are not part of the tour, so stay on the pavement and look from here. Legend says the building keeps company of its own, and the Law Society has published one of the stories itself. Its chief librarian, George Johnston, is said to have found a stranger reading at a desk in the Great Library on an autumn Sunday in the 1960s, then watched the figure walk to a door and pass straight through it. Every door was locked, and the watchman had let nobody in. The Law Society's own account calls it a rumour, passed on second hand by a former under-treasurer who heard it from Johnston. Toronto Public Library tells a second story: a superintendent on his rounds heard the sound of a crowd behind the doors of an empty Convocation Hall, and visitors have reported the same murmur since. Treat both as stories, told for at least half a century. Now walk one short block west along Queen for a house that is far older than it looks.",
+      "narration": "Start on the Queen Street sidewalk, outside the iron fence. Work on Osgoode Hall began in 1829, and the building carries the name of William Osgoode, the first chief justice of Upper Canada; it is the home of the Law Society of Ontario and its Great Library. Everything on this walk happens from the public sidewalk. The lawn beyond this fence, and the courtrooms and library inside, are not part of the tour, so stay on the pavement and look from here. Legend says the building keeps company of its own, and the Law Society has published one of the stories itself. Its chief librarian, George Johnston, is said to have found a stranger reading at a desk in the Great Library on a late-autumn Sunday afternoon in the 1960s, then watched the figure walk to a door he had locked and pass straight through it. He tried every door and found them all locked, and the watchman said he had seen no one but Johnston. The Law Society’s blog, which notes that the hall has long been rumoured to be haunted, has the story second hand, from a former under-treasurer who heard it from Johnston. A Toronto Public Library blog post by a local ghost-walk company tells a second story: a superintendent on his rounds heard the sound of a crowd as he neared Convocation Hall, then found the room empty, and visitors have since reported the same phantom crowd noises. Treat both as stories, told for at least half a century. Now walk one short block west along Queen for a house that did not start out on its corner.",
       "legendLabel": "Legend",
       "sources": [
         "https://greatlibrary.blog/2017/10/24/ghost-stories/",
-        "https://blogs.tpl.ca/local-history-genealogy/2020/10/114-spooky-stories-haunted-histories-from-above-and-beyond/"
+        "https://blogs.tpl.ca/local-history-genealogy/2020/10/114-spooky-stories-haunted-histories-from-above-and-beyond/",
+        "https://en.wikipedia.org/wiki/Osgoode_Hall"
       ],
       "funFacts": [
         {
-          "text": "Osgoode Hall housed the province's law school from 1889 to 1968, and the Law Society's Great Library still operates behind the fence you are looking through.",
+          "text": "Osgoode Hall housed Osgoode Hall Law School from 1889 to 1968, and the Law Society has used the building throughout its history.",
           "kind": "fact",
           "sourceUrl": "https://blogs.tpl.ca/local-history-genealogy/2020/10/114-spooky-stories-haunted-histories-from-above-and-beyond/"
         },
         {
-          "text": "A long-standing myth says the fence's narrow iron gates were built to keep livestock off the lawns; students really did try to push a cow through one in the 1950s.",
+          "text": "A long-standing myth says the fence’s narrow iron gates were built to keep livestock off the lawns; students really did try to push a cow through one in the 1950s.",
           "kind": "fact",
           "sourceUrl": "https://en.wikipedia.org/wiki/Osgoode_Hall"
         },
@@ -41,7 +42,7 @@
           "sourceUrl": "https://en.wikipedia.org/wiki/Osgoode_Hall"
         },
         {
-          "text": "The Law Society's own blog tells how chief librarian George Johnston met a stranger in the Great Library on a Sunday in the 1960s and watched him pass through a locked door - and it calls the story a rumour, told second-hand.",
+          "text": "The Law Society’s own blog tells how chief librarian George Johnston met a stranger in the Great Library on a Sunday in the 1960s and watched him pass through a locked door - a story it has only second-hand, about a hall it says has long been rumoured to be haunted.",
           "kind": "legend",
           "sourceUrl": "https://greatlibrary.blog/2017/10/24/ghost-stories/"
         }
@@ -60,7 +61,7 @@
         }
       ],
       "extraStory": {
-        "text": "Osgoode Hall has watched Queen Street change for almost two centuries. Started in 1829 and finished in 1832 as a modest Georgian building, it was used as troop barracks after the rebellions of 1837 and 1838, then grew wing by wing into the courthouse and library complex behind the fence. The iron fence is a landmark in its own right; its narrow gates inspired a stubborn myth that they were meant to keep livestock off the lawns, and students in the 1950s really did try to push a cow through one. Inside sits the Great Library, with cork floors and an iron spiral staircase, where a stranger in the ghost story sat down to read one autumn Sunday and walked out through a locked door."
+        "text": "Osgoode Hall has watched Queen Street change for almost two centuries. Started in 1829 and finished in 1832 in the late Georgian Palladian and Neoclassical styles, it was used as troop barracks after the rebellions of 1837 and 1838, then grew wing by wing into the courthouse and library complex behind the fence. The iron fence is a landmark in its own right; its narrow gates inspired a stubborn myth that they were meant to keep livestock off the lawns, and students in the 1950s really did try to push a cow through one. Inside sits the Great Library, with cork floors and an iron spiral staircase, where a stranger in the ghost story sat down to read one autumn Sunday and walked out through a locked door."
       },
       "challenge": "Find the narrowest gates in the iron fence and picture students trying to squeeze a cow through them in the 1950s.",
       "lookFor": "Look along the iron fence for the narrow, cattle-proof-looking gates, and for the portico of the east wing set back behind the lawn trees.",
@@ -68,7 +69,7 @@
       "images": [
         {
           "src": "images/osgoode-hall-1.jpg",
-          "alt": "Osgoode Hall seen from behind its iron fence, the stone building set back behind lawns on Queen Street.",
+          "alt": "The columned stone front of Osgoode Hall seen through the bare branches of a tree, with lawn, a bench and a paved path in front.",
           "credit": "Charles Hoffman",
           "license": "CC-BY-SA-2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osgoode_Hall,_Toronto.jpg"
@@ -95,7 +96,7 @@
         "description": "Public sidewalk on the north side of Queen Street West in front of Campbell House, between University Avenue and Simcoe Street."
       },
       "geofenceRadiusM": 30,
-      "narration": "This brick house was built in 1822 for Sir William Campbell, chief justice of Upper Canada, who died in 1834. It did not start here. The house stood at the head of Frederick Street in the old Town of York, and in March 1972 the Advocates Society hauled roughly two hundred and seventy tonnes of it more than a kilometre and a half northwest to this corner. The Queen Mother opened the restored house in 1974. The City of Toronto owns it, and the Sir William Campbell Foundation runs it as a museum. A local legend attaches one visitor to the place. In 2006 the Eyeopener, the student newspaper at what is now Toronto Metropolitan University, reported that the architect Marion McCrae had seen an elderly man in nineteenth-century clothing near where the basement used to be. That is the whole of the documented claim: a single reported sighting, retold since, and this walk will not inflate it. From the sidewalk, look at the doorcase and the fanlight above it, and picture the whole front being rolled up Queen Street on a Sunday morning. Next, follow Queen Street east for about four hundred metres, towards the clock tower you can already see.",
+      "narration": "This brick house was built in 1822 for Sir William Campbell, chief justice of Upper Canada, and his wife Hannah; Campbell died in 1834. It did not start here. The house stood at the head of Frederick Street in the old Town of York, on what is now Adelaide Street, and in 1972, when its owner wanted the land for a parking lot, the Advocates Society campaigned to save it. That March the whole house, about two hundred and seventy tonnes of brick, was moved 1,617 metres northwest to this corner, closing several downtown streets and drawing a large crowd. The Queen Mother opened the restored house in 1974. The City of Toronto owns it, and the Sir William Campbell Foundation runs it as a museum. Local legend attaches a visitor to the old site rather than this one. In 2006 the Eyeopener, the student newspaper at what is now Toronto Metropolitan University, reported that the architect Marion McCrae, a member of the restoration committee, went back to the original location shortly after the move and claimed to see an elderly man in nineteenth-century gentleman’s clothing staring into the hole where the basement had been. The same article says the house had been plagued with poltergeists since Campbell’s death, and that the reports stopped after renovations in 1991. Treat both as stories. From the sidewalk, look at the columned portico and the fanlight over the door, and picture the whole front being rolled through the streets. Next, follow Queen Street east for about five hundred metres, towards the clock tower you can already see.",
       "legendLabel": "Local legend",
       "sources": [
         "https://en.wikipedia.org/wiki/Campbell_House_(Toronto)",
@@ -103,7 +104,7 @@
       ],
       "funFacts": [
         {
-          "text": "The whole brick house was hauled 1,617 metres northwest to this corner on March 30, 1972, closing several downtown streets and drawing a large crowd.",
+          "text": "The whole brick house was moved 1,617 metres northwest to this corner in March 1972, closing several downtown streets and drawing a large crowd.",
           "kind": "fact",
           "sourceUrl": "https://en.wikipedia.org/wiki/Campbell_House_(Toronto)"
         },
@@ -133,19 +134,19 @@
             "The province declared it a museum"
           ],
           "answerIndex": 1,
-          "explanation": "The Advocates Society campaigned to save the 270-tonne house and hauled it about 1.6 kilometres to this corner on March 30, 1972."
+          "explanation": "The Advocates Society campaigned to save the 270-tonne house, and in March 1972 it was moved about 1.6 kilometres to this corner."
         }
       ],
       "extraStory": {
-        "text": "Campbell House was built in 1822 for Sir William Campbell, chief justice of Upper Canada, and stood at the head of Frederick Street east of here, where it closed the view down the street. After the judge died in 1834 the house passed through private hands, then offices and factories, and by 1972 its owner wanted the land for a parking lot. The Advocates Society raised the money to move it instead. On a Sunday morning in March 1972 the whole 270-tonne brick house was rolled 1,617 metres northwest through closed streets to this corner, and the Queen Mother opened the restored museum in 1974. Preservationists credit that spectacle with changing how Toronto treats its oldest buildings. The City of Toronto owns the house and the Sir William Campbell Foundation runs it."
+        "text": "Campbell House was built in 1822 for Sir William Campbell, chief justice of Upper Canada, and stood at the head of Frederick Street southeast of here, where it closed the view down the street. After the judge died in 1834 the house passed through private hands, then offices and factories, and by 1972 its owner wanted the land for a parking lot. The Advocates Society launched a campaign to save it instead. In March 1972 the whole 270-tonne brick house was rolled 1,617 metres northwest through closed streets to this corner, and the Queen Mother opened the restored museum in 1974. Preservationists credit that spectacle with changing how Toronto treats its oldest buildings. The City of Toronto owns the house and the Sir William Campbell Foundation runs it."
       },
       "challenge": "Count the white columns holding up the small portico over the front door.",
-      "lookFor": "Look at the doorcase and the fanlight above it, then picture the whole front of this house rolling up Queen Street on a Sunday morning in 1972.",
+      "lookFor": "Look at the doorcase and the fanlight above it, then picture the whole front of this house being rolled through downtown streets in March 1972.",
       "discuss": "Saving one old house changed how a whole city thought about demolition. What does it take to make a city protect its past?",
       "images": [
         {
           "src": "images/campbell-house-1.jpg",
-          "alt": "Campbell House museum on Queen Street West, its brick facade and columned doorcase behind a low fence and lawn.",
+          "alt": "Campbell House in winter: the brick front with black shutters and a white columned portico, behind a snowy lawn and a stone urn.",
           "credit": "Maksim Sokolov",
           "license": "CC-BY-SA-4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campbell_House_(Toronto).jpg"
@@ -172,21 +173,24 @@
         "description": "Public sidewalk on the east side of Bay Street at the corner of Queen Street West, below the southwest corner of Old City Hall."
       },
       "geofenceRadiusM": 30,
-      "narration": "Old City Hall opened in 1899 and has spent most of the past century as a courthouse. It is a working court building, so this stop is told entirely from the sidewalk. Look up at the sandstone and the clock tower, then at the arch over the doors. The legends here belong to the judges. Toronto Public Library records that the first to report anything was a judge who heard footsteps following him on the rear staircase and felt a tug at his robe with nobody behind him, and that other judges then described the same thing. The Globe and Mail's account adds hands pressing at their backs on the stairs. Reports of moaning from the old holding cells below have been passed along as well. The room most often named is Courtroom 33, where the last two men sentenced to hang in Canada, Ronald Turpin and Arthur Lucas, were condemned. They were hanged at the Don Jail, east of here across the Don Valley, and a Heritage Toronto plaque at that building records the date: the eleventh of December, 1962, the last execution in Canada. The history is documented; the hauntings are stories that courthouse staff have told for decades. From here, keep going east along Queen, then north on James Street, about two hundred and sixty metres, to a church that is now ringed by a shopping centre.",
+      "narration": "Old City Hall opened in 1899 to designs by E. J. Lennox. It housed the city council until 1966 and the courts until 2023, when most of the courtrooms moved to a new courthouse. The building now stands empty, so this stop is told entirely from the sidewalk. Look up at the sandstone and the clock tower, then at the arch over the doors. The legends here belong to the judges. A Toronto Public Library blog post by a local ghost-walk company says the first to report anything was a judge who heard footsteps following him on the rear staircase and felt a tug at his robe with nobody behind him, and that other judges then described the same thing. A 2011 Globe and Mail ghost primer quotes a tour guide who says judges have felt hands on their backs on a stairwell, as if someone were trying to push them down. Many also say they have heard moaning from the old cells. The library post names Courtroom 33 as the most haunted room, and says it is where Ronald Turpin and Arthur Lucas, the last two men hanged in Canada, were sentenced. They were hanged at the Don Jail, east of here across the Don River, and a Heritage Toronto plaque there records the date: the eleventh of December, 1962, the last execution in Canada. The history is documented; the hauntings are stories. From here, keep going east along Queen, then north on James Street, about three hundred metres, to a church that is now ringed by a shopping centre.",
       "legendLabel": "Legend",
       "sources": [
         "https://blogs.tpl.ca/local-history-genealogy/2020/10/114-spooky-stories-haunted-histories-from-above-and-beyond/",
         "https://www.theglobeandmail.com/news/toronto/haunted-toronto-a-paranormal-primer/article559802/",
-        "https://torontoplaques.ca/Pages/Don_Jail"
+        "https://torontoplaques.ca/Pages/Don_Jail",
+        "https://en.wikipedia.org/wiki/Old_City_Hall_(Toronto)",
+        "https://en.wikipedia.org/wiki/Capital_punishment_in_Canada",
+        "https://en.wikipedia.org/wiki/Don_Jail"
       ],
       "funFacts": [
         {
-          "text": "When it opened in 1899 it was the largest civic building in North America; the 103.6-metre clock tower still closes the view down Bay Street.",
+          "text": "When it opened in 1899 it was the largest civic building in North America; the 103.6-metre clock tower still closes the view north up Bay Street.",
           "kind": "fact",
           "sourceUrl": "https://en.wikipedia.org/wiki/Old_City_Hall_(Toronto)"
         },
         {
-          "text": "Councillors refused E. J. Lennox an architect's plaque, so he had stonemasons carve EJ LENNOX ARCHITECT AD 1898 into the eaves around the entire building.",
+          "text": "Councillors refused E. J. Lennox an architect’s plaque, so he had stonemasons carve EJ LENNOX ARCHITECT AD 1898 into the eaves around the entire building.",
           "kind": "fact",
           "sourceUrl": "https://en.wikipedia.org/wiki/Old_City_Hall_(Toronto)"
         },
@@ -196,7 +200,7 @@
           "sourceUrl": "https://en.wikipedia.org/wiki/Old_City_Hall_(Toronto)"
         },
         {
-          "text": "Legend ties the tugging at judges' robes in Courtroom 33 and the hands on the rear stairwell to Ronald Turpin and Arthur Lucas, the last two men hanged in Canada.",
+          "text": "Legend ties the tugging at judges’ robes in Courtroom 33 and the hands felt on a nearby stairwell to Ronald Turpin and Arthur Lucas, the last two men hanged in Canada.",
           "kind": "legend",
           "sourceUrl": "https://www.theglobeandmail.com/news/toronto/haunted-toronto-a-paranormal-primer/article559802/"
         }
@@ -208,18 +212,18 @@
             "He sued the city",
             "He carved his name into the stone",
             "He refused to attend opening day",
-            "He carved the mayor's face instead"
+            "He carved the mayor’s face instead"
           ],
           "answerIndex": 1,
           "explanation": "He had stonemasons sign the words EJ LENNOX ARCHITECT AD 1898 in stone corbels beneath the eaves, all the way around the building."
         }
       ],
       "extraStory": {
-        "text": "The four gargoyles near the top of the clock tower are younger than they look. The originals were carved in sandstone for the 1899 construction, but weathering forced their removal in 1938, and the tower stood without them for decades. In 2002 bronze casts were hoisted back into place; the original designs had been lost, so the replicas are interpretations rather than exact copies. Look for Lennox's face too: tradition holds that among the grotesque faces near the entrance, his is the one marked by a handlebar moustache, and the rest caricature the councillors who refused him his plaque. It took more than a decade and over 2.5 million dollars to build, and the arguments have never really stopped."
+        "text": "The four gargoyles near the top of the clock tower are younger than they look. The originals were carved in sandstone for the 1899 construction, but weathering forced their removal in 1938, and the tower stood without them for decades. In 2002 bronze casts were hoisted back into place; the original designs had been lost, so the replicas are interpretations rather than exact copies. Look for Lennox’s face too: tradition holds that among the grotesque faces near the entrance, his is the one marked by a handlebar moustache, and the rest caricature the councillors who refused him his plaque. It took more than a decade and more than 2.5 million dollars to build."
       },
       "challenge": "From the sidewalk, find the carved faces near the main entrance and pick which one you think is the architect.",
-      "lookFor": "Look up: the clock tower's four bronze gargoyles, reinstalled in 2002, and the off-centre tower that terminates the view up Bay Street.",
-      "discuss": "A building famous for arguments keeps its architect's self-portrait in stone. Whose face belongs on a city hall?",
+      "lookFor": "Look up: the clock tower’s four bronze gargoyles, reinstalled in 2002, and the off-centre tower that terminates the view up Bay Street.",
+      "discuss": "A building famous for arguments keeps its architect’s self-portrait in stone. Whose face belongs on a city hall?",
       "images": [
         {
           "src": "images/old-city-hall-1.jpg",
@@ -230,7 +234,7 @@
         },
         {
           "src": "images/old-city-hall-2.jpg",
-          "alt": "Old City Hall's clock tower lit up at night during the Cavalcade of Lights.",
+          "alt": "Old City Hall’s clock tower lit up at night during the Cavalcade of Lights.",
           "credit": "Glogger",
           "license": "CC-BY-SA-3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cavalcade_of_lights_old_city_hall_1.jpg"
@@ -242,7 +246,7 @@
       "name": "Church of the Holy Trinity",
       "lat": 43.654676,
       "lon": -79.381669,
-      "address": "10 Trinity Square, Toronto, ON M5G 1B1",
+      "address": "19 Trinity Square, Toronto, ON",
       "viewpoint": {
         "lat": 43.654488,
         "lon": -79.381669,
@@ -250,10 +254,11 @@
         "description": "Public pedestrian walkway on James Street in Trinity Square, on the south side of the church."
       },
       "geofenceRadiusM": 30,
-      "narration": "No ghost story at this stop, and that is deliberate. This walk only tells legends that someone has actually written down, and the documented history here is strange enough. The Church of the Holy Trinity was built in 1847 to a Gothic Revival design by Henry Bower Lane. It opened because of an anonymous bequest from England, a donor later identified as Mary Lambert Swale of Settle, and probably her sister Eliza as well, given on one condition: that all the pews be free and unreserved, forever. That was not how churches worked in colonial Toronto, where the better seats were rented. The church stood at the edge of town in a district called Macaulaytown, later St. John's Ward, known simply as the Ward, where immigrants, formerly enslaved people and the city's poorest neighbours lived. In the 1970s developers wanted the site cleared for the Eaton Centre. The congregation refused, kept the building, and the fight produced the public square you are standing in. Around you now are the Toronto Homeless Memorial and a public labyrinth, still part of that same tradition. Stay on the walkway rather than going inside; the square is public, the church keeps its own hours. Next, walk east and south about two hundred and fifty metres to the theatre marquee on Yonge Street.",
+      "narration": "No ghost story at this stop; the documented history here is strange enough. The Church of the Holy Trinity was built in 1847 to a Gothic Revival design by Henry Bower Lane. It opened because of an anonymous bequest from England, a donor later identified as Mary Lambert Swale of Settle, and probably her sister Eliza as well, given on one condition: that all the pews be free and unreserved, forever. At the time, most other Anglican churches charged pew rentals. The church stood at the edge of town in a district called Macaulaytown, later St. John’s Ward, or simply “the Ward”, home to immigrants, people who had escaped slavery and others on the margins of the city. In the 1970s there were attempts to tear the church down for the Eaton Centre development. The congregation, with the support of the wider community, fought them off, kept the building, and the fight led to the public square you are standing in. Around you now are the Toronto Homeless Memorial and a public labyrinth; the congregation worked with the city to build the labyrinth, finished in 2005. Stay on the walkway in the square; the church itself is not part of the tour. Next, walk back south to Queen Street, east to Yonge Street, and across Yonge to the theatre marquee on its east side, about four hundred and fifty metres in all.",
       "sources": [
         "https://doorsopenontario.on.ca/toronto/church-of-the-holy-trinity",
-        "https://holytrinity.to/our-history/"
+        "https://holytrinity.to/our-history/",
+        "https://www.heritagetrust.on.ca/plaques/church-of-the-holy-trinity-1847"
       ],
       "funFacts": [
         {
@@ -262,7 +267,7 @@
           "sourceUrl": "https://holytrinity.to/our-history/"
         },
         {
-          "text": "A fire in May 1977 destroyed nearby buildings and damaged the church; the rebuild gave it a striking new ceiling and contemporary stained glass on the south wall.",
+          "text": "After a 1977 fire, parishioners created a striking new ceiling and installed contemporary stained glass on the south wall.",
           "kind": "fact",
           "sourceUrl": "https://doorsopenontario.on.ca/toronto/church-of-the-holy-trinity"
         },
@@ -282,19 +287,19 @@
             "The land must never be sold"
           ],
           "answerIndex": 1,
-          "explanation": "The donor required that every pew be free and unreserved forever - unusual in a city where the better seats were normally rented."
+          "explanation": "The donor required that every pew be free and unreserved forever - unusual at a time when most other Anglican churches charged pew rentals."
         }
       ],
       "extraStory": {
-        "text": "Holy Trinity's congregation has a habit of refusing to be moved. The church opened in 1847 with free pews for a neighbourhood of Irish immigrants and the city's poor. In the 1930s its priests led what was called the social gospel, siding with the unemployed and the homeless. When developers proposed clearing the site for the Eaton Centre in the 1970s, the congregation stayed put until the mall was built around the square instead. After a fire in May 1977 gutted nearby buildings and damaged the church, the community rebuilt with a new ceiling and contemporary stained glass. Out on the square you passed the Toronto Homeless Memorial and the public labyrinth, both of which grew out of that same tradition."
+        "text": "Holy Trinity’s congregation has a habit of refusing to be moved. The church opened in 1847 with free pews for a neighbourhood of Irish immigrants and the city’s poor. In the 1930s its priests led what was called the social gospel, siding with the unemployed and the homeless. When developers proposed clearing the site for the Eaton Centre in the 1970s, the congregation stayed put until the mall was built around the square instead. After a fire in May 1977 gutted nearby buildings and damaged the church, the community rebuilt with a new ceiling and contemporary stained glass. Out on the square you passed the Toronto Homeless Memorial and the public labyrinth, both of which grew out of that same tradition."
       },
       "challenge": "Walk the full path of the public labyrinth in Trinity Square without taking a shortcut.",
       "lookFor": "From the walkway you can see the Toronto Homeless Memorial and the circular outline of the public labyrinth cut into the square.",
-      "discuss": "The pews here were free when most churches rented the best seats. Who was the front row of a church really for?",
+      "discuss": "The pews here were free when most other Anglican churches charged pew rentals. Who was the front row of a church really for?",
       "images": [
         {
           "src": "images/church-of-the-holy-trinity-1.jpg",
-          "alt": "The Church of the Holy Trinity rising above the trees and paths of Trinity Square.",
+          "alt": "The brick side and arched door of the Church of the Holy Trinity on the paved Trinity Square, with yellow autumn trees beside it.",
           "credit": "Qviri",
           "license": "CC-BY-SA-4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trinity_Square_and_Church_of_the_Holy_Trinity,_Toronto,_October_2026.jpg"
@@ -321,31 +326,33 @@
         "description": "Public sidewalk on the east side of Yonge Street, outside the theatre entrance just north of Queen Street."
       },
       "geofenceRadiusM": 30,
-      "narration": "Two theatres are stacked on top of each other behind this frontage. They were built between 1912 and 1914 for the vaudeville magnate Marcus Loew, to designs by Thomas Lamb. The lower house opened as Loew's Yonge Street Theatre in December 1913, and the Winter Garden, seven storeys above it, opened in February 1914. When talking pictures killed vaudeville the Winter Garden closed in 1928 and sat sealed for about sixty years. The Ontario Heritage Foundation bought the building in 1981, restored both theatres between 1987 and 1989, and this is now the last operating double-decker theatre in the world. Legend has filled the dark upper house. Toronto Public Library records the best known story: a faint trombone heard in an empty theatre, said to belong to Sam, a musician who fell to his death into the orchestra pit in 1918. The Globe and Mail has reported a woman stabbed in the building's early years, and the 1913 hand-cranked elevators travelling between floors with no operator in them. The Eyeopener adds a figure called the Lady in Lavender crossing the lobby. None of it is fact; all of it is story, retold for as long as the upper theatre has been open again. Look up at the marquee, then walk about a hundred and forty metres northeast to Shuter Street.",
+      "narration": "Two theatres are stacked on top of each other behind this frontage. They were built between 1912 and 1914 for the theatre magnate Marcus Loew, to designs by the New York architect Thomas Lamb. The lower house opened as Loew’s Yonge Street Theatre in December 1913, and the Winter Garden, seven storeys above it, opened in February 1914. As talking pictures displaced vaudeville, the Winter Garden closed in 1928 and stayed shut for about sixty years, with its vaudeville scenery still inside. The Ontario Heritage Foundation bought the building in 1981, restored both theatres between 1987 and 1989, and this is now the last operating double-decker theatre in the world. Legend has filled the dark upper house. A Toronto Public Library blog post by a local ghost-walk company tells the best known story: the faint sound of a trombone when no one is around, which volunteers linked to Sam, a trombonist in the band in 1918 who, legend has it, fell to his death in the orchestra pit. A 2011 Globe and Mail ghost primer quotes a tour guide who says the elevators, which still need an operator, have run on their own, perhaps summoned by the ghost of a woman stabbed in the theatre’s early days. In 2006 the Eyeopener reported that the most famous ghost is the Lady in Lavender, who passes through the lobby. None of it is fact; all of it is story, told since the upper theatre reopened. Look up at the marquee, then walk north on Yonge to Shuter Street and east along Shuter to Victoria Street, about two hundred and seventy metres.",
       "legendLabel": "Legend",
       "sources": [
         "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=9622",
         "https://blogs.tpl.ca/local-history-genealogy/2020/10/114-spooky-stories-haunted-histories-from-above-and-beyond/",
-        "https://www.theglobeandmail.com/news/toronto/haunted-toronto-a-paranormal-primer/article559802/"
+        "https://www.theglobeandmail.com/news/toronto/haunted-toronto-a-paranormal-primer/article559802/",
+        "https://theeyeopener.com/2006/10/spotting-t-dots-haunted-hotspots/",
+        "https://en.wikipedia.org/wiki/Elgin_and_Winter_Garden_Theatres"
       ],
       "funFacts": [
         {
-          "text": "This is the last operating double-decker theatre in the world; the upper Winter Garden sat sealed and dark from 1928 until the 1981 restoration began.",
+          "text": "This is the last operating double-decker theatre in the world; the upper Winter Garden closed in 1928, and the Ontario Heritage Foundation restored both houses between 1987 and 1989.",
           "kind": "fact",
           "sourceUrl": "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=9622"
         },
         {
-          "text": "The Winter Garden's ceiling is hung with lanterns and more than 5,000 real beech leaves and branches, above columns painted to look like tree trunks.",
+          "text": "The Winter Garden’s ceiling is hung with lanterns and more than 5,000 real beech leaves and branches, above columns painted to look like tree trunks.",
           "kind": "fact",
           "sourceUrl": "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=9622"
         },
         {
-          "text": "The Winter Garden's balcony seats were salvaged from Chicago's Biograph Theatre; the story says one is the last seat gangster John Dillinger sat in before he was shot outside it.",
+          "text": "To restore the Winter Garden, seats were bought from its sister theatre in Chicago; the story says one, upholstered in a different colour, is the last seat gangster John Dillinger sat in before he was shot outside.",
           "kind": "legend",
           "sourceUrl": "https://blogs.tpl.ca/local-history-genealogy/2020/10/114-spooky-stories-haunted-histories-from-above-and-beyond/"
         },
         {
-          "text": "Legend says the faint trombone heard in the empty upper theatre belongs to Sam, a band musician said to have fallen into the orchestra pit in 1918.",
+          "text": "Legend says the faint trombone heard when no one is around belongs to Sam, a trombone player in the theatre’s band in 1918 who is said to have fallen to his death in the orchestra pit.",
           "kind": "legend",
           "sourceUrl": "https://blogs.tpl.ca/local-history-genealogy/2020/10/114-spooky-stories-haunted-histories-from-above-and-beyond/"
         }
@@ -357,14 +364,14 @@
             "A fire closed the upper house",
             "Talking pictures killed vaudeville",
             "The building was sold to a bank",
-            "A musicians' strike shut it down"
+            "A musicians’ strike shut it down"
           ],
           "answerIndex": 1,
-          "explanation": "As talking pictures arrived in 1927, vaudeville faded; the Winter Garden was sealed for about sixty years and survives with its original scenery."
+          "explanation": "Vaudeville declined as talking pictures reached Toronto in 1927; the Winter Garden closed in 1928 and stayed shut for about sixty years with its vaudeville scenery still inside."
         }
       ],
       "extraStory": {
-        "text": "When the Ontario Heritage Foundation bought the stacked theatres in 1981, the upper house had been sealed since 1928, and restorers found the Winter Garden waiting like a time capsule, its garden scenery intact and vaudeville backdrops still hanging in the fly tower. The restored balcony seats were bought from the theatres' Chicago sister house, the Biograph, and one of them, the story goes, is the seat gangster John Dillinger sat in before he was shot outside. The 1913 hand-cranked passenger elevators still need an operator, which is exactly where several of the ghost stories start. Legends collected here include a woman in lavender crossing the lobby and a stagehand's chair folding down by itself."
+        "text": "When the Ontario Heritage Foundation bought the stacked theatres in December 1981, the Winter Garden had been closed since 1928, and a large collection of vaudeville flats and scenery was still inside. The Winter Garden now has 1930s seats from Chicago’s Biograph Theatre, installed during the 1980s restoration, and the story goes that one of them is the last seat gangster John Dillinger sat in before he was shot outside. The original hand-operated passenger elevators still carry their old sign, “Elevators for the Winter Garden”, and one of the ghost stories starts with them. Other legends collected here include a woman in lavender crossing the lobby, and witnesses who swore they saw rows of chairs fold down, as if being sat in."
       },
       "challenge": "Count the terra cotta columns framing the three arched windows on the second storey of the Yonge Street facade.",
       "lookFor": "Look up at the narrow Edwardian facade: six terra cotta columns frame three Roman-arched windows, with the vertical sign above the reconstructed canopy.",
@@ -372,7 +379,7 @@
       "images": [
         {
           "src": "images/elgin-and-winter-garden-1.jpg",
-          "alt": "The Edwardian facade and vertical sign of the Elgin and Winter Garden Theatres on Yonge Street.",
+          "alt": "The upper storeys of the office block beside the Elgin and Winter Garden on Yonge Street, with a corner of the theatre’s lit sign and street lights.",
           "credit": "Geo Swan",
           "license": "CC0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_Facade_for_the_Elgin_and_Winter_Gardens_theatres,_Yonge_Street,_Toronto_-a.jpg"
@@ -396,14 +403,15 @@
         "lat": 43.654232,
         "lon": -79.378833,
         "access": "public-sidewalk",
-        "description": "Public sidewalk at the corner of Shuter Street and Victoria Street, outside Massey Hall's Shuter Street front."
+        "description": "Public sidewalk at the corner of Shuter Street and Victoria Street, outside Massey Hall’s Shuter Street front."
       },
       "geofenceRadiusM": 30,
-      "narration": "Massey Hall was paid for by the industrialist Hart Massey in memory of his son Charles Albert Massey, and it opened on the fourteenth of June, 1894, with Handel's Messiah sung by a chorus of five hundred over a seventy-piece orchestra. The architect was Sidney Badgely of Cleveland, and the hall became a national historic site in 1981. Almost everyone who has played here has a story about the place; a couple of them are ghost stories. Local legend holds that a figure in old-fashioned clothes, taken to be a long-ago custodian who lived in rooms behind the stage, has been seen backstage. The most entertaining record of this is in NOW Magazine from 2006, where a writer and two off-duty ushers sat in a dressing room with a Ouija board and believed they had reached a manager who died in 1910. The hall's general manager Stewart Houston did die in 1909, which is close. The writer then took his own evidence apart, deciding that the mysterious answers on his tape were his breath across the microphone and a stray radio signal. That is a fair model for this whole walk: enjoy the story, check the recording. Now continue east along Shuter about a hundred and twenty metres to the cathedral on Bond Street.",
+      "narration": "Massey Hall was paid for by the industrialist Hart Massey in memory of his son Charles Albert Massey, and it opened on the fourteenth of June, 1894, with Handel’s Messiah sung by a chorus of five hundred over a seventy-piece orchestra. The architect was Sidney Badgely, a Canadian based in Cleveland, and the hall became a national historic site in 1981. Massey did not want the hall to make large profits; he wanted rich and poor to attend. A ghost story has attached itself to the place too. Local legend holds that a figure in old-style clothes, said to be the hall’s one-time custodian, has been seen backstage. The most entertaining record of this is in NOW Magazine from 2006, where a writer and two off-duty ushers sat with a Ouija board in a dressing room directly under an old attic apartment where the caretaker once lived. The pointer spelled out M-A-N-A and the year 1910. The hall’s general manager Stewart Houston did die in 1909, which is close. The writer then took his own evidence apart: he decided that one whispered yes on his tape was probably his own breath across the microphone, and noted that another came just after a sound like someone coming on a radio. Now continue east along Shuter about a hundred and seventy metres to the cathedral on Bond Street.",
       "legendLabel": "Local legend",
       "sources": [
         "https://www.thecanadianencyclopedia.ca/en/article/massey-hall",
-        "https://nowtoronto.com/news/ghosts-of-massey-hall-past/"
+        "https://nowtoronto.com/news/ghosts-of-massey-hall-past/",
+        "https://en.wikipedia.org/wiki/Massey_Hall"
       ],
       "funFacts": [
         {
@@ -422,7 +430,7 @@
           "sourceUrl": "https://en.wikipedia.org/wiki/Massey_Hall"
         },
         {
-          "text": "In 2006 a writer and two ushers held a Ouija session in a dressing room and believed they reached a manager who died in 1910; he later debunked his own tape as his breath on the microphone.",
+          "text": "In 2006 a writer and two ushers held a Ouija session in a dressing room; the pointer spelled M-A-N-A and 1910, and the writer later traced a whispered yes on his tape to his own breath on the microphone.",
           "kind": "legend",
           "sourceUrl": "https://nowtoronto.com/news/ghosts-of-massey-hall-past/"
         }
@@ -431,25 +439,25 @@
         {
           "question": "Which choral work opened Massey Hall on June 14, 1894?",
           "options": [
-            "Handel's Messiah",
-            "Verdi's Requiem",
-            "Beethoven's Ninth",
-            "Haydn's Creation"
+            "Handel’s Messiah",
+            "Verdi’s Requiem",
+            "Beethoven’s Ninth",
+            "Haydn’s Creation"
           ],
           "answerIndex": 0,
-          "explanation": "The debut was a choral performance of Handel's Messiah, the first note in a hall famous ever since for its acoustics."
+          "explanation": "The hall’s debut concert was a choral performance of Handel’s Messiah, sung by a chorus of 500 with a 70-member orchestra."
         }
       ],
       "extraStory": {
-        "text": "Massey Hall keeps its ghosts with a sense of humour. Local lore gives it a figure in old-fashioned clothes seen backstage, taken for a custodian who once lived in rooms behind the stage. In 2006 a magazine writer and two off-duty ushers sat in a dressing room with a Ouija board, and the pointer spelled out a job, manager, and the date 1910. The hall's general manager, Stewart Houston, actually died in 1909. The eeriest moment came later, on tape: a whispered yes that sounded like a ghost. The writer traced it to his own breath on the microphone and a stray radio signal, and was congratulated for debunking his own seance. Enjoy the story, check the recording - that is this hall's way."
+        "text": "Massey Hall’s front has changed more than it seems. After Toronto’s Great Fire of 1904, a pair of fire escape staircases was installed along the front of the building to deal with fire concerns, and they became an iconic part of its look until they were removed. At some point three of the front windows were converted into doors, the doors were painted red from their earlier brown-gold, and a giant neon sign was hung above the main entrance. Around the top of the hall, thirty stained glass windows each depict a famous composer. The hall closed in July 2018 for a renovation and restoration, and reopened in 2021."
       },
       "challenge": "Find the front doors that began life as windows; the iconic fire escapes that once climbed this facade were added after the 1904 Great Fire.",
-      "lookFor": "Look at the red front doors and the arched entrance, then picture the famous fire escapes that climbed the facade here until recent renovations.",
+      "lookFor": "Look at the red front doors - three of them began as windows - and picture the pair of fire escapes that climbed this facade until they were removed.",
       "discuss": "The writer debunked his own ghost story. Is a legend better when someone has tried and failed to disprove it?",
       "images": [
         {
           "src": "images/massey-hall-1.jpg",
-          "alt": "Massey Hall's Shuter Street facade with its arched entrance and red doors.",
+          "alt": "Massey Hall’s Shuter Street front at dusk in 2017: red doors under the name sign, fire escapes on the brick, and a crowd on the sidewalk.",
           "credit": "Arild Vågen",
           "license": "CC-BY-SA-4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Massey_Hall_August_2017_01.jpg"
@@ -465,7 +473,7 @@
     },
     {
       "id": "st-michaels-cathedral",
-      "name": "St. Michael's Cathedral Basilica",
+      "name": "St. Michael’s Cathedral Basilica",
       "lat": 43.654972,
       "lon": -79.377168,
       "address": "65 Bond Street, Toronto, ON M5B 1X5",
@@ -473,22 +481,22 @@
         "lat": 43.654972,
         "lon": -79.377701,
         "access": "public-sidewalk",
-        "description": "Public sidewalk on the east side of Bond Street, in front of the cathedral's Bond Street frontage."
+        "description": "Public sidewalk on the east side of Bond Street, in front of the cathedral’s Bond Street frontage."
       },
       "geofenceRadiusM": 30,
-      "narration": "This stop is history, with no legend attached. Bishop Michael Power commissioned this cathedral in April 1845, to a design by the architect William Thomas that looked to York Minster in England; fragments of stone and oak from York Minster were set into the cornerstone. Power raised the money in small amounts, much of it from poor Irish immigrants, and parishioners dug the foundations themselves to save the cost. In early 1847 he travelled to Europe and saw the famine that was driving Irish families onto emigrant ships; more than ninety thousand Irish migrants reached Quebec that year, and typhus moved with them. Power spent that summer ministering to the sick in Toronto, caught typhus himself, and died on the first of October, 1847, at the age of forty-two. His cathedral was dedicated on the twenty-ninth of September, 1848, nearly a year after his death. Stand on the Bond Street sidewalk and look at the spire, finished later with donations from Protestant Torontonians as well as Catholic ones. If you want a ghost for this corner, the honest answer is that the documented story is a bishop who walked into an epidemic on purpose. Next, go east to Church Street and look across the lawn at the tower of Metropolitan United.",
+      "narration": "This stop is history, with no legend attached. Bishop Michael Power began this cathedral in April 1845, to a design by the architect William Thomas that looked to York Minster in England; fragments of stone and oak from York Minster were set into the cornerstone. Power raised the money in small amounts, much of it from poor Irish immigrants, and parishioners dug the foundations themselves to save the cost. In early 1847 he travelled to Europe and saw the famine that was driving unprecedented numbers of Irish people to emigrate; more than ninety thousand Irish migrants reached Quebec that year, and typhus moved with them. Back in Toronto, Power caught typhus himself while calling on some of the sick, and died on the first of October, 1847, at the age of forty-two. His cathedral was dedicated on the twenty-ninth of September, 1848, nearly a year after his death. Stand on the Bond Street sidewalk and look at the spire, finished later with donations from Protestant Torontonians as well as Catholic ones. If you want a ghost for this corner, the honest answer is that the documented story is a bishop who caught an epidemic disease while visiting its victims. Next, go east to Church Street and look across the lawn at the tower of Metropolitan United.",
       "sources": [
         "https://www.biographi.ca/en/bio/power_michael_7E.html",
         "https://www.thecanadianencyclopedia.ca/en/article/toronto-feature-st-michaels-cathedral"
       ],
       "funFacts": [
         {
-          "text": "Fragments of stone and oak from York Minster in England were sealed into the cornerstone - a nod to Toronto's old name, the town of York.",
+          "text": "Fragments of stone and oak from York Minster in England were sealed into the cornerstone - a nod to Toronto’s old name, the town of York.",
           "kind": "fact",
           "sourceUrl": "https://en.wikipedia.org/wiki/St._Michael's_Cathedral_Basilica_(Toronto)"
         },
         {
-          "text": "Townspeople dug the cathedral's foundations by hand in return for a barbecue, and shipwrights shaped the interior columns from maple and oak.",
+          "text": "Townspeople dug the cathedral’s foundations by hand in return for a barbecue, and shipwrights shaped the interior columns from maple and oak.",
           "kind": "fact",
           "sourceUrl": "https://en.wikipedia.org/wiki/St._Michael's_Cathedral_Basilica_(Toronto)"
         },
@@ -508,7 +516,7 @@
           "question": "What killed Bishop Power in 1847?",
           "options": [
             "Typhus, caught while ministering to famine migrants",
-            "Cholera from the city's wells",
+            "Cholera from the city’s wells",
             "A fall from the tower",
             "Wounds from a shipwreck"
           ],
@@ -517,22 +525,22 @@
         }
       ],
       "extraStory": {
-        "text": "Michael Power was the first bishop of Toronto, consecrated in 1842 for a diocese of about fifty thousand Catholics scattered across the western half of Upper Canada. He chose Toronto as his see, began this cathedral in April 1845, and lived just long enough to see the bishop's palace beside it blessed in December 1846. In January 1847 he sailed for Europe to recruit priests and raise money. In Ireland he watched the famine load the emigrant ships. More than ninety thousand Irish migrants reached Quebec that year, and typhus travelled with them. Power came home and spent the summer visiting the sick; he caught typhus himself and died on the first of October, 1847. His cathedral was dedicated the following year."
+        "text": "Michael Power was the first bishop of Toronto, consecrated in 1842 for a diocese of about fifty thousand Catholics scattered across the western half of Upper Canada. He chose Toronto as his see, began this cathedral in April 1845, and lived just long enough to see the bishop’s palace beside it blessed in December 1846. In January 1847 he sailed for Europe to recruit priests and raise money. In Ireland he witnessed the famine that was driving record numbers to emigrate. More than ninety thousand Irish migrants reached Quebec that year, and typhus travelled with them. Back in Toronto he caught typhus while calling on some of the victims, and died on the first of October, 1847. His cathedral was dedicated the following year."
       },
       "challenge": "Trace where the 1866 tower meets the older nave; the spire is younger than the church beneath it.",
       "lookFor": "From the Bond Street sidewalk, look for the set-back facade, the tall iron fence, and how much higher the spire rises than the 1848 nave.",
-      "discuss": "Power chose to walk into an epidemic for strangers arriving with nothing. What makes someone accept that risk?",
+      "discuss": "Power caught typhus while visiting sick newcomers who had arrived with nothing. What makes someone accept that risk?",
       "images": [
         {
           "src": "images/st-michaels-cathedral-1.jpg",
-          "alt": "St. Michael's Cathedral Basilica seen from Bond Street, its tower and iron spire rising above the trees.",
+          "alt": "The long Gothic side of St. Michael’s Cathedral Basilica, with its tower and iron spire, above parked cars under a blue sky.",
           "credit": "Oleg Yunakov",
           "license": "CC-BY-SA-4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_-_St._Michael's_Cathedral_Basilica_-_01.jpg"
         },
         {
           "src": "images/st-michaels-cathedral-2.jpg",
-          "alt": "The Gothic front of St. Michael's Cathedral Basilica with its tower, spire and surrounding trees.",
+          "alt": "A statue of the Virgin and Child in front of a Gothic doorway with red doors at St. Michael’s Cathedral Basilica, behind construction fencing.",
           "credit": "Oleg Yunakov",
           "license": "CC-BY-SA-4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_-_St._Michael's_Cathedral_Basilica_-_03.jpg"
@@ -552,8 +560,12 @@
         "description": "Public sidewalk on the west side of Church Street, at the east edge of the Metropolitan United grounds, looking across the lawn to the tower."
       },
       "geofenceRadiusM": 30,
-      "narration": "In 1868 the trustees of a growing Methodist congregation bought the whole block in front of you, bounded by Queen, Church, Shuter and Bond streets, then known as McGill Square. Henry Langley designed the Gothic Revival church that went up between 1870 and 1872; Egerton Ryerson laid the cornerstone in August 1870, and the building seated about eighteen hundred people. Its presence on this block earned it the nickname the Cathedral of Methodism. In January 1928 fire gutted it. The tower, parts of the south front and the entrance porches survived, and the congregation held services in Massey Hall, which you just left, while J. Gibb Morton rebuilt the church on its old foundations. It reopened in December 1929, smaller inside than before. The tower holds a carillon, twenty-three bells dedicated by Chester Massey in April 1922, which had grown to fifty-four by 1971. On a quiet evening you may hear them; that is the most haunted sound on this walk and it is entirely mechanical. Again, no legend here: the park is public, the church is not part of the tour, and we are not inventing a ghost for a building that does not have a documented one. From here, walk north on Church, west on Shuter, then north on Bond to the small brick house at number 82.",
-      "sources": ["https://en.wikipedia.org/wiki/Metropolitan_United_Church"],
+      "narration": "In 1868 the trustees of a growing Methodist congregation bought the whole block in front of you, bounded by Queen, Church, Shuter and Bond streets, then known as McGill Square. Henry Langley designed the Gothic Revival church that went up between 1870 and 1872; Egerton Ryerson laid the cornerstone in August 1870, and the building seated about eighteen hundred people. It became known as the “Cathedral of Methodism”, and in 1925 it hosted the first General Council of the new United Church of Canada. In January 1928 fire destroyed most of it. The tower, parts of the south front and parts of the entrance porches survived. The congregation moved temporarily to Massey Hall, two stops back on this walk, while it decided whether to rebuild, and J. Gibb Morton then rebuilt the church on its original foundations. It reopened in December 1929, seating about half as many as before. The tower holds a carillon, twenty-three bells dedicated by Chester Massey in April 1922, which had grown to fifty-four by 1971. The bells are played from a keyboard, and the church has had its own carillonneurs since 1922. No legend is told at this stop. From here, walk north on Church, west on Shuter, then north on Bond, past the small brick house at number 82, to the corner of Dundas Street, about four hundred metres in all.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Metropolitan_United_Church",
+        "https://www.thecanadianencyclopedia.ca/en/article/toronto-feature-metropolitan-methodist-church",
+        "https://www.heritagetrust.on.ca/plaques/metropolitan-united-church"
+      ],
       "funFacts": [
         {
           "text": "The 1928 fire left the tower, parts of the south front and the porches standing; the congregation decamped to Massey Hall and reopened here in December 1929.",
@@ -566,7 +578,7 @@
           "sourceUrl": "https://en.wikipedia.org/wiki/Metropolitan_United_Church"
         },
         {
-          "text": "Known as the Cathedral of Methodism, the church hosted the first General Council of the United Church of Canada in 1925.",
+          "text": "Known as the “Cathedral of Methodism”, the church hosted the first General Council of the United Church of Canada in 1925.",
           "kind": "fact",
           "sourceUrl": "https://en.wikipedia.org/wiki/Metropolitan_United_Church"
         },
@@ -582,30 +594,30 @@
           "options": [
             "Massey Hall",
             "The Eaton auditorium",
-            "St. Michael's Cathedral",
+            "St. Michael’s Cathedral",
             "A school gymnasium"
           ],
           "answerIndex": 0,
-          "explanation": "The congregation met at Massey Hall - the stop you just left - until the rebuilt church opened in December 1929."
+          "explanation": "The congregation temporarily relocated to Massey Hall - two stops back on this walk - and the rebuilt church opened in December 1929."
         }
       ],
       "extraStory": {
-        "text": "The carillon above you has been growing for a century. Chester Massey dedicated the first twenty-three bells on the second of April, 1922, in memory of his wife, giving the tower a voice the congregation had planned for since 1872 - the walls at the base are seven feet thick to carry the weight. Cast by Gillett and Johnston in Croydon, England, each bell carries the same message: may the spirit of the Lord reach the heart of every one where the sound of these bells is heard. Donations in 1960 added twelve smaller bells, and by 1971 the instrument counted fifty-four. On a quiet evening you may hear them before you see the tower."
+        "text": "The carillon above you has been growing for a century. Chester Massey dedicated the first twenty-three bells on the second of April, 1922, in memory of his wife, giving the tower a voice the congregation had planned for since 1872 - the walls at the base are seven feet thick to carry the weight. Cast by Gillett and Johnston in Croydon, England, each bell carries the same message: may the spirit of the Lord reach the heart of every one where the sound of these bells is heard. Donations in 1960 added twelve smaller bells, and by 1971 the instrument counted fifty-four."
       },
-      "challenge": "Compare the 1870s tower and entrance porches, which survived the 1928 fire, with the 1929 walls rebuilt around them.",
-      "lookFor": "From the Church Street sidewalk, find the fire survivors: the Gothic tower and porches are older than the nave they stand against.",
-      "discuss": "The congregation met in borrowed halls for almost two years rather than move. When is it worth rebuilding instead of starting over?",
+      "challenge": "Find the Gothic tower: it survived the January 1928 fire, and the church around it was rebuilt and reopened in December 1929.",
+      "lookFor": "From the Church Street sidewalk, find the fire survivor: the Gothic tower still stands from the church of the 1870s.",
+      "discuss": "The congregation worshipped at Massey Hall while it decided whether to rebuild, then reopened on the old foundations. When is it worth rebuilding instead of starting over?",
       "images": [
         {
           "src": "images/metropolitan-united-church-1.jpg",
-          "alt": "Metropolitan United Church seen across its lawn, the Gothic tower and spire rising above the trees.",
+          "alt": "A Gothic entrance porch of Metropolitan United Church, with a rose window over wooden double doors and stained glass above, framed by trees.",
           "credit": "Chris Woodrich",
           "license": "CC-BY-SA-4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metropolitan_United_Church,_Toronto,_Ontario,_2025-08-25_01.jpg"
         },
         {
           "src": "images/metropolitan-united-church-2.jpg",
-          "alt": "A 1910s postcard view of the church as Metropolitan Methodist, seen from Bond Street.",
+          "alt": "A 1910s postcard view of the church as Metropolitan Methodist, behind trees and an iron fence.",
           "credit": "John Chuckman Collection (vintage postcard)",
           "license": "PD",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metropolitan_Methodist_Church_1910s_Toronto.jpg"
@@ -619,71 +631,74 @@
       "lon": -79.378262,
       "address": "82 Bond Street, Toronto, ON M5B 1X2",
       "viewpoint": {
-        "lat": 43.6552377,
-        "lon": -79.3778721,
+        "lat": 43.6561515,
+        "lon": -79.3783236,
         "access": "public-sidewalk",
-        "description": "Public sidewalk on the west side of Bond Street, south of Mackenzie House, between Shuter Street and Dundas Street East."
+        "description": "Public sidewalk on the west side of Bond Street at the corner of Dundas Street East, looking south along Bond to Mackenzie House."
       },
       "geofenceRadiusM": 30,
-      "narration": "This is the most storied haunted house in Toronto. The City of Toronto runs it as a museum: an 1850s townhouse, the last home of William Lyon Mackenzie, the city's first mayor and the leader of the 1837 rebellion, kept when its neighbours came down in 1936. The City's own description says the house is rumoured to have resident ghosts, which is a careful way of putting a long record of reports. The student paper at Toronto Metropolitan University gathered them in 1995. From 1956 the caretakers, Charles Edmunds and his wife, described footsteps on the wooden stairs, a short man in a frock coat, and a woman with long dark hair; Mrs. Edmunds said the woman struck her and left three welts. The piano in the parlour was heard playing with nobody at it. A locked, disused printing press in the basement was heard rumbling. The next caretakers left within months in 1960. In 1962 carpenters are said to have found a noose on a stairway, and reports continued into the 1970s. Global News adds the detail that sticks: when the house was handed to the City in 1960, the inventory of its contents ended with the words one ghost, and an archdeacon blessed the rooms that year. Legend, all of it, but carefully recorded legend. One last stop: walk north on Bond and east on Gould.",
+      "narration": "A ghost-tour guide quoted by the Globe and Mail in 2011 called this arguably the most haunted house in Toronto. The City of Toronto runs it as a museum: an 1858 townhouse, the final home of William Lyon Mackenzie, the city’s first mayor and the leader of the 1837 rebellion, kept when its neighbours came down in 1936. The City’s own description says the house is rumoured to have resident ghosts, which is a careful way of putting a long record of reports. The student paper at what is now Toronto Metropolitan University gathered them in 1995. From 1956 the caretakers, Charles Edmunds and his wife, heard footsteps on the wooden stairs when the house was empty, and Mrs. Edmunds described a short man in a frock coat and a woman with long dark hair; she said the woman slapped her and left three welts. Music from the parlour piano was heard at night, though nothing was found. A locked, disused printing press in the basement was heard rumbling and clanking. The Edmunds moved out in 1960, and the caretakers who replaced them left a few months later. In 1962 restoration carpenters are said to have found a hangman’s noose on a stairway, and reports continued into the 1970s. Global News adds the detail that sticks: when the house was donated to the City in 1960, the inventory of its contents ended with the words “One ghost”, and an archdeacon was brought in to bless the house. Legend, all of it, but carefully recorded legend. One last stop: walk north on Bond and east on Gould.",
       "legendLabel": "Legend",
       "sources": [
         "https://www.toronto.ca/explore-enjoy/history-art-culture/museums/mackenzie-house/",
         "https://globalnews.ca/news/4613378/mackenzie-house-toronto/",
-        "https://theeyeopener.com/1995/10/scary-barely/"
+        "https://theeyeopener.com/1995/10/scary-barely/",
+        "https://theeyeopener.com/2006/10/spotting-t-dots-haunted-hotspots/",
+        "https://www.theglobeandmail.com/news/toronto/haunted-toronto-a-paranormal-primer/article559802/",
+        "https://www.biographi.ca/en/bio/mackenzie_william_lyon_9E.html"
       ],
       "funFacts": [
         {
-          "text": "The house was saved from demolition in 1936 while Mackenzie's grandson, William Lyon Mackenzie King, was Prime Minister of Canada.",
+          "text": "The house was saved from demolition in 1936 while Mackenzie’s grandson, William Lyon Mackenzie King, was Prime Minister of Canada.",
           "kind": "fact",
           "sourceUrl": "https://www.toronto.ca/explore-enjoy/history-art-culture/museums/mackenzie-house/"
         },
         {
-          "text": "When the house passed to the City in 1960, its bequest inventory ended with the words one ghost, and an archdeacon was brought in to bless the rooms.",
+          "text": "When the house passed to the City in 1960, its bequest inventory ended with the words “One ghost”, and an archdeacon was brought in to bless the house.",
           "kind": "fact",
           "sourceUrl": "https://globalnews.ca/news/4613378/mackenzie-house-toronto/"
         },
         {
-          "text": "The Bond Street house was bought for Mackenzie with 3,500 dollars raised by a trust fund in recognition of his years of public service.",
+          "text": "The Bond Street town house was bought with 3,500 dollars raised through a trust fund, set up for Mackenzie in recognition of his contribution to the community.",
           "kind": "fact",
           "sourceUrl": "https://theeyeopener.com/1995/10/scary-barely/"
         },
         {
-          "text": "Caretaker Mrs. Edmunds said a dark-haired woman woke her at night and once slapped her, leaving three welts; two caretaker families left the house within four years.",
+          "text": "Caretaker Mrs. Edmunds said a woman with long dark hair once slapped her, leaving three welts; the Edmunds moved out in 1960, and the next caretakers left a few months later.",
           "kind": "legend",
           "sourceUrl": "https://theeyeopener.com/1995/10/scary-barely/"
         }
       ],
       "quizzes": [
         {
-          "question": "How did the 1960 inventory of the house's contents famously end?",
+          "question": "How did the 1960 inventory of the house’s contents famously end?",
           "options": [
             "With the words one ghost",
             "With no returns",
-            "With a mayor's seal",
+            "With a mayor’s seal",
             "With sold as seen"
           ],
           "answerIndex": 0,
-          "explanation": "The inventory of the bequest ended with the words one ghost, after which an archdeacon came to bless the rooms."
+          "explanation": "The inventory of the bequest ended with the words “One ghost”, after which an archdeacon came to bless the house."
         }
       ],
       "extraStory": {
-        "text": "William Lyon Mackenzie printed his way into history before he ever held office. A radical journalist, he edited the Colonial Advocate, became Toronto's first mayor in 1834, led the failed rebellion of 1837, and spent years in exile before returning to serve again. The Bond Street row house was bought for him with 3,500 dollars raised by public subscription in recognition of his service, and he lived here until his death in 1861. The museum's print shop keeps an 1845 Washington flatbed press of the kind he used, and drop-in workshops still pull prints from it. His grandson, William Lyon Mackenzie King, was Prime Minister when the house was saved from demolition in 1936."
+        "text": "William Lyon Mackenzie printed his way into history before he ever held office. A radical journalist, he edited the Colonial Advocate, became Toronto’s first mayor in 1834, led the failed rebellion of 1837, and spent years in exile before returning to serve again. The Bond Street row house was bought with 3,500 dollars raised through a trust fund set up in recognition of his contribution to the community, and he lived here until his death in 1861. The museum’s print shop keeps an 1845 printing press, and the museum offers drop-in workshops in the printshop. His grandson, William Lyon Mackenzie King, was Prime Minister when the house was saved from demolition in 1936."
       },
       "challenge": "Count the storeys from the sidewalk; Mackenzie died in a third-floor room of this narrow brick house.",
-      "lookFor": "From Bond Street you can see the narrow three-storey front, the dark shutters at the windows, and the old lamp standing by the garden.",
+      "lookFor": "From Bond Street, look at the narrow three-storey brick front: the house that was kept when the neighbouring row houses were demolished in 1936.",
       "discuss": "The museum says the house is only rumoured to be haunted, yet keeps the stories on file. Why do some museums keep their ghost stories?",
       "images": [
         {
           "src": "images/mackenzie-house-1.jpg",
-          "alt": "Mackenzie House, a narrow three-storey brick townhouse with shutters, seen from Bond Street.",
+          "alt": "A carved stone relief of a man in a frock coat addressing seated listeners, set into a brick wall beside a flowering shrub at Mackenzie House.",
           "credit": "Ziko",
           "license": "CC-BY-SA-4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:201708_Mackenzie_House_01.jpg"
         },
         {
           "src": "images/mackenzie-house-2.jpg",
-          "alt": "The brick facade and front garden of Mackenzie House during Doors Open Toronto.",
+          "alt": "The name MACKENZIE HOUSE in green letters on a timber canopy, with steel framing and scaffolding behind.",
           "credit": "Loozrboy",
           "license": "CC-BY-SA-2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mackenzie_House_(3577134089).jpg"
@@ -703,26 +718,27 @@
         "description": "Public sidewalk on the west side of Church Street at Gould Street, outside the corner of Oakham House."
       },
       "geofenceRadiusM": 30,
-      "narration": "The walk ends with the man who built much of it. A Toronto Historical Board plaque records that this house was finished in 1848 and designed by William Thomas, who lived and worked here until his death in 1860. Look at the carved heads, crests and finials on the Gothic front; an architect who put faces on his own house is telling you something about himself. Thomas drew the cathedral on Bond Street you stood in front of a few minutes ago. He also designed the Don Jail, where, more than a century after his death, the last execution in Canada was carried out in December 1962, the sentence handed down in the courtroom at Old City Hall where this walk began. So the city you have just crossed was, in part, one man's drawing office. After Thomas, the surveyor John McGee's family lived here until 1892; the house was enlarged in 1899 and became the Home for Working Boys, and the Ryerson Institute of Technology, now Toronto Metropolitan University, took it over in 1960. It is a campus building today, so admire it from the sidewalk and let the students have their common room. That is the end of the tour. Everything you heard framed as legend was legend, and every date came from a source you can check.",
+      "narration": "The walk ends at an architect’s own house. A Toronto Historical Board plaque records that this house was built in 1848 and designed by William Thomas, who lived and worked here until his death in 1860. Look at the carved heads, crests and finials on the Gothic front; an architect who put faces on his own house is telling you something about himself. Thomas drew the cathedral on Bond Street you stood in front of earlier on this walk. A Heritage Toronto plaque at the Don Jail says that building was also constructed to his plans, and that the last execution in Canada took place on its gallows on the eleventh of December, 1962, more than a century after his death. The Toronto Public Library post you heard about at Old City Hall, the third stop of this walk, says the two men hanged that day were sentenced in its Courtroom 33. After Thomas, the plaque says, the surveyor John McGee and his family lived here until 1892; the house was enlarged in 1899 and became the Home for Working Boys, and in 1960 it was acquired by the Ryerson Institute of Technology, now Toronto Metropolitan University. It is the university’s student centre today, so admire it from the sidewalk and let the students have it. That is the end of the tour.",
       "sources": [
         "https://torontoplaques.ca/Pages/Oakham_House",
         "https://torontoplaques.ca/Pages/Don_Jail",
         "https://www.thecanadianencyclopedia.ca/en/article/toronto-feature-st-michaels-cathedral",
-        "https://blogs.tpl.ca/local-history-genealogy/2020/10/114-spooky-stories-haunted-histories-from-above-and-beyond/"
+        "https://blogs.tpl.ca/local-history-genealogy/2020/10/114-spooky-stories-haunted-histories-from-above-and-beyond/",
+        "https://en.wikipedia.org/wiki/Oakham_House"
       ],
       "funFacts": [
         {
-          "text": "William Thomas also designed the Don Jail, where Canada's last execution took place in December 1962 - on a sentence handed down at Old City Hall, where this walk began.",
+          "text": "William Thomas also designed the Don Jail, where Canada’s last execution took place on December 11, 1962.",
           "kind": "fact",
           "sourceUrl": "https://torontoplaques.ca/Pages/Don_Jail"
         },
         {
-          "text": "Thomas sold the house shortly before his death to surveyor John McGee for 2,000 dollars; the City of Toronto later bought it in 1898 for 8,000 dollars.",
+          "text": "Thomas sold the house shortly before his death to John McGee for 2,000 dollars; the City of Toronto later bought it in 1898 for 8,000 dollars.",
           "kind": "fact",
           "sourceUrl": "https://en.wikipedia.org/wiki/Oakham_House"
         },
         {
-          "text": "As the Home for Working Boys it sheltered about fifty boys aged fourteen to eighteen, and a 1900 addition replaced the wing that held Thomas's own office.",
+          "text": "As the Home for Working Boys it sheltered about fifty boys aged fourteen to eighteen, and a 1900 addition replaced the wing that held Thomas’s own office.",
           "kind": "fact",
           "sourceUrl": "https://en.wikipedia.org/wiki/Oakham_House"
         },
@@ -737,26 +753,26 @@
           "question": "Which architect built Oakham House as his own home in 1848?",
           "options": ["William Thomas", "E. J. Lennox", "Henry Langley", "John Ewart"],
           "answerIndex": 0,
-          "explanation": "William Thomas lived and worked here until his death in 1860; he also designed St. Michael's Cathedral and the Don Jail."
+          "explanation": "William Thomas lived and worked here until his death in 1860; he also designed St. Michael’s Cathedral and the Don Jail."
         }
       ],
       "extraStory": {
-        "text": "Stand here and you are inside one man's portfolio. William Thomas, who built this Gothic house for himself in 1848, designed St. Michael's Cathedral on Bond Street, St. Lawrence Hall on King, and the Don Jail across the river. A Toronto Historical Board plaque records that he lived and worked in this house until his death in 1860. After him the surveyor John McGee's family held the property, and at the century's turn the Home for Working Boys slept about fifty teenagers in its rooms. The last execution in Canada, in December 1962, was carried out at Thomas's Don Jail, on a sentence handed down in the courthouse at Old City Hall where this walk started. The city you crossed tonight is, in part, one architect's drawing board."
+        "text": "William Thomas built this Gothic house for himself in 1848, and he also designed St. Michael’s Cathedral on Bond Street, St. Lawrence Hall and the Don Jail. A Toronto Historical Board plaque records that he lived and worked in this house until his death in 1860. Shortly before he died he sold it to John McGee, and the McGee family held the property for decades. As the Home for Working Boys it later housed about fifty boys aged fourteen to eighteen. The last execution in Canada, in December 1962, was carried out at Thomas’s Don Jail; the Toronto Public Library post says the two men had been sentenced in Courtroom 33 at Old City Hall, the third stop of this walk."
       },
       "challenge": "Find the carved heads and coats of arms in the Gothic brickwork; count how many faces look back at you.",
       "lookFor": "From the Church and Gould corner, look for the carved heads, crests and finials William Thomas set into the front of his own house.",
-      "discuss": "One architect's work bookends this walk, from courthouse to jail to grave. What does a single builder's stamp do to a city's character?",
+      "discuss": "William Thomas designed two buildings on this walk, his own house and the cathedral, as well as the jail where Canada’s last execution took place. What does a single builder’s stamp do to a city’s character?",
       "images": [
         {
           "src": "images/oakham-house-1.jpg",
-          "alt": "Oakham House at Church and Gould streets in 1956, its Gothic brick front beside the corner buildings of the day.",
+          "alt": "Oakham House at Church and Gould streets in 1956: the Gothic brick building at the street corner, behind a large bare tree.",
           "credit": "James Victor Salmon (Toronto Public Library)",
           "license": "PD",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oakham_House_facing_southwest_(1956).jpg"
         },
         {
           "src": "images/oakham-house-2.jpg",
-          "alt": "The iron dog that stood at the entrance of Oakham House, photographed in 1956.",
+          "alt": "An iron dog lying on a stone ledge at the entrance of Oakham House in 1956, below a carved stone head and a Working Boys’ Home sign.",
           "credit": "James Victor Salmon (Toronto Public Library)",
           "license": "PD",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oakham_House_Dogs_(1956).jpg"

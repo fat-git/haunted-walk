@@ -7885,84 +7885,6 @@
     },
     {
       "type": "way",
-      "id": 178740188,
-      "bounds": {
-        "minlat": 41.8820911,
-        "minlon": -87.6253535,
-        "maxlat": 41.8832539,
-        "maxlon": -87.6253439
-      },
-      "nodes": [
-        "262173232",
-        "9678129074",
-        "4156112919",
-        "10922954447",
-        "9678129071",
-        "10944728130",
-        "10927033286",
-        "11060274240",
-        "10922644179",
-        "262173260"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8820911,
-          "lon": -87.6253439
-        },
-        {
-          "lat": 41.8821644,
-          "lon": -87.6253445
-        },
-        {
-          "lat": 41.8821946,
-          "lon": -87.6253448
-        },
-        {
-          "lat": 41.8823389,
-          "lon": -87.6253461
-        },
-        {
-          "lat": 41.8824575,
-          "lon": -87.6253471
-        },
-        {
-          "lat": 41.8828574,
-          "lon": -87.6253506
-        },
-        {
-          "lat": 41.8831112,
-          "lon": -87.6253529
-        },
-        {
-          "lat": 41.8831337,
-          "lon": -87.6253531
-        },
-        {
-          "lat": 41.8831712,
-          "lon": -87.6253535
-        },
-        {
-          "lat": 41.8832539,
-          "lon": -87.6253519
-        }
-      ],
-      "tags": {
-        "highway": "service",
-        "name": "North Garland Court",
-        "oneway": "yes",
-        "service": "alley",
-        "tiger:cfcc": "A41",
-        "tiger:county": "Cook, IL",
-        "tiger:name_base": "Garland",
-        "tiger:name_direction_prefix": "N",
-        "tiger:name_type": "Ct",
-        "tiger:reviewed": "no",
-        "tiger:zip_left": "60601",
-        "tiger:zip_right": "60601"
-      }
-    },
-    {
-      "type": "way",
       "id": 184295524,
       "bounds": {
         "minlat": 41.8731467,
@@ -14023,39 +13945,6 @@
     },
     {
       "type": "way",
-      "id": 232072454,
-      "bounds": {
-        "minlat": 41.8793874,
-        "minlon": -87.6260051,
-        "maxlat": 41.8794515,
-        "maxlon": -87.6260039
-      },
-      "nodes": [
-        "2404152603",
-        "2404152596"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8793874,
-          "lon": -87.6260039
-        },
-        {
-          "lat": 41.8794515,
-          "lon": -87.6260051
-        }
-      ],
-      "tags": {
-        "bridge": "covered",
-        "covered": "yes",
-        "handrail": "yes",
-        "highway": "steps",
-        "layer": "1",
-        "level": "0;1",
-        "ramp": "no"
-      }
-    },
-    {
-      "type": "way",
       "id": 232072457,
       "bounds": {
         "minlat": 41.8795996,
@@ -14124,41 +14013,6 @@
     },
     {
       "type": "way",
-      "id": 232072460,
-      "bounds": {
-        "minlat": 41.8794515,
-        "minlon": -87.6260091,
-        "maxlat": 41.8795996,
-        "maxlon": -87.6260051
-      },
-      "nodes": [
-        "2404152584",
-        "10932481667",
-        "2404152596"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8795996,
-          "lon": -87.6260091
-        },
-        {
-          "lat": 41.87954,
-          "lon": -87.6260077
-        },
-        {
-          "lat": 41.8794515,
-          "lon": -87.6260051
-        }
-      ],
-      "tags": {
-        "bridge": "covered",
-        "handrail": "yes",
-        "highway": "footway",
-        "layer": "1"
-      }
-    },
-    {
-      "type": "way",
       "id": 232072463,
       "bounds": {
         "minlat": 41.8793842,
@@ -14191,39 +14045,6 @@
         "ramp": "no",
         "surface": "metal",
         "tactile_paving": "no"
-      }
-    },
-    {
-      "type": "way",
-      "id": 232072466,
-      "bounds": {
-        "minlat": 41.8795969,
-        "minlon": -87.6262613,
-        "maxlat": 41.8796601,
-        "maxlon": -87.6262601
-      },
-      "nodes": [
-        "2404152599",
-        "2404152594"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8796601,
-          "lon": -87.6262613
-        },
-        {
-          "lat": 41.8795969,
-          "lon": -87.6262601
-        }
-      ],
-      "tags": {
-        "bridge": "covered",
-        "covered": "yes",
-        "handrail": "yes",
-        "highway": "steps",
-        "incline": "up",
-        "layer": "1",
-        "level": "0;1"
       }
     },
     {
@@ -33142,65 +32963,6 @@
         "sidewalk:both": "separate",
         "surface": "asphalt",
         "wikidata": "Q95486142"
-      }
-    },
-    {
-      "type": "way",
-      "id": 467496567,
-      "bounds": {
-        "minlat": 41.8808189,
-        "minlon": -87.6253439,
-        "maxlat": 41.8820911,
-        "maxlon": -87.6253149
-      },
-      "nodes": [
-        "1886244361",
-        "1606943207",
-        "9373442310",
-        "9678073907",
-        "9678073910",
-        "10926007410",
-        "9710044166",
-        "262173232"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8808189,
-          "lon": -87.6253149
-        },
-        {
-          "lat": 41.8808694,
-          "lon": -87.6253161
-        },
-        {
-          "lat": 41.8808894,
-          "lon": -87.6253165
-        },
-        {
-          "lat": 41.8811217,
-          "lon": -87.6253218
-        },
-        {
-          "lat": 41.8815532,
-          "lon": -87.6253316
-        },
-        {
-          "lat": 41.8817194,
-          "lon": -87.6253354
-        },
-        {
-          "lat": 41.8820295,
-          "lon": -87.6253425
-        },
-        {
-          "lat": 41.8820911,
-          "lon": -87.6253439
-        }
-      ],
-      "tags": {
-        "highway": "service",
-        "service": "alley",
-        "surface": "concrete"
       }
     },
     {
@@ -60311,74 +60073,6 @@
     },
     {
       "type": "way",
-      "id": 1051441726,
-      "bounds": {
-        "minlat": 41.8799576,
-        "minlon": -87.6261923,
-        "maxlat": 41.8820791,
-        "maxlon": -87.6261404
-      },
-      "nodes": [
-        "27446719",
-        "9710044167",
-        "10926007409",
-        "10926007424",
-        "4156113217",
-        "27446710",
-        "4156113221",
-        "10957942788",
-        "1886244368"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8820791,
-          "lon": -87.6261923
-        },
-        {
-          "lat": 41.882006,
-          "lon": -87.6261915
-        },
-        {
-          "lat": 41.8817062,
-          "lon": -87.6261846
-        },
-        {
-          "lat": 41.881502,
-          "lon": -87.6261803
-        },
-        {
-          "lat": 41.8808772,
-          "lon": -87.6261626
-        },
-        {
-          "lat": 41.8808016,
-          "lon": -87.6261614
-        },
-        {
-          "lat": 41.8807239,
-          "lon": -87.6261595
-        },
-        {
-          "lat": 41.880473,
-          "lon": -87.626153
-        },
-        {
-          "lat": 41.8799576,
-          "lon": -87.6261404
-        }
-      ],
-      "tags": {
-        "highway": "secondary",
-        "lanes": "2",
-        "loc_ref": "44 E",
-        "name": "South Wabash Avenue",
-        "oneway": "yes",
-        "sidewalk": "separate",
-        "surface": "asphalt"
-      }
-    },
-    {
-      "type": "way",
       "id": 1051441727,
       "bounds": {
         "minlat": 41.8794975,
@@ -60434,142 +60128,6 @@
         "ref": "US 66 Hist",
         "sidewalk": "separate",
         "surface": "asphalt"
-      }
-    },
-    {
-      "type": "way",
-      "id": 1051441728,
-      "bounds": {
-        "minlat": 41.8795286,
-        "minlon": -87.6261404,
-        "maxlat": 41.8799576,
-        "maxlon": -87.6261297
-      },
-      "nodes": [
-        "1886244368",
-        "9710044186",
-        "27440240"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8799576,
-          "lon": -87.6261404
-        },
-        {
-          "lat": 41.879611,
-          "lon": -87.6261322
-        },
-        {
-          "lat": 41.8795286,
-          "lon": -87.6261297
-        }
-      ],
-      "tags": {
-        "highway": "secondary",
-        "lanes": "3",
-        "loc_ref": "44 E",
-        "name": "South Wabash Avenue",
-        "oneway": "yes",
-        "sidewalk": "separate",
-        "surface": "asphalt",
-        "turn:lanes": "||right"
-      }
-    },
-    {
-      "type": "way",
-      "id": 1051441729,
-      "bounds": {
-        "minlat": 41.8786378,
-        "minlon": -87.6261297,
-        "maxlat": 41.8795286,
-        "maxlon": -87.6261082
-      },
-      "nodes": [
-        "27440240",
-        "9710044189",
-        "10977487756",
-        "10977487755",
-        "9802688374",
-        "10977752635",
-        "9662319303"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8795286,
-          "lon": -87.6261297
-        },
-        {
-          "lat": 41.8794452,
-          "lon": -87.6261264
-        },
-        {
-          "lat": 41.8792061,
-          "lon": -87.6261225
-        },
-        {
-          "lat": 41.8791391,
-          "lon": -87.6261214
-        },
-        {
-          "lat": 41.8790012,
-          "lon": -87.6261191
-        },
-        {
-          "lat": 41.8789649,
-          "lon": -87.6261181
-        },
-        {
-          "lat": 41.8786378,
-          "lon": -87.6261082
-        }
-      ],
-      "tags": {
-        "highway": "secondary",
-        "lanes": "2",
-        "loc_ref": "44 E",
-        "name": "South Wabash Avenue",
-        "oneway": "yes",
-        "sidewalk": "separate",
-        "surface": "asphalt"
-      }
-    },
-    {
-      "type": "way",
-      "id": 1051441730,
-      "bounds": {
-        "minlat": 41.8782617,
-        "minlon": -87.6261082,
-        "maxlat": 41.8786378,
-        "maxlon": -87.6260987
-      },
-      "nodes": [
-        "9662319303",
-        "8838345379",
-        "27440220"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8786378,
-          "lon": -87.6261082
-        },
-        {
-          "lat": 41.8783264,
-          "lon": -87.6260995
-        },
-        {
-          "lat": 41.8782617,
-          "lon": -87.6260987
-        }
-      ],
-      "tags": {
-        "highway": "secondary",
-        "lanes": "3",
-        "loc_ref": "44 E",
-        "name": "South Wabash Avenue",
-        "oneway": "yes",
-        "sidewalk": "separate",
-        "surface": "asphalt",
-        "turn:lanes": "left||"
       }
     },
     {
@@ -89619,74 +89177,6 @@
     },
     {
       "type": "way",
-      "id": 1176482811,
-      "bounds": {
-        "minlat": 41.8850055,
-        "minlon": -87.6280937,
-        "maxlat": 41.8853949,
-        "maxlon": -87.6280827
-      },
-      "nodes": [
-        "10930781229",
-        "10930781230",
-        "10930781228"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8850055,
-          "lon": -87.6280827
-        },
-        {
-          "lat": 41.8852067,
-          "lon": -87.6280888
-        },
-        {
-          "lat": 41.8853949,
-          "lon": -87.6280937
-        }
-      ],
-      "tags": {
-        "highway": "footway",
-        "layer": "-1",
-        "tunnel": "yes"
-      }
-    },
-    {
-      "type": "way",
-      "id": 1176482812,
-      "bounds": {
-        "minlat": 41.8852067,
-        "minlon": -87.6280888,
-        "maxlat": 41.8852076,
-        "maxlon": -87.6277995
-      },
-      "nodes": [
-        "10930781230",
-        "10930781232",
-        "10930781231"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8852067,
-          "lon": -87.6280888
-        },
-        {
-          "lat": 41.8852071,
-          "lon": -87.6278989
-        },
-        {
-          "lat": 41.8852076,
-          "lon": -87.6277995
-        }
-      ],
-      "tags": {
-        "highway": "footway",
-        "layer": "-1",
-        "tunnel": "yes"
-      }
-    },
-    {
-      "type": "way",
       "id": 1176482813,
       "bounds": {
         "minlat": 41.8849568,
@@ -91183,45 +90673,6 @@
         {
           "lat": 41.8794515,
           "lon": -87.6260051
-        }
-      ],
-      "tags": {
-        "bridge": "covered",
-        "highway": "footway",
-        "layer": "1"
-      }
-    },
-    {
-      "type": "way",
-      "id": 1176700594,
-      "bounds": {
-        "minlat": 41.8795969,
-        "minlon": -87.6262601,
-        "maxlat": 41.8795996,
-        "maxlon": -87.6260091
-      },
-      "nodes": [
-        "2404152594",
-        "10932481666",
-        "10932481676",
-        "2404152584"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8795969,
-          "lon": -87.6262601
-        },
-        {
-          "lat": 41.8795972,
-          "lon": -87.626237
-        },
-        {
-          "lat": 41.8795982,
-          "lon": -87.6261408
-        },
-        {
-          "lat": 41.8795996,
-          "lon": -87.6260091
         }
       ],
       "tags": {
@@ -93503,40 +92954,6 @@
     },
     {
       "type": "way",
-      "id": 1176843049,
-      "bounds": {
-        "minlat": 41.8850322,
-        "minlon": -87.6278059,
-        "maxlat": 41.8854276,
-        "maxlon": -87.6277945
-      },
-      "nodes": [
-        "10933400256",
-        "10930781231",
-        "10933400250"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8854276,
-          "lon": -87.6278059
-        },
-        {
-          "lat": 41.8852076,
-          "lon": -87.6277995
-        },
-        {
-          "lat": 41.8850322,
-          "lon": -87.6277945
-        }
-      ],
-      "tags": {
-        "highway": "footway",
-        "layer": "-1",
-        "tunnel": "yes"
-      }
-    },
-    {
-      "type": "way",
       "id": 1176843050,
       "bounds": {
         "minlat": 41.8854736,
@@ -94006,50 +93423,6 @@
       "tags": {
         "highway": "service",
         "service": "driveway"
-      }
-    },
-    {
-      "type": "way",
-      "id": 1176855466,
-      "bounds": {
-        "minlat": 41.885124,
-        "minlon": -87.6279192,
-        "maxlat": 41.8851264,
-        "maxlon": -87.6272508
-      },
-      "nodes": [
-        "10930773779",
-        "10944728124",
-        "2957925230"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8851251,
-          "lon": -87.6279192
-        },
-        {
-          "lat": 41.885124,
-          "lon": -87.6277448
-        },
-        {
-          "lat": 41.8851264,
-          "lon": -87.6272508
-        }
-      ],
-      "tags": {
-        "highway": "unclassified",
-        "name": "East Benton Place",
-        "name:etymology:wikidata": "Q1317969",
-        "name:etymology:wikipedia": "en:Thomas Hart Benton (politician)",
-        "surface": "asphalt",
-        "tiger:cfcc": "A41",
-        "tiger:county": "Cook, IL",
-        "tiger:name_base": "Benton",
-        "tiger:name_direction_prefix": "E",
-        "tiger:name_type": "Pl",
-        "tiger:reviewed": "no",
-        "tiger:zip_left": "60601",
-        "tiger:zip_right": "60601"
       }
     },
     {
@@ -106692,39 +106065,6 @@
     },
     {
       "type": "way",
-      "id": 1268173419,
-      "bounds": {
-        "minlat": 41.8777582,
-        "minlon": -87.6260844,
-        "maxlat": 41.8777628,
-        "maxlon": -87.6257416
-      },
-      "nodes": [
-        "11778505436",
-        "11778505529",
-        "11778505437"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8777628,
-          "lon": -87.6257416
-        },
-        {
-          "lat": 41.8777601,
-          "lon": -87.6259382
-        },
-        {
-          "lat": 41.8777582,
-          "lon": -87.6260844
-        }
-      ],
-      "tags": {
-        "highway": "service",
-        "maxheight:signed": "no"
-      }
-    },
-    {
-      "type": "way",
       "id": 1268173420,
       "bounds": {
         "minlat": 41.876998,
@@ -106792,35 +106132,6 @@
       "tags": {
         "highway": "service",
         "service": "alley"
-      }
-    },
-    {
-      "type": "way",
-      "id": 1268173422,
-      "bounds": {
-        "minlat": 41.8778637,
-        "minlon": -87.6252505,
-        "maxlat": 41.8781457,
-        "maxlon": -87.6252455
-      },
-      "nodes": [
-        "11778505442",
-        "11778505441"
-      ],
-      "geometry": [
-        {
-          "lat": 41.8781457,
-          "lon": -87.6252505
-        },
-        {
-          "lat": 41.8778637,
-          "lon": -87.6252455
-        }
-      ],
-      "tags": {
-        "highway": "service",
-        "service": "alley",
-        "tunnel": "building_passage"
       }
     },
     {
