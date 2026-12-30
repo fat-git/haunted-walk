@@ -13,10 +13,15 @@ import { fileURLToPath } from 'node:url'
 import { validateCityRegistry, validateRoute, validateTour } from './tour-schema.mjs'
 import { walkStats } from './seo-pages.mjs'
 import { validateCityAudio } from './narration-audio.mjs'
+import { validateLandmarks } from './landmarks.mjs'
+import { validateTourContent } from './content-checks.mjs'
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const TOURS_DIR = join(ROOT, 'public', 'tours')
 const REGISTRY_PATH = join(TOURS_DIR, 'index.json')
+const LIVE_CITIES_PATH = join(ROOT, 'docs', 'live-cities.json')
+const OFFLINE_ARCHIVE_DIR = join(ROOT, 'archive', 'offline-tours')
+const LANDMARKS_DIR = join(ROOT, 'data', 'osm', 'landmarks')
 
 // 150 KB, matching the stop-image data contract.
 const MAX_IMAGE_SIZE_BYTES = 150 * 1024
@@ -122,8 +127,58 @@ export function checkCityCard(city, cityDir, tour, route, errors) {
   }
 }
 
+/**
+ * FAT-282: a city may only be live if the owner approved putting it online
+ * (recorded in docs/live-cities.json), and never while its old copy is still in
+ * archive/offline-tours/. PRs #99-#101 copied three offline tours back from the
+ * archive and relisted them without approval; both rules would have failed
+ * that build.
+ */
+export function checkLiveCityApprovals(liveIds, approvedIds, archivedIds) {
+  const errors = []
+  const approved = new Set(approvedIds)
+  const archived = new Set(archivedIds)
+  for (const id of liveIds) {
+    if (!approved.has(id)) {
+      errors.push(
+        `public/tours/index.json: "${id}" is live but has no owner approval in docs/live-cities.json. ` +
+          "Putting a city online (or back online) needs the owner's approval; only the Chief of Staff records it.",
+      )
+    }
+    if (archived.has(id)) {
+      errors.push(
+        `public/tours/index.json: "${id}" is live but archive/offline-tours/${id}/ still exists. ` +
+          'An offline tour is rebuilt, not copied back; delete the archive folder as part of the approved relaunch.',
+      )
+    }
+  }
+  return errors
+}
+
+function listDirectories(dir) {
+  if (!existsSync(dir)) return []
+  return readdirSync(dir, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name)
+}
+
+/**
+ * FAT-245 checks that need more than one stop or an external snapshot: stop
+ * distance from the named OSM landmark, repeated filler sentences, and
+ * duplicate addresses. Returns `{ errors, notices }` with file-prefixed
+ * messages.
+ */
+export function checkTourQuality(tour, landmarks, { tourLabel, landmarksLabel }) {
+  const landmarkResult = validateLandmarks(tour, landmarks, landmarksLabel)
+  return {
+    errors: [...landmarkResult.errors, ...prefix(validateTourContent(tour), tourLabel)],
+    notices: landmarkResult.notices.map((notice) => `${landmarksLabel}: ${notice}`),
+  }
+}
+
 function main() {
   const errors = []
+  const notices = []
   const summary = []
 
   const registry = readJson(REGISTRY_PATH, 'public/tours/index.json', errors)
@@ -135,6 +190,15 @@ function main() {
 
   const registeredCityIds = new Set(
     cities.filter((city) => typeof city?.id === 'string').map((city) => city.id),
+  )
+
+  const liveCities = readJson(LIVE_CITIES_PATH, 'docs/live-cities.json', errors)
+  errors.push(
+    ...checkLiveCityApprovals(
+      [...registeredCityIds],
+      Object.keys(liveCities?.cities ?? {}),
+      listDirectories(OFFLINE_ARCHIVE_DIR),
+    ),
   )
 
   if (existsSync(TOURS_DIR)) {
@@ -181,6 +245,15 @@ function main() {
       }
       // FAT-227: pre-recorded narration must match the current text.
       errors.push(...validateCityAudio(city.id, cityDir, tour))
+
+      const landmarksLabel = `data/osm/landmarks/${city.id}.json`
+      const landmarksPath = join(LANDMARKS_DIR, `${city.id}.json`)
+      const landmarks = existsSync(landmarksPath)
+        ? readJson(landmarksPath, landmarksLabel, errors)
+        : undefined
+      const quality = checkTourQuality(tour, landmarks, { tourLabel, landmarksLabel })
+      errors.push(...quality.errors)
+      notices.push(...quality.notices)
     }
 
     const route = readJson(join(cityDir, 'route.geojson'), routeLabel, errors)
@@ -208,6 +281,10 @@ function main() {
   console.log(
     `Tour data OK: ${cities.length} ${cities.length === 1 ? 'city' : 'cities'} (${summary.join(', ')})`,
   )
+  if (notices.length > 0) {
+    console.log(`Reviewed landmark exceptions (${notices.length}):`)
+    for (const notice of notices) console.log(`  - ${notice}`)
+  }
 }
 
-main()
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) main()

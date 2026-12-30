@@ -1,0 +1,23 @@
+{
+  "_comment": "FAT-282: every city in public/tours/index.json `cities` must be listed here with the owner's approval to put it online. Only the Chief of Staff edits this file, after the owner approves the launch or relaunch on the task (an approval card, not a comment). npm run validate:tours fails otherwise.",
+  "cities": {
+    "new-orleans-fq": {
+      "approval": "Live before the FAT-282 guard (pilot city)."
+    },
+    "nashville-downtown": {
+      "approval": "Live before the FAT-282 guard."
+    },
+    "toronto-downtown": {
+      "approval": "Live before the FAT-282 guard."
+    },
+    "chicago-loop": {
+      "approval": "Live before the FAT-282 guard."
+    },
+    "salem-ma": {
+      "approval": "Owner accepted 'put Salem back online (PR #93)' on FAT-241, 2026-12-27 (interaction f62af73d)."
+    },
+    "charleston-sc": {
+      "approval": "Owner accepted 'Bring Charleston back online (PR #105)' on FAT-243, 2026-12-29 (interaction 7ab711cc)."
+    }
+  }
+}

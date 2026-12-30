@@ -6,8 +6,8 @@ not verifiable: `salem-ma`, `savannah-ga`, `charleston-sc`, `san-antonio`.
 `washington-dc-georgetown` and `gettysburg-borough` followed in FAT-246 after
 the six-city audit found the same problems (stops 340-930 m from the landmark, viewpoints on the landmark
 instead of a sidewalk, invented history, filler and unsourced legends).
-`salem-ma` has since been rebuilt from scratch (FAT-241) and its old copy
-removed from here; the others are still waiting.
+`salem-ma` (FAT-241) and `charleston-sc` (FAT-243) have since been rebuilt
+from scratch and their old copies removed from here; the others are still waiting.
 
 Nothing in this directory is built, validated, precached or deployed: Vite only
 ships `public/`, and `npm run validate:tours` / `routes:check` only read
@@ -19,7 +19,17 @@ standard in CONTRIBUTING.md first.
   (and narration audio, for cities that had it).
 - `<city>/og.jpg` — the removed link-preview image (was `public/og/<city>.jpg`).
 - `registry-entries.json` — the removed `public/tours/index.json` entries.
+- `<city>/content-pass/` — for `gettysburg-borough`, `washington-dc-georgetown`
+  and `san-antonio`: the photos, `images/CREDITS.md` and extras (fun facts,
+  quizzes, look-for cues and so on, in `tour.json`) added by FAT-231/232/233
+  (PRs #99-#101). Those PRs relisted the old tours without approval and FAT-282
+  took them offline again. The stop coordinates and narration in these copies are
+  still the old, inaccurate ones: reuse only photos and extras whose claims you
+  re-check against the rebuilt tour.
 
-To bring a rebuilt city back: put it in `public/tours/<city>/`, add its registry
-entry, remove its id from `offline` in `public/tours/index.json`, regenerate the
-share images, and delete its folder here. See docs/ADD_A_CITY.md.
+To bring a rebuilt city back you need the **owner's approval**, recorded by the
+Chief of Staff in `docs/live-cities.json`. Then put it in `public/tours/<city>/`,
+add its registry entry, remove its id from `offline` in `public/tours/index.json`,
+regenerate the share images, and delete its folder here. `npm run validate:tours`
+fails if a live city has no approval or still has a folder here (FAT-282). See
+docs/ADD_A_CITY.md.

@@ -12,8 +12,8 @@ The invariants this runbook protects:
   and committed (`public/tours/<city>/route.geojson`). The app only ever talks
   to its own origin, OpenStreetMap tile servers, and the Cloudflare Web Analytics
   beacon.
-- **The build gates deploy.** `npm run build` runs `routes:check` (the
-  committed route must byte-match a fresh computation over the committed OSM
+- **The build gates deploy.** `npm run build` runs `routes:check` (every
+  live city's committed route must byte-match a fresh computation over the committed OSM
   snapshot), `validate:tours`, `tsc`, and Vite; CI adds lint, format, tests,
   and a required `gitleaks` scan. Nothing reaches Pages that skipped these.
 
@@ -63,14 +63,19 @@ The route is data, not a runtime service. Recompute it whenever stop order,
 viewpoints, or the OSM snapshot change.
 
 ```sh
-npm run routes:compute   # rewrites public/tours/new-orleans-fq/route.geojson
-npm run routes:check     # proves the committed file reproduces byte-for-byte
+npm run routes:compute -- <city-id>   # rewrites public/tours/<city-id>/route.geojson
+npm run routes:check                  # proves every live city's file reproduces byte-for-byte
 ```
 
-The routing input is the committed Overpass snapshot
-`data/osm/new-orleans-fq.json` (query `way["highway"](bbox); out body geom;`,
-164 ways, base timestamp `2026-11-15T17:09:04Z`), so recomputation is offline
-and deterministic. The route's `generatedAt` is pinned to the snapshot's
+With no city id, both commands process every live city in
+`public/tours/index.json` (`cities[]`; `offline` cities are skipped) and exit
+non-zero if any city fails, naming each one.
+
+Each city's routing input is its committed Overpass snapshot
+`data/osm/<city-id>.json` (query `way["highway"](bbox); out body geom;`; New
+Orleans' `data/osm/new-orleans-fq.json`, for example, has 164 ways and base
+timestamp `2026-11-15T17:09:04Z`), so recomputation is offline and
+deterministic. The route's `generatedAt` is pinned to the snapshot's
 `osm3s.timestamp_osm_base`.
 
 **Refreshing the OSM snapshot** — only deliberately, because a refresh can
@@ -78,7 +83,7 @@ change the committed route bytes:
 
 1. Query Overpass with the same query over a bbox that covers every stop with
    margin; save the raw response to `data/osm/<city-id>.json`.
-2. `npm run routes:compute && npm run routes:check`.
+2. `npm run routes:compute -- <city-id> && npm run routes:check`.
 3. Read the `maneuvers` diff — a new snapshot can legitimately change street
    names or leg lengths.
 4. Commit `data/osm/<city-id>.json` and `route.geojson` together, or

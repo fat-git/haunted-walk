@@ -1,0 +1,1513 @@
+{
+  "city": "charleston-sc",
+  "stops": {
+    "white-point-garden": {
+      "osm": "way/489833060"
+    },
+    "edmondston-alston-house": {
+      "osm": "way/37834580"
+    },
+    "rainbow-row": {
+      "osm": "node/13128989619",
+      "name": "Rainbow Row Marker (OSM maps Rainbow Row as marker/end points, not one area)"
+    },
+    "old-exchange": {
+      "osm": "way/491702219"
+    },
+    "heyward-washington-house": {
+      "osm": "way/302908633"
+    },
+    "st-michaels-church": {
+      "osm": "way/39937176"
+    },
+    "old-slave-mart": {
+      "osm": "way/496231706"
+    },
+    "dock-street-theatre": {
+      "osm": "way/313435650"
+    },
+    "st-philips-church": {
+      "osm": "way/173699967"
+    },
+    "powder-magazine": {
+      "osm": "way/1363403538"
+    },
+    "circular-congregational-church": {
+      "osm": "way/189118330"
+    },
+    "unitarian-church": {
+      "osm": "way/173699966"
+    }
+  },
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-29T02:27:33Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 13128989619,
+      "lat": 32.7758071,
+      "lon": -79.9272234,
+      "tags": {
+        "direction": "95",
+        "historic": "memorial",
+        "material": "wood",
+        "memorial": "plaque",
+        "name": "Rainbow Row Marker",
+        "operator": "Preservation Society of Charleston",
+        "operator:type": "private_non_profit",
+        "operator:wikidata": "Q7241039",
+        "start_date": "2000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1363403538,
+      "bounds": {
+        "minlat": 32.7793872,
+        "minlon": -79.9301542,
+        "maxlat": 32.7795087,
+        "maxlon": -79.9300096
+      },
+      "nodes": [
+        12623976723,
+        12623976720,
+        12623976721,
+        12623976722,
+        12674245074,
+        12623976723
+      ],
+      "geometry": [
+        {
+          "lat": 32.7794706,
+          "lon": -79.9301542
+        },
+        {
+          "lat": 32.7793872,
+          "lon": -79.9301088
+        },
+        {
+          "lat": 32.7794254,
+          "lon": -79.9300096
+        },
+        {
+          "lat": 32.7795087,
+          "lon": -79.930055
+        },
+        {
+          "lat": 32.7794991,
+          "lon": -79.9300799
+        },
+        {
+          "lat": 32.7794706,
+          "lon": -79.9301542
+        }
+      ],
+      "tags": {
+        "addr:city": "Charleston",
+        "addr:housenumber": "79",
+        "addr:postcode": "29401",
+        "addr:state": "SC",
+        "addr:street": "Cumberland Street",
+        "building": "industrial",
+        "building:colour": "#c0b1aa",
+        "building:levels": "1",
+        "email": "Info@PowderMag.org",
+        "height": "6",
+        "historic": "yes",
+        "museum": "history",
+        "name": "The Powder Magazine",
+        "opening_hours": "Mo-Sa 10:00-17:00",
+        "operator": "The National Society of The Colonial Dames of America in the State of South Carolina",
+        "operator:type": "private_non_profit",
+        "phone": "+1-843-722-9350",
+        "roof:colour": "#ea9f87",
+        "roof:height": "3",
+        "roof:shape": "pyramidal",
+        "tourism": "museum",
+        "website": "https://www.powdermagazinemuseum.org",
+        "wikidata": "Q7235985",
+        "wikimedia_commons": "File:79 Cumberland.jpg",
+        "wikipedia": "en:Powder Magazine (Charleston, South Carolina)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 173699966,
+      "bounds": {
+        "minlat": 32.7784798,
+        "minlon": -79.9345366,
+        "maxlat": 32.7786512,
+        "maxlon": -79.9341844
+      },
+      "nodes": [
+        4427271046,
+        4427271036,
+        12639890981,
+        12639890983,
+        12639890985,
+        12639890991,
+        12639890990,
+        12639890986,
+        12639890987,
+        12639890988,
+        12639890989,
+        12639890984,
+        12639890982,
+        12639890980,
+        4427271083,
+        4427271085,
+        12639891027,
+        12639891028,
+        12639891029,
+        12639891030,
+        12639891031,
+        12639891032,
+        12639891033,
+        12639891034,
+        4427271046
+      ],
+      "geometry": [
+        {
+          "lat": 32.778504,
+          "lon": -79.9342445
+        },
+        {
+          "lat": 32.7784798,
+          "lon": -79.9344899
+        },
+        {
+          "lat": 32.7785137,
+          "lon": -79.9344946
+        },
+        {
+          "lat": 32.7785115,
+          "lon": -79.9345182
+        },
+        {
+          "lat": 32.7785202,
+          "lon": -79.9345194
+        },
+        {
+          "lat": 32.7785193,
+          "lon": -79.9345287
+        },
+        {
+          "lat": 32.7785348,
+          "lon": -79.9345307
+        },
+        {
+          "lat": 32.7785359,
+          "lon": -79.9345189
+        },
+        {
+          "lat": 32.7785646,
+          "lon": -79.9345228
+        },
+        {
+          "lat": 32.7785635,
+          "lon": -79.9345344
+        },
+        {
+          "lat": 32.7785795,
+          "lon": -79.9345366
+        },
+        {
+          "lat": 32.7785803,
+          "lon": -79.9345281
+        },
+        {
+          "lat": 32.7785914,
+          "lon": -79.9345296
+        },
+        {
+          "lat": 32.7785937,
+          "lon": -79.934506
+        },
+        {
+          "lat": 32.7786267,
+          "lon": -79.9345105
+        },
+        {
+          "lat": 32.7786512,
+          "lon": -79.9342615
+        },
+        {
+          "lat": 32.7786166,
+          "lon": -79.9342567
+        },
+        {
+          "lat": 32.7786226,
+          "lon": -79.9341951
+        },
+        {
+          "lat": 32.7785458,
+          "lon": -79.9341844
+        },
+        {
+          "lat": 32.7785435,
+          "lon": -79.9342076
+        },
+        {
+          "lat": 32.7785271,
+          "lon": -79.9342048
+        },
+        {
+          "lat": 32.7785213,
+          "lon": -79.9342331
+        },
+        {
+          "lat": 32.7785409,
+          "lon": -79.9342359
+        },
+        {
+          "lat": 32.7785395,
+          "lon": -79.9342494
+        },
+        {
+          "lat": 32.778504,
+          "lon": -79.9342445
+        }
+      ],
+      "tags": {
+        "addr:city": "Charleston",
+        "addr:housenumber": "4",
+        "addr:postcode": "29401",
+        "addr:state": "SC",
+        "addr:street": "Archdale Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "building:colour": "#f3e3cf",
+        "building:levels": "1",
+        "denomination": "unitarian",
+        "height": "15",
+        "name": "Unitarian Church in Charleston",
+        "religion": "christian",
+        "roof:colour": "#d45d55",
+        "roof:height": "5",
+        "roof:shape": "gabled",
+        "wikidata": "Q7887183",
+        "wikimedia_commons": "File:Unitarian Church in Charleston, Harleston Village, Charleston, SC (49363708233).jpg",
+        "wikipedia": "en:Unitarian Church in Charleston"
+      }
+    },
+    {
+      "type": "way",
+      "id": 173699967,
+      "bounds": {
+        "minlat": 32.7788857,
+        "minlon": -79.9294831,
+        "maxlat": 32.7791337,
+        "maxlon": -79.9289497
+      },
+      "nodes": [
+        1844746247,
+        8436173150,
+        13184319369,
+        12633669766,
+        12633669767,
+        13184319386,
+        13184319321,
+        12633669768,
+        13184319323,
+        12633682050,
+        13184266589,
+        12633682053,
+        13184266590,
+        12633682054,
+        13184319302,
+        12633682055,
+        13184319303,
+        12633682056,
+        13184319304,
+        12633682052,
+        13184319306,
+        12633682057,
+        13184319307,
+        12633682058,
+        13184319308,
+        13184319305,
+        13184319309,
+        12633682059,
+        13184266591,
+        13184266592,
+        13184266593,
+        12633682051,
+        13184319318,
+        12633669769,
+        13184319320,
+        12633669770,
+        12633669771,
+        13184266584,
+        1844746222,
+        5385373847,
+        5385373846,
+        5385373852,
+        5385373853,
+        1844746247
+      ],
+      "geometry": [
+        {
+          "lat": 32.7791286,
+          "lon": -79.9294414
+        },
+        {
+          "lat": 32.7791289,
+          "lon": -79.9294358
+        },
+        {
+          "lat": 32.7791311,
+          "lon": -79.9293835
+        },
+        {
+          "lat": 32.7791337,
+          "lon": -79.9293224
+        },
+        {
+          "lat": 32.7791051,
+          "lon": -79.9293207
+        },
+        {
+          "lat": 32.779116,
+          "lon": -79.9290646
+        },
+        {
+          "lat": 32.7791163,
+          "lon": -79.9290581
+        },
+        {
+          "lat": 32.7791187,
+          "lon": -79.9290024
+        },
+        {
+          "lat": 32.779075,
+          "lon": -79.9289998
+        },
+        {
+          "lat": 32.7790709,
+          "lon": -79.9289996
+        },
+        {
+          "lat": 32.7790701,
+          "lon": -79.9289921
+        },
+        {
+          "lat": 32.7790684,
+          "lon": -79.928985
+        },
+        {
+          "lat": 32.779066,
+          "lon": -79.9289783
+        },
+        {
+          "lat": 32.7790628,
+          "lon": -79.928972
+        },
+        {
+          "lat": 32.7790589,
+          "lon": -79.9289664
+        },
+        {
+          "lat": 32.7790543,
+          "lon": -79.9289614
+        },
+        {
+          "lat": 32.7790493,
+          "lon": -79.9289572
+        },
+        {
+          "lat": 32.7790438,
+          "lon": -79.9289539
+        },
+        {
+          "lat": 32.7790379,
+          "lon": -79.9289515
+        },
+        {
+          "lat": 32.7790319,
+          "lon": -79.9289501
+        },
+        {
+          "lat": 32.7790257,
+          "lon": -79.9289497
+        },
+        {
+          "lat": 32.7790196,
+          "lon": -79.9289503
+        },
+        {
+          "lat": 32.7790136,
+          "lon": -79.9289519
+        },
+        {
+          "lat": 32.7790078,
+          "lon": -79.9289544
+        },
+        {
+          "lat": 32.7790024,
+          "lon": -79.9289579
+        },
+        {
+          "lat": 32.7789974,
+          "lon": -79.9289623
+        },
+        {
+          "lat": 32.778993,
+          "lon": -79.9289674
+        },
+        {
+          "lat": 32.7789892,
+          "lon": -79.9289732
+        },
+        {
+          "lat": 32.7789868,
+          "lon": -79.9289781
+        },
+        {
+          "lat": 32.7789847,
+          "lon": -79.9289834
+        },
+        {
+          "lat": 32.7789832,
+          "lon": -79.9289889
+        },
+        {
+          "lat": 32.7789822,
+          "lon": -79.9289943
+        },
+        {
+          "lat": 32.7789776,
+          "lon": -79.9289941
+        },
+        {
+          "lat": 32.778932,
+          "lon": -79.9289914
+        },
+        {
+          "lat": 32.7789296,
+          "lon": -79.9290466
+        },
+        {
+          "lat": 32.7789186,
+          "lon": -79.9293074
+        },
+        {
+          "lat": 32.7788908,
+          "lon": -79.9293057
+        },
+        {
+          "lat": 32.778886,
+          "lon": -79.9294195
+        },
+        {
+          "lat": 32.7788857,
+          "lon": -79.9294259
+        },
+        {
+          "lat": 32.7789522,
+          "lon": -79.9294299
+        },
+        {
+          "lat": 32.7789502,
+          "lon": -79.9294765
+        },
+        {
+          "lat": 32.7790607,
+          "lon": -79.9294831
+        },
+        {
+          "lat": 32.7790626,
+          "lon": -79.9294374
+        },
+        {
+          "lat": 32.7791286,
+          "lon": -79.9294414
+        }
+      ],
+      "tags": {
+        "addr:city": "Charleston",
+        "addr:housenumber": "142",
+        "addr:postcode": "29401",
+        "addr:state": "SC",
+        "addr:street": "Church Street",
+        "amenity": "place_of_worship",
+        "architect": "Joseph Hyde",
+        "building": "church",
+        "building:colour": "#eed2bc",
+        "building:levels": "1",
+        "denomination": "anglican",
+        "ele": "2",
+        "email": "Office@StPChurch.org",
+        "height": "16",
+        "historic": "yes",
+        "layer": "1",
+        "name": "St. Philip's Church",
+        "phone": "+1-843-722-7734",
+        "religion": "christian",
+        "roof:colour": "#a5807b",
+        "roof:height": "4",
+        "roof:shape": "gabled",
+        "service_times": "Su 08:15,10:30",
+        "start_date": "1835",
+        "tourism": "yes",
+        "website": "https://www.stpchurch.org",
+        "wikidata": "Q4501848",
+        "wikimedia_commons": "File:509 Charleston, South Carolina.jpg",
+        "wikipedia": "en:St. Philip's Church (Charleston, South Carolina)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 189118330,
+      "bounds": {
+        "minlat": 32.7788226,
+        "minlon": -79.931171,
+        "maxlat": 32.7790569,
+        "maxlon": -79.9308769
+      },
+      "nodes": [
+        12623976871,
+        12623976870,
+        1997659201,
+        1997659199,
+        12623976869,
+        1997659216,
+        12623976878,
+        12623976883,
+        12623976882,
+        12623976881,
+        12623976880,
+        4879441706,
+        12623976887,
+        12623976886,
+        12623976885,
+        12623976884,
+        12623976872,
+        4879441720,
+        12623976874,
+        4879507122,
+        4879441719,
+        4879507123,
+        12623976875,
+        4879441712,
+        12623976876,
+        12623976877,
+        12623976873,
+        12623976889,
+        12623976890,
+        12623976891,
+        12623976892,
+        12623976888,
+        12623976893,
+        12623976894,
+        12623976895,
+        12623976952,
+        12623976879,
+        12623976871
+      ],
+      "geometry": [
+        {
+          "lat": 32.7788679,
+          "lon": -79.9311126
+        },
+        {
+          "lat": 32.778851,
+          "lon": -79.9311107
+        },
+        {
+          "lat": 32.7788382,
+          "lon": -79.9311231
+        },
+        {
+          "lat": 32.7788377,
+          "lon": -79.9311477
+        },
+        {
+          "lat": 32.7788472,
+          "lon": -79.9311592
+        },
+        {
+          "lat": 32.7789888,
+          "lon": -79.931171
+        },
+        {
+          "lat": 32.7789935,
+          "lon": -79.9310908
+        },
+        {
+          "lat": 32.7790118,
+          "lon": -79.9310923
+        },
+        {
+          "lat": 32.779029,
+          "lon": -79.9310837
+        },
+        {
+          "lat": 32.7790431,
+          "lon": -79.9310691
+        },
+        {
+          "lat": 32.7790527,
+          "lon": -79.9310502
+        },
+        {
+          "lat": 32.7790569,
+          "lon": -79.9310286
+        },
+        {
+          "lat": 32.7790555,
+          "lon": -79.9310072
+        },
+        {
+          "lat": 32.7790488,
+          "lon": -79.9309874
+        },
+        {
+          "lat": 32.7790374,
+          "lon": -79.9309708
+        },
+        {
+          "lat": 32.7790224,
+          "lon": -79.9309589
+        },
+        {
+          "lat": 32.7790051,
+          "lon": -79.930953
+        },
+        {
+          "lat": 32.7790055,
+          "lon": -79.9309342
+        },
+        {
+          "lat": 32.7789984,
+          "lon": -79.9309134
+        },
+        {
+          "lat": 32.7789866,
+          "lon": -79.930896
+        },
+        {
+          "lat": 32.7789709,
+          "lon": -79.9308834
+        },
+        {
+          "lat": 32.7789529,
+          "lon": -79.9308769
+        },
+        {
+          "lat": 32.7789325,
+          "lon": -79.9308772
+        },
+        {
+          "lat": 32.7789133,
+          "lon": -79.9308851
+        },
+        {
+          "lat": 32.7788972,
+          "lon": -79.9308998
+        },
+        {
+          "lat": 32.7788858,
+          "lon": -79.9309198
+        },
+        {
+          "lat": 32.7788845,
+          "lon": -79.9309401
+        },
+        {
+          "lat": 32.7788661,
+          "lon": -79.9309385
+        },
+        {
+          "lat": 32.7788495,
+          "lon": -79.9309474
+        },
+        {
+          "lat": 32.7788359,
+          "lon": -79.9309619
+        },
+        {
+          "lat": 32.7788266,
+          "lon": -79.9309806
+        },
+        {
+          "lat": 32.7788226,
+          "lon": -79.9310017
+        },
+        {
+          "lat": 32.778824,
+          "lon": -79.9310232
+        },
+        {
+          "lat": 32.7788308,
+          "lon": -79.9310431
+        },
+        {
+          "lat": 32.7788423,
+          "lon": -79.9310596
+        },
+        {
+          "lat": 32.7788515,
+          "lon": -79.9310653
+        },
+        {
+          "lat": 32.7788708,
+          "lon": -79.9310771
+        },
+        {
+          "lat": 32.7788679,
+          "lon": -79.9311126
+        }
+      ],
+      "tags": {
+        "addr:city": "Charleston",
+        "addr:housenumber": "150",
+        "addr:postcode": "29401",
+        "addr:state": "SC",
+        "addr:street": "Meeting Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "building:colour": "#e0c1ae",
+        "building:levels": "3",
+        "denomination": "congregational",
+        "height": "15",
+        "name": "Circular Congregational Church",
+        "religion": "christian",
+        "roof:colour": "#a57d73",
+        "roof:height": "5",
+        "roof:shape": "cone",
+        "tourism": "yes",
+        "wikidata": "Q5121641",
+        "wikimedia_commons": "File:Charleston - Circular Congregational Church.jpg",
+        "wikipedia": "en:Circular Congregational Church"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302908633,
+      "bounds": {
+        "minlat": 32.7752121,
+        "minlon": -79.9293822,
+        "maxlat": 32.7753499,
+        "maxlon": -79.9292044
+      },
+      "nodes": [
+        12564211456,
+        3071929626,
+        3071929627,
+        3071929628,
+        12564211456
+      ],
+      "geometry": [
+        {
+          "lat": 32.7752121,
+          "lon": -79.9293625
+        },
+        {
+          "lat": 32.7752306,
+          "lon": -79.9292044
+        },
+        {
+          "lat": 32.7753499,
+          "lon": -79.9292241
+        },
+        {
+          "lat": 32.7753312,
+          "lon": -79.9293822
+        },
+        {
+          "lat": 32.7752121,
+          "lon": -79.9293625
+        }
+      ],
+      "tags": {
+        "addr:city": "Charleston",
+        "addr:housenumber": "87",
+        "addr:postcode": "29401",
+        "addr:state": "SC",
+        "addr:street": "Church Street",
+        "building": "detached",
+        "building:colour": "#cab3a4",
+        "building:levels": "3",
+        "building:material": "brick",
+        "height": "15",
+        "historic": "yes",
+        "name": "Heyward-Washington House",
+        "roof:colour": "#bbb8b8",
+        "roof:height": "4",
+        "roof:shape": "hipped",
+        "start_date": "1772",
+        "wikidata": "Q5749816",
+        "wikimedia_commons": "File:87 Church.jpg",
+        "wikipedia": "en:Heyward-Washington House"
+      }
+    },
+    {
+      "type": "way",
+      "id": 313435650,
+      "bounds": {
+        "minlat": 32.7778296,
+        "minlon": -79.929827,
+        "maxlat": 32.7782635,
+        "maxlon": -79.9294
+      },
+      "nodes": [
+        12604290347,
+        3194137916,
+        13171722430,
+        13171722448,
+        13171722449,
+        13171722450,
+        13171722433,
+        13171722442,
+        13171722418,
+        13171722441,
+        12604290337,
+        13171722420,
+        13171722458,
+        13171722457,
+        13171722443,
+        13171722459,
+        13171722452,
+        13171722445,
+        13171722444,
+        3194137922,
+        12604290347
+      ],
+      "geometry": [
+        {
+          "lat": 32.7781996,
+          "lon": -79.929827
+        },
+        {
+          "lat": 32.7782292,
+          "lon": -79.9296334
+        },
+        {
+          "lat": 32.7782635,
+          "lon": -79.9294241
+        },
+        {
+          "lat": 32.7780924,
+          "lon": -79.9294172
+        },
+        {
+          "lat": 32.7780928,
+          "lon": -79.9294054
+        },
+        {
+          "lat": 32.7779782,
+          "lon": -79.9294
+        },
+        {
+          "lat": 32.7779778,
+          "lon": -79.9294118
+        },
+        {
+          "lat": 32.7779776,
+          "lon": -79.9294158
+        },
+        {
+          "lat": 32.7778545,
+          "lon": -79.929406
+        },
+        {
+          "lat": 32.7778458,
+          "lon": -79.9295313
+        },
+        {
+          "lat": 32.7778441,
+          "lon": -79.9295559
+        },
+        {
+          "lat": 32.7778422,
+          "lon": -79.9295823
+        },
+        {
+          "lat": 32.7778419,
+          "lon": -79.929587
+        },
+        {
+          "lat": 32.7779183,
+          "lon": -79.9295945
+        },
+        {
+          "lat": 32.7778918,
+          "lon": -79.9297458
+        },
+        {
+          "lat": 32.7778315,
+          "lon": -79.929735
+        },
+        {
+          "lat": 32.7778296,
+          "lon": -79.9297623
+        },
+        {
+          "lat": 32.7779141,
+          "lon": -79.9297775
+        },
+        {
+          "lat": 32.7779376,
+          "lon": -79.9297813
+        },
+        {
+          "lat": 32.7780943,
+          "lon": -79.9298064
+        },
+        {
+          "lat": 32.7781996,
+          "lon": -79.929827
+        }
+      ],
+      "tags": {
+        "addr:city": "Charleston",
+        "addr:housenumber": "135",
+        "addr:postcode": "29401",
+        "addr:state": "SC",
+        "addr:street": "Church Street",
+        "air_conditioning": "yes",
+        "amenity": "theatre",
+        "architect": "Douglas D. Ellington",
+        "building": "theatre",
+        "building:colour": "#a24d39",
+        "building:levels": "4",
+        "ele": "2",
+        "fax": "+1-843-720-3847",
+        "height": "17",
+        "historic": "yes",
+        "layer": "1",
+        "name": "Dock Street Theatre",
+        "operator": "City of Charleston",
+        "operator:type": "government",
+        "operator:wikidata": "Q47716",
+        "phone": "+1-843-720-3968",
+        "roof:colour": "#878ea5",
+        "roof:height": "5",
+        "roof:shape": "hipped",
+        "start_date": "1809",
+        "website": "https://www.charleston-sc.gov/154/Dock-Street-Theatre",
+        "wheelchair": "yes",
+        "wikidata": "Q5287199",
+        "wikimedia_commons": "File:135 Church Street (2022).jpg",
+        "wikipedia": "en:Dock Street Theatre"
+      }
+    },
+    {
+      "type": "way",
+      "id": 37834580,
+      "bounds": {
+        "minlat": 32.7716442,
+        "minlon": -79.9285702,
+        "maxlat": 32.7717966,
+        "maxlon": -79.9280855
+      },
+      "nodes": [
+        443699099,
+        12540136078,
+        12540136080,
+        12540136081,
+        12540136079,
+        443699113,
+        12540136082,
+        12540136083,
+        12540136084,
+        12540136085,
+        443699118,
+        443699134,
+        443699148,
+        443699160,
+        443699099
+      ],
+      "geometry": [
+        {
+          "lat": 32.7717935,
+          "lon": -79.9285702
+        },
+        {
+          "lat": 32.7717966,
+          "lon": -79.9282726
+        },
+        {
+          "lat": 32.7717807,
+          "lon": -79.9282724
+        },
+        {
+          "lat": 32.7717812,
+          "lon": -79.9282203
+        },
+        {
+          "lat": 32.771793,
+          "lon": -79.9282204
+        },
+        {
+          "lat": 32.7717936,
+          "lon": -79.9281577
+        },
+        {
+          "lat": 32.7717806,
+          "lon": -79.9281575
+        },
+        {
+          "lat": 32.7717814,
+          "lon": -79.928087
+        },
+        {
+          "lat": 32.7716794,
+          "lon": -79.9280855
+        },
+        {
+          "lat": 32.7716794,
+          "lon": -79.9280924
+        },
+        {
+          "lat": 32.7716466,
+          "lon": -79.9280919
+        },
+        {
+          "lat": 32.7716442,
+          "lon": -79.9283215
+        },
+        {
+          "lat": 32.7717319,
+          "lon": -79.9283227
+        },
+        {
+          "lat": 32.7717294,
+          "lon": -79.9285692
+        },
+        {
+          "lat": 32.7717935,
+          "lon": -79.9285702
+        }
+      ],
+      "tags": {
+        "addr:city": "Charleston",
+        "addr:housenumber": "21",
+        "addr:postcode": "29401",
+        "addr:state": "SC",
+        "addr:street": "East Battery",
+        "building": "detached",
+        "building:colour": "#dec5bd",
+        "building:levels": "3",
+        "height": "16",
+        "name": "The Edmondston-Alston House",
+        "roof:colour": "#9f9aa8",
+        "roof:height": "3",
+        "roof:levels": "1",
+        "roof:shape": "hipped",
+        "tourism": "yes",
+        "wikidata": "Q17280965",
+        "wikimedia_commons": "File:21 East Battery.JPG"
+      }
+    },
+    {
+      "type": "way",
+      "id": 39937176,
+      "bounds": {
+        "minlat": 32.7762074,
+        "minlon": -79.9309648,
+        "maxlat": 32.7764236,
+        "maxlon": -79.9305145
+      },
+      "nodes": [
+        479551487,
+        12563615308,
+        12563615310,
+        12563615311,
+        12563615309,
+        12563622221,
+        12563622222,
+        12563622223,
+        12563622224,
+        12563622225,
+        12563622226,
+        479551501,
+        479551487
+      ],
+      "geometry": [
+        {
+          "lat": 32.7763869,
+          "lon": -79.9309232
+        },
+        {
+          "lat": 32.7763699,
+          "lon": -79.9309208
+        },
+        {
+          "lat": 32.7763654,
+          "lon": -79.9309648
+        },
+        {
+          "lat": 32.7762221,
+          "lon": -79.930944
+        },
+        {
+          "lat": 32.7762266,
+          "lon": -79.9309002
+        },
+        {
+          "lat": 32.7762074,
+          "lon": -79.9308974
+        },
+        {
+          "lat": 32.7762442,
+          "lon": -79.9305386
+        },
+        {
+          "lat": 32.77629,
+          "lon": -79.9305453
+        },
+        {
+          "lat": 32.7762932,
+          "lon": -79.9305145
+        },
+        {
+          "lat": 32.7763809,
+          "lon": -79.9305273
+        },
+        {
+          "lat": 32.7763777,
+          "lon": -79.9305581
+        },
+        {
+          "lat": 32.7764236,
+          "lon": -79.9305649
+        },
+        {
+          "lat": 32.7763869,
+          "lon": -79.9309232
+        }
+      ],
+      "tags": {
+        "addr:city": "Charleston",
+        "addr:housenumber": "71",
+        "addr:postcode": "29401",
+        "addr:state": "SC",
+        "addr:street": "Broad Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "building:colour": "#e9e9e9",
+        "building:levels": "2",
+        "denomination": "anglican",
+        "height": "17",
+        "layer": "1",
+        "name": "St. Michael's Church",
+        "religion": "christian",
+        "roof:colour": "#a099a0",
+        "roof:height": "7",
+        "roof:shape": "gabled",
+        "wikidata": "Q7590693",
+        "wikimedia_commons": "File:80 Meeting St.JPG",
+        "wikipedia": "en:St. Michael's Anglican Church (Charleston, South Carolina)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 489833060,
+      "bounds": {
+        "minlat": 32.7693801,
+        "minlon": -79.9319492,
+        "maxlat": 32.7704899,
+        "maxlon": -79.9287392
+      },
+      "nodes": [
+        4820417730,
+        4820414600,
+        13256192354,
+        13256192355,
+        13256192353,
+        4820414611,
+        4820417756,
+        4820417768,
+        4820417772,
+        4820417776,
+        4820417740,
+        4820417737,
+        4820417742,
+        13256192356,
+        13286056384,
+        13286056385,
+        4820417730
+      ],
+      "geometry": [
+        {
+          "lat": 32.7696031,
+          "lon": -79.9318407
+        },
+        {
+          "lat": 32.770424,
+          "lon": -79.9319492
+        },
+        {
+          "lat": 32.770454,
+          "lon": -79.9319424
+        },
+        {
+          "lat": 32.7704838,
+          "lon": -79.9319179
+        },
+        {
+          "lat": 32.7704899,
+          "lon": -79.9318792
+        },
+        {
+          "lat": 32.770025,
+          "lon": -79.9287392
+        },
+        {
+          "lat": 32.7694773,
+          "lon": -79.9289689
+        },
+        {
+          "lat": 32.7694399,
+          "lon": -79.9289851
+        },
+        {
+          "lat": 32.7694167,
+          "lon": -79.9290038
+        },
+        {
+          "lat": 32.7694002,
+          "lon": -79.9290276
+        },
+        {
+          "lat": 32.7693903,
+          "lon": -79.9290482
+        },
+        {
+          "lat": 32.7693801,
+          "lon": -79.929075
+        },
+        {
+          "lat": 32.7693815,
+          "lon": -79.9291251
+        },
+        {
+          "lat": 32.769571,
+          "lon": -79.9318096
+        },
+        {
+          "lat": 32.7695807,
+          "lon": -79.9318274
+        },
+        {
+          "lat": 32.7695907,
+          "lon": -79.931836
+        },
+        {
+          "lat": 32.7696031,
+          "lon": -79.9318407
+        }
+      ],
+      "tags": {
+        "addr:city": "Charleston",
+        "addr:housenumber": "2",
+        "addr:postcode": "29401",
+        "addr:state": "SC",
+        "addr:street": "Murray Boulevard",
+        "dog": "yes",
+        "ele": "1",
+        "fishing": "yes",
+        "leisure": "park",
+        "name": "White Point Garden",
+        "opening_hours": "sunrise-sunset",
+        "operator": "City of Charleston",
+        "operator:type": "government",
+        "operator:wikidata": "Q47716",
+        "start_date": "1837",
+        "wikidata": "Q7995231",
+        "wikipedia": "en:White Point Garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 491702219,
+      "bounds": {
+        "minlat": 32.7767264,
+        "minlon": -79.9269703,
+        "maxlat": 32.7769905,
+        "maxlon": -79.9267129
+      },
+      "nodes": [
+        12552712026,
+        4837798166,
+        11001966113,
+        4837798147,
+        11001966114,
+        4837798140,
+        4837798162,
+        4837798139,
+        4837798144,
+        11001966115,
+        11001966116,
+        4837798151,
+        12552712026
+      ],
+      "geometry": [
+        {
+          "lat": 32.7769905,
+          "lon": -79.9269493
+        },
+        {
+          "lat": 32.7769805,
+          "lon": -79.9267698
+        },
+        {
+          "lat": 32.7769657,
+          "lon": -79.926771
+        },
+        {
+          "lat": 32.7769624,
+          "lon": -79.9267129
+        },
+        {
+          "lat": 32.7769048,
+          "lon": -79.9267174
+        },
+        {
+          "lat": 32.7769078,
+          "lon": -79.9267721
+        },
+        {
+          "lat": 32.776796,
+          "lon": -79.9267809
+        },
+        {
+          "lat": 32.7767932,
+          "lon": -79.9267312
+        },
+        {
+          "lat": 32.7767364,
+          "lon": -79.9267357
+        },
+        {
+          "lat": 32.7767398,
+          "lon": -79.9267964
+        },
+        {
+          "lat": 32.7767264,
+          "lon": -79.9267975
+        },
+        {
+          "lat": 32.776736,
+          "lon": -79.9269703
+        },
+        {
+          "lat": 32.7769905,
+          "lon": -79.9269493
+        }
+      ],
+      "tags": {
+        "addr:city": "Charleston",
+        "addr:housenumber": "122",
+        "addr:postcode": "29401",
+        "addr:state": "SC",
+        "addr:street": "East Bay Street",
+        "air_conditioning": "yes",
+        "alt_name": "The Exchange and Custom House",
+        "architect": "William Rigby Naylor",
+        "building": "museum",
+        "building:colour": "#d4c4a8",
+        "building:levels": "3",
+        "charge": "16 USD",
+        "ele": "2",
+        "fee": "yes",
+        "height": "17",
+        "historic": "yes",
+        "museum": "history",
+        "name": "Old Exchange & Provost Dungeon",
+        "opening_hours": "Mo-Sa 09:00-17:00; Su 11:00-17:00",
+        "operator": "Daughters of the American Revolution",
+        "operator:type": "government",
+        "phone": "+1-843-727-2165",
+        "roof:colour": "#a2aab3",
+        "roof:height": "3",
+        "roof:shape": "mansard",
+        "start_date": "1767",
+        "tourism": "museum",
+        "website": "https://www.oldexchange.org",
+        "wikidata": "Q5419595",
+        "wikimedia_commons": "File:Charleston Old Exchange Provost Dungeon - panoramio.jpg",
+        "wikipedia": "en:Exchange and Provost"
+      }
+    },
+    {
+      "type": "way",
+      "id": 496231706,
+      "bounds": {
+        "minlat": 32.7777582,
+        "minlon": -79.9284652,
+        "maxlat": 32.7779448,
+        "maxlon": -79.928379
+      },
+      "nodes": [
+        4879409815,
+        3194152186,
+        12602251816,
+        3194152195,
+        12602177321,
+        12821081120,
+        4879409815
+      ],
+      "geometry": [
+        {
+          "lat": 32.7777582,
+          "lon": -79.9284399
+        },
+        {
+          "lat": 32.7779388,
+          "lon": -79.9284652
+        },
+        {
+          "lat": 32.7779448,
+          "lon": -79.9284045
+        },
+        {
+          "lat": 32.777904,
+          "lon": -79.9283988
+        },
+        {
+          "lat": 32.7777643,
+          "lon": -79.928379
+        },
+        {
+          "lat": 32.7777613,
+          "lon": -79.9284095
+        },
+        {
+          "lat": 32.7777582,
+          "lon": -79.9284399
+        }
+      ],
+      "tags": {
+        "addr:city": "Charleston",
+        "addr:housenumber": "6",
+        "addr:postcode": "29401",
+        "addr:state": "SC",
+        "addr:street": "Chalmers Street",
+        "building": "museum",
+        "building:colour": "#d3bfaa",
+        "building:levels": "1",
+        "charge": "8 USD",
+        "fee": "yes",
+        "height": "6",
+        "museum": "history",
+        "name": "The Old Slave Mart",
+        "opening_hours": "Mo-Sa 09:00-17:00",
+        "operator": "City of Charleston",
+        "operator:type": "government",
+        "phone": "+1-843-958-6467",
+        "roof:colour": "#efe7de",
+        "roof:shape": "flat",
+        "start_date": "1938",
+        "tourism": "museum",
+        "website": "https://theoldslavemartmuseum.org",
+        "wikidata": "Q7084983",
+        "wikimedia_commons": "File:6 Chalmers.JPG",
+        "wikipedia": "en:Old Slave Mart"
+      }
+    }
+  ]
+}
