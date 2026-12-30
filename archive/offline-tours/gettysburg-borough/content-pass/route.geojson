@@ -8,9 +8,10 @@
         "coordinates": [
           [-77.23331, 39.83196],
           [-77.2333221, 39.8319622],
-          [-77.233323, 39.8317801],
-          [-77.2333244, 39.8314988],
-          [-77.2333221, 39.8310078],
+          [-77.233257, 39.8319607],
+          [-77.2332543, 39.8317801],
+          [-77.2332501, 39.831497],
+          [-77.2332464, 39.8310647],
           [-77.233246, 39.8310075],
           [-77.2332457, 39.8309674],
           [-77.2331923, 39.8309704],
@@ -71,7 +72,7 @@
           [-77.2310761, 39.8243104],
           [-77.2310209, 39.824312],
           [-77.2310166, 39.8240943],
-          [-77.2310139, 39.8239591],
+          [-77.2309474, 39.8240518],
           [-77.2309442, 39.8239588],
           [-77.2309247, 39.8231753],
           [-77.2308757, 39.8231758],
@@ -146,9 +147,9 @@
       {
         "from": "pennsylvania-hall",
         "to": "lincoln-square",
-        "instruction": "Head south on North Washington Street, then turn right onto the sidewalk, then turn right onto Baltimore Street to Lincoln Square (355 m).",
-        "distanceM": 355,
-        "durationS": 273
+        "instruction": "Head southeast on the alley, then turn right onto Baltimore Street to Lincoln Square (354 m).",
+        "distanceM": 354,
+        "durationS": 272
       },
       {
         "from": "lincoln-square",
@@ -188,9 +189,9 @@
       {
         "from": "farnsworth-house-inn",
         "to": "jennie-wade-house",
-        "instruction": "Head east on South Street, then turn left onto the sidewalk, then continue on Baltimore Street, then continue on the sidewalk to Jennie Wade House (317 m).",
-        "distanceM": 317,
-        "durationS": 244
+        "instruction": "Head east on South Street, then turn left onto the sidewalk, then continue on Baltimore Street, then continue on the alley to Jennie Wade House (314 m).",
+        "distanceM": 314,
+        "durationS": 242
       },
       {
         "from": "jennie-wade-house",
