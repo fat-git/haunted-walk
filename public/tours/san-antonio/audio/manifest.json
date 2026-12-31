@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "voice": {
+    "id": "am_michael",
+    "engine": "kokoro",
+    "model": "am_michael",
+    "speed": 0.92,
+    "license": "Apache-2.0 (Kokoro-82M)"
+  },
+  "formats": [
+    "webm",
+    "m4a"
+  ],
+  "stops": {
+    "spanish-governors-palace": {
+      "narration": [
+        "a5943fb2fb56dc9b",
+        "96f7e7f1fc1a250f",
+        "b53acef657808c96",
+        "619e87e12b812614",
+        "ed73d2332c016225",
+        "8c73b52fde713658",
+        "9fdaad7a7d0f2690",
+        "d811a9b126d98d42",
+        "628d329160d563ac",
+        "5d5d962e38d07894",
+        "7830643bf918a4e1",
+        "6535691a9b943421",
+        "de03b8869351c403",
+        "0e6a41cec64a2cd7",
+        "0b67d8afbd8bc4ef",
+        "b4dbe408d00f688f",
+        "1aea45de81ffd9db"
+      ]
+    },
+    "san-fernando-cathedral": {
+      "narration": [
+        "0507bdf441a25767",
+        "1e4f650df974fb46",
+        "43795d2d61672cc9",
+        "6c11b1a50b9530c8",
+        "1f6f492d2b4c523d",
+        "325dedd83192c403",
+        "201cad42d05431f5",
+        "2f585181c3bf9318",
+        "49f08c72d68de4c2",
+        "d5ea22623355638b",
+        "521b450b6ae4f742",
+        "f560e927f1aff29e",
+        "e49b72b6957e9d7c",
+        "942f3cbb8b061e9b",
+        "980e6290a4f73760"
+      ]
+    },
+    "gunter-hotel": {
+      "narration": [
+        "c7c0a2352e708b0e",
+        "12820b9303838c3b",
+        "7fcc7755976e37ef",
+        "3706743c175f999f",
+        "4229671469af6f18",
+        "7d9018e117ec28c1",
+        "48877474d8c93e2f",
+        "f57838c3b668a040",
+        "0f6f42bce4520697",
+        "d689c66a21dee529",
+        "7def1d6119d3a292",
+        "48f2cc7f301d4c6b",
+        "4206bb915143efb1",
+        "287d39bc40fc7c83",
+        "d247cf8987c6ffbf",
+        "e316c8d1a87c82a9"
+      ]
+    },
+    "majestic-theatre": {
+      "narration": [
+        "ea86c6296fe24eef",
+        "5f6309ed67a300a3",
+        "d84b569bb9199887",
+        "de395243b6d46f13",
+        "a556bf7555827847",
+        "2329ba51bf59e4ef",
+        "da6176401a217ec0",
+        "54659fd008496c29",
+        "908a55d08d223983",
+        "ce8d5db156d44acd",
+        "858c418633076fec",
+        "fbd80ee5dfded7cd"
+      ]
+    },
+    "buckhorn-saloon": {
+      "narration": [
+        "47e5198e59f19e46",
+        "a7f100ee53a804aa",
+        "3a920bb44b60a00b",
+        "2c725e01ccfd5c08",
+        "c6611cb74e058d89",
+        "ac0e24af4625403c",
+        "9b916966526f7c9c",
+        "c83a8474ec260da5",
+        "b20ae44622d44ad0",
+        "8a9a36a3cd2fd40b",
+        "d726a2aec7df6ff3",
+        "df06f5625ffa5efc",
+        "346398dab828c3a1",
+        "397459b19b1b078d",
+        "ec2c07997882a264"
+      ]
+    },
+    "emily-morgan-hotel": {
+      "narration": [
+        "be3b0ce858641b06",
+        "07e912eb0528239d",
+        "0d7c89ab072629fe",
+        "4681f15760e1fc97",
+        "365c52726ec5baa4",
+        "35352690448355be",
+        "81897a74ca6fe8ea",
+        "522eabc8c23b628e",
+        "e79acb53e36f54d4",
+        "b07fa646159ab2e3",
+        "bbd588601e22a63d",
+        "665ac509754c3d7f",
+        "95497ce85ed77f86",
+        "d2fb19cd07e5f06d",
+        "86dbe43ca0da342f",
+        "2723029ca6dfe24b",
+        "b5bc529eefe4580f",
+        "bd80b86eb3d35746"
+      ]
+    },
+    "the-alamo": {
+      "narration": [
+        "2923afe2488bb023",
+        "e7b3ffea16ee9e5a",
+        "e51df1539a464884",
+        "530ca78c8129f3ee",
+        "bdb69b6fb1362f97",
+        "c1cb4562cd1a42c0",
+        "7b1f5064efc614e9",
+        "030de627fe6fdc4d",
+        "14f24d46e886fa73",
+        "a3f445b2295460d3",
+        "0469576a1ce0ea1b",
+        "16a736a8c24732bc",
+        "92266aee8023d068",
+        "52e8db520f39a915",
+        "605ae45185787526",
+        "89daa2d74e908254",
+        "cf5fd3662db250fd",
+        "a40f7d9fff755224",
+        "144b829079e8bbe4"
+      ]
+    },
+    "menger-hotel": {
+      "narration": [
+        "6847bd14c93a84af",
+        "ae4ffcf0edc54573",
+        "385db69644639c52",
+        "fecc9a5c36ce85ea",
+        "cbd1c47a1067a014",
+        "be5401847c80e22b",
+        "f54a7ab444cebba6",
+        "1a99ee3a6e60612c",
+        "14b576bc313f0dcf",
+        "4a4f1687bffbb933",
+        "4700bdb43c06edf2",
+        "58a93331553e8114",
+        "43309a81e8227e73",
+        "7612d27bca4dc192",
+        "298d04f047b7e095",
+        "98f844f6d3a9faf7",
+        "b2a428ff6c0e70f5",
+        "294c942bb854d06e"
+      ]
+    },
+    "st-joseph-church": {
+      "narration": [
+        "a75d01db0dc47cfb",
+        "6237ea35c1611eb5",
+        "c510eb0d03af1c75",
+        "63682cf82a844a09",
+        "592cc5cd3f878492",
+        "996a8d8d45a87c38",
+        "b0074d1d91f3b2c8",
+        "218eb75d5c46bf11",
+        "cb201f741773da3a",
+        "dbc1f0e9a8ae2956",
+        "ddbd7aa3c7084a8a",
+        "9c1fca1592b309b5",
+        "10f25fb246f418f3",
+        "495a75d4bee9b0b0"
+      ]
+    },
+    "la-villita-cos-house": {
+      "narration": [
+        "ee531932a14c3358",
+        "d77352ea84c1ec65",
+        "afa93341589704d0",
+        "3afc7ebe1134f7d3",
+        "0eb9104e851edbea",
+        "1829e21458d909b0",
+        "544bf28d20739310",
+        "e920bc120f687d65",
+        "c85de68ab77661fe",
+        "75e62386b6816f85",
+        "0668cb7b42e98467",
+        "fbf28a57801f247d",
+        "5ed8a028023d6fdd",
+        "b3181fd840c20848",
+        "73f96a97e1a162ed",
+        "8d00532db5ca2590",
+        "a20f72075eb2973b"
+      ]
+    }
+  }
+}
