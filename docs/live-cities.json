@@ -36,6 +36,9 @@
     },
     "san-francisco": {
       "approval": "Owner accepted 'Approve launching the new cities' (all four ticked) on FAT-238, 2026-12-31 (interaction 36238f48)."
+    },
+    "savannah-ga": {
+      "approval": "Owner accepted 'Bring Savannah back online (PR #104)' on FAT-242, 2026-12-31 (interaction 5dd061ec)."
     }
   }
 }
