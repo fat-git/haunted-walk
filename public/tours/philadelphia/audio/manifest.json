@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "voice": {
+    "id": "am_michael",
+    "engine": "kokoro",
+    "model": "am_michael",
+    "speed": 0.92,
+    "license": "Apache-2.0 (Kokoro-82M)"
+  },
+  "formats": [
+    "webm",
+    "m4a"
+  ],
+  "stops": {
+    "washington-square": {
+      "narration": [
+        "bf20a8b099667a98",
+        "e5cbf369975452e4",
+        "bf8b7689b9e83e08",
+        "ff64f213f7feafe3",
+        "28ab9b55c6b8fa98",
+        "524634aa32ba6e19",
+        "eb26ac85cadc1ffd",
+        "0cbce4943a55ef5d",
+        "079f42c4e105824e",
+        "bdb5383c91ed9430",
+        "7ddc4c9752613658",
+        "7e6d7b7f64f485ac",
+        "d21ec4327d578b7a",
+        "1f80bfd88cb05ac5",
+        "aa7b86eb23bd8d7a"
+      ],
+      "extraStory": [
+        "a34ec275a8579032",
+        "c7c9bd45a1b59e1c",
+        "a24941d207722b2a",
+        "82db98e03270dc83",
+        "3275e60c780f2cd5",
+        "d29b082821683eec"
+      ]
+    },
+    "independence-hall": {
+      "narration": [
+        "b4c24335f41580a7",
+        "a52167e0287852de",
+        "5bae19a0eb0e7203",
+        "b4efe10a3c4cef24",
+        "101d01354b4e3dae",
+        "e0e4a75090908b43",
+        "85c278f1d8570cb3",
+        "4bd6302c7450259b",
+        "39b845f53880d32d",
+        "9554bd9b76c5b7d6",
+        "10af0cd5c614d67d",
+        "68252f386c107300",
+        "afde33700b93f9d2"
+      ],
+      "extraStory": [
+        "44d406a45178655f",
+        "299ac432b17ab696",
+        "3969955a0c3483a8",
+        "39fb1448678a28d2",
+        "2c9d52afac16c4ed"
+      ]
+    },
+    "carpenters-hall": {
+      "narration": [
+        "d5ffc8b33691c251",
+        "5dec97d563d02f9d",
+        "a1999986b7fa7225",
+        "276c59944e95dffb",
+        "7cec9f093ebcf898",
+        "51350a1044daec52",
+        "42e5a1db3144d2b7",
+        "c5a634a4614289ff",
+        "47781c3c10894dd6",
+        "f0f9fd365f400af0",
+        "850a3241801218b8",
+        "bcd7cac959d393dd",
+        "98a78a742f5ae61a"
+      ],
+      "extraStory": [
+        "72e0782b4dea103c",
+        "8d0e411650d6353c",
+        "32a91c587775be4c",
+        "0032186daee8bde2",
+        "1a817780b3e2acd6",
+        "34790491635aed02"
+      ]
+    },
+    "old-st-josephs": {
+      "narration": [
+        "c79252f45fc67281",
+        "d795af8a56257592",
+        "d7945c0a7c3f5a6a",
+        "6409a452f87036fb",
+        "cd264225f7004771",
+        "776e00e20ed94b40",
+        "276872c1314e4b10",
+        "129ad024d837be90",
+        "feb6f526a0958cb0",
+        "7c0fa80d761151a3",
+        "d98279731d69db38",
+        "8e1103e754a3e317",
+        "57dfc7e855e586a5"
+      ],
+      "extraStory": [
+        "b262d3e0203b0125",
+        "b74ff8eb7fabea6f",
+        "61a3d1138a266122",
+        "bda1ef5ccdfdf6da",
+        "587d06c05a3a5607",
+        "35993fe36f925ae7"
+      ]
+    },
+    "powel-house": {
+      "narration": [
+        "03c05f1aad9435ff",
+        "752ea2db0ef11eab",
+        "bb4300dbb71c3c2e",
+        "1c972e7e0da846c3",
+        "92704ea326276cfa",
+        "31a2c1b4c8a2e16c",
+        "d45e63be305a2027",
+        "2a0b4ca00602b4d0",
+        "069180da456ed2ca",
+        "e85723eb355ae76a",
+        "b5bab694f2a5873c",
+        "cd04c7ede7f0ce1d",
+        "633e130c23c4f9ea",
+        "d2c5b2bfbf6ffbf9"
+      ],
+      "extraStory": [
+        "905acde54a65e288",
+        "9575c54b55c94aa4",
+        "87f896dbc8c00809",
+        "6af81e1c0b0eac66",
+        "c9592a8de9168d51",
+        "d92af1c96541c522",
+        "f978a445df51986f"
+      ]
+    },
+    "merchants-exchange": {
+      "narration": [
+        "d1fb385722978bbf",
+        "9af2d671d95f9e4d",
+        "cab82b0ebc312e1a",
+        "2cb2b98a4a5455d4",
+        "ccb05c2b9d85e6d9",
+        "5b18634339b90a51",
+        "4fe4df64af9c14ab",
+        "5754284dc132d740",
+        "05bad9f13e408bd2",
+        "4db1087ede871c23"
+      ],
+      "extraStory": [
+        "c5c90584c1e70581",
+        "69af3fe3cce0c44e",
+        "13b10df50e0cfbaf",
+        "34e1c26ef6910f85",
+        "1cc199da52525428",
+        "17eaa40841035bfe"
+      ]
+    },
+    "city-tavern": {
+      "narration": [
+        "fff7046a5dcc4ce9",
+        "c0a43ab3fd0a12f9",
+        "d5b49cd780105f39",
+        "e4e712398e1f7117",
+        "b4caa28a6d491306",
+        "bf3c6c79bc338374",
+        "a05b70f2b3d15039",
+        "c67df9aebefee9ab",
+        "dcfc870067d246d0",
+        "18f502dbccef7630",
+        "c5a058cba2018699",
+        "222b1ef57f000784",
+        "fdcb9219ea843f08"
+      ],
+      "extraStory": [
+        "e16fdae6d4e12b60",
+        "34550339ac8325b8",
+        "e290f64a2522d398",
+        "61cda4d1f5204c62",
+        "e048294b3c2ec20f"
+      ]
+    },
+    "christ-church": {
+      "narration": [
+        "90d5229b41d8c735",
+        "19a1806bcc5544a6",
+        "5894d3de1ea5201d",
+        "71ec83fe2b680957",
+        "b721bfeef656efe1",
+        "d83ef7b202613373",
+        "a47432b47065f9cf",
+        "87b965d4406e0f1c",
+        "75000e51cb376ac1",
+        "1c42d3a41bbf3860",
+        "49cc66128c56e537",
+        "64d95cfa6058af99",
+        "b7c7cabc584e8393"
+      ],
+      "extraStory": [
+        "6b54200919ef8613",
+        "89999c406d311eff",
+        "57f2cdb28a70e363",
+        "5d19b30948f9cc65"
+      ]
+    },
+    "elfreths-alley": {
+      "narration": [
+        "8dc9aa091c072e91",
+        "77a30d37c9ad6fb0",
+        "c3e84a61ddafcfa0",
+        "242d7a0e35ecb2f6",
+        "c15e827ed9f51d1c",
+        "67aa797093ace84c",
+        "de7a0247caae37d9",
+        "2a3b2845f55822cc",
+        "850e3fdf2955c4c1",
+        "bae1229f46aa6a49",
+        "bc40b5d6dad2cb02",
+        "5751dd9d46a89bdd",
+        "be366b05eac67909"
+      ],
+      "extraStory": [
+        "bccde318c48961f2",
+        "06e0b1278b3e071f",
+        "370fea5a9f3be339",
+        "4576d286aeefb1c1",
+        "be786d911931b1c8"
+      ]
+    },
+    "betsy-ross-house": {
+      "narration": [
+        "9c86fae99e76fe76",
+        "e655a2dfc6d2b2da",
+        "5eb456b1aed76917",
+        "1d5001b0282acb7c",
+        "850e12690ec8ab47",
+        "55144a09215e3b2e",
+        "3c7909a5b8385e67",
+        "6c05922545f7a8da",
+        "d6eb1c749c70c69b",
+        "74400065ee16165a",
+        "c9f3e9bd090d6e7c",
+        "dea505ea9c36739f",
+        "395c375258c44bc4",
+        "8fffcfb97b1ddb5c",
+        "cc99f12a36158e3a"
+      ],
+      "extraStory": [
+        "bbdb0e2d648cc0d0",
+        "49418b91bbd53c19",
+        "9bc51d6d78406099",
+        "8cb024148c3a68f9",
+        "c6b0092acb94bc86",
+        "3e9b2b43e0acc4b4"
+      ]
+    },
+    "christ-church-burial-ground": {
+      "narration": [
+        "a09204af4a9916ad",
+        "da0add0fe87bf3a5",
+        "cf11f970609b4bfe",
+        "598f54c947733e4f",
+        "547d25c489bf08f6",
+        "f288488563d8f759",
+        "d69f40af9908fc45",
+        "b0b701676f2ce5c7",
+        "f8e5ec7ac71c031d",
+        "5c54eccbdc0fb932",
+        "0900cbe76501744c",
+        "dd42647d2ea446d7",
+        "01d4621e5235b660"
+      ],
+      "extraStory": [
+        "2d2a04e564d79255",
+        "a2905988016ab569",
+        "3691603053b159bb",
+        "8ed12a725bb604ca"
+      ]
+    }
+  }
+}
