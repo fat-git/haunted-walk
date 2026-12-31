@@ -99,7 +99,8 @@
       "narration": "Stand on the north sidewalk of Chestnut Street, at the edge of Independence Mall, and look across the street at the red-brick building with the white clock tower. This is Independence Hall. Construction began in 1732, and it was built to be the Pennsylvania State House, home to all three branches of the colony's government. The Pennsylvania legislature lent its Assembly Room to the Second Continental Congress, and in that room the delegates adopted the Declaration of Independence on July 4, 1776. Eleven years later the Constitutional Convention met in the same room, and the Constitution was completed there on September 17, 1787. Both documents were debated and signed in this building, and it is now a UNESCO World Heritage Site. The tower is not quite what the founders saw. A steeple designed by William Strickland was added in 1828; you will meet another of his buildings later on this walk. In 1824 the building hosted the Marquis de Lafayette on his return visit to the United States, and that visit gave it the name Hall of Independence. Its most solemn days came in 1865, when Abraham Lincoln's body lay in state in the Assembly Room and more than three hundred thousand mourners filed past. This stop is history only; no ghost story is told here. Visits inside are run by the National Park Service, and this tour stays on the public sidewalk. When you are ready, walk east along Chestnut Street toward Third Street.",
       "sources": [
         "https://www.nps.gov/inde/learn/historyculture/places-independencehall.htm",
-        "https://en.wikipedia.org/wiki/Independence_Hall"
+        "https://en.wikipedia.org/wiki/Independence_Hall",
+        "https://www.nps.gov/inde/planyourvisit/independencehall.htm"
       ],
       "images": [
         {
@@ -176,7 +177,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Carpenters%27_Hall",
         "https://www.carpentershall.org/pages/america-s-first-bank-robbery",
-        "https://en.wikipedia.org/wiki/1798_Bank_of_Pennsylvania_heist"
+        "https://en.wikipedia.org/wiki/1798_Bank_of_Pennsylvania_heist",
+        "https://www.carpentershall.org/"
       ],
       "images": [
         {
@@ -371,7 +373,7 @@
       "name": "Merchants' Exchange Building",
       "lat": 39.9472918,
       "lon": -75.145965,
-      "address": "143 S 3rd St, Philadelphia, PA 19106",
+      "address": "Dock St, S 3rd St and Walnut St (triangular site), Philadelphia, PA 19106",
       "viewpoint": {
         "lat": 39.947091,
         "lon": -75.145709,
@@ -383,7 +385,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Merchants%27_Exchange_Building_(Philadelphia)",
         "https://en.wikipedia.org/wiki/William_Strickland_(architect)",
-        "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+        "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+        "https://www.nps.gov/inde/learn/historyculture/places-merchantsexchange.htm"
       ],
       "images": [
         {
@@ -510,7 +513,7 @@
       "name": "Christ Church",
       "lat": 39.9507302,
       "lon": -75.1438805,
-      "address": "22-26 N 2nd St, Philadelphia, PA 19106",
+      "address": "20 N American St, Philadelphia, PA 19106",
       "viewpoint": {
         "lat": 39.950728,
         "lon": -75.143637,
@@ -519,7 +522,10 @@
       },
       "geofenceRadiusM": 30,
       "narration": "Walk north on Second Street across Market Street, and stand on the west sidewalk beside the churchyard railing. Look up at the white steeple. Christ Church was founded in 1695 as a parish of the Church of England, and a small wooden church stood on this site within a year. The brick church in front of you was built between 1727 and 1744, and the steeple was added in 1754. At 196 feet, it made Christ Church the tallest building in what would become the United States. George Washington, Benjamin Franklin, Robert Morris and Betsy Ross all worshiped here, and brass plaques inside mark their former pews. Fifteen signers of the Declaration of Independence belonged to this congregation. Independence changed the church itself. Its rector, William White, became the first Episcopal bishop of Pennsylvania and the first Presiding Bishop of the new Episcopal Church, and the first meeting of its House of Bishops was held here in 1789. Some famous Philadelphians are buried in the church and its small yard, among them the signers Robert Morris and James Wilson. But the church's larger burial ground, where Benjamin Franklin lies, is three blocks west at Fifth and Arch, and that is where this walk will end. The ghost stories resume at the next stop. Before you go, find the steeple's tip from the sidewalk and imagine it as the highest point on the colonial skyline.",
-      "sources": ["https://en.wikipedia.org/wiki/Christ_Church,_Philadelphia"],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Christ_Church,_Philadelphia",
+        "https://www.christchurchphila.org/"
+      ],
       "images": [
         {
           "src": "images/christ-church-1.jpg",
@@ -649,7 +655,8 @@
         "https://en.wikipedia.org/wiki/Betsy_Ross",
         "https://en.wikipedia.org/wiki/Betsy_Ross_House",
         "https://historicphiladelphia.org/betsy-ross-house/history/",
-        "https://billypenn.com/2026/10/20/philadelphia-haunted-places-ghost-stories-legends/"
+        "https://billypenn.com/2026/10/20/philadelphia-haunted-places-ghost-stories-legends/",
+        "https://historicphiladelphia.org/betsy-ross-house/visit/"
       ],
       "images": [
         {
