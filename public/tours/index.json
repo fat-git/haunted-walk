@@ -149,7 +149,28 @@
           "caption": "The Alamo"
         }
       }
+    },
+    {
+      "id": "washington-dc-georgetown",
+      "name": "Georgetown (Washington, DC)",
+      "defaultTour": "washington-dc-georgetown-history-and-legends",
+      "description": "A self-guided walk through Georgetown's documented history, from Healy Hall to Oak Hill Cemetery, with the neighbourhood's ghost stories clearly labelled as legends.",
+      "card": {
+        "hook": "The Exorcist Steps, Halcyon House's restless rooms, and DC's oldest house.",
+        "stops": 11,
+        "distanceKm": 4.4,
+        "distanceMi": 2.7,
+        "minutes": 75,
+        "image": {
+          "src": "card.jpg",
+          "alt": "Healy Hall's Gothic clock spire and slate roofs silhouetted against a pink and orange sunset sky",
+          "credit": "Patrick Morrissey",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Healy_Hall_at_sunset.jpg",
+          "caption": "Healy Hall (Georgetown University)"
+        }
+      }
     }
   ],
-  "offline": ["savannah-ga", "washington-dc-georgetown", "gettysburg-borough"]
+  "offline": ["savannah-ga", "gettysburg-borough"]
 }

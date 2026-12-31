@@ -1,26 +1,29 @@
 {
   "city": "washington-dc-georgetown",
   "stops": {
-    "exorcist-steps": {
-      "osm": "way/250470751"
+    "healy-hall": {
+      "osm": "way/444583709"
     },
     "volta-bureau": {
       "osm": "way/66347786"
     },
+    "exorcist-steps": {
+      "osm": "way/250470751"
+    },
+    "halcyon-house": {
+      "osm": "way/66348333"
+    },
+    "forrest-marbury-house": {
+      "osm": "way/66346595"
+    },
+    "c-and-o-canal": {
+      "osm": "way/234731537"
+    },
     "old-stone-house": {
       "osm": "way/66693149"
     },
-    "healy-hall": {
-      "osm": "way/444583709"
-    },
-    "suters-tavern-site": {
-      "osm": null
-    },
-    "c-and-o-canal": {
-      "osm": "way/137952708"
-    },
-    "washington-harbour": {
-      "osm": "way/538791319"
+    "m-street-bridge": {
+      "osm": "way/24792783"
     },
     "mount-zion-church": {
       "osm": "node/358957360"
@@ -33,7 +36,7 @@
     }
   },
   "osm3s": {
-    "timestamp_osm_base": "2026-12-25T19:53:06Z",
+    "timestamp_osm_base": "2026-12-28T20:36:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -402,35 +405,148 @@
     },
     {
       "type": "way",
-      "id": 137952708,
+      "id": 234731537,
       "bounds": {
-        "minlat": 38.904084,
-        "minlon": -77.0596134,
-        "maxlat": 38.9041242,
-        "maxlon": -77.0590772
+        "minlat": 38.904195,
+        "minlon": -77.0687223,
+        "maxlat": 38.9044789,
+        "maxlon": -77.0605756
       },
       "nodes": [
-        358958295,
-        1512668283
+        2428738535,
+        1512668346,
+        1512668342,
+        1512668341,
+        1512668345,
+        1512668344,
+        1512668340,
+        1512668324,
+        1512668317,
+        1512668316,
+        1512668321,
+        1512668320,
+        1512668318,
+        1512668310,
+        1512668309,
+        358958293
       ],
       "geometry": [
         {
-          "lat": 38.9041242,
-          "lon": -77.0596134
+          "lat": 38.9044789,
+          "lon": -77.0687223
         },
         {
-          "lat": 38.904084,
-          "lon": -77.0590772
+          "lat": 38.9044485,
+          "lon": -77.068541
+        },
+        {
+          "lat": 38.9044348,
+          "lon": -77.0683723
+        },
+        {
+          "lat": 38.9044328,
+          "lon": -77.0681734
+        },
+        {
+          "lat": 38.9044446,
+          "lon": -77.06788
+        },
+        {
+          "lat": 38.9044406,
+          "lon": -77.0677
+        },
+        {
+          "lat": 38.9044269,
+          "lon": -77.0675565
+        },
+        {
+          "lat": 38.9042643,
+          "lon": -77.0662748
+        },
+        {
+          "lat": 38.9042437,
+          "lon": -77.0660847
+        },
+        {
+          "lat": 38.9042359,
+          "lon": -77.0658732
+        },
+        {
+          "lat": 38.9042565,
+          "lon": -77.063631
+        },
+        {
+          "lat": 38.9042545,
+          "lon": -77.0633855
+        },
+        {
+          "lat": 38.9042506,
+          "lon": -77.0631488
+        },
+        {
+          "lat": 38.9042006,
+          "lon": -77.0613195
+        },
+        {
+          "lat": 38.9041967,
+          "lon": -77.0609922
+        },
+        {
+          "lat": 38.904195,
+          "lon": -77.0605756
         }
       ],
       "tags": {
         "disused": "yes",
-        "gnis:feature_id": "530605",
-        "lock": "yes",
-        "lock_ref": "3",
         "name": "Chesapeake and Ohio Canal",
         "source": "USGS Ortho",
         "waterway": "canal"
+      }
+    },
+    {
+      "type": "way",
+      "id": 24792783,
+      "bounds": {
+        "minlat": 38.9052514,
+        "minlon": -77.0559511,
+        "maxlat": 38.9052546,
+        "maxlon": -77.0549605
+      },
+      "nodes": [
+        49845790,
+        49845797
+      ],
+      "geometry": [
+        {
+          "lat": 38.9052514,
+          "lon": -77.0549605
+        },
+        {
+          "lat": 38.9052546,
+          "lon": -77.0559511
+        }
+      ],
+      "tags": {
+        "HFCS": "Minor Arterial",
+        "bridge": "yes",
+        "cycleway:right": "separate",
+        "highway": "primary",
+        "lanes": "3",
+        "layer": "1",
+        "lit": "yes",
+        "maxspeed": "25 mph",
+        "name": "M Street Northwest",
+        "oneway": "yes",
+        "sidewalk:both": "separate",
+        "source:HFCS": "District of Columbia (DC GIS)",
+        "surface": "asphalt",
+        "tiger:cfcc": "A41",
+        "tiger:county": "District of Columbia, DC",
+        "tiger:name_base": "M",
+        "tiger:name_direction_suffix": "NW",
+        "tiger:name_type": "St",
+        "tiger:zip_left": "20007",
+        "tiger:zip_right": "20007"
       }
     },
     {
@@ -1154,130 +1270,106 @@
     },
     {
       "type": "way",
-      "id": 538791319,
+      "id": 66346595,
       "bounds": {
-        "minlat": 38.9007957,
-        "minlon": -77.0611688,
-        "maxlat": 38.9024638,
-        "maxlon": -77.0589887
+        "minlat": 38.9046771,
+        "minlon": -77.0677305,
+        "maxlat": 38.9049627,
+        "maxlon": -77.0673358
       },
       "nodes": [
-        1231568435,
-        2350245164,
-        2350245166,
-        2350245173,
-        496009662,
-        13259893932,
-        10199265971,
-        10199265972,
-        5320434814,
-        49730338,
-        694685960,
-        694686014,
-        1231568324,
-        1231568391,
-        1231568423,
-        1231568406,
-        6746921997,
-        1231568333,
-        4792249096,
-        4792249103,
-        11432338943,
-        1231568435
+        804074946,
+        804053360,
+        804073952,
+        804048565,
+        804049659,
+        804052519,
+        804050707,
+        804069943,
+        804051378,
+        804049972,
+        9533305247,
+        804074946
       ],
       "geometry": [
         {
-          "lat": 38.9024562,
-          "lon": -77.0611409
+          "lat": 38.9049627,
+          "lon": -77.0673485
         },
         {
-          "lat": 38.9024067,
-          "lon": -77.0610075
+          "lat": 38.9046878,
+          "lon": -77.0673358
         },
         {
-          "lat": 38.9024129,
-          "lon": -77.06019
+          "lat": 38.9046771,
+          "lon": -77.0677177
         },
         {
-          "lat": 38.9024057,
-          "lon": -77.0600217
+          "lat": 38.9049543,
+          "lon": -77.0677305
         },
         {
-          "lat": 38.9024638,
-          "lon": -77.0591086
+          "lat": 38.9049574,
+          "lon": -77.0676202
         },
         {
-          "lat": 38.9022778,
-          "lon": -77.0591059
+          "lat": 38.9049416,
+          "lon": -77.0676194
         },
         {
-          "lat": 38.9022663,
-          "lon": -77.0591057
+          "lat": 38.9049423,
+          "lon": -77.0675894
         },
         {
-          "lat": 38.9022553,
-          "lon": -77.0591055
+          "lat": 38.90489,
+          "lon": -77.0675871
         },
         {
-          "lat": 38.9017947,
-          "lon": -77.0590972
+          "lat": 38.9048909,
+          "lon": -77.067562
         },
         {
-          "lat": 38.901002,
-          "lon": -77.0590865
+          "lat": 38.9049621,
+          "lon": -77.0675633
         },
         {
-          "lat": 38.900921,
-          "lon": -77.0589887
+          "lat": 38.9049622,
+          "lon": -77.0675379
         },
         {
-          "lat": 38.900869,
-          "lon": -77.0590832
-        },
-        {
-          "lat": 38.9007957,
-          "lon": -77.0591156
-        },
-        {
-          "lat": 38.9011062,
-          "lon": -77.0600466
-        },
-        {
-          "lat": 38.9011466,
-          "lon": -77.0603687
-        },
-        {
-          "lat": 38.9013146,
-          "lon": -77.0606432
-        },
-        {
-          "lat": 38.9014547,
-          "lon": -77.0610507
-        },
-        {
-          "lat": 38.9014706,
-          "lon": -77.0610969
-        },
-        {
-          "lat": 38.9016529,
-          "lon": -77.0611688
-        },
-        {
-          "lat": 38.9017473,
-          "lon": -77.061142
-        },
-        {
-          "lat": 38.9023518,
-          "lon": -77.0611411
-        },
-        {
-          "lat": 38.9024562,
-          "lon": -77.0611409
+          "lat": 38.9049627,
+          "lon": -77.0673485
         }
       ],
       "tags": {
-        "landuse": "retail",
-        "name": "Washington Harbor"
+        "addr:city": "Washington",
+        "addr:housenumber": "3350",
+        "addr:postcode": "20007",
+        "addr:state": "DC",
+        "addr:street": "M Street Northwest",
+        "contact:email": "emb_us@mfa.gov.ua",
+        "contact:fax": "+1-202-333-0817",
+        "contact:phone": "+1-202-349-2963",
+        "contact:website": "https://usa.mfa.gov.ua/",
+        "country": "UA",
+        "diplomatic": "embassy",
+        "embassy": "yes",
+        "name": "Embassy of Ukraine",
+        "name:de": "Botschaft der Ukraine",
+        "name:en": "Embassy of Ukraine",
+        "name:es": "Embajada de Ucrania",
+        "name:fr": "Ambassade d'Ukraine",
+        "name:pt": "Embaixada da Ucrânia",
+        "name:sv": "Ukrainas ambassad",
+        "name:tr": "Ukrayna Büyükelçiliği",
+        "name:uk": "Посольство України",
+        "office": "diplomatic",
+        "official_name": "Embassy of Ukraine in the United States of America",
+        "official_name:en": "Embassy of Ukraine in the United States of America",
+        "official_name:sv": "Ukrainas ambassad i Amerikas förenta stater",
+        "official_name:tr": "Ukrayna'nın Amerika Birleşik Devletleri Büyükelçiliği",
+        "target": "US;AG;TT;OSA",
+        "wikidata": "Q4374071"
       }
     },
     {
@@ -1337,6 +1429,148 @@
         "wikidata": "Q7940714",
         "wikimedia_commons": "Category:Volta Laboratory and Bureau",
         "wikipedia": "en:Volta Laboratory and Bureau"
+      }
+    },
+    {
+      "type": "way",
+      "id": 66348333,
+      "bounds": {
+        "minlat": 38.905456,
+        "minlon": -77.0682972,
+        "maxlat": 38.9058449,
+        "maxlon": -77.067937
+      },
+      "nodes": [
+        804064596,
+        804075015,
+        804063363,
+        804073576,
+        804065675,
+        804066223,
+        804049696,
+        804073672,
+        804048215,
+        804064115,
+        804055782,
+        804056692,
+        804069259,
+        804075138,
+        804074935,
+        804048023,
+        804053191,
+        804071989,
+        804069004,
+        804075412,
+        804047942,
+        804064596
+      ],
+      "geometry": [
+        {
+          "lat": 38.9056974,
+          "lon": -77.0682911
+        },
+        {
+          "lat": 38.9057759,
+          "lon": -77.068294
+        },
+        {
+          "lat": 38.9057761,
+          "lon": -77.0682847
+        },
+        {
+          "lat": 38.9057948,
+          "lon": -77.0682853
+        },
+        {
+          "lat": 38.9057946,
+          "lon": -77.068296
+        },
+        {
+          "lat": 38.9058291,
+          "lon": -77.0682972
+        },
+        {
+          "lat": 38.9058293,
+          "lon": -77.0682864
+        },
+        {
+          "lat": 38.9058373,
+          "lon": -77.0682867
+        },
+        {
+          "lat": 38.9058411,
+          "lon": -77.0681141
+        },
+        {
+          "lat": 38.9058449,
+          "lon": -77.0679405
+        },
+        {
+          "lat": 38.9057474,
+          "lon": -77.067937
+        },
+        {
+          "lat": 38.9057473,
+          "lon": -77.0679442
+        },
+        {
+          "lat": 38.9056896,
+          "lon": -77.067942
+        },
+        {
+          "lat": 38.9056894,
+          "lon": -77.0679485
+        },
+        {
+          "lat": 38.9054572,
+          "lon": -77.0679401
+        },
+        {
+          "lat": 38.905456,
+          "lon": -77.0679946
+        },
+        {
+          "lat": 38.9056885,
+          "lon": -77.0680031
+        },
+        {
+          "lat": 38.905688,
+          "lon": -77.0680283
+        },
+        {
+          "lat": 38.9056829,
+          "lon": -77.0680282
+        },
+        {
+          "lat": 38.9056795,
+          "lon": -77.0681866
+        },
+        {
+          "lat": 38.9056997,
+          "lon": -77.0681873
+        },
+        {
+          "lat": 38.9056974,
+          "lon": -77.0682911
+        }
+      ],
+      "tags": {
+        "addr:housenumber": "3400",
+        "addr:state": "DC",
+        "addr:street": "Prospect Street Northwest",
+        "building": "yes",
+        "dataset": "buildings",
+        "dcgis:captureyear": "19990331",
+        "dcgis:gis_id": "158127",
+        "dcgis:lot": "0063",
+        "dcgis:square": "1204",
+        "ele": "31",
+        "gnis:feature_id": "531529",
+        "name": "Halcyon House",
+        "source": "USGS Geonames",
+        "wikidata": "Q5641212",
+        "wikimedia_commons": "File:Halcyon House Georgetown - Washington D.C. (53839612605).jpg",
+        "wikipedia": "en:Halcyon House"
       }
     },
     {
