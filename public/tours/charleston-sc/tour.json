@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 1,
+  "id": "charleston-sc-ghosts",
+  "city": "charleston-sc",
+  "name": "Charleston: Pirates, Steeples and Churchyards",
+  "description": "A self-guided walk from the Battery to the old churchyards of Charleston's historic district, with documented history first and the ghost stories told along the way clearly labelled as legends.",
+  "stops": [
+    {
+      "id": "white-point-garden",
+      "name": "White Point Garden",
+      "lat": 32.769935,
+      "lon": -79.930344,
+      "address": "2 Murray Boulevard, Charleston, SC",
+      "viewpoint": {
+        "lat": 32.770236,
+        "lon": -79.930345,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the park side of South Battery, at the Church Street entrance to White Point Garden."
+      },
+      "geofenceRadiusM": 30,
+      "legendLabel": "Local legend",
+      "narration": "White Point Garden is a public park of about five and a half acres at the very tip of the Charleston peninsula. It marks the southern end of the Battery, the seawall and promenade that runs along the water. The name White Point has been in use since the 1680s. It meant a low spit of oyster shells and white sand that stayed above the water at high tide, where the Ashley and Cooper Rivers meet. Centuries of fortifications and landfill have since pushed the shoreline far out from where it was. In the autumn of 1718 this point became an execution ground. Crewmen from the pirate sloop Revenge were hanged here on November 8th, 1718. Their captain, Stede Bonnet, the Gentleman Pirate, had escaped while awaiting trial and hidden on Sullivan's Island before being recaptured. He was hanged here on December 10th. The Charleston County Public Library's historian counts forty-nine men condemned to hang for piracy that year, including remnants of Richard Worley's crew. Nobody knows exactly where the gallows stood, because the old high- and low-water marks can't be pinned down. In November 1943, for the 225th anniversary, the city put a granite slab near the northeast corner of the park. It says the men were hanged near this spot. Historians have one quarrel with it: the stone says twenty-nine of Bonnet's crew died, but the evidence suggests only twenty-two were actually hanged. Now for the story. There is a legend that the pirates' spirits still stalk the Battery and this garden. One collected tale tells of a couple who saw a figure hanging in midair beneath the oaks. Another says that when the moon is high, you may glimpse drowned faces just under the water's surface. That part is only a story. The hangings really happened.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/White_Point_Garden",
+        "https://www.scencyclopedia.org/sce/entries/bonnet-stede/",
+        "https://www.ccpl.org/charleston-time-machine/pirate-executions-1718",
+        "https://en.wikipedia.org/wiki/Stede_Bonnet",
+        "https://www.southernspiritguide.org/pirates-of-the-point-the-battery-and-white-point-gardens/"
+      ],
+      "lookFor": "Near the park's northeast corner, a granite slab put up in 1943 marks the 1718 pirate hangings. It says the men were hanged \"near this spot.\"",
+      "funFacts": [
+        {
+          "text": "The 1943 marker says the pirates were \"all buried off White Point Gardens [sic] in the marsh beyond low-water mark.\" The county library's historian points out that nobody can bury bodies under water.",
+          "kind": "fact",
+          "sourceUrl": "https://www.ccpl.org/charleston-time-machine/pirate-executions-1718"
+        },
+        {
+          "text": "Legend says the hanged pirates still stand under the park's oaks and scream at passersby.",
+          "kind": "legend",
+          "sourceUrl": "https://www.southernspiritguide.org/pirates-of-the-point-the-battery-and-white-point-gardens/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "On what date was Stede Bonnet hanged at White Point?",
+          "options": [
+            "November 8, 1718",
+            "December 10, 1718",
+            "June 28, 1776",
+            "November 1943"
+          ],
+          "answerIndex": 1,
+          "explanation": "The South Carolina Encyclopedia says Bonnet was hanged on December 10, 1718, at White Point. His crew had been executed a month earlier."
+        }
+      ]
+    },
+    {
+      "id": "edmondston-alston-house",
+      "name": "Edmondston-Alston House",
+      "lat": 32.77172,
+      "lon": -79.928328,
+      "address": "21 East Battery, Charleston, SC",
+      "viewpoint": {
+        "lat": 32.771661,
+        "lon": -79.927835,
+        "access": "public-sidewalk",
+        "description": "The High Battery promenade, the public seawall walkway on the harbor side of East Battery, across the street from number 21."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "Look across East Battery at number 21, the Edmondston-Alston House, facing the harbor. It was built in the late 1820s for Charles Edmondston, a Scottish-born Charleston merchant who made his money in shipping. The records differ on the exact year: the Historic Charleston Foundation's files say 1828, and the state's historic property record says 1829. Before he could build, the city had to put up a retaining wall on the sandy lot to hold back the water. Edmondston built in the Regency style. In 1838 the house was bought by Charles Alston, who updated it in the newer Greek Revival fashion. Look up at what he added: a third tier of Corinthian columns on the side piazzas, a cast-iron balcony, and a parapet along the roofline carrying the Alston coat of arms. Behind the main house, a kitchen building, a stable and the quarters of the people enslaved here still stand at the back of the lot. In April 1861 the house had a front-row view of the war's opening: Confederate General P. G. T. Beauregard watched the bombardment of Fort Sumter from its porch. Later that year, during a city fire, General Robert E. Lee stayed the night here. The house passed down through Alston's daughter, Susan Pringle Alston, and has stayed in the family, and for years the Middleton Place Foundation showed it to the public as a museum. Check whether it is open before planning a visit; from here on the seawall side of the street you can take in the whole front.",
+      "sources": [
+        "https://schpr.sc.gov/index.php/Detail/objects/S108042000200075",
+        "https://hub.catalogit.app/historic-charleston-foundation/folder/entry/427731d0-a9a1-11ed-8c90-cf0eba35457d",
+        "https://theclio.com/entry/16411"
+      ],
+      "lookFor": "On the roofline, find the parapet bearing the Alston coat of arms. Below it, look for the cast-iron balcony and the Corinthian columns on the third tier of the side piazzas, all added after 1838.",
+      "funFacts": [
+        {
+          "text": "The second-floor drawing rooms had piazza doors that could be thrown open to catch sea breezes. The family used them as their social rooms.",
+          "kind": "fact",
+          "sourceUrl": "https://hub.catalogit.app/historic-charleston-foundation/folder/entry/427731d0-a9a1-11ed-8c90-cf0eba35457d"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which Confederate general watched the bombardment of Fort Sumter from this house's piazza in April 1861?",
+          "options": [
+            "Robert E. Lee",
+            "P. G. T. Beauregard",
+            "Stonewall Jackson",
+            "James Longstreet"
+          ],
+          "answerIndex": 1,
+          "explanation": "Clio's entry for the house says Beauregard watched the bombardment from the porch on April 12. Lee stayed overnight later in 1861 because of a city fire."
+        }
+      ]
+    },
+    {
+      "id": "rainbow-row",
+      "name": "Rainbow Row",
+      "lat": 32.775779,
+      "lon": -79.92733,
+      "address": "79-107 East Bay Street, Charleston, SC",
+      "viewpoint": {
+        "lat": 32.775746,
+        "lon": -79.92704,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of East Bay Street, across the street from the row of houses."
+      },
+      "geofenceRadiusM": 30,
+      "legendLabel": "Local legend",
+      "narration": "This is Rainbow Row: thirteen houses on East Bay Street, numbers 79 to 107, between Tradd Street to the south and Elliott Street to the north. Most of them share party walls with their neighbors. When they were built, the row fronted directly on the Cooper River. That land along the river has since been filled in. Merchants put up these buildings with shops on the ground floor and living quarters above. In many of them there was no stair inside between the two levels; the steps were outside, in the back yards. A fire in 1778 destroyed much of the neighborhood, and only 95 to 101 East Bay were spared. After the Civil War the area slid into near-slum conditions. In the 1920s the preservationist Susan Pringle Frost bought six of the buildings, though she couldn't afford to restore them right away. The colors came next. In 1931 Dorothy Haskell Porcher Legge bought 99 to 101 East Bay and started renovating. She painted it pink, inspired by the pastel colors of colonial Caribbean architecture. South Carolina Public Radio notes the scheme wasn't historical. It was meant to catch the eye and encourage rehabilitation. Other owners followed with their own colors as the houses were restored through the 1930s and 1940s, and that is where the name Rainbow Row came from. Since then, local tales have offered other reasons for the colors. One says drunk sailors coming in from port needed the colors to find the house where they were bunking. Treat it as folklore: the paint dates to the restorations, not to the age of sail.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rainbow_Row",
+        "https://www.southcarolinapublicradio.org/show/south-carolina-from-a-to-z/2020-10-23/r-is-for-rainbow-row"
+      ],
+      "lookFor": "At 105 East Bay, look for the iron Victorian storefront put in by Italian immigrant Giovanni Domenico Guida. It's the only building on Rainbow Row that still has its Victorian storefront.",
+      "funFacts": [
+        {
+          "text": "The house at 105 East Bay was built eight inches over the property line. Around 1791, the neighbor at 107 traded a gutter for a deed to the misplaced wall.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Rainbow_Row"
+        },
+        {
+          "text": "85 East Bay was the last house on Rainbow Row to be restored. It was bought by Mrs. Louise Graves in 1944 after many years standing empty.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Rainbow_Row"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What inspired Dorothy Legge's pink paint at 99-101 East Bay Street in 1931?",
+          "options": [
+            "The original 1700s paint",
+            "Colonial Caribbean architecture",
+            "A city ordinance",
+            "Signals for sailors in port"
+          ],
+          "answerIndex": 1,
+          "explanation": "South Carolina Public Radio says Legge took her paint scheme from the pastel colors of colonial Caribbean architecture. It calls the scheme non-historical."
+        }
+      ]
+    },
+    {
+      "id": "old-exchange",
+      "name": "Old Exchange and Provost Dungeon",
+      "lat": 32.776858,
+      "lon": -79.926842,
+      "address": "122 East Bay Street, Charleston, SC 29401",
+      "viewpoint": {
+        "lat": 32.776868,
+        "lon": -79.926981,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of East Bay Street at the foot of Broad Street, in front of the Exchange's west front."
+      },
+      "geofenceRadiusM": 30,
+      "legendLabel": "Legend",
+      "narration": "At the corner of East Bay and Broad stands the Old Exchange, built between 1767 and 1771. In the colonial years it served as a custom house, a public market, a meeting place and a jail. As the Revolution approached, confiscated tea was stored here in 1774, and South Carolina's Provincial Congress met here that same year. After the British captured Charleston in 1780, they used the building as a barracks and turned its lowest floor into a military prison known as the Provost, or the dungeon. American prisoners of war, British soldiers, private citizens and enslaved people were all held there. A 2012 study documented at least 120 prisoners in the building, with many more whose names were never found. In 1788, South Carolina's leaders debated and approved the U.S. Constitution inside. When President George Washington came through on his southern tour of 1791, he was welcomed on the steps, and city leaders entertained him here with dinners, concerts and dances. Between the Revolution and the Civil War, the Exchange was the most common place in Charleston for public slave auctions. In 1965, the Half-Moon Battery, a piece of the original Charles Town city wall, was excavated from underneath the building. Today the building is held in trust by the Daughters of the American Revolution and run as a museum with paid admission. Now the story South Carolina ETV tells. Isaac Hayne was imprisoned here in 1781. On his way to the gallows, he was led in chains past his sister's home. She begged him to come back, and he answered, \"I will, if I can.\" It is thought that he still visits her, keeping that promise.",
+      "sources": [
+        "https://www.oldexchange.org/",
+        "https://www.oldexchange.org/highlights",
+        "http://www.nationalregister.sc.gov/charleston/S10817710010/index.htm",
+        "https://en.wikipedia.org/wiki/Exchange_and_Provost",
+        "https://www.scetv.org/stories/2019/ghosts-and-legends-old-exchange-ghost"
+      ],
+      "lookFor": "On the west front, look for the three round-arched entrances on the first floor, set in a projecting gabled center section. Above them, Ionic pilasters frame the second-floor windows.",
+      "funFacts": [
+        {
+          "text": "Its windows are London crown glass, its decorations Portland stone, and its roof Welsh Carnarvon slate.",
+          "kind": "fact",
+          "sourceUrl": "http://www.nationalregister.sc.gov/charleston/S10817710010/index.htm"
+        },
+        {
+          "text": "The museum says the Old Exchange is one of only three structures still standing where the U.S. Constitution was originally ratified.",
+          "kind": "fact",
+          "sourceUrl": "https://www.oldexchange.org/highlights"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "In what year was President George Washington welcomed on the steps of the Exchange during his southern tour?",
+          "options": ["1771", "1780", "1788", "1791"],
+          "answerIndex": 3,
+          "explanation": "The SC Department of Archives and History's National Register summary says Washington was welcomed on the Exchange steps during his southern tour of 1791."
+        }
+      ]
+    },
+    {
+      "id": "heyward-washington-house",
+      "name": "Heyward-Washington House",
+      "lat": 32.775281,
+      "lon": -79.929293,
+      "address": "87 Church Street, Charleston, SC",
+      "viewpoint": {
+        "lat": 32.775291,
+        "lon": -79.929177,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the west side of Church Street, in front of number 87."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "You're standing outside the Heyward-Washington House at 87 Church Street. This is a paid house museum run by the Charleston Museum, so the tour inside needs a ticket, but the facade is easy to take in from the sidewalk. The state's National Register summary calls it a very fine three-story brick Charleston double house, built in 1770 to 1771. The double house is the local name for a Georgian plan with a center hall and four rooms. Thomas Heyward Junior acquired the house from his father in 1777. He was born in 1746, the eldest son of a wealthy rice planter, and he was one of four South Carolinians to sign the Declaration of Independence. He served as an artillery officer in the militia during the Revolution. When the British took Charleston in 1780 he was captured and exiled to St. Augustine, Florida, and he was exchanged in 1781. In May 1791 President George Washington came to Charleston on his Southern tour, and the City rented this house for his week-long stay. That's why it has been called the Heyward-Washington House ever since. Heyward sold it in 1794 to John F. Grimke, the father of the abolitionists Sarah and Angelina Grimke. The Charleston Museum acquired the property in 1929, and the next year it opened as Charleston's first historic house museum. Behind the house, out of sight from here, stand a kitchen building from the 1740s and a formal garden.",
+      "sources": [
+        "http://www.nationalregister.sc.gov/charleston/S10817710014/index.htm",
+        "https://en.wikipedia.org/wiki/Heyward-Washington_House",
+        "https://www.nps.gov/places/heyward-washington-house.htm",
+        "https://www.scencyclopedia.org/sce/entries/heyward-thomas-jr/",
+        "https://web.archive.org/web/20251221214543/https://www.charlestonmuseum.org/historic-houses/heyward-washington-house/"
+      ],
+      "lookFor": "From the sidewalk: the house's massive, nearly square block, with a low hipped roof broken by a single dormer on the street front, tall corbelled chimneys, and brick jack arches over every window.",
+      "funFacts": [
+        {
+          "text": "The Heyward-Washington House was Charleston's first historic house museum. The Charleston Museum acquired it in 1929 and opened it the following year.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Heyward-Washington_House"
+        },
+        {
+          "text": "Heyward sold the house in 1794 to John F. Grimke, a Revolutionary War officer and the father of Sarah and Angelina Grimke, who became abolitionists.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/places/heyward-washington-house.htm"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Why did George Washington stay in this house in 1791?",
+          "options": [
+            "The City rented it for his week-long visit",
+            "Heyward was his cousin",
+            "It was the governor's mansion",
+            "He bought it as a winter home"
+          ],
+          "answerIndex": 0,
+          "explanation": "The Charleston Museum's page and Wikipedia both say the City rented the house for Washington's week-long stay in May 1791."
+        }
+      ]
+    },
+    {
+      "id": "st-michaels-church",
+      "name": "St. Michael's Church and the Four Corners of Law",
+      "lat": 32.776316,
+      "lon": -79.93074,
+      "address": "80 Meeting Street (corner of Broad Street), Charleston, SC",
+      "viewpoint": {
+        "lat": 32.776385,
+        "lon": -79.931112,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of Meeting Street at the Broad Street corner, beside St. Michael's portico."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "St. Michael's Church stands at the southeast corner of Broad and Meeting Streets, and it's the oldest church building in the city. In 1751 the colony's General Assembly authorized a new church on this corner. The cornerstone went down in February 1752 and the church opened for services in 1761. No one knows who designed it. The builder was Samuel Cardy, and the design echoes James Gibbs's St. Martin-in-the-Fields in London. Look up at the steeple, which rises 186 feet and carries a weather vane seven and a half feet long. The Charleston earthquake of 1886 made the whole steeple sink eight inches. The bells came from England in 1764, and they've travelled a lot since then. The British took them in 1782 and they were later returned. During the Civil War they were sent to Columbia for safekeeping and were badly damaged when that city burned in February 1865. After the war the Whitechapel foundry, which had made them, recast them. On May 8, 1791, President Washington worshipped here in pew number 43. The churchyard next to the church holds the graves of two signers of the U.S. Constitution. Now turn around. In the 1930s Robert Ripley of Believe It or Not gave this intersection a nickname, the Four Corners of Law. Across Broad Street on the northeast corner is City Hall, at 80 Broad Street, which the city began using in 1819. On the northwest corner is the County Courthouse, first built in 1753 as South Carolina's provincial capital. Across Meeting Street stands the federal post office and courthouse. That gives the corners local, state, federal and church law.",
+      "sources": [
+        "http://www.nationalregister.sc.gov/charleston/S10817710006/index.htm",
+        "https://www.stmichaelschurch.net/history",
+        "https://www.stmichaelschurch.net/visitors",
+        "https://www.scencyclopedia.org/sce/entries/st-michaels-church/",
+        "https://en.wikipedia.org/wiki/St._Michael%27s_Episcopal_Church_(Charleston,_South_Carolina)",
+        "https://en.wikipedia.org/wiki/Four_Corners_of_Law",
+        "https://en.wikipedia.org/wiki/Charleston_City_Hall_(South_Carolina)"
+      ],
+      "lookFor": "The 186-foot steeple, which rises in three octagonal sections to a weather vane with a gilt ball, and the giant two-story portico with Tuscan columns. It was the first giant portico on an American colonial church.",
+      "funFacts": [
+        {
+          "text": "The church says its tower clock, which arrived from England with the bells in 1764, is thought to be the oldest working colonial tower clock in the country. It had only an hour hand until 1849.",
+          "kind": "fact",
+          "sourceUrl": "https://www.stmichaelschurch.net/history"
+        },
+        {
+          "text": "St. Michael's bells are part of the musical score of the opera Porgy and Bess.",
+          "kind": "fact",
+          "sourceUrl": "https://www.scencyclopedia.org/sce/entries/st-michaels-church/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Who coined the nickname \"Four Corners of Law\" for Broad and Meeting Streets?",
+          "options": [
+            "Robert Ripley of Ripley's Believe It or Not!",
+            "George Washington",
+            "Samuel Cardy",
+            "The South Carolina Assembly"
+          ],
+          "answerIndex": 0,
+          "explanation": "Wikipedia's Four Corners of Law article, citing the GSA, says Robert Ripley coined the term in the 1930s."
+        }
+      ]
+    },
+    {
+      "id": "old-slave-mart",
+      "name": "Old Slave Mart",
+      "lat": 32.777851,
+      "lon": -79.928422,
+      "address": "6 Chalmers Street, Charleston, SC",
+      "viewpoint": {
+        "lat": 32.777745,
+        "lon": -79.928408,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the north side of Chalmers Street, in front of number 6."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "This stop is about what happened here, so please give it a moment of quiet. The building at 6 Chalmers Street is the Old Slave Mart. It is now the City of Charleston's Old Slave Mart Museum, which tells the story of Charleston's part in the domestic slave trade between the states. After the international slave trade was banned in 1808, a domestic trade grew up in its place. In the seven decades between the drafting of the Constitution and the Civil War, more than a million American-born enslaved people were sent to work the expanding cotton and sugar plantations of the lower South. Charleston became one of the major centers for collecting and selling them. Enslaved people in Charleston were usually sold in the open area north of the Old Exchange building. In 1856 a city ordinance banned those public sales. Auctions then moved indoors to marts, yards and sales rooms along State, Queen and Chalmers Streets. One of them was Ryan's Mart, set up by city councilman Thomas Ryan. It covered an enclosed lot that included a four-story barracoon, or slave jail, a kitchen, and a morgue called the dead house. This building is believed to be the last surviving slave auction building in South Carolina. Auctions of enslaved people here ended in November 1863. Later the building served as a tenement and then an auto business. In 1938 Miriam B. Wilson bought it and opened a museum. The City of Charleston acquired the property in 1988 and reopened it as a museum and historic site in 2007.",
+      "sources": [
+        "https://www.charleston-sc.gov/160/Old-Slave-Mart-Museum",
+        "http://www.nationalregister.sc.gov/charleston/S10817710090/index.htm",
+        "https://en.wikipedia.org/wiki/Old_Slave_Mart"
+      ],
+      "lookFor": "The stuccoed facade with its tall octagonal pillars at each end and the central arched entrance. An iron gate fills the archway again today, as it did originally.",
+      "funFacts": [
+        {
+          "text": "The lot behind the building once held the barracoon and kitchen of Ryan's Mart. That area is now a parking lot.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Old_Slave_Mart"
+        },
+        {
+          "text": "Ryan's Mart advertised its slave auctions in broadsheets throughout the 1850s. Some of the ads ran as far away as Galveston, Texas.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Old_Slave_Mart"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What did Charleston's 1856 city ordinance do?",
+          "options": [
+            "Banned public, outdoor sales of enslaved people, which moved auctions into marts like Ryan's",
+            "Ended slavery in the city",
+            "Opened the first slave mart museum",
+            "Closed the port to all ships"
+          ],
+          "answerIndex": 0,
+          "explanation": "The City of Charleston's Old Slave Mart Museum page says the 1856 ordinance banned public sales, which led to Ryan's Auction Mart and other sales rooms opening."
+        }
+      ]
+    },
+    {
+      "id": "dock-street-theatre",
+      "name": "Dock Street Theatre",
+      "lat": 32.778047,
+      "lon": -79.929614,
+      "address": "135 Church Street, Charleston, SC",
+      "viewpoint": {
+        "lat": 32.778056,
+        "lon": -79.929406,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the west side of Church Street, in front of the theatre's Church Street front, just south of Queen Street."
+      },
+      "geofenceRadiusM": 30,
+      "legendLabel": "Legend",
+      "narration": "The Dock Street Theatre is on the corner of Church and Queen Streets, and Queen Street used to be called Dock Street. On February 12, 1736, a theatre on this corner opened with George Farquhar's play The Recruiting Officer. It is called the first building in America built only for theatrical performances. By the turn of the nineteenth century that first theatre was gone. In 1809 the Planters' Hotel opened in the building you're looking at, and the National Register calls it the last surviving antebellum hotel building in Charleston. Plantation families favored the hotel until after the Civil War. By the early 1930s it was empty and falling apart. In 1935 the city bought the property. Federal Depression-era relief money then paid for a new theatre behind the old hotel front, in a project that passed from one relief agency, FERA, to the WPA. The building's second grand opening came on November 26, 1937, with a revival of The Recruiting Officer. Since 1978 the resident professional company has been Charleston Stage, which Julian Wiles founded that year. And now the story. Guests and theatre staff tell of two ghosts here. One is the actor Junius Brutus Booth, who stayed at the Planters' Hotel, and some guests claim to have seen him drifting in a balcony box. The other is Nettie Dickerson. Legend says she was a church worker who turned to sex work, and that on a stormy night she was struck dead by lightning on the hotel balcony. The theatre's operations manager has said a construction worker reported seeing her pacing that balcony in 2010. Treat it as folklore, not history.",
+      "sources": [
+        "http://www.nationalregister.sc.gov/charleston/S10817710057/index.htm",
+        "https://www.scencyclopedia.org/sce/entries/dock-street-theatre/",
+        "https://en.wikipedia.org/wiki/Dock_Street_Theatre",
+        "https://web.archive.org/web/20261213021348/https://charlestonstage.com/about.html",
+        "https://www.nationalgeographic.com/travel/article/haunted-charleston-south-carolina"
+      ],
+      "lookFor": "The Church Street front: a recessed porch with brown sandstone columns sheltering five round arches, with a wrought-iron open-work balcony projecting above. That's the balcony from the Nettie Dickerson legend.",
+      "funFacts": [
+        {
+          "text": "When the WPA rebuilt the theatre, woodwork from the Radcliffe-King Mansion was put into the reception rooms. The mansion was razed to make way for the College of Charleston gymnasium.",
+          "kind": "fact",
+          "sourceUrl": "https://www.scencyclopedia.org/sce/entries/dock-street-theatre/"
+        },
+        {
+          "text": "National Geographic reports that legend puts Junius Brutus Booth's ghost in the second balcony box from stage right.",
+          "kind": "legend",
+          "sourceUrl": "https://www.nationalgeographic.com/travel/article/haunted-charleston-south-carolina"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which play opened the original Dock Street Theatre in 1736 and was revived at the 1937 reopening?",
+          "options": ["The Recruiting Officer", "Hamlet", "Porgy", "Flora"],
+          "answerIndex": 0,
+          "explanation": "Wikipedia and Charleston Stage date the 1736 opening with The Recruiting Officer, and the South Carolina Encyclopedia describes its revival at the November 1937 grand opening."
+        }
+      ]
+    },
+    {
+      "id": "st-philips-church",
+      "name": "St. Philip's Church",
+      "lat": 32.77901,
+      "lon": -79.929216,
+      "address": "142 Church Street, Charleston, SC",
+      "viewpoint": {
+        "lat": 32.778999,
+        "lon": -79.929453,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of Church Street, beside the church's front porticos."
+      },
+      "geofenceRadiusM": 30,
+      "legendLabel": "Legend",
+      "narration": "This is St. Philip's, home to a congregation founded in 1680, which the church's own history calls the oldest congregation in the United States south of Virginia. Its first building stood at Broad and Meeting Streets, where St. Michael's stands today. After a hurricane damaged it in 1710, a larger church went up here on Church Street and held its first services on Easter Day 1723. That church suffered a major fire in 1835. The congregation rebuilt fast: the present church, designed by Joseph Hyde, was constructed by 1836, and services resumed in 1838. The steeple came later, designed by Edward Brickell White and built between 1848 and 1850. Fire struck again in 1920, and architect Albert Simons altered the chancel and apse afterward. During the Civil War, the church records, Union guns targeted the steeple, and one shell exploded in the churchyard during a Sunday service, so worship moved to St. Paul's Church on Coming Street. The church's chime of bells went to the Confederate military cause and was replaced only in 1976. From 1893 to 1915 the tower doubled as a harbor range light. The churchyards beside the church and across the street hold graves including John C. Calhoun, Charles Pinckney and Edward Rutledge. Calhoun's body was moved during the war out of fear that Federal troops might desecrate it. Now the legend. One Charleston ghost-tour company says visitors report a weeping widow in black mourning dress kneeling beside a grave in the western graveyard. It's a story told on tours, so enjoy it from the sidewalk.",
+      "sources": [
+        "http://www.nationalregister.sc.gov/charleston/S10817710072/index.htm",
+        "https://en.wikipedia.org/wiki/St._Philip%27s_Church_(Charleston,_South_Carolina)",
+        "https://ghostcitytours.com/haunted-location/charleston/st-phillips-church-haunted/",
+        "https://stpchurch.org/our-history",
+        "https://web.archive.org/web/20060519224107/http://www.stphilipschurchsc.org/spce/history"
+      ],
+      "lookFor": "Three Tuscan porticos on the front, notable wrought-iron gates, and the tall octagonal steeple capped with a weather vane.",
+      "funFacts": [
+        {
+          "text": "St. Philip's tower served as the rear light of a pair of range lights guiding ships into Charleston harbor; the front light was on Fort Sumter. The light was used from 1893 to 1915.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/St._Philip%27s_Church_(Charleston,_South_Carolina)"
+        },
+        {
+          "text": "A ghost-tour company says visitors have reported a weeping widow in Victorian mourning dress kneeling beside a grave in St. Philip's western graveyard. It's a legend, not a record.",
+          "kind": "legend",
+          "sourceUrl": "https://ghostcitytours.com/haunted-location/charleston/st-phillips-church-haunted/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Who designed St. Philip's steeple, built between 1848 and 1850?",
+          "options": [
+            "Robert Mills",
+            "Edward Brickell White",
+            "Joseph Hyde",
+            "Francis D. Lee"
+          ],
+          "answerIndex": 1,
+          "explanation": "The SC Department of Archives and History National Register summary says the spire was designed by Edward Brickell White; Joseph Hyde designed the church itself."
+        }
+      ]
+    },
+    {
+      "id": "powder-magazine",
+      "name": "Powder Magazine",
+      "lat": 32.779448,
+      "lon": -79.930082,
+      "address": "79 Cumberland Street, Charleston, SC",
+      "viewpoint": {
+        "lat": 32.779571,
+        "lon": -79.930109,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the south side of Cumberland Street, in front of number 79."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "On the south side of Cumberland Street sits a squat brick building with a tiled pyramidal roof: the Powder Magazine. In 1703, during Queen Anne's War, the colonial assembly authorized a storehouse for gunpowder as part of Charleston's defenses. It was completed in 1713 on the northern edge of the walled city. The first version leaked; it was soon found unable to keep the powder dry in rain, and repairs followed in 1717. By 1740 the building had been stuccoed. The state's National Register summary describes walls 32 inches thick around one main room roughly 27 feet square, with a central column formed by the arches of the vaulted ceiling. A newer magazine replaced it in 1748, but the old one served again as a public magazine during the Revolutionary War. Afterward it passed into private hands and became, in turn, a print shop, livery stable, wine cellar and carriage house. In 1902 the National Society of The Colonial Dames of America in the State of South Carolina bought it to save it from demolition, and opened it to the public within a year. The National Register summary calls it \"the oldest public building in the state of South Carolina,\" and the museum calls it \"South Carolina's oldest government building.\" The museum also describes it as the last standing component of Charleston's original fortifications. It closed for repairs in February 2025; its website now says it is open Monday through Saturday, ten to five, as a museum of colonial Charleston. Check the museum for admission details before you go in.",
+      "sources": [
+        "http://www.nationalregister.sc.gov/charleston/S10817710043/index.htm",
+        "http://www.powdermag.org/",
+        "https://en.wikipedia.org/wiki/Powder_Magazine_(Charleston,_South_Carolina)",
+        "https://www.scencyclopedia.org/sce/entries/powder-magazine/"
+      ],
+      "lookFor": "The four-sided pyramidal roof intersected by gables on each side, covered in Mediterranean-type roof tile.",
+      "funFacts": [
+        {
+          "text": "After its gunpowder days, the Powder Magazine served as a print shop, livery stable, wine cellar and carriage house before the Colonial Dames bought it in 1902.",
+          "kind": "fact",
+          "sourceUrl": "http://www.powdermag.org/"
+        },
+        {
+          "text": "The magazine was first used for powder by 1719, storing public powder and that of all the city's merchants and individuals who sold powder.",
+          "kind": "fact",
+          "sourceUrl": "http://www.nationalregister.sc.gov/charleston/S10817710043/index.htm"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which group bought the Powder Magazine in 1902 to save it from demolition?",
+          "options": [
+            "Historic Charleston Foundation",
+            "The City of Charleston",
+            "The National Society of The Colonial Dames of America in the State of South Carolina",
+            "The Charleston Museum"
+          ],
+          "answerIndex": 2,
+          "explanation": "The Powder Magazine museum's own site says the Colonial Dames in the State of South Carolina purchased the building in 1902, saving it from demolition."
+        }
+      ]
+    },
+    {
+      "id": "circular-congregational-church",
+      "name": "Circular Congregational Church",
+      "lat": 32.77894,
+      "lon": -79.931024,
+      "address": "150 Meeting Street, Charleston, SC",
+      "viewpoint": {
+        "lat": 32.77892,
+        "lon": -79.931248,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of Meeting Street, in front of the church."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "The dark brick church here on Meeting Street belongs to a congregation that, by its own account, Charles Towne's original settlers founded about 1681. They were English Congregationalists, Scots Presbyterians and French Huguenots, dissenters from the Church of England, and they built a meeting house on this exact site. The street leading to it was called Meeting House Street, later shortened to Meeting Street. In 1804 the congregation set out to replace that house, and architect Robert Mills planned a domed building 88 feet across. Charlestonians mocked its lack of a steeple until 1838, when one rose 182 feet above the street. On December 11, 1861, a great fire swept across the city and left the Mills church in ruins, with only its brick walls standing. Then the 1886 earthquake made those ruined walls a safety hazard, and the congregation resolved to rebuild. The New York firm of Stephenson and Greene designed the present Richardsonian Romanesque church, and Charleston builder Henry Oliver faced its walls with brick from the old structure. It was dedicated in 1892. Despite the name, the National Register summary notes, it is not truly circular; its plan is shaped like a clover leaf, or the club in a deck of cards. The burying ground around it is, in the church's words, \"the city's oldest burial grounds with monuments dating from 1695.\" More than 500 gravestones remain, many of them slates carved in New England. Richard Hutson, chosen as Charleston's first mayor in 1783, lies in a large brick vault near the center of the yard.",
+      "sources": [
+        "http://www.nationalregister.sc.gov/charleston/S10817710066/index.htm",
+        "https://www.circularchurch.org/graveyard",
+        "https://www.circularchurch.org/history",
+        "https://www.scencyclopedia.org/sce/entries/circular-congregational-church/"
+      ],
+      "lookFor": "The octagonal tower holding the winding stair to the balcony, which shows on the outside of the building, and the clover-leaf shape of the church.",
+      "funFacts": [
+        {
+          "text": "The church's gravestone art shifts over time from skull and crossbones to winged skulls, then soul effigies and portrait busts, tracking changing attitudes toward death.",
+          "kind": "fact",
+          "sourceUrl": "https://www.circularchurch.org/graveyard"
+        },
+        {
+          "text": "A British cannonball burst in the graveyard during Sunday services in 1780.",
+          "kind": "fact",
+          "sourceUrl": "https://www.circularchurch.org/history"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What made the ruined walls of the old Circular Church a safety hazard and led the congregation to rebuild?",
+          "options": [
+            "The 1838 hurricane",
+            "The 1886 earthquake",
+            "Hurricane Hugo",
+            "Union shelling in 1863"
+          ],
+          "answerIndex": 1,
+          "explanation": "The South Carolina Encyclopedia says the 1886 earthquake finally made the ruined walls a safety hazard, and the congregation resolved to rebuild."
+        }
+      ]
+    },
+    {
+      "id": "unitarian-church",
+      "name": "Unitarian Church in Charleston",
+      "lat": 32.778565,
+      "lon": -79.93436,
+      "address": "4 Archdale Street, Charleston, SC",
+      "viewpoint": {
+        "lat": 32.778546,
+        "lon": -79.934576,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of Archdale Street, in front of the church."
+      },
+      "geofenceRadiusM": 30,
+      "legendLabel": "Legend",
+      "narration": "This church on Archdale Street began as a second building for the same Independent Church whose first home was on Meeting Street, where Circular Church now stands. Its members had grown so numerous that construction of a second church began here in 1772. The Revolutionary War interrupted the work, and the small rectangular brick church was finally completed in 1787. In 1817 the Archdale congregation was chartered as the Second Independent Church, with a Unitarian minister, and in 1839 it was rechartered as Unitarian. The National Park Service calls it the oldest Unitarian church in the South. What you see now is largely a Gothic makeover. Between 1852 and 1854, architect Francis D. Lee added the rear chancel, a four-story crenellated tower, and stucco over the original brick walls. The buttresses are false, there for visual effect rather than support. Inside, the vaulting is lath and plaster, modeled on the Henry VII chapel at Westminster. In the 1886 earthquake the top of the tower fell into the nave; donations came from across the country, and the tower was rebuilt in a slightly simpler form. The churchyard was created in the 1830s by Caroline Howard Gilman, wife of longtime minister Samuel Gilman, who wrote \"Fair Harvard.\" The churchyard has its ghost story too. In 2018 a Tour Charleston guide told Live 5 News of a Lady in White said to walk this churchyard. In the tale she is Anna Ravenel, who loved a Fort Moultrie soldier calling himself Edward Allen, said to be the young Edgar Allan Poe. Her father kept them apart, she died, and her family hid her grave. Some believe Poe's \"Annabel Lee\" is about her. It is a story, not a record.",
+      "sources": [
+        "http://www.nationalregister.sc.gov/charleston/S10817710073/index.htm",
+        "https://en.wikipedia.org/wiki/Unitarian_Church_(Charleston,_South_Carolina)",
+        "https://web.archive.org/web/20000602081603/http://www.cr.nps.gov/nr/travel/charleston/uni.htm",
+        "https://www.live5news.com/2018/10/25/haunted-charleston-lady-white-unitarian-churchyard/",
+        "https://www.scencyclopedia.org/sce/entries/unitarian-church/"
+      ],
+      "lookFor": "The crenellated four-story tower and the large lancet-arched window with a hood mould in the center of the facade facing Archdale Street.",
+      "funFacts": [
+        {
+          "text": "Tour guides tell that Anna Ravenel's family dug six graves in the churchyard and filled them in, leaving no headstone so her suitor could not find her. It's a legend.",
+          "kind": "legend",
+          "sourceUrl": "https://www.live5news.com/2018/10/25/haunted-charleston-lady-white-unitarian-churchyard/"
+        },
+        {
+          "text": "Samuel Gilman, minister here from 1819 to 1858, wrote \"Fair Harvard,\" the anthem of Harvard University. A Gothic monument to him and his wife Caroline stands in the churchyard.",
+          "kind": "fact",
+          "sourceUrl": "https://www.scencyclopedia.org/sce/entries/unitarian-church/"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which architect gave the Unitarian Church its Gothic Revival look between 1852 and 1854?",
+          "options": [
+            "Robert Mills",
+            "Francis D. Lee",
+            "Edward Brickell White",
+            "Albert Simons"
+          ],
+          "answerIndex": 1,
+          "explanation": "The SC Department of Archives and History National Register summary says the church was gothicized by Francis D. Lee between 1852 and 1854."
+        }
+      ]
+    }
+  ]
+}

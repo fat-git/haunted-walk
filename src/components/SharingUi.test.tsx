@@ -11,7 +11,7 @@ import { CompletedScreen } from './CompletedScreen'
 import type { CityEntry, Tour } from '../types/tour'
 
 const payload = {
-  title: 'Haunted Walk: Salem',
+  title: 'Haunted Sidewalks: Salem',
   text: 'Stop 1 of 9',
   url: 'https://hauntedsidewalks.com/tours/salem-ma/',
 }

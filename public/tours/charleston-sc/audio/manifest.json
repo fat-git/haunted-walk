@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "voice": {
+    "id": "am_michael",
+    "engine": "kokoro",
+    "model": "am_michael",
+    "speed": 0.92,
+    "license": "Apache-2.0 (Kokoro-82M)"
+  },
+  "formats": [
+    "webm",
+    "m4a"
+  ],
+  "stops": {
+    "white-point-garden": {
+      "narration": [
+        "e4b6029afc682435",
+        "1d04a6c58b19d0ac",
+        "d8920650c5b0ded0",
+        "d8066ebc68812a0a",
+        "e4af7fd99dd00b51",
+        "ed6614b6dc4d0a55",
+        "2fc00e760302af26",
+        "d0060a1dd7c0b34d",
+        "2dcef677a241b39f",
+        "12649c3103daf489",
+        "1b36e6d3bd9a3afc",
+        "a0b23b7dfe7c29f1",
+        "e398721154a9e832",
+        "7b39aa9ccdad026b",
+        "b2f3ffb29a4222ae",
+        "eae2ebf111d4e756",
+        "d5b3bc77601721c6",
+        "c034623be4d91fbf",
+        "83a790236d8bad96",
+        "c3864e44ed2ff92c"
+      ]
+    },
+    "edmondston-alston-house": {
+      "narration": [
+        "bc7062de66d1bc8a",
+        "d50f162194768c4d",
+        "64e2c2eadd32ab9c",
+        "4a25e4e51333c591",
+        "b71bbdf71bb02d52",
+        "f26b5b80fc5923b4",
+        "e77f6532f8d1ec64",
+        "3f3948ba697ec16e",
+        "62d7ea53aead7cec",
+        "ac2fa25a0d5a4a7c",
+        "d37d7136ee813fba",
+        "2656ef7db1d3eeac",
+        "bc736aeb697dfd38",
+        "a0b428b84dfb164a",
+        "2bff68b5d95ea5a3",
+        "0ef85755cb1ae538"
+      ]
+    },
+    "rainbow-row": {
+      "narration": [
+        "d6c9f4e9251eafe5",
+        "2eca256788f19437",
+        "6cf981b5cf8bbcc8",
+        "a7a495cc7f607c13",
+        "09993ee7d45162d7",
+        "f62618ed10303c10",
+        "4841fe5cf637f65e",
+        "18ab7e10822da9f9",
+        "43ee8f84e70c6100",
+        "1aef635269224947",
+        "31508d4f21cf4407",
+        "2e1fc257fe99109a",
+        "b7e783d1474d2f89",
+        "4d9e7f3cd2e06cc2",
+        "458f890cb74ef430",
+        "4528c18ddefbd1cd",
+        "73c52112ed451b9b",
+        "2004092eed055a61"
+      ]
+    },
+    "old-exchange": {
+      "narration": [
+        "85f6267090cfb51b",
+        "0f485ada13b016e3",
+        "fc0c94a40c3c1008",
+        "665532d15af55387",
+        "6f4aeb018a27ef47",
+        "3e51792ba39cf518",
+        "e7b42b505190eebd",
+        "294640e91a3b35af",
+        "f51495e2dbc54adb",
+        "7f35a0a9103b1d31",
+        "25c0c52761b85892",
+        "4b745aa64fe73303",
+        "786e658748ac1774",
+        "bedc8b1354c5b4d6",
+        "d702a930d29616ef",
+        "730cff043ba2c6bd",
+        "88b35c0d27cb2b4c"
+      ]
+    },
+    "heyward-washington-house": {
+      "narration": [
+        "117163a247f66773",
+        "215b8fd68d9aad5e",
+        "bf3a285d53271fac",
+        "5aebf7aa1f8536a8",
+        "ea8faa4504b986b2",
+        "3fdca95719b5e65a",
+        "d9033dc4d57dc408",
+        "c598eff2583f89d7",
+        "856be26278fd89e7",
+        "8a10ed75f8971e22",
+        "d575d386cf7f2c2e",
+        "8cbf8f36d3af31e3",
+        "8246a18aabd79889",
+        "723e44714a0c6c18"
+      ]
+    },
+    "st-michaels-church": {
+      "narration": [
+        "2bba5e61382fb1a4",
+        "77dc480ab9edef79",
+        "94712b0164edb950",
+        "061328ac39514b1d",
+        "633fc36948d0eb0b",
+        "c8d7fc0f68c65eca",
+        "679753cc7cc3610b",
+        "ef0d3f0c3b837bfd",
+        "69b615062c8951c2",
+        "8d3636fb08a0ab80",
+        "c967607c4d4f2fbc",
+        "681309acf4c332c6",
+        "af4d7200da9b073d",
+        "31864be7719d5def",
+        "60fef716b44d7d36",
+        "907c50c6bd8874af",
+        "e0fc7c5005a6bae1",
+        "f49a2106325fc66b",
+        "88aacf3c8a006397",
+        "f2ed7f79155fe4c3"
+      ]
+    },
+    "old-slave-mart": {
+      "narration": [
+        "d0f82aa71f84ac32",
+        "f8e8c8f515af1293",
+        "690c9a42760eedd3",
+        "5d693bb912936420",
+        "2e2433d81811e331",
+        "447ac9140d56cf08",
+        "9ae9cfea096be0a4",
+        "fab654a615ba4fde",
+        "86576c02052d9534",
+        "2dfa2a0a81ff4df6",
+        "ca215cbe3d8e5bc1",
+        "2d59ce9650e52928",
+        "7c8b200280c4c91a",
+        "9f3177ee5cc2e087",
+        "e850774ab16cf48d",
+        "53a8e9c67da7db1a",
+        "604fb43a77401280"
+      ]
+    },
+    "dock-street-theatre": {
+      "narration": [
+        "df503a5ad6336cc9",
+        "4d424ea0f9dc4cd5",
+        "581bfb98d86af456",
+        "1170fa6a58ea0aef",
+        "c31f52a4a992d19a",
+        "7bc4efc4df151b66",
+        "7eb7a9535eea709c",
+        "9648580fc68e32c7",
+        "97cd63f08dc347a6",
+        "e80aca8ff6a441b1",
+        "d841672ae22b3984",
+        "bb2b3e6a0b6807e7",
+        "b3e8f6bcaeb5f0f1",
+        "3c44cb7224c6986b",
+        "6bddef6730b93596",
+        "3e632d5136873495",
+        "8f5e0b0363c9c1df",
+        "e0fdb0782639930e"
+      ]
+    },
+    "st-philips-church": {
+      "narration": [
+        "64c23ce47f68bbd4",
+        "c8da37c1f7ccaca7",
+        "b605b09a985bdd33",
+        "e0150bc7898d40df",
+        "1fff50dd98ae1b71",
+        "1e00f363a7d49949",
+        "b40ed0a6d9db0d88",
+        "b7b9c098c4720cb2",
+        "1e0c92bbdbc20f3c",
+        "00d44b1a0d4a4e1a",
+        "c3de66eb5b88dc85",
+        "6d6ddd7a37ae6c69",
+        "82812d039532a7a0",
+        "e85723eb355ae76a",
+        "24b9a7f1fc107ddf",
+        "b8f1600e5948f70f"
+      ]
+    },
+    "powder-magazine": {
+      "narration": [
+        "273ee6a3b244ad6f",
+        "4cfb8c6d858f227e",
+        "3ed1a1b1bfbf8fcf",
+        "531b8e44a2f37f91",
+        "0a99edb302491f7e",
+        "9bb0786c1f6f627b",
+        "91bbe9b59a63a49d",
+        "2a1c6c34b3223827",
+        "870d7577572e03ad",
+        "e7bf293ad3d0d691",
+        "f82153150f742101",
+        "511de599bb68a604",
+        "d2c4e91bf45b8899"
+      ]
+    },
+    "circular-congregational-church": {
+      "narration": [
+        "0aa537a768a39d2e",
+        "678e7972410f339f",
+        "2d6a7c775f25f882",
+        "e8f3403a7c291a64",
+        "35aaab92f01b98e4",
+        "db3dcfe52ab19364",
+        "a482bcc771299982",
+        "895b8ddcc217adef",
+        "7bfe3d78a7f8bc58",
+        "0984a3a0c7d67af1",
+        "73e64f130481f33d",
+        "f850570c811af972",
+        "c1ff73f77de8d338"
+      ]
+    },
+    "unitarian-church": {
+      "narration": [
+        "96e2c3319b51a9bb",
+        "b373a7e0cd302d53",
+        "b91ca669c6aab905",
+        "36442e90bc9fa121",
+        "6566a34e2f81fe9e",
+        "2f39933cc62c6832",
+        "8718fa9a8da5716d",
+        "2134fbff79de5c3d",
+        "f572dd85e92b0de4",
+        "8fec994494109cef",
+        "e1b3bcb833d44362",
+        "99b09266ca4ab316",
+        "d515c4775d629bb6",
+        "08ccb9498b3c5844",
+        "acc7d0e8a70bef94",
+        "9d7fd45303e092f7",
+        "ca94c4336f4436fc",
+        "579cff4f66ab3131"
+      ]
+    }
+  }
+}

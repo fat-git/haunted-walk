@@ -1,27 +1,5 @@
 [
   {
-    "id": "charleston-sc",
-    "name": "Charleston Ghosts",
-    "defaultTour": "charleston-sc-ghosts",
-    "description": "A self-guided evening walk through the documented history and ghost legends of Charleston's Historic District.",
-    "card": {
-      "hook": "Drums on the Battery, chains under the Old Exchange, and steeples full of stories.",
-      "afterDark": true,
-      "stops": 9,
-      "distanceKm": 5.1,
-      "distanceMi": 3.2,
-      "minutes": 75,
-      "image": {
-        "src": "card.jpg",
-        "alt": "Old headstones and a cross in St. Philip's churchyard, Charleston, beneath the sprawling branches of a live oak",
-        "credit": "Brian Stansberry",
-        "license": "CC-BY-3.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint-philips-church-cemetery-sc1.jpg",
-        "caption": "St. Philip's Church"
-      }
-    }
-  },
-  {
     "id": "san-antonio",
     "name": "San Antonio Ghosts",
     "defaultTour": "san-antonio-ghosts",
@@ -39,27 +17,6 @@
         "license": "CC-BY-2.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Alamo_at_Night,_San_Antonio,_Texas_(2014-12-12_23.00.05_by_Nan_Palmero).jpg",
         "caption": "The Alamo"
-      }
-    }
-  },
-  {
-    "id": "washington-dc-georgetown",
-    "name": "Georgetown Ghosts",
-    "defaultTour": "washington-dc-georgetown-ghosts",
-    "description": "A self-guided walking tour of Georgetown's documented history and the ghost legends attached to it, staying on public sidewalks and out of secured federal property.",
-    "card": {
-      "hook": "The Exorcist Steps, a woman in white at Oak Hill, and DC's oldest standing house.",
-      "stops": 10,
-      "distanceKm": 3.8,
-      "distanceMi": 2.4,
-      "minutes": 60,
-      "image": {
-        "src": "card.jpg",
-        "alt": "Healy Hall's Gothic clock spire and slate roofs silhouetted against a pink and orange sunset sky",
-        "credit": "Patrick Morrissey",
-        "license": "CC-BY-SA-2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Healy_Hall_at_sunset.jpg",
-        "caption": "Healy Hall (Georgetown University)"
       }
     }
   },

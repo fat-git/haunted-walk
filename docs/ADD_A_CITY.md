@@ -6,8 +6,9 @@ picker whenever the registry lists more than one city, so no application code
 changes are needed or expected.
 
 The build validates every city before it compiles the app. A malformed stop, a
-missing source, missing coordinates, or a viewpoint that is not marked as a
-public sidewalk fails `npm run build`.
+missing source, missing coordinates, a viewpoint that is not marked as a
+public sidewalk, a stop too far from its named landmark, a sentence repeated
+across stops, or two stops with one address fails `npm run build`.
 
 ## 1. Create the city directory
 
@@ -16,11 +17,13 @@ public/tours/<city-id>/
   tour.json
   route.geojson
 data/osm/<city-id>.json
+data/osm/landmarks/<city-id>.json
 ```
 
 `<city-id>` is kebab-case and must match the registry id, for example
 `new-orleans-fq`. The folder name and the registry id are the same value. The
-`data/osm/` snapshot is described in step 4.
+`data/osm/` routing snapshot is described in step 4, the landmark snapshot in
+step 4c.
 
 ## 2. Add one registry line
 
@@ -276,8 +279,8 @@ to add a stop or move a viewpoint.
 
 Check leg length after computing the route: each entry in
 `route.geojson.metadata.maneuvers` is one leg, and its `distanceM` is the leg
-length in metres. Run `npm run routes:check` to prove the committed route still
-matches a fresh computation over the committed OSM way snapshot.
+length in metres. Run `npm run routes:check -- <city-id>` to prove the committed
+route still matches a fresh computation over the committed OSM way snapshot.
 
 ### Sources
 
@@ -285,7 +288,36 @@ Every stop needs at least one source URL that supports its historical claims.
 Prefer primary or institutional sources: a city agency, a state or national
 park service, a historical society, a university, or a reputable local archive.
 A source URL is not decoration; a reviewer will check that it supports the
-script.
+script. That reviewer is never the author: the PR's claims table
+(CONTRIBUTING.md, section 4) lists every claim, its source, and who checked it.
+
+Dead links are checked outside the build, by the `Source links` workflow
+(weekly, or run it from the Actions tab), or locally:
+
+```sh
+node scripts/check-source-links.mjs                       # every live city
+node scripts/check-source-links.mjs public/tours/<city-id>/tour.json
+```
+
+A 404, a 410 or a host name that doesn't resolve fails it: replace the source,
+or cut the claim it supported. A 401/403/429, a bot-check page, a timeout or a
+5xx is listed under "Needs a human" and does not fail: open the link in a
+browser and confirm it still supports the claim.
+
+### Text is not shared between stops
+
+The validator fails a tour when the same sentence of 8 or more words appears in
+two or more stops (narration, `extraStory`, `lookFor`, `discuss`, `challenge`,
+fun facts or quiz explanations; case, spacing and quote style are ignored).
+Every stop needs its own sourced text. Shared filler such as "The documented
+history here is clear and well sourced" is what got four tours taken offline.
+
+### One address per stop
+
+Two stops with the same `address` (ignoring case, punctuation and
+abbreviations such as `St`/`Street`) fail the validator. Either it is one place
+listed twice, or one stop has borrowed another's address. Confirm each address
+against its source.
 
 ## 4. Commit an OSM way snapshot and compute `route.geojson`
 
@@ -302,9 +334,18 @@ route bytes.
 Then compute the route:
 
 ```sh
-npm run routes:compute          # writes public/tours/<city>/route.geojson
-npm run routes:check            # proves the committed file matches a fresh computation
+npm run routes:compute -- <city-id>   # writes public/tours/<city-id>/route.geojson
+npm run routes:check -- <city-id>     # proves that city's committed file matches a fresh computation
+npm run routes:check                  # checks every live city in public/tours/index.json
 ```
+
+With no city id, both commands process **every live city** — each `id` in
+`cities[]` of `public/tours/index.json`, in registry order. Cities listed under
+`offline` are skipped, since they have no tour directory. A run reports every
+failing city, not just the first, and exits non-zero if any city fails. So a
+plain `npm run routes:compute` rewrites every live city's route; pass the city id
+when you only mean to touch yours. A city id must be lowercase letters, digits
+and hyphens, the same rule as the tour schema.
 
 `scripts/compute-routes.mjs` walks each leg between consecutive stops' viewpoints
 over public walkable ways only (sidewalks, footways, pedestrian ways, steps, and
@@ -353,15 +394,82 @@ Rules the validator enforces:
 - `metadata.status` is `placeholder` or `computed`. A placeholder must include a
   `note` saying what will replace it.
 
-`npm run build` runs `routes:check` first, so a stale or hand-edited route file
-fails the build until it is recomputed and committed. Do not commit a live API
+`npm run build` (and so CI and deploy) runs `routes:check` with no city id
+first, so a stale, hand-edited or missing route file **in any live city** fails
+the build until it is recomputed and committed. Once your city has its line in
+`public/tours/index.json`, its route is checked on every build. Do not commit a live API
 key or a client-side routing call. If a routing source needs a key, the key
 belongs in the build environment or local tooling, never in the repo or the
 bundle.
 
+## 4c. Tie every stop to its OSM landmark
+
+Wrong coordinates are the failure that is easiest to miss in review and worst
+for a walker: the narration never starts, or starts at the wrong building. So
+every stop names the OpenStreetMap element that _is_ its landmark, in
+`data/osm/landmarks/<city-id>.json`, and the validator measures the distance
+offline.
+
+1. For each stop, find the landmark on openstreetmap.org (the building, the
+   cemetery area, the alley, or, for a lost building, the address point of
+   the site) and note its type and id, e.g. `way/215904008`.
+2. Write the mapping:
+
+   ```json
+   {
+     "city": "<city-id>",
+     "stops": {
+       "witch-house": { "osm": "way/215904008" }
+     }
+   }
+   ```
+
+3. Download the geometry (the only step that needs the network):
+
+   ```sh
+   node scripts/fetch-landmarks.mjs <city-id>
+   ```
+
+   It adds `osm3s` and `elements` (Overpass `out body geom`) to the file. OSM
+   data is © OpenStreetMap contributors, ODbL. Re-run it only when you change a
+   mapping, and review the diff.
+
+The validator then fails any stop whose **map marker or viewpoint** is more than
+**`geofenceRadiusM` + 30 m** from the landmark's geometry (distance to the
+building outline or area edge; 0 inside it). With the usual 30 m geofence the
+limit is 60 m. It also fails a stop with no entry, an entry for a stop that
+doesn't exist, and two stops mapped to the same landmark (one place listed
+twice, like Salem's Old Burying Point and Charter Street Cemetery).
+
+**Overrides are exceptions, reviewed one by one.** If a stop really must sit
+further away, for example because the only public view is across a wide plaza,
+add an override:
+
+```json
+"congress-plaza-hotel": {
+  "osm": "way/147077307",
+  "override": {
+    "maxDistanceM": 90,
+    "reason": "Seen from the Grant Park side of Michigan Avenue; the hotel side has no safe place to stop.",
+    "reviewedBy": "<reviewer who checked it on the map, not the author>"
+  }
+}
+```
+
+- `reason` (at least 20 characters) and `reviewedBy` are required.
+- `maxDistanceM` allows up to that distance and no further; an override that is
+  no longer needed fails, so remove it when the stop moves.
+- `sharedWith: "<other-stop-id>"` allows two stops on one landmark (say, the
+  front and the back of one building).
+- `"osm": null` with an override is for a stop with no OSM feature at all. The
+  distance can't be measured, so use it rarely; if a location can't be
+  verified, cut the stop.
+
+Every build prints the stops that rely on an override, so they stay visible.
+
 ## 4b. Render the narrator audio
 
-The app plays pre-recorded narration from the Haunted Walk narrator voice and
+The app plays pre-recorded narration from the Haunted Sidewalks narrator voice and
 falls back to the visitor's device voice (Web Speech) when a city has no audio.
 A new city therefore works without this step, but it should not ship without it:
 
@@ -443,5 +551,12 @@ If a shipped tour turns out to be wrong, pull it rather than patch it live:
    the new worker activates. The app never opens a city missing from the
    current registry, even if its data is still cached.
 
-Bringing it back is the reverse: restore the directory and registry entry,
-remove the id from `offline`, and regenerate the share images.
+Bringing it back needs the owner's approval first (FAT-282): an offline tour is
+rebuilt to the content standard, reviewed, and approved before it goes live
+again. The Chief of Staff records the approval in `docs/live-cities.json`. Then
+restore the directory and registry entry, remove the id from `offline`, delete
+`archive/offline-tours/<city>/`, and regenerate the share images.
+`npm run validate:tours` fails if a live city is missing from
+`docs/live-cities.json` or still has an archive folder.
+The rebuilt city also needs its `data/osm/landmarks/<city-id>.json` (step 4c)
+and must pass the claims review.

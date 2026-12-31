@@ -53,9 +53,9 @@ export function completionCardContent({
   }
 }
 
-/** File name for the saved card, e.g. haunted-walk-salem-ma.png */
+/** File name for the saved card, e.g. haunted-sidewalks-salem-ma.png */
 export function cardFileName(cityId: string): string {
-  return `haunted-walk-${cityId}.png`
+  return `haunted-sidewalks-${cityId}.png`
 }
 
 /**
@@ -154,7 +154,7 @@ export function drawCompletionCard(
 
   ctx.fillStyle = COLORS.accent
   ctx.font = `600 34px ${SERIF}`
-  ctx.fillText('HAUNTED WALK', left, 470)
+  ctx.fillText('HAUNTED SIDEWALKS', left, 470)
 
   ctx.fillStyle = COLORS.muted
   ctx.font = `48px ${SERIF}`
