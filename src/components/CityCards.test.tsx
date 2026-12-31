@@ -59,17 +59,12 @@ function buttons(node: ReactNode): ReactElement<ButtonProps>[] {
 }
 
 describe('CityCards (FAT-214)', () => {
-  it('ships a card for each of the 6 live cities and none for an offline one', () => {
-    expect(CITIES).toHaveLength(6)
-    expect(render().match(/class="city-card( selected)?"/g)).toHaveLength(6)
+  it('ships a card for each of the 7 live cities and none for an offline one', () => {
+    expect(CITIES).toHaveLength(7)
+    expect(render().match(/class="city-card( selected)?"/g)).toHaveLength(7)
     // FAT-240 / FAT-246: offline until their tours are rebuilt.
-    // Salem came back in FAT-241, Charleston in FAT-243.
-    for (const id of [
-      'savannah-ga',
-      'san-antonio',
-      'washington-dc-georgetown',
-      'gettysburg-borough',
-    ]) {
+    // Salem came back in FAT-241, Charleston in FAT-243, Georgetown in FAT-266.
+    for (const id of ['savannah-ga', 'san-antonio', 'gettysburg-borough']) {
       expect(CITIES.some((city) => city.id === id)).toBe(false)
     }
   })
