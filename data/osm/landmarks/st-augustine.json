@@ -1,0 +1,1298 @@
+{
+  "city": "st-augustine",
+  "stops": {
+    "castillo-de-san-marcos": {
+      "osm": "relation/1972715",
+      "override": {
+        "maxDistanceM": 90,
+        "reason": "Seen from the public sidewalk on the east side of South Castillo Drive, which the narration tells the walker to stand on. The fort is set back behind its moat and the glacis lawn, so no street sidewalk comes within 75 m of its walls; the closer paths are on the National Monument grounds, which are not a street sidewalk.",
+        "reviewedBy": "Content Writer (FAT-306)"
+      }
+    },
+    "old-city-gates": {
+      "osm": "way/142083335",
+      "name": "Grass area named Old City Gates around the coquina gate pillars at the north end of St. George Street; OSM has no separate city_gate feature"
+    },
+    "huguenot-cemetery": {
+      "osm": "way/232713579"
+    },
+    "tolomato-cemetery": {
+      "osm": "way/234043496"
+    },
+    "ponce-de-leon-hotel": {
+      "osm": "relation/5524172",
+      "name": "Ponce de León Hall, Flagler College (74 King Street)"
+    },
+    "government-house": {
+      "osm": "way/364708882",
+      "name": "48 King Street (OSM name: Governor's House Cultural Center and Museum)"
+    },
+    "cathedral-basilica": {
+      "osm": "way/364783908"
+    },
+    "plaza-de-la-constitucion": {
+      "osm": "way/364783902"
+    },
+    "spanish-military-hospital": {
+      "osm": "way/364777791"
+    },
+    "st-francis-inn": {
+      "osm": "way/323367732",
+      "name": "Saint Francis Inn Bed and Breakfast; OSM has no address tags on it, so a reviewer must confirm it is 279 St. George Street on the map"
+    }
+  },
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-29T04:43:04Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "note": "Served by backend: Overpass8"
+  },
+  "elements": [
+    {
+      "type": "relation",
+      "id": 1972715,
+      "bounds": {
+        "minlat": 29.8973738,
+        "minlon": -81.3120003,
+        "maxlat": 29.8982768,
+        "maxlon": -81.311006
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 47990365,
+          "role": "outer",
+          "geometry": [
+            {
+              "lat": 29.8982582,
+              "lon": -81.3120003
+            },
+            {
+              "lat": 29.898198,
+              "lon": -81.3117242
+            },
+            {
+              "lat": 29.8981968,
+              "lon": -81.3117185
+            },
+            {
+              "lat": 29.8981129,
+              "lon": -81.3117205
+            },
+            {
+              "lat": 29.898114,
+              "lon": -81.3113344
+            },
+            {
+              "lat": 29.8981986,
+              "lon": -81.3113311
+            },
+            {
+              "lat": 29.8982768,
+              "lon": -81.3110362
+            },
+            {
+              "lat": 29.8980188,
+              "lon": -81.3111089
+            },
+            {
+              "lat": 29.8980164,
+              "lon": -81.3111999
+            },
+            {
+              "lat": 29.8976799,
+              "lon": -81.3111944
+            },
+            {
+              "lat": 29.897683,
+              "lon": -81.311101
+            },
+            {
+              "lat": 29.8974253,
+              "lon": -81.311006
+            },
+            {
+              "lat": 29.8974885,
+              "lon": -81.311309
+            },
+            {
+              "lat": 29.8975705,
+              "lon": -81.3113152
+            },
+            {
+              "lat": 29.8975559,
+              "lon": -81.3115112
+            },
+            {
+              "lat": 29.8975405,
+              "lon": -81.3116949
+            },
+            {
+              "lat": 29.8974588,
+              "lon": -81.3116905
+            },
+            {
+              "lat": 29.8973738,
+              "lon": -81.3119603
+            },
+            {
+              "lat": 29.897631,
+              "lon": -81.3119013
+            },
+            {
+              "lat": 29.8976344,
+              "lon": -81.3118134
+            },
+            {
+              "lat": 29.8980129,
+              "lon": -81.3118239
+            },
+            {
+              "lat": 29.8980163,
+              "lon": -81.3119157
+            },
+            {
+              "lat": 29.8980207,
+              "lon": -81.3119172
+            },
+            {
+              "lat": 29.8982582,
+              "lon": -81.3120003
+            }
+          ]
+        },
+        {
+          "type": "way",
+          "ref": 146056100,
+          "role": "inner",
+          "geometry": [
+            {
+              "lat": 29.897984,
+              "lon": -81.311656
+            },
+            {
+              "lat": 29.8979822,
+              "lon": -81.3113376
+            },
+            {
+              "lat": 29.8978174,
+              "lon": -81.3113375
+            },
+            {
+              "lat": 29.897806,
+              "lon": -81.3113362
+            },
+            {
+              "lat": 29.8977282,
+              "lon": -81.3113333
+            },
+            {
+              "lat": 29.897699,
+              "lon": -81.3113319
+            },
+            {
+              "lat": 29.8976905,
+              "lon": -81.3115162
+            },
+            {
+              "lat": 29.8976846,
+              "lon": -81.3116457
+            },
+            {
+              "lat": 29.897984,
+              "lon": -81.311656
+            }
+          ]
+        }
+      ],
+      "tags": {
+        "access": "customers",
+        "addr:city": "Saint Augustine",
+        "addr:housenumber": "1",
+        "addr:postcode": "32084",
+        "addr:state": "FL",
+        "addr:street": "South Castillo Drive",
+        "building": "yes",
+        "building:levels": "2",
+        "castle_type": "fortress",
+        "historic": "castle",
+        "name": "Castillo de San Marcos",
+        "note": "NRHP Link: \n  https://npgallery.nps.gov/AssetDetail/NRIS/66000062",
+        "opening_hours": "Mo-Su 09:00-17:00",
+        "operator": "National Park Service",
+        "operator:wikidata": "Q326465",
+        "operator:wikipedia": "en:National Park Service",
+        "start_date": "1672–1695",
+        "type": "multipolygon",
+        "website": "https://www.nps.gov/casa",
+        "wikidata": "Q101094405",
+        "wikipedia": "en:Castillo de San Marcos"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5524172,
+      "bounds": {
+        "minlat": 29.8920708,
+        "minlon": -81.3153819,
+        "maxlat": 29.8932288,
+        "maxlon": -81.3141308
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 371982051,
+          "role": "inner",
+          "geometry": [
+            {
+              "lat": 29.8925731,
+              "lon": -81.3150213
+            },
+            {
+              "lat": 29.8923951,
+              "lon": -81.3149599
+            },
+            {
+              "lat": 29.8922247,
+              "lon": -81.314898
+            },
+            {
+              "lat": 29.8922639,
+              "lon": -81.3147361
+            },
+            {
+              "lat": 29.8922743,
+              "lon": -81.3147397
+            },
+            {
+              "lat": 29.8922869,
+              "lon": -81.3146919
+            },
+            {
+              "lat": 29.8922993,
+              "lon": -81.3146438
+            },
+            {
+              "lat": 29.8922883,
+              "lon": -81.31464
+            },
+            {
+              "lat": 29.8923295,
+              "lon": -81.314481
+            },
+            {
+              "lat": 29.8925033,
+              "lon": -81.3145409
+            },
+            {
+              "lat": 29.8926811,
+              "lon": -81.3146026
+            },
+            {
+              "lat": 29.8926283,
+              "lon": -81.3148081
+            },
+            {
+              "lat": 29.8925758,
+              "lon": -81.315011
+            },
+            {
+              "lat": 29.8925731,
+              "lon": -81.3150213
+            }
+          ]
+        },
+        {
+          "type": "way",
+          "ref": 371982050,
+          "role": "outer",
+          "geometry": [
+            {
+              "lat": 29.8920708,
+              "lon": -81.315209
+            },
+            {
+              "lat": 29.8921364,
+              "lon": -81.3149504
+            },
+            {
+              "lat": 29.8921571,
+              "lon": -81.3148737
+            },
+            {
+              "lat": 29.8921692,
+              "lon": -81.3148763
+            },
+            {
+              "lat": 29.8922107,
+              "lon": -81.3147172
+            },
+            {
+              "lat": 29.8921979,
+              "lon": -81.3147127
+            },
+            {
+              "lat": 29.8922106,
+              "lon": -81.3146668
+            },
+            {
+              "lat": 29.8922238,
+              "lon": -81.3146188
+            },
+            {
+              "lat": 29.8922364,
+              "lon": -81.314623
+            },
+            {
+              "lat": 29.8922786,
+              "lon": -81.3144621
+            },
+            {
+              "lat": 29.8922686,
+              "lon": -81.3144586
+            },
+            {
+              "lat": 29.892288,
+              "lon": -81.3143859
+            },
+            {
+              "lat": 29.8923357,
+              "lon": -81.3142053
+            },
+            {
+              "lat": 29.8923553,
+              "lon": -81.3141308
+            },
+            {
+              "lat": 29.8924176,
+              "lon": -81.3141527
+            },
+            {
+              "lat": 29.8924935,
+              "lon": -81.3141795
+            },
+            {
+              "lat": 29.8924684,
+              "lon": -81.3142741
+            },
+            {
+              "lat": 29.8927812,
+              "lon": -81.3143843
+            },
+            {
+              "lat": 29.8927958,
+              "lon": -81.3143293
+            },
+            {
+              "lat": 29.8929587,
+              "lon": -81.3143868
+            },
+            {
+              "lat": 29.8929136,
+              "lon": -81.3145568
+            },
+            {
+              "lat": 29.8928983,
+              "lon": -81.314612
+            },
+            {
+              "lat": 29.8928623,
+              "lon": -81.3147502
+            },
+            {
+              "lat": 29.8929216,
+              "lon": -81.3147702
+            },
+            {
+              "lat": 29.8929409,
+              "lon": -81.3147767
+            },
+            {
+              "lat": 29.8929546,
+              "lon": -81.3147465
+            },
+            {
+              "lat": 29.8929741,
+              "lon": -81.31472
+            },
+            {
+              "lat": 29.8930097,
+              "lon": -81.3147002
+            },
+            {
+              "lat": 29.8930441,
+              "lon": -81.3146922
+            },
+            {
+              "lat": 29.8930797,
+              "lon": -81.3146988
+            },
+            {
+              "lat": 29.8931096,
+              "lon": -81.3147174
+            },
+            {
+              "lat": 29.8931349,
+              "lon": -81.3147439
+            },
+            {
+              "lat": 29.8931509,
+              "lon": -81.3147757
+            },
+            {
+              "lat": 29.8931567,
+              "lon": -81.3148154
+            },
+            {
+              "lat": 29.8931537,
+              "lon": -81.3148483
+            },
+            {
+              "lat": 29.8931767,
+              "lon": -81.3148569
+            },
+            {
+              "lat": 29.8932288,
+              "lon": -81.3148763
+            },
+            {
+              "lat": 29.8932245,
+              "lon": -81.3148931
+            },
+            {
+              "lat": 29.8931742,
+              "lon": -81.3150894
+            },
+            {
+              "lat": 29.8931618,
+              "lon": -81.3151378
+            },
+            {
+              "lat": 29.89311,
+              "lon": -81.3151206
+            },
+            {
+              "lat": 29.8930832,
+              "lon": -81.3151121
+            },
+            {
+              "lat": 29.8930688,
+              "lon": -81.3151476
+            },
+            {
+              "lat": 29.8930464,
+              "lon": -81.3151717
+            },
+            {
+              "lat": 29.8930154,
+              "lon": -81.3151862
+            },
+            {
+              "lat": 29.892981,
+              "lon": -81.3151929
+            },
+            {
+              "lat": 29.89295,
+              "lon": -81.3151889
+            },
+            {
+              "lat": 29.8929155,
+              "lon": -81.315173
+            },
+            {
+              "lat": 29.892888,
+              "lon": -81.3151425
+            },
+            {
+              "lat": 29.8928685,
+              "lon": -81.3151068
+            },
+            {
+              "lat": 29.892865,
+              "lon": -81.3150657
+            },
+            {
+              "lat": 29.8928678,
+              "lon": -81.3150359
+            },
+            {
+              "lat": 29.892853,
+              "lon": -81.3150307
+            },
+            {
+              "lat": 29.8927967,
+              "lon": -81.3150107
+            },
+            {
+              "lat": 29.8927894,
+              "lon": -81.3150388
+            },
+            {
+              "lat": 29.8927642,
+              "lon": -81.3151379
+            },
+            {
+              "lat": 29.8927018,
+              "lon": -81.3153819
+            },
+            {
+              "lat": 29.8925303,
+              "lon": -81.3153236
+            },
+            {
+              "lat": 29.8925456,
+              "lon": -81.3152638
+            },
+            {
+              "lat": 29.8923764,
+              "lon": -81.3152063
+            },
+            {
+              "lat": 29.8922397,
+              "lon": -81.3151598
+            },
+            {
+              "lat": 29.8922148,
+              "lon": -81.3152571
+            },
+            {
+              "lat": 29.8921344,
+              "lon": -81.3152302
+            },
+            {
+              "lat": 29.8920708,
+              "lon": -81.315209
+            }
+          ]
+        }
+      ],
+      "tags": {
+        "addr:city": "Saint Augustine",
+        "addr:city:es": "San Agustín",
+        "addr:housenumber": "74",
+        "addr:postcode": "32084",
+        "addr:state": "FL",
+        "addr:street": "King Street",
+        "architect": "Carrère and Hastings",
+        "architect:wikidata": "Q1045365",
+        "architect:wikipedia": "en:Carrère and Hastings",
+        "building": "hotel",
+        "building:use": "college",
+        "heritage": "2",
+        "heritage:operator": "nrhp",
+        "heritage:website": "https://npgallery.nps.gov/AssetDetail/NRIS/75002067",
+        "name": "Ponce de León Hall",
+        "name:es": "Sala Ponce de León",
+        "nrhp:criteria": "A;B;C",
+        "nrhp:inscription_date": "1975-05-06",
+        "nrhp:nhl": "yes",
+        "ref:nrhp": "75002067",
+        "start_date": "1888-01",
+        "type": "multipolygon",
+        "wikidata": "Q290254",
+        "wikipedia": "en:Ponce de Leon Hotel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 142083335,
+      "bounds": {
+        "minlat": 29.8977705,
+        "minlon": -81.3140699,
+        "maxlat": 29.8981428,
+        "maxlon": -81.3133539
+      },
+      "nodes": [
+        1554993228,
+        2589457482,
+        1554993182,
+        4955210895,
+        4955210886,
+        1554993170,
+        4955210894,
+        4955210893,
+        4955210892,
+        4955210891,
+        4955210890,
+        4955210887,
+        4955210898,
+        4955210897,
+        4955210896,
+        1554993228
+      ],
+      "geometry": [
+        {
+          "lat": 29.8978162,
+          "lon": -81.313378
+        },
+        {
+          "lat": 29.8977705,
+          "lon": -81.3140699
+        },
+        {
+          "lat": 29.8978103,
+          "lon": -81.3139942
+        },
+        {
+          "lat": 29.8978586,
+          "lon": -81.313892
+        },
+        {
+          "lat": 29.8978901,
+          "lon": -81.3138354
+        },
+        {
+          "lat": 29.8979303,
+          "lon": -81.3137858
+        },
+        {
+          "lat": 29.8979642,
+          "lon": -81.3137596
+        },
+        {
+          "lat": 29.8980736,
+          "lon": -81.3137251
+        },
+        {
+          "lat": 29.8981319,
+          "lon": -81.3137169
+        },
+        {
+          "lat": 29.8981428,
+          "lon": -81.3137007
+        },
+        {
+          "lat": 29.8981408,
+          "lon": -81.3136847
+        },
+        {
+          "lat": 29.8981079,
+          "lon": -81.31365
+        },
+        {
+          "lat": 29.8978629,
+          "lon": -81.3133678
+        },
+        {
+          "lat": 29.8978456,
+          "lon": -81.3133539
+        },
+        {
+          "lat": 29.8978254,
+          "lon": -81.3133591
+        },
+        {
+          "lat": 29.8978162,
+          "lon": -81.313378
+        }
+      ],
+      "tags": {
+        "landuse": "grass",
+        "name": "Old City Gates"
+      }
+    },
+    {
+      "type": "way",
+      "id": 232713579,
+      "bounds": {
+        "minlat": 29.8980091,
+        "minlon": -81.314516,
+        "maxlat": 29.8985284,
+        "maxlon": -81.3137838
+      },
+      "nodes": [
+        2410435784,
+        2410435680,
+        4955210900,
+        2410435601,
+        4955210885,
+        2410435503,
+        2410435622,
+        2410435533,
+        2589457483,
+        2410435784
+      ],
+      "geometry": [
+        {
+          "lat": 29.8980091,
+          "lon": -81.3144834
+        },
+        {
+          "lat": 29.8980419,
+          "lon": -81.313801
+        },
+        {
+          "lat": 29.8980706,
+          "lon": -81.3137876
+        },
+        {
+          "lat": 29.8981111,
+          "lon": -81.3137838
+        },
+        {
+          "lat": 29.8982345,
+          "lon": -81.3138522
+        },
+        {
+          "lat": 29.8984696,
+          "lon": -81.3140025
+        },
+        {
+          "lat": 29.8985284,
+          "lon": -81.3140664
+        },
+        {
+          "lat": 29.8983482,
+          "lon": -81.314516
+        },
+        {
+          "lat": 29.8981481,
+          "lon": -81.3145
+        },
+        {
+          "lat": 29.8980091,
+          "lon": -81.3144834
+        }
+      ],
+      "tags": {
+        "landuse": "cemetery",
+        "name": "Huguenot Cemetery",
+        "wikidata": "Q5934694",
+        "wikipedia": "en:Huguenot Cemetery"
+      }
+    },
+    {
+      "type": "way",
+      "id": 234043496,
+      "bounds": {
+        "minlat": 29.896765,
+        "minlon": -81.3156083,
+        "maxlat": 29.8972308,
+        "maxlon": -81.314809
+      },
+      "nodes": [
+        2423464780,
+        2423465097,
+        2423464755,
+        11029377030,
+        4955210879,
+        2423464780
+      ],
+      "geometry": [
+        {
+          "lat": 29.8967675,
+          "lon": -81.3148616
+        },
+        {
+          "lat": 29.896765,
+          "lon": -81.3155655
+        },
+        {
+          "lat": 29.8972179,
+          "lon": -81.3156083
+        },
+        {
+          "lat": 29.8972212,
+          "lon": -81.3154058
+        },
+        {
+          "lat": 29.8972308,
+          "lon": -81.314809
+        },
+        {
+          "lat": 29.8967675,
+          "lon": -81.3148616
+        }
+      ],
+      "tags": {
+        "landuse": "cemetery",
+        "name": "Tolomato Cemetery",
+        "wikidata": "Q7814484",
+        "wikipedia": "en:Tolomato Cemetery"
+      }
+    },
+    {
+      "type": "way",
+      "id": 323367732,
+      "bounds": {
+        "minlat": 29.8879059,
+        "minlon": -81.311306,
+        "maxlat": 29.8880304,
+        "maxlon": -81.3110946
+      },
+      "nodes": [
+        3301704551,
+        3301704552,
+        3301704553,
+        3301704554,
+        3301704551
+      ],
+      "geometry": [
+        {
+          "lat": 29.8879059,
+          "lon": -81.3112688
+        },
+        {
+          "lat": 29.8880107,
+          "lon": -81.311306
+        },
+        {
+          "lat": 29.8880304,
+          "lon": -81.3111283
+        },
+        {
+          "lat": 29.8879248,
+          "lon": -81.3110946
+        },
+        {
+          "lat": 29.8879059,
+          "lon": -81.3112688
+        }
+      ],
+      "tags": {
+        "building": "yes",
+        "name": "Saint Francis Inn Bed and Breakfast",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "way",
+      "id": 364708882,
+      "bounds": {
+        "minlat": 29.8923274,
+        "minlon": -81.3133122,
+        "maxlat": 29.8926216,
+        "maxlon": -81.3128497
+      },
+      "nodes": [
+        3687554365,
+        14089894000,
+        14089940603,
+        3687554366,
+        3687554367,
+        3687554368,
+        6221827490,
+        14089893981,
+        14089893988,
+        14089893989,
+        14089893992,
+        3687554369,
+        14089893973,
+        14089893986,
+        14089893972,
+        3687554370,
+        14089893997,
+        3687554371,
+        6221826570,
+        3687554372,
+        14089893971,
+        3687554365
+      ],
+      "geometry": [
+        {
+          "lat": 29.8926211,
+          "lon": -81.3128501
+        },
+        {
+          "lat": 29.8926207,
+          "lon": -81.3128793
+        },
+        {
+          "lat": 29.8926211,
+          "lon": -81.3129014
+        },
+        {
+          "lat": 29.8926216,
+          "lon": -81.3132179
+        },
+        {
+          "lat": 29.8926055,
+          "lon": -81.3132182
+        },
+        {
+          "lat": 29.8926052,
+          "lon": -81.3133117
+        },
+        {
+          "lat": 29.8925949,
+          "lon": -81.3133116
+        },
+        {
+          "lat": 29.8925464,
+          "lon": -81.3133115
+        },
+        {
+          "lat": 29.89241,
+          "lon": -81.3133119
+        },
+        {
+          "lat": 29.8923769,
+          "lon": -81.3133114
+        },
+        {
+          "lat": 29.8923666,
+          "lon": -81.3133118
+        },
+        {
+          "lat": 29.8923274,
+          "lon": -81.3133122
+        },
+        {
+          "lat": 29.8923274,
+          "lon": -81.3131794
+        },
+        {
+          "lat": 29.8923274,
+          "lon": -81.3131338
+        },
+        {
+          "lat": 29.8923275,
+          "lon": -81.3130706
+        },
+        {
+          "lat": 29.8923276,
+          "lon": -81.31302
+        },
+        {
+          "lat": 29.8923702,
+          "lon": -81.3130202
+        },
+        {
+          "lat": 29.8924795,
+          "lon": -81.3130195
+        },
+        {
+          "lat": 29.8924795,
+          "lon": -81.3128623
+        },
+        {
+          "lat": 29.8924795,
+          "lon": -81.3128497
+        },
+        {
+          "lat": 29.8925181,
+          "lon": -81.3128502
+        },
+        {
+          "lat": 29.8926211,
+          "lon": -81.3128501
+        }
+      ],
+      "tags": {
+        "addr:city": "Saint Augustine",
+        "addr:housenumber": "48",
+        "addr:postcode": "32084",
+        "addr:state": "FL",
+        "addr:street": "King Street",
+        "building": "yes",
+        "heritage": "yes",
+        "museum": "history",
+        "name": "Governor's House Cultural Center and Museum",
+        "tourism": "museum",
+        "wikidata": "Q5588910",
+        "wikipedia": "en:Government House (St. Augustine)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 364777791,
+      "bounds": {
+        "minlat": 29.891767,
+        "minlon": -81.3116477,
+        "maxlat": 29.8919678,
+        "maxlon": -81.3115249
+      },
+      "nodes": [
+        3688242276,
+        3688242277,
+        3688242280,
+        7773850896,
+        7773850895,
+        7773850894,
+        3688242276
+      ],
+      "geometry": [
+        {
+          "lat": 29.891767,
+          "lon": -81.3116129
+        },
+        {
+          "lat": 29.8919534,
+          "lon": -81.3116477
+        },
+        {
+          "lat": 29.8919678,
+          "lon": -81.3115452
+        },
+        {
+          "lat": 29.8919127,
+          "lon": -81.3115349
+        },
+        {
+          "lat": 29.8919107,
+          "lon": -81.3115494
+        },
+        {
+          "lat": 29.8917793,
+          "lon": -81.3115249
+        },
+        {
+          "lat": 29.891767,
+          "lon": -81.3116129
+        }
+      ],
+      "tags": {
+        "addr:city": "Saint Augustine",
+        "addr:housenumber": "3",
+        "addr:postcode": "32084",
+        "addr:state": "FL",
+        "addr:street": "Aviles Street",
+        "building": "retail",
+        "building:levels": "1",
+        "museum": "history",
+        "name": "Spanish Military Hospital Museum",
+        "opening_hours": "Mo-Su 09:00-17:00",
+        "tourism": "museum",
+        "website": "https://www.spanishmilitaryhospital.com/",
+        "wikidata": "Q7573244",
+        "wikipedia": "en:Spanish Military Hospital Museum"
+      }
+    },
+    {
+      "type": "way",
+      "id": 364783902,
+      "bounds": {
+        "minlat": 29.8922706,
+        "minlon": -81.3127635,
+        "maxlat": 29.892703,
+        "maxlon": -81.3114467
+      },
+      "nodes": [
+        3688278841,
+        9167611275,
+        3688278842,
+        3688278843,
+        3688278844,
+        3688278845,
+        3688278846,
+        12966995860,
+        12966995827,
+        12966995813,
+        3688278841
+      ],
+      "geometry": [
+        {
+          "lat": 29.892703,
+          "lon": -81.3114986
+        },
+        {
+          "lat": 29.8926936,
+          "lon": -81.3118262
+        },
+        {
+          "lat": 29.8926672,
+          "lon": -81.3127458
+        },
+        {
+          "lat": 29.892661,
+          "lon": -81.3127588
+        },
+        {
+          "lat": 29.8926488,
+          "lon": -81.3127635
+        },
+        {
+          "lat": 29.8922706,
+          "lon": -81.312747
+        },
+        {
+          "lat": 29.8923248,
+          "lon": -81.3114467
+        },
+        {
+          "lat": 29.8926756,
+          "lon": -81.3114948
+        },
+        {
+          "lat": 29.8926843,
+          "lon": -81.311496
+        },
+        {
+          "lat": 29.8926957,
+          "lon": -81.3114976
+        },
+        {
+          "lat": 29.892703,
+          "lon": -81.3114986
+        }
+      ],
+      "tags": {
+        "leisure": "park",
+        "name": "Plaza de la Constitución",
+        "place": "square"
+      }
+    },
+    {
+      "type": "way",
+      "id": 364783908,
+      "bounds": {
+        "minlat": 29.892809,
+        "minlon": -81.3126122,
+        "maxlat": 29.8933297,
+        "maxlon": -81.3122022
+      },
+      "nodes": [
+        3688278886,
+        14089836037,
+        14089836041,
+        14089836021,
+        3688278887,
+        8460250153,
+        3688278889,
+        3688278890,
+        3688278891,
+        3688278894,
+        3688278899,
+        14089836040,
+        3688278902,
+        14089836038,
+        3688278903,
+        3688278904,
+        4953722071,
+        14089836042,
+        3688278906,
+        14089836036,
+        14089836035,
+        3688278913,
+        3688278886
+      ],
+      "geometry": [
+        {
+          "lat": 29.8928182,
+          "lon": -81.3122757
+        },
+        {
+          "lat": 29.8928165,
+          "lon": -81.3122998
+        },
+        {
+          "lat": 29.8928114,
+          "lon": -81.3124528
+        },
+        {
+          "lat": 29.8928107,
+          "lon": -81.3125247
+        },
+        {
+          "lat": 29.892809,
+          "lon": -81.3125735
+        },
+        {
+          "lat": 29.892857,
+          "lon": -81.3125757
+        },
+        {
+          "lat": 29.8928586,
+          "lon": -81.3125268
+        },
+        {
+          "lat": 29.8928986,
+          "lon": -81.3125288
+        },
+        {
+          "lat": 29.8929009,
+          "lon": -81.3124559
+        },
+        {
+          "lat": 29.8930188,
+          "lon": -81.3124605
+        },
+        {
+          "lat": 29.8930147,
+          "lon": -81.3126022
+        },
+        {
+          "lat": 29.8931228,
+          "lon": -81.3126064
+        },
+        {
+          "lat": 29.8932481,
+          "lon": -81.3126122
+        },
+        {
+          "lat": 29.8932519,
+          "lon": -81.3124606
+        },
+        {
+          "lat": 29.8932547,
+          "lon": -81.312363
+        },
+        {
+          "lat": 29.893325,
+          "lon": -81.3123659
+        },
+        {
+          "lat": 29.8933297,
+          "lon": -81.3122152
+        },
+        {
+          "lat": 29.893133,
+          "lon": -81.3122064
+        },
+        {
+          "lat": 29.8930258,
+          "lon": -81.3122022
+        },
+        {
+          "lat": 29.8930227,
+          "lon": -81.3123074
+        },
+        {
+          "lat": 29.892918,
+          "lon": -81.3123034
+        },
+        {
+          "lat": 29.8929187,
+          "lon": -81.3122799
+        },
+        {
+          "lat": 29.8928182,
+          "lon": -81.3122757
+        }
+      ],
+      "tags": {
+        "addr:city": "Saint Augustine",
+        "addr:city:es": "San Agustín",
+        "addr:housenumber": "38",
+        "addr:postcode": "32084",
+        "addr:state": "FL",
+        "addr:street": "Cathedral Place",
+        "addr:street:es": "Plaza de la Catedral",
+        "amenity": "place_of_worship",
+        "architect": "Mariano De la Roque",
+        "basilica": "minor",
+        "building": "cathedral",
+        "denomination": "roman_catholic",
+        "diocese": "Saint Augustine",
+        "heritage": "2",
+        "heritage:operator": "nrhp",
+        "heritage:website": "https://npgallery.nps.gov/AssetDetail/NRIS/70000844",
+        "historic": "heritage",
+        "name": "Cathedral Basillica of Saint Augustine",
+        "name:es": "Catedral Basílica de San Agustín",
+        "nrhp:criteria": "A",
+        "nrhp:inscription_date": "1970-04-15",
+        "nrhp:nhl": "yes",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "phone": "+1-904-824-2806",
+        "ref:nrhp": "70000844",
+        "religion": "christian",
+        "service_times": "Mo-Sa 07:00,17:00; Su 07:00,09:00,11:00,17:00",
+        "start_date": "1797",
+        "website": "https://thefirstparish.org/",
+        "wikidata": "Q5052194",
+        "wikipedia": "en:Cathedral Basilica of St. Augustine",
+        "wikipedia:es": "Catedral Basílica de San Agustín"
+      }
+    }
+  ]
+}
