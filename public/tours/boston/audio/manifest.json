@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "voice": {
+    "id": "am_michael",
+    "engine": "kokoro",
+    "model": "am_michael",
+    "speed": 0.92,
+    "license": "Apache-2.0 (Kokoro-82M)"
+  },
+  "formats": [
+    "webm",
+    "m4a"
+  ],
+  "stops": {
+    "cutler-majestic-theatre": {
+      "narration": [
+        "fd847ffe08295a58",
+        "2ade4c52ea852d98",
+        "66e4d127d5dc5de6",
+        "08c80846d4556c1e",
+        "af64ea6a88f42573",
+        "c9bdcc5e13d88c7f",
+        "56f0f95ac38222d0",
+        "1c97f497858da870",
+        "6eea66582b027d9b",
+        "bd65004a0929fe1f",
+        "e2e53aaa8b127366",
+        "7e66d5a736f57530",
+        "7fd5f968f1d82085",
+        "c6c8884b337fade4",
+        "39a0f8675fd833cb"
+      ],
+      "extraStory": [
+        "6f33e5d63c9622fd",
+        "07c82d5a5d551f64",
+        "5f0223c48bd1509c",
+        "9566a2bc4ffdded0",
+        "2d1e0fac56e664ae"
+      ]
+    },
+    "central-burying-ground": {
+      "narration": [
+        "918fe1d26a85a4ec",
+        "2ad42e39f46f0d18",
+        "e870a77edaa4d2d3",
+        "e27b15b768cccb98",
+        "9f3418aae9129ec1",
+        "f063b71cc5863d2a",
+        "79e1699399aead99",
+        "61665801ee607f73",
+        "b0ba08565772984a",
+        "13f9461deeb762d3",
+        "03a83944b5ab1ad2",
+        "1ea0b983de604151",
+        "c5b1374b62c57a80"
+      ],
+      "extraStory": [
+        "05ce9bbd5a429520",
+        "cc0ba9acb1444f49",
+        "cd29af5772033f49",
+        "c76c67b27383ba00",
+        "a35b25af627f6f2d",
+        "415945cf6945677f"
+      ]
+    },
+    "great-elm-site": {
+      "narration": [
+        "40a69b966385a8fc",
+        "dc38f5ea21cf38d7",
+        "c0b9d5ed7952bce8",
+        "41506c23de808304",
+        "537ac61b80fc03c4",
+        "fc63e5cd5931d38b",
+        "172a34fd15bc0cac",
+        "b34b231d15a820c7",
+        "88dad84135b6fc65",
+        "008212084646dab5",
+        "bd1ece202d2ac1a6",
+        "d550be1c681f3665",
+        "c65eb62befb5cae5",
+        "18a566c2ea386bc9"
+      ],
+      "extraStory": [
+        "9eccbdef982cdb90",
+        "0c7748da3c6d7cda",
+        "b6e6320d9631c6d9",
+        "1b1970daa0d3b034",
+        "6e0089caa293d3bf",
+        "59827af26881c4d6"
+      ]
+    },
+    "park-street-church": {
+      "narration": [
+        "84def7c7872ef9ea",
+        "a59d8fbf538921e5",
+        "27594d2c4b5d03b7",
+        "ff7bb69999f253dd",
+        "9eefa7668d2135e6",
+        "f115c9a2ce9ba02b",
+        "544c4b65e54a6b53",
+        "36dfb0d81268385f",
+        "bde9e76ef63cb1f6",
+        "5497f447dc0378c2",
+        "3208b62ab08d3ba4",
+        "426d925ebf849028"
+      ],
+      "extraStory": [
+        "3f991ad2f870809c",
+        "e09f045b1483cd71",
+        "725b7a5acf6834f6",
+        "d351b58b19d06834",
+        "75c0f4a1b3170c48"
+      ]
+    },
+    "granary-burying-ground": {
+      "narration": [
+        "0e23910e50aa1ca7",
+        "c508de085856e8ab",
+        "5a2ecb9e7095cefb",
+        "5b13405def22906b",
+        "572a6fd6ef38d99c",
+        "418894b23e4fab3a",
+        "2fb839fe78acb8b5",
+        "ecabdfc1ea61bf6f",
+        "e1e5852d64b8757a",
+        "afde952abc69d3f4",
+        "2a6f1f355327202a",
+        "47111ad3af0ec0f0",
+        "a761f3f707d0fa1a",
+        "d72898ff3e6439cf"
+      ],
+      "extraStory": [
+        "654bda219983342f",
+        "92d000237523480b",
+        "6938bc5e698063d3",
+        "fa66731877d90bdc",
+        "67ccebd642c483a5"
+      ]
+    },
+    "kings-chapel": {
+      "narration": [
+        "0948979050599bff",
+        "4628486067e71ea0",
+        "88f43e3ad7e2970c",
+        "60de57ac590ef207",
+        "67413532b9c71848",
+        "0309db226040f943",
+        "e0a10edb5572aebb",
+        "d1ec25e934781c2b",
+        "f6a1c17128bf9bc1",
+        "3aba77f04ecdacaf",
+        "76228b6165817d13",
+        "dcc1341ee662c3bd",
+        "27b39b557d5d8da0",
+        "d8e3543e53606fa6"
+      ],
+      "extraStory": [
+        "b32921b6366125bd",
+        "a2e1c3fcd60abc64",
+        "7b8dce3006b814f8",
+        "379e7a92940f0f73",
+        "217bf391e26d3f06",
+        "5bc7529e1ee188f5"
+      ]
+    },
+    "boston-athenaeum": {
+      "narration": [
+        "2048aa782d9b4c44",
+        "1e6bf366df21da51",
+        "72ff4001ca6f4290",
+        "381fedf856d392e9",
+        "90744f99137936fd",
+        "685cbb76b244c2da",
+        "35fea82d012546c9",
+        "21a164b6b6417e5d",
+        "79e90ab37766aefe",
+        "401ca05401170373",
+        "32b536dd16cb6bf0",
+        "558cf955ea165731"
+      ],
+      "extraStory": [
+        "48b2dc3adc203c30",
+        "580790659bd95571",
+        "3dcb5d004ae9b198",
+        "14e170f3c7b8a6a2",
+        "5cdab0caa200ab3e"
+      ]
+    },
+    "omni-parker-house": {
+      "narration": [
+        "52a85d6013d7c484",
+        "4562cc31b95f9f3a",
+        "b69205ef5de78a67",
+        "44512a9333cdef4d",
+        "7f3e92e711be934f",
+        "fd508f329f605dee",
+        "7d1609d54b4ae0ac",
+        "f1e3fd26c5d3eeda",
+        "f7d3269e228fb3fd",
+        "317799583e3bc96d",
+        "c3d1781a6c7bc10d",
+        "e1ca6469a91eabe7",
+        "3a7523c64601f200",
+        "4dd5cc4861ebb95b",
+        "8819f2270fd8c3da"
+      ],
+      "extraStory": [
+        "d3d995b8fd09ae3b",
+        "0bd56630374c77e0",
+        "7f64f00926bdefe4",
+        "62f461a9f415252c",
+        "c07a6c45726014c0"
+      ]
+    },
+    "old-corner-bookstore": {
+      "narration": [
+        "e056e72ccdfad634",
+        "a4e12eca914133b1",
+        "48be3451546279b9",
+        "368e26627bef34cc",
+        "1a217bf004b1aea2",
+        "37e4207c8450dbea",
+        "9854df6bad8f3299",
+        "579e68a48825f81b",
+        "d86e702a31b67102",
+        "d9701dfd7452cf19",
+        "d8b47d58fe00aed4",
+        "6f55434236df22a4"
+      ],
+      "extraStory": [
+        "c36ac6ba3a617762",
+        "e2afde01e499a9a0",
+        "3a03953449244220",
+        "eae7da09dcf8804d",
+        "60f3d6d212092308"
+      ]
+    },
+    "old-state-house": {
+      "narration": [
+        "fd60d7a4bc4abb3e",
+        "15d3d965610b1bdd",
+        "7e1aba9708ac4830",
+        "4a654d73f81125c0",
+        "d9235706683911c4",
+        "a85234cc1c655953",
+        "4422601c664af406",
+        "21dc026892cf0898",
+        "dffeb8e11396ed0a",
+        "934ac9190b49c042",
+        "f3eb3096831248ff",
+        "508e0eb48c7afda3",
+        "e14ef70b8a0ca21c"
+      ],
+      "extraStory": [
+        "41f8223c8fdcec4f",
+        "aa1cb8607d2ada60",
+        "bc97f8016bff4774",
+        "8f72e820585df230",
+        "ebdba3a8e63aa968"
+      ]
+    },
+    "faneuil-hall": {
+      "narration": [
+        "7f6fb655ed77d1c8",
+        "7eab0adb12176706",
+        "e70a0cc62b693bac",
+        "d5fddd49d3e3ff48",
+        "a97119371f0abda5",
+        "1622243b43a24126",
+        "77b7ce67beb5275e",
+        "6ce1e4bf8694e1f6",
+        "ee95764bb4136295",
+        "18c484df4b6d6710",
+        "40420fbe6d78ecac",
+        "7ef326d1774ca74c",
+        "29f100023f6181f4",
+        "9b8ac26db8361d1c",
+        "c404a163ef8c2497"
+      ],
+      "extraStory": [
+        "0cecf5bb31b91472",
+        "73f15b83be5efef6",
+        "fdcc18f86b8d3853",
+        "5387279df3ba2019",
+        "9b7ed62f506ed76e",
+        "a0da8a291629d3cb"
+      ]
+    }
+  }
+}
