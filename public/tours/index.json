@@ -170,6 +170,27 @@
           "caption": "Healy Hall (Georgetown University)"
         }
       }
+    },
+    {
+      "id": "boston",
+      "name": "Boston Common and the Freedom Trail",
+      "defaultTour": "boston-common-freedom-trail",
+      "description": "A self-guided walking tour of Boston's oldest burying grounds, the Common and the Freedom Trail, with its ghost legends clearly labelled.",
+      "card": {
+        "hook": "Hawthorne's library ghost, the Great Elm's gallows lore and the Parker House legends.",
+        "stops": 11,
+        "distanceKm": 2.3,
+        "distanceMi": 1.4,
+        "minutes": 50,
+        "image": {
+          "src": "card.jpg",
+          "alt": "Rows of old slate headstones in King's Chapel Burying Ground beside the dark stone chapel, under autumn trees",
+          "credit": "Seasider53",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:King%27s_Chapel_Burying_Ground_2022.jpg",
+          "caption": "King's Chapel Burying Ground"
+        }
+      }
     }
   ],
   "offline": ["savannah-ga", "gettysburg-borough"]
