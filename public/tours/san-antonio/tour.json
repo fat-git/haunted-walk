@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "id": "san-antonio-alamo-and-old-town",
+  "city": "san-antonio",
+  "name": "San Antonio: The Alamo and the Old Town",
+  "description": "A self-guided walk through the documented history of downtown San Antonio, from the Spanish presidio to the Alamo and La Villita, with the ghost stories clearly labelled as legends.",
+  "stops": [
+    {
+      "id": "spanish-governors-palace",
+      "name": "Spanish Governor's Palace",
+      "lat": 29.4248802,
+      "lon": -98.4959831,
+      "address": "105 Plaza de Armas, San Antonio, TX 78205",
+      "viewpoint": {
+        "lat": 29.4246145,
+        "lon": -98.4956593,
+        "access": "public-sidewalk",
+        "description": "Public walkway on Military Plaza (Plaza de Armas), at the south-east corner of the palace's front."
+      },
+      "geofenceRadiusM": 60,
+      "legendLabel": "Local legend",
+      "narration": "Facing Military Plaza, also called the Plaza de Armas, is the low stone building the city calls the Spanish Governor's Palace. It is the last visible remnant of the Presidio San Antonio de Béjar, the Spanish fort established here on May 5, 1718. It was a small post: a survey in 1726 counted only 45 soldiers. The name is generous. In the 1730s the presidio captain, José de Urrutia, built living and office space on the presidio grounds, and this was the home and office of the local presidio captains. According to the National Park Service, only one acting governor ever lived here, and that was enough for an early twentieth-century preservationist to give it its grand name. The city's own history admits that, though substantial, it was hardly a palace. Look for the keystone above the front entrance. It carries the coat of arms of King Ferdinand the Sixth and the date 1749. Through the 1920s the building housed a pawn shop, a wholesale produce store, school classrooms, saloons, a tire shop and a clothing store. The City of San Antonio bought it in the late 1920s and finished restoring it in 1930, under local architect Harvey P. Smith. Architectural historians now believe the restored building is bigger than it was in the Spanish colonial era. It became a National Historic Landmark in 1970. Now the local legend. In 2019 KSAT reported on a night visit by paranormal investigators, who believed the ghost of a small girl was communicating with them. Those are stories, not history.",
+      "sources": [
+        "https://www.spanishgovernorspalace.org/History-Culture",
+        "https://www.nps.gov/places/spanish-governor-s-palace.htm",
+        "https://en.wikipedia.org/wiki/Spanish_Governor%27s_Palace",
+        "https://www.ksat.com/holidays/2019/10/25/investigation-reveals-spirits-may-haunt-spanish-governors-palace"
+      ],
+      "funFacts": [
+        {
+          "text": "The National Park Service says historians believe the restored building is bigger than it was in the Spanish colonial era.",
+          "kind": "fact",
+          "sourceUrl": "https://www.nps.gov/places/spanish-governor-s-palace.htm"
+        },
+        {
+          "text": "Before the city bought it, the building housed a pawn shop, saloons, a tire shop and a clothing store, among others.",
+          "kind": "fact",
+          "sourceUrl": "https://www.spanishgovernorspalace.org/History-Culture"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What date is carved on the keystone above the palace's front entrance?",
+          "options": ["1718", "1749", "1836"],
+          "answerIndex": 1,
+          "explanation": "The keystone carries the arms of Ferdinand VI and the date 1749 (Wikipedia). 1718 is when the presidio was founded."
+        }
+      ]
+    },
+    {
+      "id": "san-fernando-cathedral",
+      "name": "San Fernando Cathedral",
+      "lat": 29.4245449,
+      "lon": -98.4942023,
+      "address": "114 Main Plaza, San Antonio, TX 78205",
+      "viewpoint": {
+        "lat": 29.424546,
+        "lon": -98.493823,
+        "access": "public-sidewalk",
+        "description": "Public pedestrian walkway on Main Plaza, in front of the cathedral's east front."
+      },
+      "geofenceRadiusM": 55,
+      "legendLabel": "Local legend",
+      "narration": "Across Main Plaza is San Fernando Cathedral. Its oldest part is at the far end, behind the front you see: the apse and low dome are what remain of the parish church built by settlers from the Canary Islands. In 1731 the Spanish Crown sent 55 settlers from the Canary Islands to San Antonio, and the cornerstone of their church was laid on May 11, 1738. It was named for Ferdinand the Third of Castile. The church was close to the town's wars. In 1831 James Bowie married Ursula de Veramendi here. During the Battle of Béxar in late 1835, Mexican forces stationed artillery at the church, and in 1836 General Antonio López de Santa Anna hoisted a flag of no quarter from its tower. In 1868, under architect François Giraud, part of the nave and the bell tower were taken down and the church was rebuilt. In August 1874 Pope Pius the Ninth created the Diocese of San Antonio and made San Fernando its cathedral, and in 1987 Pope John Paul the Second visited. Its dome is treated as the city's cultural and geographical centre. Just inside the entrance is a marble sarcophagus said to hold the remains of Alamo defenders. Workers found human remains in 1936 while digging for a new altar, and the archbishop of the day declared them Alamo heroes, but historians and archaeologists have questioned that claim ever since. Then the local legend. Visitors have reported shadowy figures and orbs in their photographs here, and a ghost tour company tells of a man who photographed the sarcophagus and found an apparition in the picture. Treat both as stories.",
+      "sources": [
+        "https://sah-archipedia.org/buildings/TX-01-SA46",
+        "https://en.wikipedia.org/wiki/Cathedral_of_San_Fernando_(San_Antonio)",
+        "https://sonsofdewittcolony.org/adp/archives/newsarch/alamoash.html",
+        "https://www.historynet.com/skeletons-in-buckskin-at-the-alamo.htm",
+        "https://sanantonio.culturemap.com/news/city-life/san-fernando-cathedral-most-haunted"
+      ],
+      "funFacts": [
+        {
+          "text": "James Bowie, later a commander at the Alamo, married Ursula de Veramendi in this church in 1831.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Cathedral_of_San_Fernando_(San_Antonio)"
+        },
+        {
+          "text": "The apse and low dome are remnants of the original parish church built by Canary Islanders.",
+          "kind": "fact",
+          "sourceUrl": "https://sah-archipedia.org/buildings/TX-01-SA46"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Where did Santa Anna raise his flag of no quarter in 1836?",
+          "options": [
+            "The Alamo church",
+            "San Fernando's church tower",
+            "The Spanish Governor's Palace"
+          ],
+          "answerIndex": 1,
+          "explanation": "Santa Anna hoisted a flag of 'no quarter' from the church tower (Wikipedia)."
+        }
+      ]
+    },
+    {
+      "id": "gunter-hotel",
+      "name": "Gunter Hotel",
+      "lat": 29.4268432,
+      "lon": -98.4910214,
+      "address": "205 E Houston St, San Antonio, TX 78205",
+      "viewpoint": {
+        "lat": 29.426525,
+        "lon": -98.49118,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the north side of East Houston Street, at the hotel's south-west corner by North St. Mary's Street."
+      },
+      "geofenceRadiusM": 55,
+      "legendLabel": "Local legend",
+      "narration": "This corner belongs to the Gunter Hotel. It opened on November 20, 1909, eight storeys tall with 350 guest rooms, and it is named for Jot Gunter, who died just three weeks before the company hired the architects. Built of steel, concrete and tile, it stood out against the timber, brick and limestone buildings of the city at the time. The site had a past before the hotel. In 1855 brothers John and William Vance put up a two-storey building here and leased it to the U.S. Army, and future Confederate generals Robert E. Lee and Albert Sidney Johnston were stationed here before the Civil War. In 1922 the United States Army Automobile Association, now USAA, was founded here. The Baker Hotel Company bought the Gunter in 1924 and in 1926 added three storeys and 200 rooms, with a Japanese-inspired rooftop garden. The hotel is best known for music. In 1936 the blues singer Robert Johnson recorded songs at the Gunter, among them Sweet Home Chicago. Now the local legend, which the hotel's own website leaves out. Legends of America tells it this way: on February 2, 1965, a blonde man in his late twenties checked into room 636; a maid later found him beside a blood-soaked bed, and he fled with a bundle. Police thoroughly searched, but the woman's body was never found, and the suspect, later identified as Walter Emerick, took his own life. We could not confirm those details in a newspaper record, so treat them as a story. Since the 1960s, a 2025 CultureMap report says, guests and staff have described cold spots, flickering lights and faint whispers, and a woman in white drifting through the halls.",
+      "sources": [
+        "https://theclio.com/entry/165251",
+        "https://www.historichotels.org/us/hotels-resorts/the-gunter-hotel-san-antonio-riverwalk-tribute-portfolio-hotel/history",
+        "https://atlas.thc.texas.gov/Details/2006001233",
+        "https://www.legendsofamerica.com/tx-gunterhotel/",
+        "https://sanantonio.culturemap.com/news/travel/gunter-hotel-most-haunted-us"
+      ],
+      "funFacts": [
+        {
+          "text": "Robert E. Lee and Albert Sidney Johnston were stationed on this site before the Civil War, when the Army leased an earlier building here.",
+          "kind": "fact",
+          "sourceUrl": "https://theclio.com/entry/165251"
+        },
+        {
+          "text": "USAA, the insurance company, was founded at the Gunter in 1922 as the United States Army Automobile Association.",
+          "kind": "fact",
+          "sourceUrl": "https://theclio.com/entry/165251"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which blues musician recorded songs at the Gunter in 1936?",
+          "options": ["Robert Johnson", "Lead Belly", "Muddy Waters"],
+          "answerIndex": 0,
+          "explanation": "Clio says Robert Johnson recorded many songs here, including 'Sweet Home Chicago', in 1936."
+        }
+      ]
+    },
+    {
+      "id": "majestic-theatre",
+      "name": "Majestic Theatre",
+      "lat": 29.4263538,
+      "lon": -98.4906197,
+      "address": "224 E Houston St, San Antonio, TX 78205",
+      "viewpoint": {
+        "lat": 29.426426,
+        "lon": -98.49062,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the south side of East Houston Street, in front of the Majestic."
+      },
+      "geofenceRadiusM": 30,
+      "narration": "On the south side of Houston Street is the Majestic Theatre. It opened in June 1929, built at a cost of three million dollars for Karl Hoblitzelle, owner of the Interstate theatre chain, and designed by John Eberson. Eberson was famous for atmospheric theatres, and the state historical marker calls the Majestic an outstanding example of the few that remain. The idea was to make you feel you were outdoors. Inside, the side walls are built to look like a village around a plaza open to the sky, and the ceiling is painted deep blue and fitted with electric lights that appear as stars when the house lights dim. Wikipedia says the bulbs were placed after consulting experts at the National Geographic Society. It was the first atmospheric theatre in San Antonio, and, KSAT reports, the first theatre in Texas to be completely air-conditioned. In its day it was second in size in the nation only to the Fox Theatre in Atlanta, and Jimmie Rodgers, the Father of Country Music, took 18 curtain calls at the opening. Inside are giant peacocks made by a taxidermist and more than two dozen birds perched on the balconies. The story goes that when Eberson finished the theatre he gave the manager a bag of bird seed for good luck. The theatre was renovated in 1989 for live performance, and in 1997 Miss Saigon became the first Broadway show presented here. Texas made it a Recorded Texas Historic Landmark in 1991.",
+      "sources": [
+        "https://atlas.thc.texas.gov/Details/5029005972",
+        "https://sah-archipedia.org/buildings/TX-01-SA25",
+        "https://www.ksat.com/news/news-at-9/throwback/throwback-thursday-majestic-history-birds-that-call-historic-theatre-home",
+        "https://en.wikipedia.org/wiki/Majestic_Theatre_(San_Antonio)"
+      ],
+      "funFacts": [
+        {
+          "text": "The ceiling lights that look like stars were positioned after consulting experts at the National Geographic Society, according to Wikipedia.",
+          "kind": "fact",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Majestic_Theatre_(San_Antonio)"
+        },
+        {
+          "text": "More than two dozen birds, and giant peacocks made by a taxidermist, decorate the auditorium.",
+          "kind": "fact",
+          "sourceUrl": "https://www.ksat.com/news/news-at-9/throwback/throwback-thursday-majestic-history-birds-that-call-historic-theatre-home"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What Texas first does KSAT credit to the Majestic?",
+          "options": [
+            "First movie palace with a balcony",
+            "First theatre in the state to be completely air-conditioned",
+            "First theatre with sound films"
+          ],
+          "answerIndex": 1,
+          "explanation": "KSAT reports it was the first theater in the state to be completely air-conditioned."
+        }
+      ]
+    },
+    {
+      "id": "buckhorn-saloon",
+      "name": "Buckhorn Saloon & Museum",
+      "lat": 29.4263278,
+      "lon": -98.488853,
+      "address": "318 E Houston St, San Antonio, TX 78205",
+      "viewpoint": {
+        "lat": 29.426447,
+        "lon": -98.488932,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the south side of East Houston Street, in front of the Buckhorn near the corner of North Presa Street."
+      },
+      "geofenceRadiusM": 35,
+      "legendLabel": "Local legend",
+      "narration": "The Buckhorn Saloon and Museum has been on this corner only since the late 1990s, but the business is much older. The museum says Albert Friedrich, a seventeen-year-old bartender and bellhop at the Southern Hotel on Main Plaza, opened his own saloon across the street in 1881. Another history, on Clio, dates the first Buckhorn to 1896. Friedrich had a bright idea: he accepted horns and antlers in exchange for a free beer or whiskey. His wife Emilie did the same with jars of rattlesnake rattles. The collection grew and grew. Its prize is a 78-point buck that Friedrich bought for one hundred dollars. The business moved several times. By 1896 it stood at the corner of Soledad and West Houston streets, and in 1922 Friedrich moved it to 400 West Houston Street as a curio store. In 1956 the saloon and its Hall of Horns were restored at the Lone Star Brewery, and after the Stroh's Brewing Company decided in 1996 to part with the collection, it came here to East Houston Street. The back bar, hand-crafted of marble and cherry wood, came with it. Wikipedia lists among the exhibits the first gorilla ever put on public display in the United States, which the comedian Carol Burnett, a San Antonio native, said frightened her as a child. And the local legend, as the museum tells it: that Teddy Roosevelt recruited Rough Riders at the Buckhorn, and that Pancho Villa is rumoured to have planned the Mexican Revolution here. The Menger Hotel, two stops ahead, tells the Roosevelt story about its own bar. Take both as tradition.",
+      "sources": [
+        "https://www.buckhornmuseum.com/cafe-saloon",
+        "https://www.theclio.com/entry/24942",
+        "https://en.wikipedia.org/wiki/Buckhorn_Saloon_%26_Museum_(San_Antonio)",
+        "https://atlas.thc.texas.gov/Details/4200001140"
+      ],
+      "funFacts": [
+        {
+          "text": "Albert Friedrich traded a free beer or whiskey for horns and antlers, which is how the collection began.",
+          "kind": "fact",
+          "sourceUrl": "https://www.buckhornmuseum.com/cafe-saloon"
+        },
+        {
+          "text": "The collection's prize is a 78-point buck that Friedrich bought for $100.",
+          "kind": "fact",
+          "sourceUrl": "https://www.theclio.com/entry/24942"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What did Emilie Friedrich accept in exchange for a drink?",
+          "options": ["Old coins", "Jars of rattlesnake rattles", "Arrowheads"],
+          "answerIndex": 1,
+          "explanation": "The museum says she began to accept jars of rattlesnake rattles in exchange for a drink."
+        }
+      ]
+    },
+    {
+      "id": "emily-morgan-hotel",
+      "name": "Emily Morgan Hotel",
+      "lat": 29.4266052,
+      "lon": -98.4858043,
+      "address": "705 E Houston St, San Antonio, TX 78205",
+      "viewpoint": {
+        "lat": 29.42663,
+        "lon": -98.485976,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the east side of Avenue E, at the hotel's pointed west corner."
+      },
+      "geofenceRadiusM": 35,
+      "legendLabel": "Local legend",
+      "narration": "The tall, narrow building on this sharp corner was designed by architect Ralph Cameron as the Medical Arts Building. Sources differ on the year: the hotel says 1924, and the architectural historians at SAH Archipedia say 1926. Its church-like spire marks the acute corner of the building, and, according to SAH Archipedia, the northeast corner of the original Alamo courtyard. Until the Milam Building passed it in 1928, it was the tallest building in San Antonio. Inside were doctors' offices and a 50-bed hospital with five operating rooms, and KSAT reports that it also had a morgue and a crematorium. Look up at the gargoyles. Each portrays a medical ailment: some hold their teeth as if they have a toothache, others clutch their stomachs. The building became a hotel in 1984, named for Emily Morgan, the woman at the centre of the Yellow Rose of Texas tale. As the tale goes, she distracted Santa Anna in his tent long enough for Sam Houston's troops to defeat his army. The Texas State Library says the story has no basis in historical fact. The woman behind it is recorded as Emily D. West. Now the local legend, which the hotel tells itself. Guests have heard what sound like hospital carts outside their doors, and the fourteenth floor has a smell of antiseptic. A sales manager once came back to her room to find the bathtub filled with blue water. The general manager told Texas Public Radio of guests who open their doors to see a nurse pushing a rickety gurney down the hall. Is it haunted? The hotel's own answer: probably not.",
+      "sources": [
+        "https://sah-archipedia.org/node/48506",
+        "https://emilymorganhotel.com/building-history",
+        "https://www.emilymorganhotel.com/about/building-history/emily-morgan-haunted-hotel-history",
+        "https://en.wikipedia.org/wiki/Emily_Morgan_Hotel_(San_Antonio)",
+        "https://www.ksat.com/news/local/2024/08/21/the-sometimes-haunted-stories-behind-local-historic-hotels-ksat-explains",
+        "https://www.tsl.texas.gov/exhibits/texas175/emilywest.html",
+        "https://www.tpr.org/arts-culture/2021-10-29/ghostly-nurses-outside-your-door-tubs-fill-themselves-with-blue-water-gargoyles-in-agony-welcome-your-room-is-ready"
+      ],
+      "funFacts": [
+        {
+          "text": "There is no room 1408. On the 14th floor the room numbers stop at 1407, by design, according to the hotel.",
+          "kind": "fact",
+          "sourceUrl": "https://www.emilymorganhotel.com/about/building-history/emily-morgan-haunted-hotel-history"
+        },
+        {
+          "text": "The building's spire marks the northeast corner of the original Alamo courtyard, according to SAH Archipedia.",
+          "kind": "fact",
+          "sourceUrl": "https://sah-archipedia.org/node/48506"
+        },
+        {
+          "text": "Hotel staff tell of guests who see a nurse pushing a rickety gurney down the hall. It is a story, not a record.",
+          "kind": "legend",
+          "sourceUrl": "https://www.tpr.org/arts-culture/2021-10-29/ghostly-nurses-outside-your-door-tubs-fill-themselves-with-blue-water-gargoyles-in-agony-welcome-your-room-is-ready"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What does each gargoyle on the old Medical Arts Building portray?",
+          "options": ["A saint", "A medical ailment", "A Texas hero"],
+          "answerIndex": 1,
+          "explanation": "The hotel says each gargoyle portrays a medical ailment."
+        }
+      ]
+    },
+    {
+      "id": "the-alamo",
+      "name": "The Alamo",
+      "lat": 29.425722,
+      "lon": -98.4861057,
+      "address": "300 Alamo Plaza, San Antonio, TX 78205",
+      "viewpoint": {
+        "lat": 29.425708,
+        "lon": -98.486289,
+        "access": "public-sidewalk",
+        "description": "Public walkway on Alamo Plaza, in front of the west face of the Alamo church."
+      },
+      "geofenceRadiusM": 35,
+      "legendLabel": "Legend",
+      "narration": "In front of you is the church of Mission San Antonio de Valero, the Alamo. The mission was established on May 1, 1718, and moved to this site in 1724. Building it was slow: in 1756 the almost finished arches of the vaulted roof and parts of the walls collapsed. The mission was secularized in 1793. Santa Anna's army began to arrive in San Antonio de Béxar on February 23, 1836. William B. Travis answered with a shot from the 18-pounder cannon and sent out a letter addressed to the People of Texas and All Americans in the World. On March 1, 32 men from the town of Gonzales arrived to help. At dawn on March 6, the thirteenth day of the siege, the final battle began. Fighting lasted about 90 minutes, and by daybreak all the defenders had died, among them a former congressman from Tennessee, David Crockett. They came from many countries, and some were native-born Mexicans. Only two original buildings survive: this church and the Long Barrack to your left. The U.S. Army later used both as a quartermaster depot, and the rounded top of the church front dates from the Army's repairs. Texas bought the church in 1883, and Clara Driscoll helped Adina De Zavala buy the Long Barrack. Since 2011 the Texas General Land Office has been in charge, and in 2015 the Alamo and the four other San Antonio missions became a UNESCO World Heritage site. Now the legend, as Legends of America retells it. When Mexican troops came with torches to destroy the church after the battle, six spirits appeared before its doors, waving blazing sabres and crying, do not touch the Alamo. It is a story told about this place, not a record.",
+      "sources": [
+        "https://www.thealamo.org/remember/mission-valero",
+        "https://www.thealamo.org/remember/battle-and-revolution",
+        "https://www.thealamo.org/remember/commerce-and-preservation",
+        "https://thealamo.org/remember/commerce-and-preservation/alamo-plaza",
+        "https://www.thealamo.org/visit/whats-at-the-alamo/alamo-church",
+        "https://www.thealamo.org/visit",
+        "https://www.legendsofamerica.com/tx-alamoghosts/"
+      ],
+      "funFacts": [
+        {
+          "text": "Some of the Alamo's defenders were native-born Mexicans, according to the Alamo.",
+          "kind": "fact",
+          "sourceUrl": "https://www.thealamo.org/remember/battle-and-revolution"
+        },
+        {
+          "text": "Only two original Alamo buildings remain: the church and the Long Barrack.",
+          "kind": "fact",
+          "sourceUrl": "https://www.thealamo.org/remember/commerce-and-preservation"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "How did Travis answer Santa Anna's army when it arrived?",
+          "options": [
+            "He raised a white flag",
+            "With a shot from the 18-pounder cannon",
+            "He rode out to negotiate"
+          ],
+          "answerIndex": 1,
+          "explanation": "The Alamo says Travis answered with a cannon shot from the 18-pounder."
+        },
+        {
+          "question": "How long did the Battle of San Jacinto, which followed, last?",
+          "options": ["18 minutes", "Three hours", "Two days"],
+          "answerIndex": 0,
+          "explanation": "The Alamo's history says the battle lasted only 18 minutes."
+        }
+      ]
+    },
+    {
+      "id": "menger-hotel",
+      "name": "Menger Hotel",
+      "lat": 29.42472,
+      "lon": -98.48639,
+      "address": "204 Alamo Plaza, San Antonio, TX 78205",
+      "viewpoint": {
+        "lat": 29.424698,
+        "lon": -98.486591,
+        "access": "public-sidewalk",
+        "description": "Public paved walkway on Alamo Plaza, in front of the hotel's west front."
+      },
+      "geofenceRadiusM": 35,
+      "legendLabel": "Legend",
+      "narration": "Beside the Alamo is the Menger Hotel, opened on February 1, 1859, with a gala open house. William Menger, a cooper from Germany, had started the Texas brewing industry in 1854 with his Western Brewery next door. In 1851 he had married Mary, a widow who ran a boarding house. When William died in March 1871, Mary became sole owner of the brewery and the hotel. She bought seafood from Galveston, ice from Boston and furniture from Europe, and the state historical marker says the hotel served venison, quail and a soup made of San Antonio River turtles. Mary Menger also helped establish St. Joseph Catholic Church, the next stop. In 1881 the hotel was sold to Major J. H. Kampmann. The hotel says a cherry-wood bar modelled on the House of Lords taproom in London came with his additions; its bar page dates the bar to 1887. Sitting at one of its round tables, Theodore Roosevelt recruited men for the First U.S. Volunteer Cavalry, the Rough Riders. In 1949 the bar was moved to the Crockett Street side. Guests over the years included Sam Houston, Generals Lee and Grant, Babe Ruth and Mae West. Now the legends, as Historic Hotels of America tells them. Sallie White, a chambermaid killed by her jealous husband, whose funeral the hotel paid for, is said to be seen in the halls of the old section. Captain Richard King, founder of the King Ranch, died in his suite in 1885 and is said to stay on. And rumour puts Roosevelt himself in the bar, still ordering a drink.",
+      "sources": [
+        "https://www.uiw.edu/sanantonio/ManyMengerJan09.html",
+        "https://atlas.thc.texas.gov/Details/5029003334",
+        "https://www.mengerhotel.com/about-us/",
+        "https://www.mengerhotel.com/san-antonio-restaurants/menger-bar/",
+        "https://savingplaces.org/stories/the-menger-hotel-bar-in-san-antonio-texas",
+        "https://www.historichotels.org/hotels-resorts/the-menger-hotel",
+        "https://www.historichotels.org/us/press/press-releases/2023-top-25-most-haunted-hotels"
+      ],
+      "funFacts": [
+        {
+          "text": "The state historical marker says the early hotel served soup made of San Antonio River turtles.",
+          "kind": "fact",
+          "sourceUrl": "https://atlas.thc.texas.gov/Details/5029003334"
+        },
+        {
+          "text": "Mary Menger bought seafood from Galveston, ice from Boston and furniture from Europe.",
+          "kind": "fact",
+          "sourceUrl": "https://www.uiw.edu/sanantonio/ManyMengerJan09.html"
+        },
+        {
+          "text": "Guests and staff report seeing chambermaid Sallie White in the halls of the old section. It is a story, not a record.",
+          "kind": "legend",
+          "sourceUrl": "https://www.historichotels.org/us/press/press-releases/2023-top-25-most-haunted-hotels"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Who recruited Rough Riders at a round table in the Menger Bar?",
+          "options": ["Sam Houston", "Theodore Roosevelt", "Robert E. Lee"],
+          "answerIndex": 1,
+          "explanation": "Saving Places says Roosevelt recruited the First U.S. Volunteer Cavalry, the Rough Riders, at one of the bar's round tables."
+        }
+      ]
+    },
+    {
+      "id": "st-joseph-church",
+      "name": "St. Joseph Catholic Church",
+      "lat": 29.4237208,
+      "lon": -98.4864071,
+      "address": "623 E Commerce St, San Antonio, TX 78205",
+      "viewpoint": {
+        "lat": 29.423335,
+        "lon": -98.486409,
+        "access": "public-sidewalk",
+        "description": "Public sidewalk on the south side of East Commerce Street, across from the church tower."
+      },
+      "geofenceRadiusM": 60,
+      "narration": "St. Joseph Catholic Church was built for San Antonio's large German Catholic congregation, after they failed to acquire the Alamo church, which the U.S. Army was then using as a warehouse. It was the fourth Catholic parish in the city. The cornerstone was laid in 1868. Wikipedia gives 1871 for its completion; the architectural historians at SAH Archipedia date it to 1876, designed by Theodore Giraud, with a spire added in 1898 by James Wahrenberger. Its stained glass windows came from the Emil Frei Art Glass Factory in Munich and were installed in 1902. Friar Henry Pfefferkorn, founder of the Liederkranz, a men's singing choir, painted the murals on the side altars, and the San Antonio Liederkranz still sings here once a month. Then there is the story San Antonio loves to tell. The Joske's department store opened its new store nearby in September 1888 and kept growing, until it was the largest department store west of the Mississippi, the biggest store in the biggest state. In the mid-1940s Joske's wanted to expand again, onto the church's land. The parishioners unanimously refused to move, so Joske's built around three sides of the church instead. Locals nicknamed it St. Joske's. Joske's closed in 1987; the church is still here, and it is a Recorded Texas Historic Landmark. One more link to the walk: the Alamo's mission, Mission Valero, stood near this spot for a time after it moved from its first site on San Pedro Creek.",
+      "sources": [
+        "https://sah-archipedia.org/buildings/TX-01-SA13",
+        "https://en.wikipedia.org/wiki/St._Joseph_Catholic_Church_(San_Antonio,_Texas)",
+        "https://en.wikipedia.org/wiki/Joske%27s",
+        "https://www.uiw.edu/sanantonio/JoskesBrothersStore.html",
+        "https://atlas.thc.texas.gov/Details/5029005049",
+        "https://www.thealamo.org/remember/mission-valero"
+      ],
+      "funFacts": [
+        {
+          "text": "The German congregation first tried to acquire the Alamo church, which the U.S. Army was using as a warehouse.",
+          "kind": "fact",
+          "sourceUrl": "https://sah-archipedia.org/buildings/TX-01-SA13"
+        },
+        {
+          "text": "Mission Valero, the Alamo's mission, once stood near the site of today's St. Joseph's Church.",
+          "kind": "fact",
+          "sourceUrl": "https://www.thealamo.org/remember/mission-valero"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "What nickname did locals give the church when Joske's built around it?",
+          "options": ["St. Joske's", "The Little Alamo", "The Store Chapel"],
+          "answerIndex": 0,
+          "explanation": "Parishioners refused to sell, Joske's built around three sides, and locals called it 'St. Joske's' (Wikipedia)."
+        }
+      ]
+    },
+    {
+      "id": "la-villita-cos-house",
+      "name": "La Villita and the Cos House",
+      "lat": 29.4219773,
+      "lon": -98.4887751,
+      "address": "503 Villita St, San Antonio, TX 78205",
+      "viewpoint": {
+        "lat": 29.421783,
+        "lon": -98.488613,
+        "access": "public-sidewalk",
+        "description": "Public pedestrian street (Villita Street) in La Villita, just south of the Cos House."
+      },
+      "geofenceRadiusM": 45,
+      "narration": "You are in La Villita, the little village, and this is the end of the walk. It was first the site of a Coahuiltecan Indian village. After a flood in 1819 washed away most of the huts, more substantial adobe houses replaced them. Beside you is the Cos House. General Martín Perfecto de Cos was a brother-in-law of Mexico's president, Antonio López de Santa Anna. Tradition holds that after the five-day Siege of Béxar in December 1835, Cos surrendered here to the Texan commander, General Edward Burleson. The sources differ on the day: the state historical marker says the truce was signed in the Cos House on December 10, and the Texas State Library dates the signed capitulation to December 11. Less than three months later, Santa Anna's army arrived, as you heard at the Alamo. By the 1920s La Villita had fallen into decay. One resident remembered the worst slum you ever saw, with 26 families and piles of wrecked cars. Mayor Maury Maverick became the driving force behind its restoration in 1939 and 1940, under an ordinance the City Council adopted on October 12, 1939. Nearby is the Little Church of La Villita, a Gothic Revival church raised by German Methodists in 1879. A workman remembered as Olaf, a Norwegian sailor, carved its pegs and hinged its lancet windows. The city has owned it since 1945. The Cirilus Gissi House here is the only surviving example of palisado construction in the city. La Villita joined the National Register of Historic Places in 1972. Thank you for walking.",
+      "sources": [
+        "https://www.lavillitasanantonio.com/history",
+        "https://atlas.thc.state.tx.us/Details/5029005135",
+        "https://atlas.thc.texas.gov/Details/5029001072",
+        "https://www.tsl.texas.gov/treasures/republic/bexar/bexar.html",
+        "https://saconservation.org/VirtualExhibits/NIOSA/56556B7F-3D53-41FA-9F3A-729961773240.htm",
+        "https://en.wikipedia.org/wiki/La_Villita",
+        "https://atlas.thc.texas.gov/Details/5029003096",
+        "https://sah-archipedia.org/node/48535"
+      ],
+      "funFacts": [
+        {
+          "text": "General Cos, who surrendered San Antonio in December 1835, was Santa Anna's brother-in-law.",
+          "kind": "fact",
+          "sourceUrl": "https://www.lavillitasanantonio.com/history"
+        },
+        {
+          "text": "The Little Church of La Villita was built by German Methodists in 1879; a Norwegian sailor called Olaf carved its pegs.",
+          "kind": "fact",
+          "sourceUrl": "https://atlas.thc.texas.gov/Details/5029003096"
+        }
+      ],
+      "quizzes": [
+        {
+          "question": "Which mayor drove the 1939 to 1940 restoration of La Villita?",
+          "options": ["Maury Maverick", "Henry Cisneros", "Sam Maverick"],
+          "answerIndex": 0,
+          "explanation": "The San Antonio Conservation Society calls Mayor Maury Maverick the driving force behind the restoration."
+        }
+      ]
+    }
+  ]
+}

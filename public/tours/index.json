@@ -130,6 +130,91 @@
       }
     },
     {
+      "id": "san-antonio",
+      "name": "San Antonio",
+      "defaultTour": "san-antonio-alamo-and-old-town",
+      "description": "A self-guided walk through downtown San Antonio's documented history, from the Spanish presidio to the Alamo, with legends labelled as legends.",
+      "card": {
+        "hook": "The Alamo, Santa Anna's no-quarter flag, a hotel of gargoyles, and which tales are legend.",
+        "stops": 10,
+        "distanceKm": 2.4,
+        "distanceMi": 1.5,
+        "minutes": 50,
+        "image": {
+          "src": "card.jpg",
+          "alt": "The Alamo's carved limestone church facade lit by floodlights against a black night sky",
+          "credit": "Nan Palmero from San Antonio, TX, USA",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Alamo_at_Night,_San_Antonio,_Texas_(2014-12-12_23.00.05_by_Nan_Palmero).jpg",
+          "caption": "The Alamo"
+        }
+      }
+    },
+    {
+      "id": "washington-dc-georgetown",
+      "name": "Georgetown (Washington, DC)",
+      "defaultTour": "washington-dc-georgetown-history-and-legends",
+      "description": "A self-guided walk through Georgetown's documented history, from Healy Hall to Oak Hill Cemetery, with the neighbourhood's ghost stories clearly labelled as legends.",
+      "card": {
+        "hook": "The Exorcist Steps, Halcyon House's restless rooms, and DC's oldest house.",
+        "stops": 11,
+        "distanceKm": 4.4,
+        "distanceMi": 2.7,
+        "minutes": 75,
+        "image": {
+          "src": "card.jpg",
+          "alt": "Healy Hall's Gothic clock spire and slate roofs silhouetted against a pink and orange sunset sky",
+          "credit": "Patrick Morrissey",
+          "license": "CC-BY-SA-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Healy_Hall_at_sunset.jpg",
+          "caption": "Healy Hall (Georgetown University)"
+        }
+      }
+    },
+    {
+      "id": "boston",
+      "name": "Boston Common and the Freedom Trail",
+      "defaultTour": "boston-common-freedom-trail",
+      "description": "A self-guided walking tour of Boston's oldest burying grounds, the Common and the Freedom Trail, with its ghost legends clearly labelled.",
+      "card": {
+        "hook": "Hawthorne's library ghost, the Great Elm's gallows lore and the Parker House legends.",
+        "stops": 11,
+        "distanceKm": 2.3,
+        "distanceMi": 1.4,
+        "minutes": 50,
+        "image": {
+          "src": "card.jpg",
+          "alt": "Rows of old slate headstones in King's Chapel Burying Ground beside the dark stone chapel, under autumn trees",
+          "credit": "Seasider53",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:King%27s_Chapel_Burying_Ground_2022.jpg",
+          "caption": "King's Chapel Burying Ground"
+        }
+      }
+    },
+    {
+      "id": "philadelphia",
+      "name": "Philadelphia Old City",
+      "defaultTour": "philadelphia-old-city-ghosts",
+      "description": "An evening self-guided walk through Philadelphia's Old City and Society Hill: documented history and the ghost legends attached to it, told from public sidewalks.",
+      "card": {
+        "hook": "A Quaker ghost guarding Washington Square, a burning bride, and Franklin's pennies.",
+        "afterDark": true,
+        "stops": 11,
+        "distanceKm": 3.2,
+        "distanceMi": 2,
+        "minutes": 60,
+        "image": {
+          "src": "card.jpg",
+          "alt": "Independence Hall's red-brick front and lit white clock tower at twilight under a deep blue sky",
+          "credit": "Beyond My Ken",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Independence_Hall_at_twilight_from_north.jpg",
+          "caption": "Independence Hall"
+        }
+      }
+    },
+    {
       "id": "st-augustine",
       "name": "Historic St. Augustine",
       "defaultTour": "st-augustine-ghosts",
@@ -151,10 +236,5 @@
       }
     }
   ],
-  "offline": [
-    "savannah-ga",
-    "san-antonio",
-    "washington-dc-georgetown",
-    "gettysburg-borough"
-  ]
+  "offline": ["savannah-ga", "gettysburg-borough"]
 }
