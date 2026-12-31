@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "voice": {
+    "id": "am_michael",
+    "engine": "kokoro",
+    "model": "am_michael",
+    "speed": 0.92,
+    "license": "Apache-2.0 (Kokoro-82M)"
+  },
+  "formats": [
+    "webm",
+    "m4a"
+  ],
+  "stops": {
+    "castillo-de-san-marcos": {
+      "narration": [
+        "166f41b1d7cc78aa",
+        "2ca8d75e534c3f10",
+        "da1b32622ebfaeae",
+        "b99c5433aebe20f1",
+        "a9e3765efbfe8dc0",
+        "5caa1342c9fb7d79",
+        "d5bbfa6828059dfd",
+        "1c97f497858da870",
+        "50a836d869c7d0b3",
+        "d265cc19c5918ba3",
+        "c36501d75a48baf2",
+        "5cd58f2a7a0b0661"
+      ],
+      "extraStory": [
+        "5fb5db5473ec63a1",
+        "06fed574123ac4bd",
+        "11bdbc1a54d5021c",
+        "95596ce62a69907d",
+        "2edf0dc6e6322ae8",
+        "fa7e7e67fb8d85ce"
+      ]
+    },
+    "old-city-gates": {
+      "narration": [
+        "f63cd39449168422",
+        "aeb904576b954539",
+        "4c73db33f5169a9d",
+        "859582173bb4ebdf",
+        "fd2c198a45a65fcd",
+        "2460ec3b57b9b4e6",
+        "ffd6ae0c0a52c5d8",
+        "56f59b209d1b0880",
+        "5ce36024157dfb90",
+        "50aa113c600fe710",
+        "d56f203b074dcfd6"
+      ],
+      "extraStory": [
+        "850097e36c87c38a",
+        "0c5947ffbe9ecd82",
+        "119d4587a1f60d46",
+        "d887102e1003a4df",
+        "27d99eb176a8f09b",
+        "36128379899ec9cf"
+      ]
+    },
+    "huguenot-cemetery": {
+      "narration": [
+        "6595d0b2d2fbc46d",
+        "ecdcdcaa7189401e",
+        "b501929b9af27674",
+        "b61389f43402ec1a",
+        "d88146f61d83a2dd",
+        "5ab3bc66c0291a7f",
+        "9f8a838866c53322",
+        "329cf626cd93115b",
+        "bd6a83144dc38414",
+        "f89aac8b989525f5",
+        "bd27040df8f5722d",
+        "aa44a77d01b09fef",
+        "89d26bb4c05d9628",
+        "d2bd84015e7a7435",
+        "aada278cda8de1bc"
+      ],
+      "extraStory": [
+        "1f8608617bf6b9e9",
+        "c7c66e6394f0f0d8",
+        "ed3adc6fb4dfde72",
+        "c758fba9c6646182",
+        "2f796e568ce3e699"
+      ]
+    },
+    "tolomato-cemetery": {
+      "narration": [
+        "ca862992955537ae",
+        "d27677c9b535826d",
+        "501ab0895b7e4146",
+        "1631ede6fc2855f2",
+        "e796afd0d38b44cf",
+        "5f552a5eb250beea",
+        "5d1098ef715ad076",
+        "7b75c78689e12828",
+        "be1f66d2172c0419",
+        "a1e7b1a6d256ba92",
+        "f368b89bcbbf08d4",
+        "2b2f5e692044ba0f"
+      ],
+      "extraStory": [
+        "8ebdf74fe7ef5b47",
+        "86d05fb164ba6122",
+        "345873f68c53bac8",
+        "759f0cca5b598acb",
+        "698dc1d3ff8f5112"
+      ]
+    },
+    "ponce-de-leon-hotel": {
+      "narration": [
+        "42b5c5eee3025fc4",
+        "3de4678f321a51a6",
+        "7a8d128a8596284b",
+        "2d2452164c725cc7",
+        "35bb9c7b8b18b9b8",
+        "3ebbe068ed5911d5",
+        "940efa4204806c2a",
+        "f0eff1f21c872500",
+        "942c58b8403f2d5b",
+        "a719ab5a80529ebd",
+        "4ea6baaf74b09d34",
+        "196c01c574913841",
+        "6acb903c383f2e01"
+      ],
+      "extraStory": [
+        "d44efee800ee02ad",
+        "3efc1f06dd321a54",
+        "838c2d45d1161165",
+        "aff3e201608a1f7d",
+        "d1e89e640f99a1a9"
+      ]
+    },
+    "government-house": {
+      "narration": [
+        "58913efb617811b1",
+        "11c8f072fa944a6c",
+        "c96c4cee878444c0",
+        "3d92b9cefdde2061",
+        "01b0adcdad89abf7",
+        "0ec1968e4726b936",
+        "832b569dacf1345c",
+        "baab0238ccb2184b",
+        "1b85a2b17c4749a1",
+        "feef5f832bbf4867",
+        "620a8ee66d69853b",
+        "666fcbda10a040a0"
+      ],
+      "extraStory": [
+        "f0ad75c6d0ce75fa",
+        "94551a996e4931c1",
+        "01e06e698f54e131",
+        "b9f63ec622984715",
+        "91bf1e5866b2d202",
+        "dc8367e5188abb0e"
+      ]
+    },
+    "cathedral-basilica": {
+      "narration": [
+        "21c9d1a3a3055508",
+        "044101040f2ffcb3",
+        "cafb9ac1d3477c70",
+        "551b06f420bf09ac",
+        "f67a351f79f01199",
+        "9ddc1b4c12c6eac1",
+        "c9e98797f4476c9b",
+        "7a8087b9d2674f66",
+        "491369a9384b20d6",
+        "a95f23b19b720d13",
+        "dfe8748e90187bb2",
+        "f0bd68011e998e7c",
+        "60de5a156ed5d49b"
+      ],
+      "extraStory": [
+        "5b1de5d57477d18b",
+        "686b6254f174d62d",
+        "3ab34a0ec1cd9ae6",
+        "7ddd602e41b83ffb",
+        "6669e0fcdc07f61a"
+      ]
+    },
+    "plaza-de-la-constitucion": {
+      "narration": [
+        "9804c5154afbefc6",
+        "96034d03af222a9d",
+        "e9d6b53e4afa848c",
+        "dde7c6184822b2a0",
+        "9854c01eab3934d0",
+        "106e80d0ec7a3a16",
+        "b5c05d83af298034",
+        "a0e4851267e32835",
+        "d3a6a6686dd18752",
+        "2338e2e5bc67fcf3",
+        "f4a200cea3f917bf"
+      ],
+      "extraStory": [
+        "ce902683a381b3e9",
+        "59764d36be314258",
+        "b2dbfc3c43bbfa86",
+        "e0676e74a3a6bf55"
+      ]
+    },
+    "spanish-military-hospital": {
+      "narration": [
+        "978e88efb60fc62f",
+        "d977698b63978119",
+        "4b15178e28f89f73",
+        "9cc4c61c1466828b",
+        "1983578d2259fa31",
+        "21d9ccb57193bd6b",
+        "26339c9234b04fd5",
+        "e91c9ad0d3832813",
+        "07469a219f76cb6d",
+        "b799ad737f42f7ef",
+        "5b0fd8950ac61156",
+        "ae0a0d32d6f68df4",
+        "ba1c2bec0abc36bf"
+      ],
+      "extraStory": [
+        "72294c18ca95731e",
+        "6e8a2acbbb668bb0",
+        "8d7355fac1622a46",
+        "a4bd7b55a57ff76b",
+        "8cb30806bc60430c"
+      ]
+    },
+    "st-francis-inn": {
+      "narration": [
+        "13ac5d17852e7885",
+        "e9f7623686129caf",
+        "4627626fd4d1be2d",
+        "7ff09881db2af037",
+        "da609715dbbb9641",
+        "7f7f69216a376e80",
+        "d99b5dd7dec4875e",
+        "3d18e3e4c903758d",
+        "0d0a141ba4f65381",
+        "2d0f832ed7225312",
+        "0ad649c395c8febf",
+        "2155b4e5e1894cbe"
+      ],
+      "extraStory": [
+        "f23dd0bc24389246",
+        "cc36b7ed8ba64892",
+        "605f42b424f4adc0",
+        "86e34872ce51ddcd",
+        "cad5b248b3aacf73",
+        "e514363a03e9414c"
+      ]
+    }
+  }
+}
