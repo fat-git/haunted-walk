@@ -22,48 +22,6 @@
     }
   },
   {
-    "id": "san-antonio",
-    "name": "San Antonio Ghosts",
-    "defaultTour": "san-antonio-ghosts",
-    "description": "A self-guided walking ghost tour through the legends and lost landmarks of San Antonio's historic downtown.",
-    "card": {
-      "hook": "The Alamo, the Menger Hotel, and a cathedral bell said to toll at midnight.",
-      "stops": 10,
-      "distanceKm": 2.4,
-      "distanceMi": 1.5,
-      "minutes": 40,
-      "image": {
-        "src": "card.jpg",
-        "alt": "The Alamo's carved limestone church facade lit by floodlights against a black night sky",
-        "credit": "Nan Palmero from San Antonio, TX, USA",
-        "license": "CC-BY-2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Alamo_at_Night,_San_Antonio,_Texas_(2014-12-12_23.00.05_by_Nan_Palmero).jpg",
-        "caption": "The Alamo"
-      }
-    }
-  },
-  {
-    "id": "washington-dc-georgetown",
-    "name": "Georgetown Ghosts",
-    "defaultTour": "washington-dc-georgetown-ghosts",
-    "description": "A self-guided walking tour of Georgetown's documented history and the ghost legends attached to it, staying on public sidewalks and out of secured federal property.",
-    "card": {
-      "hook": "The Exorcist Steps, a woman in white at Oak Hill, and DC's oldest standing house.",
-      "stops": 10,
-      "distanceKm": 3.8,
-      "distanceMi": 2.4,
-      "minutes": 60,
-      "image": {
-        "src": "card.jpg",
-        "alt": "Healy Hall's Gothic clock spire and slate roofs silhouetted against a pink and orange sunset sky",
-        "credit": "Patrick Morrissey",
-        "license": "CC-BY-SA-2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Healy_Hall_at_sunset.jpg",
-        "caption": "Healy Hall (Georgetown University)"
-      }
-    }
-  },
-  {
     "id": "gettysburg-borough",
     "name": "Gettysburg Borough",
     "defaultTour": "gettysburg-borough-ghosts",

@@ -70,13 +70,9 @@ describe('CityCards (FAT-214)', () => {
     expect(CITIES.map((city) => city.id).sort()).toEqual([...approved].sort())
     expect(render().match(/class="city-card( selected)?"/g)).toHaveLength(approved.length)
     // FAT-240 / FAT-246: offline until their tours are rebuilt.
-    // Salem came back in FAT-241, Charleston in FAT-243.
-    for (const id of [
-      'savannah-ga',
-      'san-antonio',
-      'washington-dc-georgetown',
-      'gettysburg-borough',
-    ]) {
+    // Salem came back in FAT-241, Charleston in FAT-243, Georgetown in FAT-266,
+    // San Antonio in FAT-244.
+    for (const id of ['savannah-ga', 'gettysburg-borough']) {
       expect(CITIES.some((city) => city.id === id)).toBe(false)
     }
   })
