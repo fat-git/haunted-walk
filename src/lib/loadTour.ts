@@ -94,6 +94,43 @@ export interface LoadTourResult {
    * shows the start screen's city picker instead of a tour for that city.
    */
   offlineCity: boolean
+  /**
+   * FAT-293: true when the chosen city's tour data could not be fetched (in
+   * practice: offline, and this city was never opened on this device), so
+   * `city` is a fallback the device could load. The app shows
+   * `fallbackMessage` above the city picker, like the offline-city notice.
+   */
+  unavailableCity: boolean
+}
+
+/** FAT-293: banner when a city's tour data could not be fetched. */
+export function unavailableCityMessage(wanted: CityEntry, shown: CityEntry): string {
+  return `${wanted.name} couldn't be loaded. Check your connection and try again. Showing ${shown.name}.`
+}
+
+/** Thrown when a tour.json could not be fetched (network error or non-2xx). */
+class TourFetchError extends Error {}
+
+async function fetchTour(city: CityEntry, base?: string): Promise<Tour> {
+  let response: Response
+  try {
+    response = await fetch(tourUrl(city.id, base))
+  } catch (err) {
+    throw new TourFetchError(err instanceof Error ? err.message : String(err))
+  }
+  if (!response.ok) {
+    throw new TourFetchError(`Failed to load tour: ${response.status}`)
+  }
+  const tour: Tour = await response.json()
+
+  // `defaultTour` is a tour id, not a directory. Check it rather than ignore it,
+  // so a registry that names a tour the city folder does not hold fails loudly.
+  if (tour.id !== city.defaultTour) {
+    throw new Error(
+      `Registry names tour "${city.defaultTour}" for ${city.id} but its tour.json is "${tour.id}"`,
+    )
+  }
+  return tour
 }
 
 /**
@@ -127,45 +164,66 @@ export async function loadTour(
   let fallbackMessage: string | null = null
   let offlineCity = false
 
+  // The city the walker had open before, if it is still live: the first
+  // place to fall back to when the chosen city cannot be loaded (FAT-293).
+  const storedId = readSelectedCity()
+  const remembered = storedId ? liveCity(storedId) : undefined
+
   if (requestedCityId) {
     const found = liveCity(requestedCityId)
     if (found) {
       city = found
-      persistSelectedCity(requestedCityId)
     } else {
       city = cities[0]
       offlineCity = offlineIds.has(requestedCityId)
       fallbackMessage = offlineCity
         ? OFFLINE_CITY_MESSAGE
         : `Unknown city "${requestedCityId}". Showing ${cities[0].name}.`
-      if (readSelectedCity() === requestedCityId) clearSelectedCity()
+      if (storedId === requestedCityId) clearSelectedCity()
     }
   } else {
-    const stored = readSelectedCity()
-    const found = stored ? liveCity(stored) : undefined
-    city = found ?? cities[0]
-    if (stored && !found) {
+    city = remembered ?? cities[0]
+    if (storedId && !remembered) {
       clearSelectedCity()
-      if (offlineIds.has(stored)) {
+      if (offlineIds.has(storedId)) {
         offlineCity = true
         fallbackMessage = OFFLINE_CITY_MESSAGE
       }
     }
   }
 
-  const tourResponse = await fetch(tourUrl(city.id, base))
-  if (!tourResponse.ok) {
-    throw new Error(`Failed to load tour: ${tourResponse.status}`)
-  }
-  const tour: Tour = await tourResponse.json()
-
-  // `defaultTour` is a tour id, not a directory. Check it rather than ignore it,
-  // so a registry that names a tour the city folder does not hold fails loudly.
-  if (tour.id !== city.defaultTour) {
-    throw new Error(
-      `Registry names tour "${city.defaultTour}" for ${city.id} but its tour.json is "${tour.id}"`,
+  try {
+    const tour = await fetchTour(city, base)
+    // Remember the choice only once it has loaded (FAT-293): remembering a
+    // city that failed offline made every later reload fail on it too.
+    if (requestedCityId === city.id) persistSelectedCity(city.id)
+    return { tour, city, registry, fallbackMessage, offlineCity, unavailableCity: false }
+  } catch (err) {
+    if (!(err instanceof TourFetchError)) throw err
+    // FAT-293: offline, a city this device never opened has no cached
+    // tour.json. Fall back to the city the walker had open, then the first
+    // city (its data is precached), instead of an error screen. The remembered
+    // choice is left alone, so the wanted city loads again once online.
+    const wanted = city
+    const candidates = [remembered, cities[0]].filter(
+      (candidate): candidate is CityEntry =>
+        candidate !== undefined && candidate.id !== wanted.id,
     )
+    for (const candidate of candidates) {
+      try {
+        const tour = await fetchTour(candidate, base)
+        return {
+          tour,
+          city: candidate,
+          registry,
+          fallbackMessage: unavailableCityMessage(wanted, candidate),
+          offlineCity: false,
+          unavailableCity: true,
+        }
+      } catch (fallbackErr) {
+        if (!(fallbackErr instanceof TourFetchError)) throw fallbackErr
+      }
+    }
+    throw err
   }
-
-  return { tour, city, registry, fallbackMessage, offlineCity }
 }
