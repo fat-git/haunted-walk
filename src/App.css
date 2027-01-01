@@ -259,6 +259,55 @@ h1 {
   gap: 0.35rem;
 }
 
+/* FAT-324: progress on the left, ambient sound toggle on the right. */
+.tour-header-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.tour-header-row .tour-progress {
+  flex: 1;
+  min-width: 0;
+}
+
+.ambient-toggle {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 44px;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--bg-quiet);
+  color: var(--ink-muted);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.ambient-toggle[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent-dim);
+  color: var(--ink);
+}
+
+.ambient-toggle .ambient-state {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.7rem;
+  color: var(--ink-faint);
+}
+
+.ambient-toggle[aria-pressed='true'] .ambient-state {
+  color: var(--accent);
+}
+
+.ambient-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .tour-progress .progress-bar {
   height: 4px;
   background: var(--line);

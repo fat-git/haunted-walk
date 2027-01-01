@@ -11,6 +11,8 @@ export const TOUR_IMAGES_CACHE = 'tour-images-v4'
 export const OSM_TILES_CACHE = 'osm-tiles'
 /** FAT-227 pre-recorded narration, cached per opened city. */
 export const TOUR_AUDIO_CACHE = 'tour-audio-v1'
+/** FAT-324 optional ambient loop, cached once the walker turns it on. */
+export const AMBIENT_AUDIO_CACHE = 'ambient-audio-v1'
 export const RETIRED_CACHES = [
   'tour-data',
   'tour-images',

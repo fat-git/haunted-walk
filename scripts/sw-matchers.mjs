@@ -9,6 +9,7 @@
 
 import vm from 'node:vm'
 import {
+  AMBIENT_AUDIO_CACHE,
   OSM_TILES_CACHE,
   TOUR_AUDIO_CACHE,
   TOUR_DATA_CACHE,
@@ -52,6 +53,10 @@ export const MATCHER_CASES = [
     `${ORIGIN}${BASE}tours/second-city/audio/manifest.json`,
     TOUR_DATA_CACHE,
   ],
+  ['ambient loop (webm)', `${ORIGIN}${BASE}ambient/night-walk.webm`, AMBIENT_AUDIO_CACHE],
+  ['ambient loop (m4a)', `${ORIGIN}${BASE}ambient/night-walk.m4a`, AMBIENT_AUDIO_CACHE],
+  ['ambient credits', `${ORIGIN}${BASE}ambient/CREDITS.md`, null],
+  ['cross-origin ambient', `https://example.com${BASE}ambient/night-walk.webm`, null],
   ['cross-origin audio', `https://example.com${BASE}tours/x/audio/s/0.webm`, null],
   ['OSM tile', 'https://a.tile.openstreetmap.org/16/12/34.png', OSM_TILES_CACHE],
   ['cross-origin tour.json', `https://example.com${BASE}tours/x/tour.json`, null],
