@@ -1,0 +1,935 @@
+{
+  "city": "san-francisco",
+  "stops": {
+    "portsmouth-square": {
+      "osm": "relation/14547583"
+    },
+    "international-hotel": {
+      "osm": "way/256072725",
+      "name": "Unnamed 14-storey building at the southeast corner of Kearny and Jackson, the rebuilt I-Hotel on the 848 Kearny Street site; it contains the 868 Kearny address point of the International Hotel Manilatown Center"
+    },
+    "sentinel-building": {
+      "osm": "way/288485994"
+    },
+    "hotaling-building": {
+      "osm": "way/35537115",
+      "name": "451 Jackson Street (no name tag; wikidata Q5910931 is the Hotaling Building)"
+    },
+    "terrific-street": {
+      "osm": "way/256088649",
+      "name": "Hippodrome, 545-563 Pacific Avenue: the surviving dance-hall facade on the 500 block of Pacific that was Terrific Street"
+    },
+    "old-ship-saloon": {
+      "osm": "way/32947683",
+      "name": "Unnamed building at Pacific Avenue and Battery Street that contains the Old Ship Saloon pub point (node/61692857), 298 Pacific Avenue"
+    },
+    "montgomery-block": {
+      "osm": "way/24222973",
+      "name": "Transamerica Pyramid, 600 Montgomery Street, built on the Montgomery Block site"
+    },
+    "first-branch-mint": {
+      "osm": "way/1410106479",
+      "name": "Unnamed two-storey building at 608 Commercial Street (the former subtreasury on the mint site); the San Francisco Historical Society Museum point, 608 Commercial, sits on its facade"
+    },
+    "niantic": {
+      "osm": "way/32859283",
+      "name": "Two Transamerica Center, 505 Sansome Street, built over the Niantic site"
+    },
+    "fort-gunnybags": {
+      "osm": "way/1279452198",
+      "name": "Unnamed 9-storey building mid-block on the south side of Sacramento Street between Front and Davis; the 1856 headquarters is located only by this block face (OHP landmark No. 90), so a reviewer must confirm it on the map"
+    }
+  },
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-29T04:43:04Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "note": "Served by backend: Overpass2"
+  },
+  "elements": [
+    {
+      "type": "relation",
+      "id": 14547583,
+      "bounds": {
+        "minlat": 37.794402,
+        "minlon": -122.4058193,
+        "maxlat": 37.7952658,
+        "maxlon": -122.4049106
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 24563014,
+          "role": "outer",
+          "geometry": [
+            {
+              "lat": 37.7951758,
+              "lon": -122.4058193
+            },
+            {
+              "lat": 37.794402,
+              "lon": -122.405665
+            },
+            {
+              "lat": 37.7944144,
+              "lon": -122.4055582
+            },
+            {
+              "lat": 37.7944956,
+              "lon": -122.4049337
+            },
+            {
+              "lat": 37.7945042,
+              "lon": -122.404934
+            },
+            {
+              "lat": 37.7945069,
+              "lon": -122.40492
+            },
+            {
+              "lat": 37.7945082,
+              "lon": -122.4049106
+            },
+            {
+              "lat": 37.7947263,
+              "lon": -122.4049562
+            },
+            {
+              "lat": 37.7947469,
+              "lon": -122.4049741
+            },
+            {
+              "lat": 37.7947463,
+              "lon": -122.4049995
+            },
+            {
+              "lat": 37.7947371,
+              "lon": -122.4050843
+            },
+            {
+              "lat": 37.7947883,
+              "lon": -122.4050944
+            },
+            {
+              "lat": 37.7949409,
+              "lon": -122.4051248
+            },
+            {
+              "lat": 37.7949975,
+              "lon": -122.4051361
+            },
+            {
+              "lat": 37.7950089,
+              "lon": -122.405045
+            },
+            {
+              "lat": 37.7952658,
+              "lon": -122.4050963
+            },
+            {
+              "lat": 37.7952576,
+              "lon": -122.4051624
+            },
+            {
+              "lat": 37.7951899,
+              "lon": -122.4057053
+            },
+            {
+              "lat": 37.7951758,
+              "lon": -122.4058193
+            }
+          ]
+        },
+        {
+          "type": "way",
+          "ref": 66642980,
+          "role": "inner",
+          "geometry": [
+            {
+              "lat": 37.794536,
+              "lon": -122.4055688
+            },
+            {
+              "lat": 37.7946794,
+              "lon": -122.4055974
+            },
+            {
+              "lat": 37.7946721,
+              "lon": -122.405656
+            },
+            {
+              "lat": 37.7945287,
+              "lon": -122.4056275
+            },
+            {
+              "lat": 37.794536,
+              "lon": -122.4055688
+            }
+          ]
+        },
+        {
+          "type": "way",
+          "ref": 939458787,
+          "role": "inner",
+          "geometry": [
+            {
+              "lat": 37.7951443,
+              "lon": -122.4055672
+            },
+            {
+              "lat": 37.7951542,
+              "lon": -122.4054859
+            },
+            {
+              "lat": 37.7950417,
+              "lon": -122.4054641
+            },
+            {
+              "lat": 37.7950056,
+              "lon": -122.4054572
+            },
+            {
+              "lat": 37.7949735,
+              "lon": -122.4054509
+            },
+            {
+              "lat": 37.7948829,
+              "lon": -122.4054334
+            },
+            {
+              "lat": 37.7948731,
+              "lon": -122.4055148
+            },
+            {
+              "lat": 37.7949962,
+              "lon": -122.4055386
+            },
+            {
+              "lat": 37.7951443,
+              "lon": -122.4055672
+            }
+          ]
+        },
+        {
+          "type": "way",
+          "ref": 1092159740,
+          "role": "inner",
+          "geometry": [
+            {
+              "lat": 37.7950028,
+              "lon": -122.4051977
+            },
+            {
+              "lat": 37.795071,
+              "lon": -122.4052108
+            },
+            {
+              "lat": 37.7950511,
+              "lon": -122.4053822
+            },
+            {
+              "lat": 37.794983,
+              "lon": -122.405369
+            },
+            {
+              "lat": 37.7950028,
+              "lon": -122.4051977
+            }
+          ]
+        },
+        {
+          "type": "way",
+          "ref": 1092159745,
+          "role": "inner",
+          "geometry": [
+            {
+              "lat": 37.7946897,
+              "lon": -122.4052516
+            },
+            {
+              "lat": 37.794705,
+              "lon": -122.4051246
+            },
+            {
+              "lat": 37.7945557,
+              "lon": -122.4050959
+            },
+            {
+              "lat": 37.7945405,
+              "lon": -122.4052224
+            },
+            {
+              "lat": 37.7946897,
+              "lon": -122.4052516
+            }
+          ]
+        },
+        {
+          "type": "way",
+          "ref": 66642981,
+          "role": "inner",
+          "geometry": [
+            {
+              "lat": 37.7946897,
+              "lon": -122.4052516
+            },
+            {
+              "lat": 37.7945405,
+              "lon": -122.4052224
+            },
+            {
+              "lat": 37.7945264,
+              "lon": -122.4052197
+            },
+            {
+              "lat": 37.7945143,
+              "lon": -122.4053191
+            },
+            {
+              "lat": 37.7945334,
+              "lon": -122.405354
+            },
+            {
+              "lat": 37.7946415,
+              "lon": -122.4053755
+            },
+            {
+              "lat": 37.7946797,
+              "lon": -122.4053406
+            },
+            {
+              "lat": 37.7946897,
+              "lon": -122.4052516
+            }
+          ]
+        }
+      ],
+      "tags": {
+        "gnis:feature_id": "230963",
+        "highway": "pedestrian",
+        "lit": "yes",
+        "name": "Portsmouth Square",
+        "place": "square",
+        "surface": "concrete",
+        "type": "multipolygon",
+        "wikidata": "Q2376672",
+        "wikimedia_commons": "Category:Portsmouth Square",
+        "wikipedia": "en:Portsmouth Square"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1279452198,
+      "bounds": {
+        "minlat": 37.7939889,
+        "minlon": -122.3988704,
+        "maxlat": 37.7943096,
+        "maxlon": -122.3983347
+      },
+      "nodes": [
+        2657635074,
+        2657635046,
+        2657635032,
+        2657634945,
+        2657634950,
+        2657634962,
+        2657634971,
+        2657634974,
+        8707417947,
+        8707417946,
+        2657635074
+      ],
+      "geometry": [
+        {
+          "lat": 37.7943096,
+          "lon": -122.3983891
+        },
+        {
+          "lat": 37.7942801,
+          "lon": -122.3986119
+        },
+        {
+          "lat": 37.794246,
+          "lon": -122.3988704
+        },
+        {
+          "lat": 37.7939889,
+          "lon": -122.3988151
+        },
+        {
+          "lat": 37.7939909,
+          "lon": -122.3988004
+        },
+        {
+          "lat": 37.7940235,
+          "lon": -122.3985575
+        },
+        {
+          "lat": 37.7940504,
+          "lon": -122.3983545
+        },
+        {
+          "lat": 37.7940531,
+          "lon": -122.3983347
+        },
+        {
+          "lat": 37.794113,
+          "lon": -122.3983474
+        },
+        {
+          "lat": 37.7941938,
+          "lon": -122.3983645
+        },
+        {
+          "lat": 37.7943096,
+          "lon": -122.3983891
+        }
+      ],
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:state": "CA",
+        "building": "yes",
+        "building:levels": "9"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1410106479,
+      "bounds": {
+        "minlat": 37.7942299,
+        "minlon": -122.4035963,
+        "maxlat": 37.7942814,
+        "maxlon": -122.4033896
+      },
+      "nodes": [
+        12956793259,
+        12956793260,
+        12956793261,
+        12956793262,
+        12956793259
+      ],
+      "geometry": [
+        {
+          "lat": 37.7942814,
+          "lon": -122.4033936
+        },
+        {
+          "lat": 37.7942538,
+          "lon": -122.4033896
+        },
+        {
+          "lat": 37.7942299,
+          "lon": -122.4035919
+        },
+        {
+          "lat": 37.7942554,
+          "lon": -122.4035963
+        },
+        {
+          "lat": 37.7942814,
+          "lon": -122.4033936
+        }
+      ],
+      "tags": {
+        "building": "yes",
+        "building:levels": "2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 24222973,
+      "bounds": {
+        "minlat": 37.7948854,
+        "minlon": -122.4031399,
+        "maxlat": 37.7954472,
+        "maxlon": -122.4024317
+      },
+      "nodes": [
+        262273644,
+        262273645,
+        12956887713,
+        2579653776,
+        12181090824,
+        2676337467,
+        12181090817,
+        12181090820,
+        2676337472,
+        262273647,
+        262273644
+      ],
+      "geometry": [
+        {
+          "lat": 37.7953705,
+          "lon": -122.4031399
+        },
+        {
+          "lat": 37.7948854,
+          "lon": -122.4030423
+        },
+        {
+          "lat": 37.794958,
+          "lon": -122.4024647
+        },
+        {
+          "lat": 37.7949621,
+          "lon": -122.4024317
+        },
+        {
+          "lat": 37.7950894,
+          "lon": -122.4024573
+        },
+        {
+          "lat": 37.7950985,
+          "lon": -122.4024591
+        },
+        {
+          "lat": 37.7952781,
+          "lon": -122.4024953
+        },
+        {
+          "lat": 37.7952971,
+          "lon": -122.4024991
+        },
+        {
+          "lat": 37.7953026,
+          "lon": -122.4025002
+        },
+        {
+          "lat": 37.7954472,
+          "lon": -122.4025293
+        },
+        {
+          "lat": 37.7953705,
+          "lon": -122.4031399
+        }
+      ],
+      "tags": {
+        "3dmr": "136",
+        "addr:city": "San Francisco",
+        "addr:country": "US",
+        "addr:housenumber": "600",
+        "addr:postcode": "94111",
+        "addr:state": "CA",
+        "addr:street": "Montgomery Street",
+        "building": "yes",
+        "building:levels": "48",
+        "ele": "5",
+        "gnis:feature_id": "1655569",
+        "height": "260",
+        "name": "Transamerica Pyramid",
+        "name:da": "Transamerica-pyramiden",
+        "name:en": "Transamerica Pyramid",
+        "name:ko": "트랜스아메리카 피라미드",
+        "name:sv": "Transamerica-pyramiden",
+        "opening_hours": "Mo-Sa 11:00-17:00; Su 12:00-18:00",
+        "roof:height": "260 m",
+        "roof:shape": "pyramidal",
+        "source": "USGS Geonames",
+        "start_date": "1972",
+        "tourism": "attraction",
+        "website": "https://transamericapyramid.com",
+        "wheelchair": "yes",
+        "wikidata": "Q216865",
+        "wikipedia": "en:Transamerica Pyramid"
+      }
+    },
+    {
+      "type": "way",
+      "id": 256072725,
+      "bounds": {
+        "minlat": 37.7960197,
+        "minlon": -122.4050133,
+        "maxlat": 37.7962195,
+        "maxlon": -122.4046166
+      },
+      "nodes": [
+        2617684363,
+        2617684359,
+        3976445300,
+        2617684366,
+        2617684367,
+        2617684365,
+        2617684361,
+        12956865696,
+        12956865695,
+        3957632010,
+        12956865694,
+        2617684358,
+        2617684363
+      ],
+      "geometry": [
+        {
+          "lat": 37.7960669,
+          "lon": -122.4047368
+        },
+        {
+          "lat": 37.7960364,
+          "lon": -122.404986
+        },
+        {
+          "lat": 37.7961549,
+          "lon": -122.4050104
+        },
+        {
+          "lat": 37.7961707,
+          "lon": -122.4050133
+        },
+        {
+          "lat": 37.7962195,
+          "lon": -122.4046525
+        },
+        {
+          "lat": 37.7961426,
+          "lon": -122.4046366
+        },
+        {
+          "lat": 37.796048,
+          "lon": -122.4046166
+        },
+        {
+          "lat": 37.7960442,
+          "lon": -122.404647
+        },
+        {
+          "lat": 37.7960286,
+          "lon": -122.4046439
+        },
+        {
+          "lat": 37.7960197,
+          "lon": -122.4047174
+        },
+        {
+          "lat": 37.7960348,
+          "lon": -122.4047199
+        },
+        {
+          "lat": 37.7960331,
+          "lon": -122.4047297
+        },
+        {
+          "lat": 37.7960669,
+          "lon": -122.4047368
+        }
+      ],
+      "tags": {
+        "building": "yes",
+        "building:levels": "14"
+      }
+    },
+    {
+      "type": "way",
+      "id": 256088649,
+      "bounds": {
+        "minlat": 37.7968751,
+        "minlon": -122.4047065,
+        "maxlat": 37.79715,
+        "maxlon": -122.4043206
+      },
+      "nodes": [
+        2617846614,
+        2617846610,
+        2617846628,
+        2617846629,
+        2617846614
+      ],
+      "geometry": [
+        {
+          "lat": 37.7969183,
+          "lon": -122.4043206
+        },
+        {
+          "lat": 37.7968751,
+          "lon": -122.4046593
+        },
+        {
+          "lat": 37.7971069,
+          "lon": -122.4047065
+        },
+        {
+          "lat": 37.79715,
+          "lon": -122.4043679
+        },
+        {
+          "lat": 37.7969183,
+          "lon": -122.4043206
+        }
+      ],
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:housenumber": "545;551;553;555;557;563",
+        "addr:postcode": "94133",
+        "addr:state": "CA",
+        "addr:street": "Pacific Avenue",
+        "building": "yes",
+        "height": "11",
+        "name": "Hippodrome"
+      }
+    },
+    {
+      "type": "way",
+      "id": 288485994,
+      "bounds": {
+        "minlat": 37.7964788,
+        "minlon": -122.4051319,
+        "maxlat": 37.7966321,
+        "maxlon": -122.4049213
+      },
+      "nodes": [
+        2920452182,
+        2920452161,
+        2920452160,
+        10002504577,
+        2920452194,
+        2920452195,
+        2920452197,
+        2920452199,
+        2920452200,
+        2920452202,
+        2920452205,
+        2920452206,
+        2920452201,
+        2920452203,
+        10002504576,
+        10002504575,
+        10002504578,
+        2920452185,
+        2920452182
+      ],
+      "geometry": [
+        {
+          "lat": 37.7965009,
+          "lon": -122.4049282
+        },
+        {
+          "lat": 37.7964798,
+          "lon": -122.405089
+        },
+        {
+          "lat": 37.7964788,
+          "lon": -122.405097
+        },
+        {
+          "lat": 37.7965928,
+          "lon": -122.4051215
+        },
+        {
+          "lat": 37.7965949,
+          "lon": -122.4051249
+        },
+        {
+          "lat": 37.7966013,
+          "lon": -122.4051299
+        },
+        {
+          "lat": 37.7966087,
+          "lon": -122.4051319
+        },
+        {
+          "lat": 37.7966162,
+          "lon": -122.4051308
+        },
+        {
+          "lat": 37.7966229,
+          "lon": -122.4051265
+        },
+        {
+          "lat": 37.7966282,
+          "lon": -122.4051197
+        },
+        {
+          "lat": 37.7966313,
+          "lon": -122.4051111
+        },
+        {
+          "lat": 37.7966321,
+          "lon": -122.4051016
+        },
+        {
+          "lat": 37.7966304,
+          "lon": -122.4050927
+        },
+        {
+          "lat": 37.7966266,
+          "lon": -122.4050848
+        },
+        {
+          "lat": 37.7966209,
+          "lon": -122.405079
+        },
+        {
+          "lat": 37.7966141,
+          "lon": -122.4050758
+        },
+        {
+          "lat": 37.7966114,
+          "lon": -122.4050756
+        },
+        {
+          "lat": 37.7965068,
+          "lon": -122.4049213
+        },
+        {
+          "lat": 37.7965009,
+          "lon": -122.4049282
+        }
+      ],
+      "tags": {
+        "addr:city": "San Francisco",
+        "addr:postcode": "94133",
+        "addr:state": "CA",
+        "alt_name": "Columbus Tower",
+        "architect": "Salfield & Kohlberg",
+        "building": "yes",
+        "building:levels": "7",
+        "ele": "8",
+        "gnis:feature_id": "1655361",
+        "height": "29",
+        "historic": "building",
+        "name": "Sentinel Building",
+        "source": "USGS Geonames",
+        "wikidata": "Q5150141",
+        "wikipedia": "en:Columbus Tower (San Francisco)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 32859283,
+      "bounds": {
+        "minlat": 37.7948981,
+        "minlon": -122.4019977,
+        "maxlat": 37.7952537,
+        "maxlon": -122.4016632
+      },
+      "nodes": [
+        370143380,
+        2676337466,
+        370143382,
+        370143384,
+        370143385,
+        370143380
+      ],
+      "geometry": [
+        {
+          "lat": 37.7952197,
+          "lon": -122.4019977
+        },
+        {
+          "lat": 37.794931,
+          "lon": -122.4019435
+        },
+        {
+          "lat": 37.7948981,
+          "lon": -122.4019373
+        },
+        {
+          "lat": 37.7949323,
+          "lon": -122.4016632
+        },
+        {
+          "lat": 37.7952537,
+          "lon": -122.4017259
+        },
+        {
+          "lat": 37.7952197,
+          "lon": -122.4019977
+        }
+      ],
+      "tags": {
+        "addr:housenumber": "505",
+        "addr:street": "Sansome Street",
+        "building": "yes",
+        "building:levels": "19",
+        "height": "74",
+        "name": "Two Transamerica Center"
+      }
+    },
+    {
+      "type": "way",
+      "id": 32947683,
+      "bounds": {
+        "minlat": 37.7977476,
+        "minlon": -122.4008022,
+        "maxlat": 37.797909,
+        "maxlon": -122.4006761
+      },
+      "nodes": [
+        371041217,
+        371041218,
+        371041219,
+        371041220,
+        371041217
+      ],
+      "geometry": [
+        {
+          "lat": 37.7977596,
+          "lon": -122.4006761
+        },
+        {
+          "lat": 37.797909,
+          "lon": -122.4007059
+        },
+        {
+          "lat": 37.797897,
+          "lon": -122.4008022
+        },
+        {
+          "lat": 37.7977476,
+          "lon": -122.4007723
+        },
+        {
+          "lat": 37.7977596,
+          "lon": -122.4006761
+        }
+      ],
+      "tags": {
+        "building": "yes",
+        "height": "11"
+      }
+    },
+    {
+      "type": "way",
+      "id": 35537115,
+      "bounds": {
+        "minlat": 37.7961843,
+        "minlon": -122.4028652,
+        "maxlat": 37.7964587,
+        "maxlon": -122.4026416
+      },
+      "nodes": [
+        416349535,
+        416349536,
+        416349537,
+        416349538,
+        416349535
+      ],
+      "geometry": [
+        {
+          "lat": 37.7964375,
+          "lon": -122.4028652
+        },
+        {
+          "lat": 37.7964587,
+          "lon": -122.4026917
+        },
+        {
+          "lat": 37.7962057,
+          "lon": -122.4026416
+        },
+        {
+          "lat": 37.7961843,
+          "lon": -122.4028165
+        },
+        {
+          "lat": 37.7964375,
+          "lon": -122.4028652
+        }
+      ],
+      "tags": {
+        "addr:housenumber": "451",
+        "addr:street": "Jackson Street",
+        "building": "yes",
+        "height": "14",
+        "wikidata": "Q5910931"
+      }
+    }
+  ]
+}

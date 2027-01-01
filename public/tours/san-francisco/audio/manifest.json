@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "voice": {
+    "id": "am_michael",
+    "engine": "kokoro",
+    "model": "am_michael",
+    "speed": 0.92,
+    "license": "Apache-2.0 (Kokoro-82M)"
+  },
+  "formats": [
+    "webm",
+    "m4a"
+  ],
+  "stops": {
+    "portsmouth-square": {
+      "narration": [
+        "69c1ac2cea9edc7b",
+        "1d1e510c4d0ce8af",
+        "e07e9d0a2cf8f665",
+        "98b6f02049b5e400",
+        "a98c6cf130db446a",
+        "8b606f7b38ecc49a",
+        "829e1b01df7beee1",
+        "c50f4e6efa31acc6",
+        "fda8161a9957eda7",
+        "9fff164aebfb6ece",
+        "60e68ff99e82df1d",
+        "4b09acdf7a1a75a6",
+        "d83fab1a238bd83e"
+      ],
+      "extraStory": [
+        "43cef6cafcc1103b",
+        "0504caafccbd159b",
+        "d4cd98b997a30a7e",
+        "c0dc47e981db56ab",
+        "41dec79346fb6fe1",
+        "33cd6e0871de4eec"
+      ]
+    },
+    "international-hotel": {
+      "narration": [
+        "de3cd42a3915bf4f",
+        "942a5f920c4e1cec",
+        "0788640a6974a47c",
+        "54eef1ece4befe6e",
+        "4cf066d8af7b6b2f",
+        "dea901457ab723d7",
+        "8d6b691f788e6c19",
+        "9ca05a14c75bcb7c",
+        "b459e1c721032f0e",
+        "1c2a7ce50dd6a004",
+        "c0916c4b97b858d9",
+        "a5f6d0cd2fcb2682"
+      ],
+      "extraStory": [
+        "d48a2005e6d7fd28",
+        "d3409d7e92ff7839",
+        "44fc86646fedd035",
+        "dac29662d008dc41",
+        "d29b66d2c5b2940a"
+      ]
+    },
+    "sentinel-building": {
+      "narration": [
+        "11ec4c3c520f09e0",
+        "64d9edacfd1c59eb",
+        "f2ffcb2a1ddf6e60",
+        "8eaa695f2b21628b",
+        "f2ea083242641aec",
+        "099962a1520c01ed",
+        "7d0e445568f66d71",
+        "bf3c7c12a3855faa",
+        "b6813be4d6032660",
+        "37d73253f922a54f",
+        "303a7d8e2d42f9c9",
+        "bd0ac7b589a069bf",
+        "a3be74344a844f83",
+        "84dacadbfe9289fe",
+        "30383fc318eec816"
+      ],
+      "extraStory": [
+        "01959fc7af229cf5",
+        "30652279f44a714f",
+        "1bc3b6f95e0d684a",
+        "5b992c125fea4f2a",
+        "fd951ec364fadc15",
+        "553b477fc472d233"
+      ]
+    },
+    "hotaling-building": {
+      "narration": [
+        "8402eb2dce2c5934",
+        "79bf4c15017b360e",
+        "d528df23488a5e14",
+        "987419d1835bad21",
+        "7748422171e15989",
+        "ed26507e8273b56a",
+        "f9b98eb95f0f9c8d",
+        "e30e95781834511a",
+        "e2bb62662e5de758",
+        "4100413f0f76ffbd",
+        "ad7373788247e618",
+        "7ee85f6427c63ec5",
+        "86eaeb1f2e5ddc1a",
+        "c75f7080a81a7823",
+        "22e7b684dd1b5fdd",
+        "c02e749d559e040c"
+      ],
+      "extraStory": [
+        "1b337fb8f1c5da2e",
+        "0163401d2baea63f",
+        "00afc48ccb5d72f9",
+        "8fd29360a047c0b9",
+        "4e37e5b315d2659c",
+        "995732175dee19ab",
+        "56bbdad105f4278d"
+      ]
+    },
+    "terrific-street": {
+      "narration": [
+        "fed7e6951590d9b5",
+        "64478af2d4b182f0",
+        "c11f5642539bcea0",
+        "4aae18935ad5d6ee",
+        "4fc2cc8bc0eb2409",
+        "0f49716025b337de",
+        "ea52c99bc53f8aa4",
+        "b5ee11d6c28646c1",
+        "0b6da5918752bdc9",
+        "d19a6f8da6d3ae42",
+        "f8a1267dbc29e878",
+        "e02725297ad1a10e",
+        "61e1ab54096df5fb"
+      ],
+      "extraStory": [
+        "dde80e60af0070d8",
+        "14be89c5656abd2d",
+        "d1f51c159b14265e",
+        "1fdc2b5b6c32059b",
+        "5179d04bc566a253",
+        "8b1d504c66d5c0d4",
+        "d69909be97b6ba01"
+      ]
+    },
+    "old-ship-saloon": {
+      "narration": [
+        "0a6f3c5bc4aad33f",
+        "a16c7320ce323547",
+        "76f0fe20906a8eb7",
+        "e4ba297bd3d710f7",
+        "0c3434db28d828e6",
+        "1f954dab92bfef16",
+        "ca2a907136c69414",
+        "8df03f73c4358153",
+        "b16d1cf3d481aa6e",
+        "e85723eb355ae76a",
+        "6733f87317095c3b",
+        "1a81ced83934611a",
+        "de9d1a84de184b42",
+        "47b5d468d7824012"
+      ],
+      "extraStory": [
+        "266cca83a28fa74d",
+        "3b2fd1dfa9794da0",
+        "9e3fca1b560bfcc1",
+        "867424573bc04002",
+        "512ac20c9d869dff",
+        "5d2485b7e85750ce"
+      ]
+    },
+    "montgomery-block": {
+      "narration": [
+        "f72176456ce0fef6",
+        "675defeb97ddeb55",
+        "53f4d03b91498974",
+        "c891ec3a1522ffce",
+        "e1f2a2da942a64c1",
+        "bc29807bff67e33c",
+        "63360ece9ec82175",
+        "50d47bfb00617cac",
+        "c1d38bfb72e60d8c",
+        "89619c34e9892fc6",
+        "8110627f060b6a46",
+        "9c29414355cf2770",
+        "0cbdd8fccd25f5d4"
+      ],
+      "extraStory": [
+        "e9b54e32d2ce4bb0",
+        "90fe17a1154d27ad",
+        "49f49080ea128c3d",
+        "f12c38703d719d4c",
+        "3a43bd1b458b947c",
+        "dd8845a7bcb99028",
+        "478550d355ca86c0"
+      ]
+    },
+    "first-branch-mint": {
+      "narration": [
+        "6b74af92720d14b6",
+        "33c220cf9476f0af",
+        "49599bac2c22b8ea",
+        "39eddcdbc9a5edbf",
+        "3e88b7f3b78110ae",
+        "d5eea2ec6ec076df",
+        "44f89010b2ab102b",
+        "52995873bdead6a9",
+        "ada640f508c38fbc",
+        "0add39fdf79e7dda",
+        "9005d2017ce126c1",
+        "a0d425aa59991957",
+        "b9ef69fc6db8486c",
+        "758611b6dc4f8489",
+        "cfd3247c65ac8e73"
+      ],
+      "extraStory": [
+        "57da6811f58ac7a0",
+        "e53657178cb6855a",
+        "d76494f2d6194122",
+        "a31f9947f72affda",
+        "1f77845f4e8e6799",
+        "7754c3fb976d77ad",
+        "813e6ef6d7e587e9",
+        "b331eaafc50ad200",
+        "0960ef4235c048c0",
+        "00f1246ec429e7d3",
+        "64056ca0b2fcb605"
+      ]
+    },
+    "niantic": {
+      "narration": [
+        "56a2a7a748406350",
+        "1fd1d0848576a69c",
+        "e0b6280e40ddc21e",
+        "6dbef77e9bf67186",
+        "36a59353bb83a64c",
+        "2db84f4b173e1d8f",
+        "ddeb3f67a333ec24",
+        "d9c5055d1d789036",
+        "c408c2e327a6fc28",
+        "45b6fbbfc8691892",
+        "f3d3f178926dcae5",
+        "1116f7d16a4a7d26",
+        "38560f45ccb88877",
+        "86b6ea06f3034903"
+      ],
+      "extraStory": [
+        "a8b3d615ee79dc1e",
+        "81bbaf26dd66acfb",
+        "40f83bd7479e420b",
+        "56c235322bb397c7",
+        "bd23fca9659f0cf0",
+        "f689ab2505aa87f0"
+      ]
+    },
+    "fort-gunnybags": {
+      "narration": [
+        "783f43969d5078f7",
+        "57032347584f561e",
+        "922b0582e49b6124",
+        "2d01298cf75e53d8",
+        "b0cfeedc0ced18a8",
+        "d6c90bb77bcf4f27",
+        "1620c5c31961b9b2",
+        "e47ac5eb98f78415",
+        "19028e164ed953c9",
+        "785b67a4570fe135",
+        "5a176a5e0b0579d5",
+        "e69f4171b3f88688",
+        "b3a493b2c22ebad5",
+        "fd7f08fa17a90d8d",
+        "18020d4d5e2ea3b1",
+        "1ba0333a18aba910"
+      ],
+      "extraStory": [
+        "7b4a693a3ed474a4",
+        "a70028a9dc28ae8a",
+        "225550ad275c0f90",
+        "d45aab70f8924c2d",
+        "2f62fea52f18ea74",
+        "536cea4ec3039643",
+        "eb4ff6c7b4739fd1",
+        "5d486d83c8efe1bd"
+      ]
+    }
+  }
+}

@@ -6,8 +6,10 @@ not verifiable: `salem-ma`, `savannah-ga`, `charleston-sc`, `san-antonio`.
 `washington-dc-georgetown` and `gettysburg-borough` followed in FAT-246 after
 the six-city audit found the same problems (stops 340-930 m from the landmark, viewpoints on the landmark
 instead of a sidewalk, invented history, filler and unsourced legends).
-`salem-ma` (FAT-241) and `charleston-sc` (FAT-243) have since been rebuilt
-from scratch and their old copies removed from here; the others are still waiting.
+`salem-ma` (FAT-241), `charleston-sc` (FAT-243), `washington-dc-georgetown`
+(FAT-266), `san-antonio` (FAT-244) and `savannah-ga` (FAT-242) have since been
+rebuilt from scratch and their old copies removed from here; the others are
+still waiting.
 
 Nothing in this directory is built, validated, precached or deployed: Vite only
 ships `public/`, and `npm run validate:tours` / `routes:check` only read
@@ -19,8 +21,9 @@ standard in CONTRIBUTING.md first.
   (and narration audio, for cities that had it).
 - `<city>/og.jpg` — the removed link-preview image (was `public/og/<city>.jpg`).
 - `registry-entries.json` — the removed `public/tours/index.json` entries.
-- `<city>/content-pass/` — for `gettysburg-borough`, `washington-dc-georgetown`
-  and `san-antonio`: the photos, `images/CREDITS.md` and extras (fun facts,
+- `<city>/content-pass/` — for `gettysburg-borough` (the Georgetown and San
+  Antonio copies were removed at their FAT-266 and FAT-244 relaunches; San
+  Antonio's is still in git history at 6a03351): the photos, `images/CREDITS.md` and extras (fun facts,
   quizzes, look-for cues and so on, in `tour.json`) added by FAT-231/232/233
   (PRs #99-#101). Those PRs relisted the old tours without approval and FAT-282
   took them offline again. The stop coordinates and narration in these copies are

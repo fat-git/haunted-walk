@@ -1,0 +1,1152 @@
+{
+  "city": "philadelphia",
+  "stops": {
+    "washington-square": {
+      "osm": "way/705317585"
+    },
+    "independence-hall": {
+      "osm": "way/25271595"
+    },
+    "carpenters-hall": {
+      "osm": "way/261314259"
+    },
+    "old-st-josephs": {
+      "osm": "way/338216569"
+    },
+    "powel-house": {
+      "osm": "way/354970510"
+    },
+    "merchants-exchange": {
+      "osm": "way/332786629"
+    },
+    "city-tavern": {
+      "osm": "way/261314257"
+    },
+    "christ-church": {
+      "osm": "way/332757057"
+    },
+    "elfreths-alley": {
+      "osm": "way/12150950"
+    },
+    "betsy-ross-house": {
+      "osm": "way/353034105"
+    },
+    "christ-church-burial-ground": {
+      "osm": "way/49961134"
+    }
+  },
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-29T04:45:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "note": "Served by backend: Overpass8"
+  },
+  "elements": [
+    {
+      "type": "way",
+      "id": 12150950,
+      "bounds": {
+        "minlat": 39.9526834,
+        "minlon": -75.1430982,
+        "maxlat": 39.9528613,
+        "maxlon": -75.1416645
+      },
+      "nodes": [
+        110146988,
+        13399196975,
+        4150740086,
+        13399196999,
+        110147007
+      ],
+      "geometry": [
+        {
+          "lat": 39.9526834,
+          "lon": -75.1416645
+        },
+        {
+          "lat": 39.9526874,
+          "lon": -75.1416966
+        },
+        {
+          "lat": 39.9527223,
+          "lon": -75.1419783
+        },
+        {
+          "lat": 39.952854,
+          "lon": -75.1430392
+        },
+        {
+          "lat": 39.9528613,
+          "lon": -75.1430982
+        }
+      ],
+      "tags": {
+        "highway": "residential",
+        "lanes": "1",
+        "motor_vehicle": "destination",
+        "name": "Elfreth's Alley",
+        "name:etymology": "Jeremiah Elfreth",
+        "oneway": "yes",
+        "surface": "cobblestone",
+        "tiger:cfcc": "A41",
+        "tiger:name_base": "Elfreth's",
+        "tiger:name_type": "Aly",
+        "tiger:zip_left": "19106",
+        "tiger:zip_right": "19106",
+        "tourism": "attraction",
+        "wikidata": "Q3050836",
+        "wikipedia": "en:Elfreth's Alley"
+      }
+    },
+    {
+      "type": "way",
+      "id": 25271595,
+      "bounds": {
+        "minlat": 39.9487583,
+        "minlon": -75.1505092,
+        "maxlat": 39.9490291,
+        "maxlon": -75.1495298
+      },
+      "nodes": [
+        275335421,
+        275335423,
+        482322852,
+        482322853,
+        482322858,
+        1015355884,
+        482322861,
+        482322864,
+        482322868,
+        3427908706,
+        482322872,
+        3427908682,
+        3428821101,
+        13839518438,
+        3427908650,
+        3427908680,
+        275335430,
+        3427908709,
+        482324036,
+        482324041,
+        482324045,
+        482324048,
+        482324052,
+        482324261,
+        482324267,
+        1015348746,
+        1015348764,
+        3427908652,
+        275335421
+      ],
+      "geometry": [
+        {
+          "lat": 39.9489316,
+          "lon": -75.1498275
+        },
+        {
+          "lat": 39.9489172,
+          "lon": -75.1497046
+        },
+        {
+          "lat": 39.9489322,
+          "lon": -75.1497012
+        },
+        {
+          "lat": 39.9489096,
+          "lon": -75.1495298
+        },
+        {
+          "lat": 39.9488281,
+          "lon": -75.1495481
+        },
+        {
+          "lat": 39.9488319,
+          "lon": -75.1495726
+        },
+        {
+          "lat": 39.9488508,
+          "lon": -75.1497195
+        },
+        {
+          "lat": 39.9488801,
+          "lon": -75.1497129
+        },
+        {
+          "lat": 39.9488944,
+          "lon": -75.1498354
+        },
+        {
+          "lat": 39.9488544,
+          "lon": -75.149844
+        },
+        {
+          "lat": 39.9488144,
+          "lon": -75.1498526
+        },
+        {
+          "lat": 39.9488307,
+          "lon": -75.149982
+        },
+        {
+          "lat": 39.9487583,
+          "lon": -75.1499987
+        },
+        {
+          "lat": 39.9487652,
+          "lon": -75.1500591
+        },
+        {
+          "lat": 39.9487724,
+          "lon": -75.1501223
+        },
+        {
+          "lat": 39.9488458,
+          "lon": -75.150107
+        },
+        {
+          "lat": 39.9488601,
+          "lon": -75.1502208
+        },
+        {
+          "lat": 39.9489016,
+          "lon": -75.1502119
+        },
+        {
+          "lat": 39.948939,
+          "lon": -75.1502039
+        },
+        {
+          "lat": 39.9489546,
+          "lon": -75.150324
+        },
+        {
+          "lat": 39.9489193,
+          "lon": -75.1503321
+        },
+        {
+          "lat": 39.9489426,
+          "lon": -75.1505092
+        },
+        {
+          "lat": 39.9490291,
+          "lon": -75.1504899
+        },
+        {
+          "lat": 39.9490058,
+          "lon": -75.1503125
+        },
+        {
+          "lat": 39.9489876,
+          "lon": -75.1503167
+        },
+        {
+          "lat": 39.9489721,
+          "lon": -75.1501968
+        },
+        {
+          "lat": 39.9489907,
+          "lon": -75.1501928
+        },
+        {
+          "lat": 39.9489443,
+          "lon": -75.1498248
+        },
+        {
+          "lat": 39.9489316,
+          "lon": -75.1498275
+        }
+      ],
+      "tags": {
+        "addr:city": "Philadelphia",
+        "addr:housenumber": "520",
+        "addr:postcode": "19106",
+        "addr:state": "PA",
+        "addr:street": "Chestnut Street",
+        "building": "yes",
+        "building:material": "brick",
+        "check_date": "2026-07-25",
+        "check_date:opening_hours": "2026-07-25",
+        "ele": "9",
+        "historic": "yes",
+        "landmark": "5",
+        "name": "Independence Hall",
+        "name:de": "Unabhängigkeitshalle",
+        "opening_hours": "Mo-Su 09:00-17:00",
+        "ref:nrhp": "66000683",
+        "tourism": "museum",
+        "website": "https://www.nps.gov/inde/planyourvisit/independencehall.htm",
+        "wikidata": "Q390028",
+        "wikipedia": "en:Independence Hall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 261314257,
+      "bounds": {
+        "minlat": 39.947024,
+        "minlon": -75.1447156,
+        "maxlat": 39.947245,
+        "maxlon": -75.1444398
+      },
+      "nodes": [
+        360515157,
+        3427908492,
+        3427908491,
+        3427908490,
+        3427908493,
+        2669459612,
+        2669459604,
+        2669459610,
+        2669459579,
+        2669459586,
+        2669459599,
+        2669459591,
+        360515157
+      ],
+      "geometry": [
+        {
+          "lat": 39.947245,
+          "lon": -75.1446296
+        },
+        {
+          "lat": 39.9472165,
+          "lon": -75.1446358
+        },
+        {
+          "lat": 39.9472214,
+          "lon": -75.1446735
+        },
+        {
+          "lat": 39.9471401,
+          "lon": -75.1446914
+        },
+        {
+          "lat": 39.9471347,
+          "lon": -75.1446495
+        },
+        {
+          "lat": 39.9471126,
+          "lon": -75.1446543
+        },
+        {
+          "lat": 39.9471181,
+          "lon": -75.1446972
+        },
+        {
+          "lat": 39.9470346,
+          "lon": -75.1447156
+        },
+        {
+          "lat": 39.947024,
+          "lon": -75.1446334
+        },
+        {
+          "lat": 39.9470462,
+          "lon": -75.1446285
+        },
+        {
+          "lat": 39.9470273,
+          "lon": -75.1444823
+        },
+        {
+          "lat": 39.9472205,
+          "lon": -75.1444398
+        },
+        {
+          "lat": 39.947245,
+          "lon": -75.1446296
+        }
+      ],
+      "tags": {
+        "addr:housenumber": "138",
+        "addr:street": "South 2nd Street",
+        "building": "yes",
+        "check_date": "2023-04-12",
+        "disused:amenity": "restaurant",
+        "historic": "building",
+        "name": "City Tavern",
+        "phone": "+1 215-413-1443",
+        "source": "survey",
+        "tourism": "attraction",
+        "website": "https://www.citytavern.com/",
+        "wikidata": "Q2974580",
+        "wikipedia": "en:City Tavern"
+      }
+    },
+    {
+      "type": "way",
+      "id": 261314259,
+      "bounds": {
+        "minlat": 39.9480589,
+        "minlon": -75.1473154,
+        "maxlat": 39.9482241,
+        "maxlon": -75.1471139
+      },
+      "nodes": [
+        360515257,
+        2669459587,
+        2669459598,
+        2669459585,
+        2669459596,
+        2669459584,
+        2669459578,
+        3427908641,
+        3427908642,
+        2669459594,
+        2669459592,
+        2669459600,
+        360515257
+      ],
+      "geometry": [
+        {
+          "lat": 39.9481106,
+          "lon": -75.1472722
+        },
+        {
+          "lat": 39.9481169,
+          "lon": -75.1473154
+        },
+        {
+          "lat": 39.9481932,
+          "lon": -75.1472962
+        },
+        {
+          "lat": 39.9481881,
+          "lon": -75.1472546
+        },
+        {
+          "lat": 39.9482241,
+          "lon": -75.1472463
+        },
+        {
+          "lat": 39.9482102,
+          "lon": -75.1471445
+        },
+        {
+          "lat": 39.9481718,
+          "lon": -75.1471531
+        },
+        {
+          "lat": 39.9481665,
+          "lon": -75.1471139
+        },
+        {
+          "lat": 39.9480906,
+          "lon": -75.1471326
+        },
+        {
+          "lat": 39.9480962,
+          "lon": -75.1471714
+        },
+        {
+          "lat": 39.9480589,
+          "lon": -75.1471801
+        },
+        {
+          "lat": 39.9480727,
+          "lon": -75.147281
+        },
+        {
+          "lat": 39.9481106,
+          "lon": -75.1472722
+        }
+      ],
+      "tags": {
+        "addr:city": "Philadelphia",
+        "addr:housenumber": "320",
+        "addr:postcode": "19106",
+        "addr:state": "PA",
+        "addr:street": "Chestnut Street",
+        "building": "yes",
+        "name": "Carpenters' Hall",
+        "phone": "+1-215-925-0167",
+        "ref:nrhp": "70000552",
+        "source": "survey",
+        "tourism": "attraction",
+        "website": "https://www.carpentershall.org/",
+        "wikidata": "Q1093592",
+        "wikipedia": "en:Carpenters' Hall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 332757057,
+      "bounds": {
+        "minlat": 39.950618,
+        "minlon": -75.1441099,
+        "maxlat": 39.9508331,
+        "maxlon": -75.1436511
+      },
+      "nodes": [
+        3398915409,
+        3398915410,
+        3398915411,
+        3398915412,
+        3398915413,
+        3481563571,
+        3481563570,
+        3481563572,
+        3481563573,
+        3398915414,
+        14490936104,
+        3398915416,
+        3398915415,
+        3398915409
+      ],
+      "geometry": [
+        {
+          "lat": 39.9508141,
+          "lon": -75.1440868
+        },
+        {
+          "lat": 39.9507151,
+          "lon": -75.1441099
+        },
+        {
+          "lat": 39.9506992,
+          "lon": -75.1439941
+        },
+        {
+          "lat": 39.9506598,
+          "lon": -75.1440033
+        },
+        {
+          "lat": 39.950618,
+          "lon": -75.1436991
+        },
+        {
+          "lat": 39.9506574,
+          "lon": -75.1436899
+        },
+        {
+          "lat": 39.950655,
+          "lon": -75.1436723
+        },
+        {
+          "lat": 39.9507453,
+          "lon": -75.1436511
+        },
+        {
+          "lat": 39.9507476,
+          "lon": -75.143668
+        },
+        {
+          "lat": 39.9507909,
+          "lon": -75.1436572
+        },
+        {
+          "lat": 39.9508244,
+          "lon": -75.1439003
+        },
+        {
+          "lat": 39.9508331,
+          "lon": -75.1439638
+        },
+        {
+          "lat": 39.9507983,
+          "lon": -75.143972
+        },
+        {
+          "lat": 39.9508141,
+          "lon": -75.1440868
+        }
+      ],
+      "tags": {
+        "addr:city": "Philadelphia",
+        "addr:country": "US",
+        "addr:housenumber": "22",
+        "addr:postcode": "19106",
+        "addr:state": "PA",
+        "addr:street": "North 2nd Street",
+        "amenity": "place_of_worship",
+        "architect": "John Kearsley",
+        "building": "church",
+        "building:architecture": "georgian",
+        "denomination": "episcopal",
+        "diocese": "Episcopal Diocese of Pennsylvania",
+        "heritage": "2",
+        "heritage:operator": "nrhp",
+        "heritage:website": "https://npgallery.nps.gov/AssetDetail/NRIS/70000553",
+        "historic": "church",
+        "name": "Christ Church Philadelphia",
+        "name:it": "Chiesa di Cristo",
+        "phone": "+1-215-922-1695",
+        "ref:nrhp": "70000553",
+        "religion": "christian",
+        "website": "https://christchurchphila.org/",
+        "wikidata": "Q979481",
+        "wikipedia": "en:Christ Church, Philadelphia"
+      }
+    },
+    {
+      "type": "way",
+      "id": 332786629,
+      "bounds": {
+        "minlat": 39.9471209,
+        "minlon": -75.1462622,
+        "maxlat": 39.9474425,
+        "maxlon": -75.1456826
+      },
+      "nodes": [
+        3399155853,
+        3399155854,
+        3399155855,
+        3399155856,
+        3399155857,
+        3399155858,
+        3399155859,
+        3399155860,
+        7593826981,
+        3399155863,
+        3399155864,
+        3399155865,
+        3399155866,
+        3399155867,
+        3399155868,
+        3399155869,
+        3399155853
+      ],
+      "geometry": [
+        {
+          "lat": 39.9474425,
+          "lon": -75.1462047
+        },
+        {
+          "lat": 39.9471722,
+          "lon": -75.1462622
+        },
+        {
+          "lat": 39.9471209,
+          "lon": -75.1458528
+        },
+        {
+          "lat": 39.9471591,
+          "lon": -75.1458447
+        },
+        {
+          "lat": 39.9471515,
+          "lon": -75.1457842
+        },
+        {
+          "lat": 39.9471573,
+          "lon": -75.145757
+        },
+        {
+          "lat": 39.9471723,
+          "lon": -75.1457261
+        },
+        {
+          "lat": 39.9471891,
+          "lon": -75.145705
+        },
+        {
+          "lat": 39.9472187,
+          "lon": -75.1456895
+        },
+        {
+          "lat": 39.9472513,
+          "lon": -75.1456826
+        },
+        {
+          "lat": 39.947277,
+          "lon": -75.1456854
+        },
+        {
+          "lat": 39.9473065,
+          "lon": -75.1457012
+        },
+        {
+          "lat": 39.9473325,
+          "lon": -75.1457276
+        },
+        {
+          "lat": 39.9473476,
+          "lon": -75.1457593
+        },
+        {
+          "lat": 39.9473526,
+          "lon": -75.1457989
+        },
+        {
+          "lat": 39.9473907,
+          "lon": -75.1457908
+        },
+        {
+          "lat": 39.9474425,
+          "lon": -75.1462047
+        }
+      ],
+      "tags": {
+        "addr:city": "Philadelphia",
+        "addr:housenumber": "143",
+        "addr:postcode": "19106",
+        "addr:state": "PA",
+        "addr:street": "South 3rd Street",
+        "building": "yes",
+        "building:levels": "3",
+        "ele": "6",
+        "fee": "no",
+        "gnis:feature_id": "1196743",
+        "height": "11.6",
+        "historic": "building",
+        "name": "Merchants' Exchange Building",
+        "opening_hours": "Mo-Fr 08:30-16:30",
+        "ref:nrhp": "01001047",
+        "tourism": "museum",
+        "website": "https://www.nps.gov/inde/planyourvisit/merchantsexchangebuilding.htm",
+        "wikidata": "Q3642743",
+        "wikipedia": "en:Merchants' Exchange Building (Philadelphia)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 338216569,
+      "bounds": {
+        "minlat": 39.9467104,
+        "minlon": -75.1477061,
+        "maxlat": 39.946972,
+        "maxlon": -75.1473859
+      },
+      "nodes": [
+        3452881258,
+        3424827737,
+        3424827736,
+        3424827733,
+        3424827732,
+        3452881259,
+        3452881260,
+        3452881261,
+        3452881262,
+        3424290653,
+        3424290663,
+        3452881263,
+        3452881264,
+        3432401131,
+        3452881265,
+        3452881266,
+        3452881258
+      ],
+      "geometry": [
+        {
+          "lat": 39.9467179,
+          "lon": -75.1477061
+        },
+        {
+          "lat": 39.9468111,
+          "lon": -75.1476846
+        },
+        {
+          "lat": 39.9468381,
+          "lon": -75.1476783
+        },
+        {
+          "lat": 39.946871,
+          "lon": -75.1476707
+        },
+        {
+          "lat": 39.9469345,
+          "lon": -75.147656
+        },
+        {
+          "lat": 39.946972,
+          "lon": -75.1476474
+        },
+        {
+          "lat": 39.9469667,
+          "lon": -75.1476081
+        },
+        {
+          "lat": 39.946932,
+          "lon": -75.1476161
+        },
+        {
+          "lat": 39.9469008,
+          "lon": -75.1473859
+        },
+        {
+          "lat": 39.946856,
+          "lon": -75.1473955
+        },
+        {
+          "lat": 39.9467979,
+          "lon": -75.1474094
+        },
+        {
+          "lat": 39.946721,
+          "lon": -75.1474271
+        },
+        {
+          "lat": 39.9467233,
+          "lon": -75.1474444
+        },
+        {
+          "lat": 39.9467366,
+          "lon": -75.1475425
+        },
+        {
+          "lat": 39.9467501,
+          "lon": -75.1476422
+        },
+        {
+          "lat": 39.9467104,
+          "lon": -75.1476513
+        },
+        {
+          "lat": 39.9467179,
+          "lon": -75.1477061
+        }
+      ],
+      "tags": {
+        "addr:city": "Philadelphia",
+        "addr:housenumber": "321",
+        "addr:postcode": "19106",
+        "addr:state": "PA",
+        "addr:street": "Willings Alley",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "catholic",
+        "name": "Old Saint Joseph's Church",
+        "religion": "christian",
+        "wikidata": "Q7085037",
+        "wikipedia": "en:Old St. Joseph's Church"
+      }
+    },
+    {
+      "type": "way",
+      "id": 353034105,
+      "bounds": {
+        "minlat": 39.9522057,
+        "minlon": -75.1446968,
+        "maxlat": 39.9523476,
+        "maxlon": -75.1445843
+      },
+      "nodes": [
+        3588165167,
+        3588165168,
+        6625431890,
+        6625431904,
+        3588165169,
+        3588165170,
+        6625430964,
+        3588165167
+      ],
+      "geometry": [
+        {
+          "lat": 39.9522057,
+          "lon": -75.1446122
+        },
+        {
+          "lat": 39.9522132,
+          "lon": -75.1446706
+        },
+        {
+          "lat": 39.9523021,
+          "lon": -75.1446512
+        },
+        {
+          "lat": 39.9523079,
+          "lon": -75.1446968
+        },
+        {
+          "lat": 39.9523476,
+          "lon": -75.1446881
+        },
+        {
+          "lat": 39.9523343,
+          "lon": -75.1445843
+        },
+        {
+          "lat": 39.9522682,
+          "lon": -75.1445987
+        },
+        {
+          "lat": 39.9522057,
+          "lon": -75.1446122
+        }
+      ],
+      "tags": {
+        "addr:city": "Philadelphia",
+        "addr:housenumber": "239",
+        "addr:postcode": "19106",
+        "addr:state": "PA",
+        "addr:street": "Arch Street",
+        "building": "yes",
+        "building:levels": "2",
+        "building:material": "brick",
+        "historic": "building",
+        "name": "Betsy Ross House",
+        "phone": "+1-215-629-4026",
+        "roof:levels": "1",
+        "tourism": "museum",
+        "website": "https://historicphiladelphia.org/betsy-ross-house",
+        "wikidata": "Q4898326",
+        "wikipedia": "en:Betsy Ross House"
+      }
+    },
+    {
+      "type": "way",
+      "id": 354970510,
+      "bounds": {
+        "minlat": 39.9457042,
+        "minlon": -75.1471902,
+        "maxlat": 39.9458474,
+        "maxlon": -75.1467775
+      },
+      "nodes": [
+        3606234520,
+        3606234521,
+        3606234522,
+        3606234523,
+        3606234524,
+        3606234525,
+        3606234520
+      ],
+      "geometry": [
+        {
+          "lat": 39.9458474,
+          "lon": -75.1471789
+        },
+        {
+          "lat": 39.9457993,
+          "lon": -75.1471902
+        },
+        {
+          "lat": 39.9457675,
+          "lon": -75.1469587
+        },
+        {
+          "lat": 39.9457282,
+          "lon": -75.1469679
+        },
+        {
+          "lat": 39.9457042,
+          "lon": -75.1467935
+        },
+        {
+          "lat": 39.9457954,
+          "lon": -75.1467775
+        },
+        {
+          "lat": 39.9458474,
+          "lon": -75.1471789
+        }
+      ],
+      "tags": {
+        "addr:housenumber": "244",
+        "addr:street": "South 3rd Street",
+        "building": "yes",
+        "check_date": "2023-04-12",
+        "historic": "house",
+        "name": "Powel House",
+        "tourism": "museum",
+        "website": "https://www.philalandmarks.org/powel-house",
+        "wikidata": "Q7236047",
+        "wikipedia": "en:Powel House"
+      }
+    },
+    {
+      "type": "way",
+      "id": 49961134,
+      "bounds": {
+        "minlat": 39.9514329,
+        "minlon": -75.1485453,
+        "maxlat": 39.9524846,
+        "maxlon": -75.1476476
+      },
+      "nodes": [
+        6136289803,
+        10582904735,
+        6136289804,
+        10553104650,
+        6136289805,
+        634781181,
+        6136289803
+      ],
+      "geometry": [
+        {
+          "lat": 39.9523995,
+          "lon": -75.1476476
+        },
+        {
+          "lat": 39.9524405,
+          "lon": -75.1479833
+        },
+        {
+          "lat": 39.9524846,
+          "lon": -75.1483442
+        },
+        {
+          "lat": 39.9520333,
+          "lon": -75.1484381
+        },
+        {
+          "lat": 39.9515181,
+          "lon": -75.1485453
+        },
+        {
+          "lat": 39.9514329,
+          "lon": -75.1478487
+        },
+        {
+          "lat": 39.9523995,
+          "lon": -75.1476476
+        }
+      ],
+      "tags": {
+        "landuse": "cemetery",
+        "name": "Christ Church Burial Ground",
+        "phone": "+1-215-922-1695",
+        "ref:nrhp": "71000062",
+        "religion": "christian",
+        "website": "https://christchurchphila.org/burial-grounds/",
+        "wikidata": "Q5108770",
+        "wikipedia": "en:Christ Church Burial Ground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 705317585,
+      "bounds": {
+        "minlat": 39.9461692,
+        "minlon": -75.1534579,
+        "maxlat": 39.9479306,
+        "maxlon": -75.151177
+      },
+      "nodes": [
+        6625476511,
+        13665560455,
+        6625476507,
+        13665560457,
+        13665560458,
+        13665560456,
+        13665560459,
+        6625476512,
+        13665560460,
+        13665560461,
+        6625476513,
+        6625476508,
+        6625476509,
+        13665563292,
+        13665563293,
+        13665563294,
+        13665563291,
+        6625476505,
+        6625476506,
+        13665492482,
+        13665492483,
+        13665492484,
+        6625476510,
+        13665492485,
+        6625476511
+      ],
+      "geometry": [
+        {
+          "lat": 39.9477042,
+          "lon": -75.1512713
+        },
+        {
+          "lat": 39.9479306,
+          "lon": -75.1531053
+        },
+        {
+          "lat": 39.9479304,
+          "lon": -75.153122
+        },
+        {
+          "lat": 39.9479237,
+          "lon": -75.1531375
+        },
+        {
+          "lat": 39.9479106,
+          "lon": -75.153145
+        },
+        {
+          "lat": 39.9478896,
+          "lon": -75.1531501
+        },
+        {
+          "lat": 39.9464822,
+          "lon": -75.1534579
+        },
+        {
+          "lat": 39.9464559,
+          "lon": -75.1534548
+        },
+        {
+          "lat": 39.9464301,
+          "lon": -75.1534435
+        },
+        {
+          "lat": 39.9464108,
+          "lon": -75.153426
+        },
+        {
+          "lat": 39.9463971,
+          "lon": -75.1534016
+        },
+        {
+          "lat": 39.946388,
+          "lon": -75.1533593
+        },
+        {
+          "lat": 39.9461693,
+          "lon": -75.1515831
+        },
+        {
+          "lat": 39.9461692,
+          "lon": -75.1515573
+        },
+        {
+          "lat": 39.9461767,
+          "lon": -75.1515279
+        },
+        {
+          "lat": 39.9461911,
+          "lon": -75.1515042
+        },
+        {
+          "lat": 39.9462108,
+          "lon": -75.1514846
+        },
+        {
+          "lat": 39.9462348,
+          "lon": -75.1514739
+        },
+        {
+          "lat": 39.9475979,
+          "lon": -75.1511788
+        },
+        {
+          "lat": 39.9476303,
+          "lon": -75.151177
+        },
+        {
+          "lat": 39.9476537,
+          "lon": -75.151187
+        },
+        {
+          "lat": 39.9476705,
+          "lon": -75.1512014
+        },
+        {
+          "lat": 39.9476837,
+          "lon": -75.1512166
+        },
+        {
+          "lat": 39.9476955,
+          "lon": -75.1512387
+        },
+        {
+          "lat": 39.9477042,
+          "lon": -75.1512713
+        }
+      ],
+      "tags": {
+        "leisure": "park",
+        "name": "Washington Square",
+        "source": "knowledge",
+        "wikidata": "Q7972205",
+        "wikipedia": "en:Washington Square (Philadelphia)"
+      }
+    }
+  ]
+}
