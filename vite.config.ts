@@ -9,11 +9,13 @@ import {
   cityPagePath,
   cityRoot,
   fillTemplate,
+  gitCommitDate,
   loadCityData,
   NOT_FOUND_PATH,
   notFoundHead,
   notFoundRoot,
   sharePhotoCredit,
+  sitemapLastmods,
   startHead,
   startRoot,
   stripAppScripts,
@@ -115,8 +117,9 @@ function cspMetaPlugin(): Plugin {
  * FAT-213: static, crawlable HTML. The start page gets meta tags and city text
  * from the tour data; after the build, every city gets its own pre-rendered
  * copy of the app shell at /tours/<city-id>/index.html, plus sitemap.xml.
- * See scripts/seo-pages.mjs. No inline scripts or styles are added, so the
- * CSP is unchanged.
+ * See scripts/seo-pages.mjs. The only inline script is the JSON-LD data
+ * block (type="application/ld+json", FAT-321): browsers never execute it, so
+ * CSP script-src does not apply and the CSP is unchanged.
  */
 function seoPagesPlugin(): Plugin {
   let config: ResolvedConfig
@@ -147,7 +150,15 @@ function seoPagesPlugin(): Plugin {
           fillTemplate(template, cityHead(data), cityRoot(data, credit)),
         )
       }
-      writeFileSync(join(outDir, 'sitemap.xml'), buildSitemap(cityData))
+      // FAT-321: each page's <lastmod> is the last commit to its tour data,
+      // or the build date where git cannot say (e.g. a shallow clone).
+      const buildDate = new Date().toISOString().slice(0, 10)
+      const lastmod = sitemapLastmods(
+        cityData,
+        (files) => gitCommitDate(files, config.root),
+        buildDate,
+      )
+      writeFileSync(join(outDir, 'sitemap.xml'), buildSitemap(cityData, lastmod))
       // FAT-217: with a top-level 404.html, Cloudflare Pages returns a real
       // 404 for unknown paths instead of the start page with 200.
       writeFileSync(

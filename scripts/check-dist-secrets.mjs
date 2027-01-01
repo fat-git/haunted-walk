@@ -348,7 +348,39 @@ export function checkSeoPage(html, path) {
     failures.push(`${where}: #root has no pre-rendered text`)
   }
   if (html.includes('<!--seo:')) failures.push(`${where}: unfilled seo placeholder`)
+  for (const message of checkJsonLd(html)) failures.push(`${where}: ${message}`)
   for (const message of checkCSP(html)) failures.push(`${where}: ${message}`)
+  return failures
+}
+
+/**
+ * FAT-321: each crawlable page has exactly one JSON-LD block that parses, and
+ * every inline script is such a data block. Browsers do not execute
+ * type="application/ld+json", so CSP script-src does not apply to it; an
+ * inline script of any other type would be blocked by the CSP.
+ */
+export function checkJsonLd(html) {
+  const failures = []
+  const inline = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)].filter(
+    ([, attrs]) => !/\bsrc=/.test(attrs),
+  )
+  const blocks = []
+  for (const [, attrs, body] of inline) {
+    if (!/\btype="application\/ld\+json"/.test(attrs)) {
+      failures.push('has an inline script that is not application/ld+json')
+      continue
+    }
+    try {
+      blocks.push(JSON.parse(body))
+    } catch {
+      failures.push('has a JSON-LD block that is not valid JSON')
+    }
+  }
+  if (inline.length !== 1) {
+    failures.push(`has ${inline.length} JSON-LD blocks, expected 1`)
+  } else if (blocks[0] && blocks[0]['@context'] !== 'https://schema.org') {
+    failures.push('JSON-LD @context is not https://schema.org')
+  }
   return failures
 }
 
