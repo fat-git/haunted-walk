@@ -18,6 +18,7 @@ import type { StopGuidance } from '../lib/jump'
 import { formatDistanceM } from '../lib/format'
 import { appleMapsDirectionsUrl, googleMapsDirectionsUrl } from '../lib/mapsLinks'
 import { minAccuracyM } from '../lib/geofence'
+import { wakeLockNoticeFor } from '../lib/wakeLockNotice'
 
 interface NavigationPanelProps {
   tour: Tour
@@ -58,6 +59,7 @@ export function NavigationPanel({
 }: NavigationPanelProps) {
   const viewpoint = currentStop.viewpoint
   const isFinalStop = currentStopIndex === tour.stops.length - 1
+  const wakeLockNotice = wakeLockNoticeFor(wakeLock)
 
   return (
     <section className="navigation-panel" role="region" aria-label="Navigation">
@@ -185,28 +187,11 @@ export function NavigationPanel({
         )}
       </div>
 
-      <div className={`wake-lock-pill ${wakeLockPillClass(wakeLock)}`} role="status">
-        {wakeLockCopy(wakeLock)}
-      </div>
+      {wakeLockNotice && (
+        <div className={`wake-lock-pill ${wakeLockNotice.tone}`} role="status">
+          {wakeLockNotice.text}
+        </div>
+      )}
     </section>
   )
-}
-
-function wakeLockPillClass(wakeLock: WakeLockState): string {
-  if (!wakeLock.isSupported) return 'unsupported'
-  if (wakeLock.isActive) return 'active'
-  return 'idle'
-}
-
-function wakeLockCopy(wakeLock: WakeLockState): string {
-  if (!wakeLock.isSupported) {
-    return 'Wake Lock not supported — screen may dim and GPS may pause'
-  }
-  if (wakeLock.isActive) {
-    return 'Screen wake lock on — the screen stays awake during the tour'
-  }
-  if (wakeLock.error) {
-    return `Wake lock unavailable (${wakeLock.error}) — screen may dim`
-  }
-  return 'Wake lock not held yet'
 }

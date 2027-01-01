@@ -19,6 +19,7 @@
  * vite.config.ts only does the file IO.
  */
 
+import { execFileSync } from 'node:child_process'
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 
@@ -126,10 +127,21 @@ export function storyExcerpt(tour, maxChars = 320) {
   return `${cut.slice(0, cut.lastIndexOf(' '))}…`
 }
 
+/**
+ * FAT-321: the start-page meta description. Google cuts descriptions at about
+ * 155 characters, so this names the number of cities and their countries, not
+ * every city; the full city list stays in the pre-rendered start-page text.
+ */
+export const MAX_SITE_DESCRIPTION_LENGTH = 160
+
 export function siteDescription(cityData) {
-  const names = cityData.map(({ city }) => shortCityName(city))
-  const list = `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`
-  return `Free self-guided walking ghost tours in ${cityData.length} cities: ${list}. GPS route, walking directions and narration that starts when you reach each stop.`
+  const countries = new Set(cityData.map(cityCountry).filter(Boolean))
+  const adjectives = [...COUNTRY_ADJECTIVES]
+    .filter(([code]) => countries.has(code))
+    .map(([, adjective]) => adjective)
+  const where = adjectives.length > 0 ? `${adjectives.join(' and ')} ` : ''
+  const cities = cityData.length === 1 ? 'city' : 'cities'
+  return `Free self-guided ghost walks in ${cityData.length} ${where}${cities}. GPS route, walking directions and narration that starts when you reach each stop.`
 }
 
 /** "Salem Ghosts" -> "Salem"; "New Orleans French Quarter" stays as is. */
@@ -149,8 +161,152 @@ export function cityDescription(city, tour, stats) {
   return parts.join(' ')
 }
 
+/**
+ * FAT-321: split a stop's one-line address ("219 Tremont St, Boston, MA 02116")
+ * into schema.org PostalAddress fields. Only the text the page already shows
+ * is used; a parenthetical note ("(plaque beside the Long Path)") is a
+ * directions hint, not part of the address, and is dropped. The country comes
+ * from the state or province code. An address that does not end in
+ * "City, ST[ ZIP]" is kept whole as streetAddress.
+ */
+const COUNTRY_ADJECTIVES = new Map([
+  ['US', 'US'],
+  ['CA', 'Canadian'],
+])
+const CANADIAN_PROVINCES = new Set([
+  'AB',
+  'BC',
+  'MB',
+  'NB',
+  'NL',
+  'NS',
+  'NT',
+  'NU',
+  'ON',
+  'PE',
+  'QC',
+  'SK',
+  'YT',
+])
+const ADDRESS_TAIL =
+  /^(?:(.*?),\s*)?([^,]+),\s*([A-Z]{2})(?:\s+(\d{5}(?:-\d{4})?|[A-Z]\d[A-Z] ?\d[A-Z]\d))?$/
+
+export function parseAddress(address) {
+  const text = address.replace(/\s*\([^)]*\)/g, '').trim()
+  const match = text.match(ADDRESS_TAIL)
+  if (!match) return { '@type': 'PostalAddress', streetAddress: text }
+  const [, street, locality, region, postalCode] = match
+  const parsed = { '@type': 'PostalAddress' }
+  if (street) parsed.streetAddress = street.trim()
+  parsed.addressLocality = locality.trim()
+  parsed.addressRegion = region
+  if (postalCode) parsed.postalCode = postalCode
+  parsed.addressCountry = CANADIAN_PROVINCES.has(region) ? 'CA' : 'US'
+  return parsed
+}
+
+/** Country code of a city's first stop with a parseable address, or null. */
+export function cityCountry({ tour }) {
+  for (const stop of tour.stops) {
+    if (!stop.address) continue
+    const country = parseAddress(stop.address).addressCountry
+    if (country) return country
+  }
+  return null
+}
+
+/**
+ * JSON for an inline `<script type="application/ld+json">`. `<` is escaped so
+ * no value can close the script element early, and U+2028/U+2029 so the
+ * block stays valid for older JSON parsers.
+ */
+export function renderJsonLd(data) {
+  const json = JSON.stringify(data)
+    .replaceAll('<', '\\u003c')
+    .replaceAll('>', '\\u003e')
+    .replaceAll('&', '\\u0026')
+    .replaceAll('\u2028', '\\u2028')
+    .replaceAll('\u2029', '\\u2029')
+  return `<script type="application/ld+json">${json}</script>`
+}
+
+const WEBSITE_ID = `${SITE_ORIGIN}/#website`
+
+/** Start page: the site itself, plus the list of city pages. */
+export function startJsonLd(cityData) {
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': WEBSITE_ID,
+        name: SITE_NAME,
+        url: absoluteUrl('/'),
+      },
+      {
+        '@type': 'ItemList',
+        name: `${SITE_NAME} city walks`,
+        numberOfItems: cityData.length,
+        itemListElement: cityData.map(({ city }, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: city.name,
+          url: absoluteUrl(cityPagePath(city.id)),
+        })),
+      },
+    ],
+  }
+}
+
+/**
+ * City page: the walk as a TouristTrip whose itinerary is its stops in order,
+ * plus the Home > City breadcrumb the page shows. Only facts on the page: no
+ * ratings, reviews, events or opening hours. The page says the walk is free,
+ * hence an Offer at price 0 (schema.org has no isAccessibleForFree on Trip).
+ */
+export function cityJsonLd({ city, tour }) {
+  const url = absoluteUrl(cityPagePath(city.id))
+  const name = shortCityName(city)
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'TouristTrip',
+        '@id': `${url}#trip`,
+        name: `${name}: self-guided ghost walk`,
+        description: city.description,
+        url,
+        image: absoluteUrl(shareImagePath(city.id)),
+        offers: {
+          '@type': 'Offer',
+          price: 0,
+          priceCurrency: cityCountry({ tour }) === 'CA' ? 'CAD' : 'USD',
+          url,
+        },
+        itinerary: {
+          '@type': 'ItemList',
+          numberOfItems: tour.stops.length,
+          itemListOrder: 'https://schema.org/ItemListOrderAscending',
+          itemListElement: tour.stops.map((stop, index) => {
+            const attraction = { '@type': 'TouristAttraction', name: stop.name }
+            if (stop.address) attraction.address = parseAddress(stop.address)
+            return { '@type': 'ListItem', position: index + 1, item: attraction }
+          }),
+        },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: SITE_NAME, item: absoluteUrl('/') },
+          { '@type': 'ListItem', position: 2, name, item: url },
+        ],
+      },
+    ],
+  }
+}
+
 /** All share/SEO tags for one page. */
-export function renderHead({ title, description, path, imagePath, imageAlt }) {
+export function renderHead({ title, description, path, imagePath, imageAlt, jsonLd }) {
   const url = absoluteUrl(path)
   const image = absoluteUrl(imagePath)
   const t = escapeHtml(title)
@@ -176,6 +332,7 @@ export function renderHead({ title, description, path, imagePath, imageAlt }) {
     `<meta name="twitter:description" content="${d}" />`,
     `<meta name="twitter:image" content="${image}" />`,
     `<meta name="twitter:image:alt" content="${a}" />`,
+    ...(jsonLd ? [renderJsonLd(jsonLd)] : []),
   ].join('\n    ')
 }
 
@@ -186,6 +343,7 @@ export function startHead(cityData) {
     path: '/',
     imagePath: shareImagePath(null),
     imageAlt: `${SITE_NAME}: self-guided ghost walks in ${cityData.length} cities`,
+    jsonLd: startJsonLd(cityData),
   })
 }
 
@@ -225,6 +383,7 @@ export function cityHead({ city, tour, route }) {
     path: cityPagePath(city.id),
     imagePath: shareImagePath(city.id),
     imageAlt: `${city.name}: ${tour.stops.length}-stop self-guided ghost walk`,
+    jsonLd: cityJsonLd({ city, tour }),
   })
 }
 
@@ -315,15 +474,66 @@ export function fillTemplate(template, head, root) {
   return template.replace(HEAD_PLACEHOLDER, head).replace(ROOT_PLACEHOLDER, root)
 }
 
+/**
+ * `lastmod` is one W3C date for every URL, or a function from a page path to
+ * its date (see sitemapLastmods). A URL with no date gets no <lastmod>.
+ */
 export function buildSitemap(cityData, lastmod) {
+  const dateFor = typeof lastmod === 'function' ? lastmod : () => lastmod
   const urls = ['/', ...cityData.map(({ city }) => cityPagePath(city.id))]
   const entries = urls
-    .map(
-      (path) =>
-        `  <url>\n    <loc>${absoluteUrl(path)}</loc>${lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : ''}\n  </url>`,
-    )
+    .map((path) => {
+      const date = dateFor(path)
+      return `  <url>\n    <loc>${absoluteUrl(path)}</loc>${date ? `\n    <lastmod>${date}</lastmod>` : ''}\n  </url>`
+    })
     .join('\n')
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries}\n</urlset>\n`
+}
+
+/**
+ * FAT-321: the files each city page is built from, relative to the repo root.
+ * The start page is built from the registry and every city's files.
+ */
+export function cityDataFiles(cityId) {
+  return [`public/tours/${cityId}/tour.json`, `public/tours/${cityId}/route.geojson`]
+}
+export const REGISTRY_FILE = 'public/tours/index.json'
+
+/**
+ * Per-page sitemap dates. `commitDate(files)` returns the last commit date
+ * (YYYY-MM-DD) touching any of `files`, or null when git has no answer; a page
+ * without one gets `buildDate`. The start page gets the newest of the registry
+ * date and every city date.
+ */
+export function sitemapLastmods(cityData, commitDate, buildDate) {
+  const dates = new Map()
+  for (const { city } of cityData) {
+    dates.set(cityPagePath(city.id), commitDate(cityDataFiles(city.id)) ?? buildDate)
+  }
+  const home = [commitDate([REGISTRY_FILE]) ?? buildDate, ...dates.values()]
+  dates.set('/', home.sort().at(-1))
+  return (path) => dates.get(path)
+}
+
+/**
+ * Last commit date of `files` from git, or null (not a git checkout, git not
+ * installed, file never committed, or a shallow clone, where every file would
+ * report the one fetched commit's date).
+ */
+export function gitCommitDate(files, cwd) {
+  try {
+    const git = (args) =>
+      execFileSync('git', args, {
+        cwd,
+        encoding: 'utf8',
+        stdio: ['ignore', 'pipe', 'ignore'],
+      }).trim()
+    if (git(['rev-parse', '--is-shallow-repository']) !== 'false') return null
+    const date = git(['log', '-1', '--format=%cs', '--', ...files])
+    return /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : null
+  } catch {
+    return null
+  }
 }
 
 /**
