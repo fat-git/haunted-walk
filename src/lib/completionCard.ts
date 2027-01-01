@@ -186,20 +186,29 @@ export function drawCompletionCard(
   ctx.fillText(`${content.date} · ${content.site}`, left, y + 56)
 }
 
-/** Export the drawn card as a PNG File, or null if the browser can't. */
+/**
+ * Export the drawn card as a File (PNG unless `type` says otherwise), or
+ * null if the browser can't.
+ */
 export function canvasToFile(
   canvas: HTMLCanvasElement,
   fileName: string,
+  type: 'image/png' | 'image/jpeg' = 'image/png',
+  quality?: number,
 ): Promise<File | null> {
   return new Promise((resolve) => {
     try {
-      canvas.toBlob((blob) => {
-        if (!blob || typeof File === 'undefined') {
-          resolve(null)
-          return
-        }
-        resolve(new File([blob], fileName, { type: 'image/png' }))
-      }, 'image/png')
+      canvas.toBlob(
+        (blob) => {
+          if (!blob || typeof File === 'undefined') {
+            resolve(null)
+            return
+          }
+          resolve(new File([blob], fileName, { type: blob.type || type }))
+        },
+        type,
+        quality,
+      )
     } catch {
       resolve(null)
     }

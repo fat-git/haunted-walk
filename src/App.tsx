@@ -12,7 +12,8 @@ import { StopsSheet } from './components/StopsSheet'
 import { EndTourControl } from './components/EndTourControl'
 import { ShareButton } from './components/ShareButton'
 import { InstallPrompt } from './components/InstallPrompt'
-import { cityShareUrl, stopShareText } from './lib/share'
+import { cityShareUrl, SITE_ORIGIN, stopShareText } from './lib/share'
+import { useStopCard } from './hooks/useStopCard'
 import {
   clearCapturedPrompt,
   getCapturedPrompt,
@@ -234,6 +235,17 @@ function TourApp({
     stopExtraStory,
   } = useTour(tour)
 
+  // FAT-323: the current stop's share card image, built on the device.
+  const touring = phase !== 'idle' && phase !== 'completed'
+  const getStopCardFiles = useStopCard({
+    cityId: city.id,
+    cityName: city.name,
+    site: new URL(SITE_ORIGIN).host,
+    stop: touring ? currentStop : null,
+    stopNumber: currentStopIndex + 1,
+    totalStops: tour.stops.length,
+  })
+
   const [stopsOpen, setStopsOpen] = useState(false)
   const [endTourConfirming, setEndTourConfirming] = useState(false)
   // FAT-214: the start screen comes first, with nothing to dismiss. A
@@ -407,6 +419,7 @@ function TourApp({
                     ),
                     url: cityShareUrl(city.id),
                   }}
+                  getFiles={getStopCardFiles}
                 />
               )}
               <button
