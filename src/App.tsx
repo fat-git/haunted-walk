@@ -14,6 +14,7 @@ import { ShareButton } from './components/ShareButton'
 import { InstallPrompt } from './components/InstallPrompt'
 import { cityShareUrl, SITE_ORIGIN, stopShareText } from './lib/share'
 import { useStopCard } from './hooks/useStopCard'
+import { useAmbientSound } from './hooks/useAmbientSound'
 import {
   clearCapturedPrompt,
   getCapturedPrompt,
@@ -246,6 +247,14 @@ function TourApp({
     totalStops: tour.stops.length,
   })
 
+  // FAT-324: optional ambient loop between stops, ducked under narration.
+  const ambient = useAmbientSound({
+    walking: phase === 'active',
+    isNarrating: () =>
+      Boolean(narration?.getState().isPlaying) ||
+      Boolean(extraStory?.getState().isPlaying),
+  })
+
   const [stopsOpen, setStopsOpen] = useState(false)
   const [endTourConfirming, setEndTourConfirming] = useState(false)
   // FAT-214: the start screen comes first, with nothing to dismiss. A
@@ -395,6 +404,7 @@ function TourApp({
               currentStopIndex={currentStopIndex}
               phase={phase}
               rank={rank}
+              ambient={ambient.supported ? ambient : undefined}
             />
 
             <div className="stops-bar">

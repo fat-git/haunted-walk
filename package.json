@@ -12,6 +12,7 @@
     "build": "npm run routes:check && npm run validate:tours && tsc -b && vite build",
     "validate:tours": "node scripts/validate-tours.mjs",
     "narration:render": "node scripts/render-narration.mjs",
+    "ambient:render": "node scripts/render-ambient.mjs",
     "routes:compute": "node scripts/compute-routes.mjs",
     "routes:check": "node scripts/compute-routes.mjs --check",
     "preview": "vite preview",

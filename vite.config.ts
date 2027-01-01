@@ -22,6 +22,7 @@ import {
 } from './scripts/seo-pages.mjs'
 import { buildRedirectsFile } from './scripts/offline-redirects.mjs'
 import {
+  AMBIENT_AUDIO_CACHE,
   APP_NAVIGATION_ALLOWLIST,
   OSM_TILES_CACHE,
   RETIRE_SCRIPT,
@@ -321,6 +322,26 @@ export default defineConfig({
               expiration: {
                 maxEntries: 1500,
                 maxAgeSeconds: 60 * 60 * 24 * 30,
+                purgeOnQuotaError: true,
+              },
+              cacheableResponse: { statuses: [200] },
+            },
+          },
+          {
+            // FAT-324 ambient loop (public/ambient/). Off by default, so never
+            // precached: src/lib/ambient.ts fetches it once in full when the
+            // walker turns it on, which stores it here for offline walks.
+            urlPattern: ({ url }: { url: URL }) =>
+              url.origin === 'https://hauntedsidewalks.com' &&
+              url.pathname.startsWith('/ambient/') &&
+              /\.(webm|m4a)$/i.test(url.pathname),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: AMBIENT_AUDIO_CACHE,
+              rangeRequests: true,
+              expiration: {
+                maxEntries: 4,
+                maxAgeSeconds: 60 * 60 * 24 * 90,
                 purgeOnQuotaError: true,
               },
               cacheableResponse: { statuses: [200] },
