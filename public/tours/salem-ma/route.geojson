@@ -11,15 +11,8 @@
           [-70.8903953, 42.5230475],
           [-70.890473, 42.5230352],
           [-70.890467, 42.5229657],
-          [-70.8904693, 42.5229071],
-          [-70.8904383, 42.522752],
-          [-70.8903914, 42.5225631],
-          [-70.8904847, 42.5225475],
-          [-70.8905522, 42.5225325],
-          [-70.8906433, 42.5225143],
-          [-70.890635, 42.5225368],
-          [-70.8906308, 42.5225618],
-          [-70.890788, 42.5232757],
+          [-70.890601, 42.522953],
+          [-70.8906805, 42.5233278],
           [-70.8907991, 42.5233009],
           [-70.8908261, 42.5233172],
           [-70.8908509, 42.5233249],
@@ -270,9 +263,9 @@
       {
         "from": "salem-common",
         "to": "howard-street-cemetery",
-        "instruction": "Head southwest on Salem Common, then turn left onto the sidewalk, then turn right onto Brown Street, then turn left onto Howard Street to Howard Street Cemetery (391 m).",
-        "distanceM": 391,
-        "durationS": 301
+        "instruction": "Head southwest on Salem Common, then turn right onto the sidewalk, then turn left onto Washington Square South, then turn left onto Washington Square West to Howard Street Cemetery (299 m).",
+        "distanceM": 299,
+        "durationS": 230
       },
       {
         "from": "howard-street-cemetery",

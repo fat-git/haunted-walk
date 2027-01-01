@@ -26,7 +26,7 @@
           [-86.782198, 36.1639686],
           [-86.7816371, 36.1642098],
           [-86.7810977, 36.1644417],
-          [-86.7810392, 36.164468],
+          [-86.780822, 36.1640193],
           [-86.7807526, 36.1640484],
           [-86.7806879, 36.1640755],
           [-86.7806568, 36.164027],
@@ -134,9 +134,9 @@
       {
         "from": "hermitage-hotel",
         "to": "downtown-presbyterian-church",
-        "instruction": "Head northeast on the sidewalk, then turn left onto Rep. John Lewis Way North, then continue on the sidewalk to Downtown Presbyterian Church (332 m).",
-        "distanceM": 332,
-        "durationS": 255
+        "instruction": "Head southeast on the sidewalk to Downtown Presbyterian Church (333 m).",
+        "distanceM": 333,
+        "durationS": 256
       },
       {
         "from": "downtown-presbyterian-church",

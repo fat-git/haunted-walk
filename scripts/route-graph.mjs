@@ -82,14 +82,18 @@ function isPlainObject(value) {
  *      an alley mouth, where the sidewalk simply continues, costs nothing
  *      extra; a crossing that touches no road at all is charged, since what
  *      it crosses is unknown. And
- *   2. passing through a node of a road whose sidewalks are mapped as
- *      separate ways (`sidewalk*=separate`) where no crossing way meets it,
- *      e.g. stepping from an alley straight across the carriageway into the
- *      alley opposite. Such a road's carriageway is not a sidewalk.
+ *   2. stepping from a minor way (alley, footway, path, pedestrian way,
+ *      unclassified road) onto the carriageway of a road whose sidewalks are
+ *      mapped as separate ways (`sidewalk*=separate`), where no crossing way
+ *      meets it, e.g. from an alley straight across the carriageway into the
+ *      alley opposite. Charged once per excursion, half at each end.
+ * - CARRIAGEWAY_COST_MULTIPLIER: per-metre multiplier for walking along such
+ *   a carriageway rather than its mapped sidewalks.
  *   Unmarked crossings stay allowed, so no leg is cut off when they are the
  *   only way across.
  */
 export const SERVICE_COST_MULTIPLIER = 1.5
+export const CARRIAGEWAY_COST_MULTIPLIER = 1.5
 export const UNMARKED_CROSSING_PENALTY_M = 150
 
 /** `access` values that keep a bridge open to the walking public. */
@@ -179,7 +183,11 @@ export function isWalkableWay(way) {
 
 /** Per-metre routing cost multiplier for a walkable way (FAT-291). */
 export function wayCostMultiplier(way) {
-  return way?.tags?.highway === 'service' ? SERVICE_COST_MULTIPLIER : 1
+  const tags = way?.tags
+  if (!isPlainObject(tags)) return 1
+  if (tags.highway === 'service') return SERVICE_COST_MULTIPLIER
+  if (hasSeparateSidewalks(tags)) return CARRIAGEWAY_COST_MULTIPLIER
+  return 1
 }
 
 /** A `footway=crossing` way with no marking: `crossing=unmarked` or untagged. */
@@ -205,6 +213,14 @@ const MAIN_ROADS = new Set([
   'tertiary',
   'tertiary_link',
 ])
+
+/**
+ * Street classes a walker follows through an intersection. Stepping from one
+ * of these onto a separate-sidewalk carriageway at a junction is an ordinary
+ * intersection crossing, so it is not charged; stepping onto it from an
+ * alley, footway, path or other minor way is a mid-block dash and is.
+ */
+const STREET_CLASSES = new Set([...MAIN_ROADS, 'residential', 'living_street'])
 
 const SIDEWALK_KEYS = ['sidewalk', 'sidewalk:both', 'sidewalk:left', 'sidewalk:right']
 const NOT_A_CARRIAGEWAY = new Set(['footway', 'path', 'pedestrian', 'steps', 'cycleway'])
@@ -239,7 +255,15 @@ export function buildWalkGraph(ways) {
   const adjacency = new Map()
   const segments = []
 
-  function addEdge(fromKey, toKey, distanceM, costM, streetName, wayKind) {
+  function addEdge(
+    fromKey,
+    toKey,
+    distanceM,
+    costM,
+    streetName,
+    wayKind,
+    chargesTransition,
+  ) {
     if (fromKey === toKey || !(distanceM > 0)) return
     for (const [u, v] of [
       [fromKey, toKey],
@@ -259,7 +283,13 @@ export function buildWalkGraph(ways) {
             (distanceM === existing.distanceM &&
               (streetName ?? '') < (existing.streetName ?? ''))))
       ) {
-        edges.set(v, { distanceM, costM, streetName: streetName ?? null, wayKind })
+        edges.set(v, {
+          distanceM,
+          costM,
+          streetName: streetName ?? null,
+          wayKind,
+          chargesTransition,
+        })
       }
     }
   }
@@ -311,6 +341,8 @@ export function buildWalkGraph(ways) {
     const name = typeof way.tags?.name === 'string' ? way.tags.name : null
     const kind = way.tags?.highway ?? 'footway'
     const multiplier = wayCostMultiplier(way)
+    const carriageway = hasSeparateSidewalks(way.tags)
+    const chargesTransition = !carriageway && !STREET_CLASSES.has(kind)
     const pieces = []
     for (let i = 0; i < geometry.length - 1; i++) {
       const from = geometry[i]
@@ -338,7 +370,7 @@ export function buildWalkGraph(ways) {
       const costM =
         distanceM * multiplier +
         (wayLengthM > 0 ? (crossingPenaltyM * distanceM) / wayLengthM : 0)
-      addEdge(fromKey, toKey, distanceM, costM, name, kind)
+      addEdge(fromKey, toKey, distanceM, costM, name, kind, chargesTransition)
       segments.push([
         { lat: from.lat, lon: from.lon },
         { lat: to.lat, lon: to.lon },
@@ -423,6 +455,22 @@ class MinHeap {
 }
 
 /**
+ * Stepping between the carriageway of a separate-sidewalk road and a minor
+ * way (alley, footway, path, steps, pedestrian way, unclassified road) where
+ * no crossing way meets it costs half of UNMARKED_CROSSING_PENALTY_M at each
+ * end. Passing straight across from one minor way to another pays the full
+ * penalty once, however many roadway nodes the walker then passes; streets
+ * meeting at an intersection are not charged (see STREET_CLASSES). A leg's
+ * own endpoints (a snapped viewpoint) are never charged.
+ */
+function makeTransitionPenalty(graph, fromKey, toKey) {
+  const penalties = graph.nodePenaltyM
+  const half = (key) =>
+    key === fromKey || key === toKey ? 0 : (penalties?.get(key) ?? 0) / 2
+  return (u, v, edge) => (edge.chargesTransition ? half(u) + half(v) : 0)
+}
+
+/**
  * Cheapest walking path between two graph nodes: distance weighted by
  * `wayCostMultiplier`, plus the unmarked-crossing penalties (FAT-291).
  * Deterministic: equal-cost
@@ -431,6 +479,7 @@ class MinHeap {
  */
 export function shortestPath(graph, fromKey, toKey) {
   if (fromKey === toKey) return [fromKey]
+  const transitionPenaltyM = makeTransitionPenalty(graph, fromKey, toKey)
   const distances = new Map([[fromKey, 0]])
   const predecessors = new Map()
   const done = new Set()
@@ -450,8 +499,8 @@ export function shortestPath(graph, fromKey, toKey) {
       // `distanceM` on heap entries is the accumulated routing cost. Passing
       // through an unmarked carriageway node costs extra; ending on one
       // (a snapped viewpoint) does not.
-      const throughPenaltyM = next === toKey ? 0 : (graph.nodePenaltyM?.get(next) ?? 0)
-      const candidate = current.distanceM + edge.costM + throughPenaltyM
+      const candidate =
+        current.distanceM + edge.costM + transitionPenaltyM(current.key, next, edge)
       if (!distances.has(next) || candidate < distances.get(next)) {
         distances.set(next, candidate)
         predecessors.set(next, current.key)

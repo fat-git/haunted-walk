@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import {
   MAX_CONNECTOR_LENGTH_M,
   MAX_SNAP_DISTANCE_M,
+  CARRIAGEWAY_COST_MULTIPLIER,
   SERVICE_COST_MULTIPLIER,
   UNMARKED_CROSSING_PENALTY_M,
   buildRouteDocument,
@@ -260,6 +261,12 @@ describe('routing costs (FAT-291)', () => {
     ).toBe(SERVICE_COST_MULTIPLIER)
     expect(wayCostMultiplier(way(3, { highway: 'footway' }, line))).toBe(1)
     expect(wayCostMultiplier(way(4, { highway: 'residential' }, line))).toBe(1)
+    // The carriageway of a road whose sidewalks are mapped separately.
+    expect(
+      wayCostMultiplier(
+        way(5, { highway: 'secondary', 'sidewalk:both': 'separate' }, line),
+      ),
+    ).toBe(CARRIAGEWAY_COST_MULTIPLIER)
   })
 
   it('identifies unmarked crossings', () => {
@@ -454,6 +461,63 @@ describe('routing costs (FAT-291)', () => {
       '0,0.0001',
     )
     expect(crossesDirectly(plain)).toBe(true)
+  })
+
+  it('does not charge a street crossing a separate-sidewalk road at an intersection', () => {
+    // Savannah: Abercorn Street's centreline (no sidewalk tags) crosses a
+    // street whose sidewalks are mapped separately. That is an ordinary
+    // intersection crossing, not a mid-block dash.
+    const street = way(5, { highway: 'residential', name: 'Abercorn Street' }, [
+      [0, -0.0005],
+      [0, -0.0001],
+      [0, 0],
+      [0, 0.0001],
+      [0, 0.0005],
+    ])
+    const path = shortestPath(
+      crossingScene({ roadTags: SEPARATE_SIDEWALKS, direct: street }),
+      '0,-0.0005',
+      '0,0.0005',
+    )
+    expect(crossesDirectly(path)).toBe(true)
+  })
+
+  it('charges one roadway excursion once, not at every node it passes', () => {
+    // An alley meets a separate-sidewalk carriageway, the walker follows the
+    // carriageway past 2 more nodes, then leaves by another alley. Cost:
+    // (55 + 333 + 55) m x 1.5 + one 150 m penalty = ~816. The only other way
+    // is a ~1111 m footway loop, which must lose. Charging every node would
+    // add 4 x 150 and wrongly send the walker round the loop.
+    const graph = buildWalkGraph([
+      way(1, { highway: 'secondary', 'sidewalk:both': 'separate' }, [
+        [0, 0],
+        [0, 0.001],
+        [0, 0.002],
+        [0, 0.003],
+      ]),
+      way(2, { highway: 'service', service: 'alley' }, [
+        [-0.0005, 0],
+        [0, 0],
+      ]),
+      way(3, { highway: 'service', service: 'alley' }, [
+        [0, 0.003],
+        [-0.0005, 0.003],
+      ]),
+      way(4, { highway: 'footway' }, [
+        [-0.0005, 0],
+        [-0.004, 0],
+        [-0.004, 0.003],
+        [-0.0005, 0.003],
+      ]),
+    ])
+    expect(shortestPath(graph, '-0.0005,0', '-0.0005,0.003')).toEqual([
+      '-0.0005,0',
+      '0,0',
+      '0,0.001',
+      '0,0.002',
+      '0,0.003',
+      '-0.0005,0.003',
+    ])
   })
 
   it('does not charge the carriageway penalty at a leg endpoint', () => {
