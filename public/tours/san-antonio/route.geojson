@@ -24,12 +24,16 @@
           [-98.493823, 29.424546],
           [-98.4938127, 29.4246795],
           [-98.4937881, 29.4249847],
-          [-98.4937824, 29.4250555],
-          [-98.4937816, 29.4251331],
-          [-98.493775, 29.4257345],
-          [-98.4937714, 29.4260569],
-          [-98.493771, 29.426096],
-          [-98.4937584, 29.4263994],
+          [-98.4936922, 29.4249664],
+          [-98.4936807, 29.4250355],
+          [-98.4936714, 29.4250919],
+          [-98.4936862, 29.4250981],
+          [-98.4936947, 29.4251032],
+          [-98.4936975, 29.4251179],
+          [-98.4937133, 29.4257329],
+          [-98.4937222, 29.4260773],
+          [-98.4937196, 29.4263809],
+          [-98.4937117, 29.4263934],
           [-98.4937056, 29.4263987],
           [-98.4937006, 29.4264031],
           [-98.4936816, 29.4264054],
@@ -50,7 +54,8 @@
           [-98.4920131, 29.4264138],
           [-98.4914181, 29.4264185],
           [-98.4913432, 29.4264188],
-          [-98.4913414, 29.4264642],
+          [-98.4912779, 29.4264221],
+          [-98.4912449, 29.4264223],
           [-98.4912465, 29.426468],
           [-98.4912488, 29.4265245],
           [-98.49118, 29.426525],
@@ -59,7 +64,7 @@
           [-98.4912449, 29.4264223],
           [-98.49062, 29.426426],
           [-98.4912449, 29.4264223],
-          [-98.4912465, 29.426468],
+          [-98.4898323, 29.4264307],
           [-98.489835, 29.426483],
           [-98.4898336, 29.4265331],
           [-98.4897648, 29.4265371],
@@ -90,7 +95,7 @@
           [-98.485976, 29.42663],
           [-98.4860069, 29.4267188],
           [-98.4861959, 29.4265515],
-          [-98.486296, 29.426463],
+          [-98.4863377, 29.4265787],
           [-98.4863576, 29.4264739],
           [-98.4863724, 29.4264044],
           [-98.4863916, 29.4264076],
@@ -126,8 +131,7 @@
           [-98.486409, 29.423335],
           [-98.4864356, 29.4234257],
           [-98.4865622, 29.4234543],
-          [-98.4865832, 29.4233756],
-          [-98.4866105, 29.4233818],
+          [-98.4871953, 29.4236043],
           [-98.4872156, 29.4235189],
           [-98.4872416, 29.4235004],
           [-98.4872907, 29.4232901],
@@ -135,11 +139,14 @@
           [-98.4873261, 29.4230139],
           [-98.4873106, 29.4229882],
           [-98.4873822, 29.4230028],
-          [-98.4873908, 29.4228991],
-          [-98.4873947, 29.4227808],
-          [-98.4874947, 29.4227946],
-          [-98.4874979, 29.4227585],
-          [-98.4875137, 29.422472],
+          [-98.4874809, 29.4230229],
+          [-98.4875285, 29.4230326],
+          [-98.4875632, 29.4230386],
+          [-98.4875676, 29.4230007],
+          [-98.4875817, 29.422944],
+          [-98.4876017, 29.4228644],
+          [-98.4875668, 29.4228428],
+          [-98.4875641, 29.4228042],
           [-98.4875919, 29.4224075],
           [-98.4876139, 29.422247],
           [-98.4877516, 29.4218765],
@@ -186,9 +193,9 @@
       {
         "from": "san-fernando-cathedral",
         "to": "gunter-hotel",
-        "instruction": "Head north on the pedestrian way, then continue on North Main Avenue, then turn left onto the sidewalk, then turn right onto North Saint Mary's Street to Gunter Hotel (469 m).",
-        "distanceM": 469,
-        "durationS": 361
+        "instruction": "Head northeast on the pedestrian way to Gunter Hotel (477 m).",
+        "distanceM": 477,
+        "durationS": 367
       },
       {
         "from": "gunter-hotel",
@@ -200,8 +207,8 @@
       {
         "from": "majestic-theatre",
         "to": "buckhorn-saloon",
-        "instruction": "Head north on the sidewalk, then turn left onto East Houston Street, then continue on the sidewalk to Buckhorn Saloon & Museum (305 m).",
-        "distanceM": 305,
+        "instruction": "Head east on the sidewalk to Buckhorn Saloon & Museum (306 m).",
+        "distanceM": 306,
         "durationS": 235
       },
       {
@@ -214,9 +221,9 @@
       {
         "from": "emily-morgan-hotel",
         "to": "the-alamo",
-        "instruction": "Head southwest on Avenue E, then turn left onto East Houston Street, then turn right onto the sidewalk to The Alamo (169 m).",
-        "distanceM": 169,
-        "durationS": 130
+        "instruction": "Head southwest on Avenue E, then turn right onto the sidewalk to The Alamo (175 m).",
+        "distanceM": 175,
+        "durationS": 135
       },
       {
         "from": "the-alamo",
@@ -235,9 +242,9 @@
       {
         "from": "st-joseph-church",
         "to": "la-villita-cos-house",
-        "instruction": "Head west on East Commerce Street, then turn right onto the alley, then turn right onto South Alamo Street, then turn left onto the sidewalk to La Villita and the Cos House (450 m).",
-        "distanceM": 450,
-        "durationS": 346
+        "instruction": "Head west on East Commerce Street, then turn right onto the sidewalk, then turn left onto Villita Street to La Villita and the Cos House (460 m).",
+        "distanceM": 460,
+        "durationS": 354
       }
     ]
   }

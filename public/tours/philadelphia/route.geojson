@@ -14,9 +14,12 @@
           [-75.1516301, 39.9474206],
           [-75.1511932, 39.9476606],
           [-75.1511794, 39.9477282],
-          [-75.1510988, 39.9477213],
+          [-75.1511717, 39.9477611],
+          [-75.1511663, 39.9477863],
+          [-75.1511417, 39.9477824],
           [-75.1510851, 39.9477747],
-          [-75.1509395, 39.94843],
+          [-75.1510487, 39.9477697],
+          [-75.1510282, 39.947766],
           [-75.1508791, 39.9484328],
           [-75.1508627, 39.9485103],
           [-75.1507223, 39.9491721],
@@ -145,9 +148,11 @@
           [-75.1435658, 39.9510382],
           [-75.1435172, 39.9512675],
           [-75.1435138, 39.9512836],
-          [-75.1434374, 39.9512935],
-          [-75.1433713, 39.9513009],
-          [-75.1433685, 39.9513141],
+          [-75.1435102, 39.9513008],
+          [-75.1433885, 39.9518834],
+          [-75.1433651, 39.9518805],
+          [-75.1433159, 39.9518744],
+          [-75.1432716, 39.9518689],
           [-75.1432521, 39.9518664],
           [-75.1432482, 39.9518847],
           [-75.1432368, 39.9519365],
@@ -159,7 +164,9 @@
           [-75.1426, 39.952812],
           [-75.1430358, 39.9528696],
           [-75.1430392, 39.952854],
-          [-75.1430982, 39.9528613],
+          [-75.1430405, 39.9528481],
+          [-75.1432218, 39.9520059],
+          [-75.1432419, 39.9520084],
           [-75.1432809, 39.9520134],
           [-75.1433395, 39.9520208],
           [-75.143359, 39.9520233],
@@ -220,9 +227,9 @@
       {
         "from": "washington-square",
         "to": "independence-hall",
-        "instruction": "Head northeast on the sidewalk, then turn left onto Walnut Street, then turn right onto South 6th Street, then turn left onto the sidewalk to Independence Hall (454 m).",
-        "distanceM": 454,
-        "durationS": 349
+        "instruction": "Head northeast on the sidewalk to Independence Hall (456 m).",
+        "distanceM": 456,
+        "durationS": 351
       },
       {
         "from": "independence-hall",
@@ -269,14 +276,14 @@
       {
         "from": "christ-church",
         "to": "elfreths-alley",
-        "instruction": "Head north on the sidewalk, then turn left onto Cuthbert Street, then turn right onto the sidewalk to Elfreth's Alley (369 m).",
-        "distanceM": 369,
-        "durationS": 284
+        "instruction": "Head north on the sidewalk to Elfreth's Alley (372 m).",
+        "distanceM": 372,
+        "durationS": 286
       },
       {
         "from": "elfreths-alley",
         "to": "betsy-ross-house",
-        "instruction": "Head south on the sidewalk, then turn left onto Elfreth's Alley, then turn right onto North 2nd Street, then turn left onto the sidewalk to Betsy Ross House (256 m).",
+        "instruction": "Head southwest on the sidewalk to Betsy Ross House (256 m).",
         "distanceM": 256,
         "durationS": 197
       },

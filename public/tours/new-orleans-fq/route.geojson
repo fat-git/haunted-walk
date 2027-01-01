@@ -80,12 +80,11 @@
           [-90.0640575, 29.9579849],
           [-90.0642903, 29.9577254],
           [-90.0638912, 29.9574597],
-          [-90.0638671, 29.9574502],
-          [-90.0638503, 29.9574272],
-          [-90.0638468, 29.9574105],
-          [-90.0638545, 29.9573895],
-          [-90.0638769, 29.9573661],
-          [-90.0641779, 29.9570185],
+          [-90.0639144, 29.957429],
+          [-90.0638973, 29.9574175],
+          [-90.0638717, 29.9574004],
+          [-90.0638935, 29.9573759],
+          [-90.064222, 29.9570003],
           [-90.0642046, 29.9569886],
           [-90.0642335, 29.9569563],
           [-90.0644944, 29.9566502],
@@ -205,8 +204,8 @@
       {
         "from": "pirates-alley",
         "to": "napoleon-house",
-        "instruction": "Head southwest on Cabildo Alley, then continue on the sidewalk to The Napoleon House (309 m).",
-        "distanceM": 309,
+        "instruction": "Head southwest on Cabildo Alley, then turn right onto the sidewalk, then continue on Saint Peter Street, then turn left onto Chartres Street to The Napoleon House (310 m).",
+        "distanceM": 310,
         "durationS": 238
       },
       {

@@ -47,7 +47,7 @@
           [-79.3822372, 43.6518597],
           [-79.3821479, 43.6518794],
           [-79.381876, 43.6519409],
-          [-79.3820345, 43.6519861],
+          [-79.381705, 43.6519794],
           [-79.3819624, 43.6520509],
           [-79.3819746, 43.6520547],
           [-79.3819962, 43.6520614],
@@ -78,9 +78,9 @@
           [-79.381669, 43.654488],
           [-79.3816691, 43.6544881],
           [-79.3815856, 43.6542792],
-          [-79.3814922, 43.6540378],
-          [-79.3814785, 43.6540078],
-          [-79.3811973, 43.6533588],
+          [-79.3815019, 43.6542973],
+          [-79.3813831, 43.6540307],
+          [-79.3811587, 43.6535037],
           [-79.3811056, 43.6533668],
           [-79.3810718, 43.653276],
           [-79.381041, 43.6532001],
@@ -104,12 +104,14 @@
           [-79.378833, 43.654232],
           [-79.3788332, 43.6542318],
           [-79.3788654, 43.6543111],
-          [-79.3787752, 43.6543307],
-          [-79.3787584, 43.6543343],
-          [-79.3787415, 43.654338],
-          [-79.3786518, 43.6543575],
-          [-79.3781808, 43.6544588],
-          [-79.3776028, 43.6545848],
+          [-79.378897, 43.6543891],
+          [-79.37881, 43.6544076],
+          [-79.3787907, 43.6544117],
+          [-79.378773, 43.6544155],
+          [-79.3786831, 43.6544346],
+          [-79.3782146, 43.6545341],
+          [-79.3777485, 43.6546291],
+          [-79.3777226, 43.6546453],
           [-79.3776352, 43.6546634],
           [-79.3775525, 43.6546806],
           [-79.3775666, 43.6546898],
@@ -211,9 +213,9 @@
       {
         "from": "campbell-house",
         "to": "old-city-hall",
-        "instruction": "Head east on the sidewalk, then turn right onto Bay Street, then turn left onto the alley to Old City Hall (493 m).",
-        "distanceM": 493,
-        "durationS": 379
+        "instruction": "Head east on the sidewalk to Old City Hall (507 m).",
+        "distanceM": 507,
+        "durationS": 390
       },
       {
         "from": "old-city-hall",
@@ -225,9 +227,9 @@
       {
         "from": "church-of-the-holy-trinity",
         "to": "elgin-and-winter-garden",
-        "instruction": "Head south on James Street, then turn right onto the sidewalk to Elgin and Winter Garden Theatre Centre (455 m).",
-        "distanceM": 455,
-        "durationS": 350
+        "instruction": "Head south on James Street, then turn right onto the sidewalk to Elgin and Winter Garden Theatre Centre (456 m).",
+        "distanceM": 456,
+        "durationS": 351
       },
       {
         "from": "elgin-and-winter-garden",
@@ -239,7 +241,7 @@
       {
         "from": "massey-hall",
         "to": "st-michaels-cathedral",
-        "instruction": "Head north on the sidewalk, then turn left onto Shuter Street, then turn right onto Bond Street, then continue on the sidewalk to St. Michael’s Cathedral Basilica (169 m).",
+        "instruction": "Head northeast on the sidewalk to St. Michael’s Cathedral Basilica (169 m).",
         "distanceM": 169,
         "durationS": 130
       },

@@ -77,3 +77,40 @@ describe('NavigationPanel weak-GPS hint', () => {
     expect(markup).toContain('Location on · ±12 m')
   })
 })
+
+describe('NavigationPanel wake-lock notice (FAT-322)', () => {
+  const SLEEP = 'Your screen may turn off during the walk.'
+
+  it('explains the screen may turn off, without the raw error name', () => {
+    const failed = renderPanel({
+      wakeLock: { isSupported: true, isActive: false, error: 'NotAllowedError' },
+    })
+    expect(failed).toContain(SLEEP)
+    expect(failed).toContain('Tap it now and then to keep it on')
+    expect(failed).not.toContain('NotAllowedError')
+    expect(failed).not.toMatch(/wake lock/i)
+    expect(failed).toContain('wake-lock-pill warning')
+
+    const unsupported = renderPanel({
+      wakeLock: { isSupported: false, isActive: false, error: null },
+    })
+    expect(unsupported).toContain(SLEEP)
+    expect(unsupported).not.toMatch(/wake lock/i)
+  })
+
+  it('says the screen stays on while the lock is held', () => {
+    const markup = renderPanel({
+      wakeLock: { isSupported: true, isActive: true, error: null },
+    })
+    expect(markup).toContain('Your screen stays on during the walk.')
+    expect(markup).not.toContain(SLEEP)
+  })
+
+  it('shows nothing while the request is still pending', () => {
+    const markup = renderPanel({
+      wakeLock: { isSupported: true, isActive: false, error: null },
+    })
+    expect(markup).not.toContain('wake-lock-pill')
+    expect(markup).not.toContain(SLEEP)
+  })
+})
