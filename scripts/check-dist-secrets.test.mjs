@@ -10,6 +10,7 @@ import {
   checkServiceWorker,
   checkRetireScript,
   checkOfflineRedirects,
+  checkJsonLd,
   checkSeoPage,
   checkSitemap,
   checkNotFoundPage,
@@ -371,12 +372,16 @@ describe('checkServiceWorker basics', () => {
 
 const ORIGIN = 'https://hauntedsidewalks.com'
 
+const JSON_LD =
+  '<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite"}</script>'
+
 function seoPage(path, extraHead = '') {
   const csp = `<meta http-equiv="Content-Security-Policy" content="${VALID_CSP}">`
   return `<html><head>${csp}${extraHead}
     <link rel="canonical" href="${ORIGIN}${path}" />
     <meta property="og:image" content="${ORIGIN}/og/x.jpg" />
     <meta name="twitter:image" content="${ORIGIN}/og/x.jpg" />
+    ${JSON_LD}
   </head><body><div id="root"><main class="prerender"><h1>Hi</h1></main></div></body></html>`
 }
 
@@ -396,6 +401,27 @@ describe('checkSeoPage', () => {
     expect(failures.some((f) => f.includes('og:image is not an absolute'))).toBe(true)
     expect(failures.some((f) => f.includes('canonical URL'))).toBe(true)
     expect(failures.some((f) => f.includes('no pre-rendered text'))).toBe(true)
+  })
+})
+
+describe('checkJsonLd (FAT-321)', () => {
+  it('passes one valid block next to an external module script', () => {
+    const html = `${JSON_LD}<script type="module" crossorigin src="/assets/index.js"></script>`
+    expect(checkJsonLd(html)).toEqual([])
+  })
+
+  it('flags a missing, invalid or duplicated block', () => {
+    expect(checkJsonLd('<head></head>')).toEqual(['has 0 JSON-LD blocks, expected 1'])
+    expect(checkJsonLd('<script type="application/ld+json">{nope</script>')).toContain(
+      'has a JSON-LD block that is not valid JSON',
+    )
+    expect(checkJsonLd(JSON_LD + JSON_LD)).toContain('has 2 JSON-LD blocks, expected 1')
+  })
+
+  it('flags an executable inline script', () => {
+    expect(checkJsonLd(`${JSON_LD}<script>alert(1)</script>`)).toContain(
+      'has an inline script that is not application/ld+json',
+    )
   })
 })
 

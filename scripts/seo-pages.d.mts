@@ -27,4 +27,13 @@ export const NOT_FOUND_PATH: string
 export function notFoundHead(): string
 export function notFoundRoot(cityData: CityPageData[]): string
 export function stripAppScripts(html: string): string
-export function buildSitemap(cityData: CityPageData[], lastmod?: string): string
+export function buildSitemap(
+  cityData: CityPageData[],
+  lastmod?: string | ((path: string) => string | undefined),
+): string
+export function sitemapLastmods(
+  cityData: CityPageData[],
+  commitDate: (files: string[]) => string | null,
+  buildDate: string,
+): (path: string) => string | undefined
+export function gitCommitDate(files: string[], cwd: string): string | null
