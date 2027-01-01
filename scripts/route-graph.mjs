@@ -66,10 +66,106 @@ function isPlainObject(value) {
 }
 
 /**
+ * Routing costs for ways and crossings a walker may use but should not be
+ * sent along when a sidewalk or a marked crossing does the same job
+ * (FAT-291). Dijkstra minimises these costs; the reported leg distance stays
+ * the real walked distance.
+ *
+ * - SERVICE_COST_MULTIPLIER: per-metre multiplier on `highway=service` alleys
+ *   and back lanes. Legal to walk, but a tour prefers the street's sidewalk.
+ * - UNMARKED_CROSSING_PENALTY_M: a fixed cost, in metres of detour, for each
+ *   unmarked road crossing. A route will walk up to this much further to use
+ *   a marked or signalled crossing instead. It is charged for
+ *   1. a `footway=crossing` way with `crossing=unmarked` or no `crossing`
+ *      tag that crosses a main road (tertiary or above) or a road with
+ *      separately mapped sidewalks. An unmarked crossing of a minor street or
+ *      an alley mouth, where the sidewalk simply continues, costs nothing
+ *      extra; a crossing that touches no road at all is charged, since what
+ *      it crosses is unknown. And
+ *   2. stepping from a minor way (alley, footway, path, pedestrian way,
+ *      unclassified road) onto the carriageway of a road whose sidewalks are
+ *      mapped as separate ways (`sidewalk*=separate`), where no crossing way
+ *      meets it, e.g. from an alley straight across the carriageway into the
+ *      alley opposite. Charged once per excursion, half at each end.
+ * - CARRIAGEWAY_COST_MULTIPLIER: per-metre multiplier for walking along such
+ *   a carriageway rather than its mapped sidewalks.
+ *   Unmarked crossings stay allowed, so no leg is cut off when they are the
+ *   only way across.
+ */
+export const SERVICE_COST_MULTIPLIER = 1.5
+export const CARRIAGEWAY_COST_MULTIPLIER = 1.5
+export const UNMARKED_CROSSING_PENALTY_M = 150
+
+/** `access` values that keep a bridge open to the walking public. */
+const PUBLIC_ACCESS = new Set(['yes', 'permissive', 'designated', 'public'])
+
+/** Pedestrian-only way classes (sidewalks, paths, stairs, plazas). */
+const PEDESTRIAN_WAYS = new Set(['footway', 'path', 'steps', 'pedestrian'])
+
+/** `parking=*` values that mark a way as part of a parking structure. */
+const PARKING_STRUCTURES = new Set(['multi-storey', 'underground', 'rooftop'])
+
+function layerAboveGround(tags) {
+  const layer = Number.parseFloat(tags.layer)
+  return Number.isFinite(layer) && layer > 0
+}
+
+function isBridge(tags) {
+  return typeof tags.bridge === 'string' && tags.bridge !== 'no'
+}
+
+/**
+ * Is this way inside or through a building, a garage, or a station rather
+ * than on the public street (FAT-291)? These are rejected even when the way
+ * carries no access restriction, because OSM rarely tags them as private.
+ */
+function isNonPublicStructure(tags) {
+  const highway = tags.highway
+  // Building passages: an alley or footway that runs under or through a
+  // building, and service ways covered by one.
+  if (tags.tunnel === 'building_passage') return true
+  if (highway === 'service' && tags.covered === 'yes') return true
+  // Pedestrian tunnels: underground walkways such as Chicago's Pedway and
+  // station underpasses, which run through stations and basements and may
+  // close or sit inside fare control. A walker on a tour stays on the street.
+  // A way tagged as a street sidewalk passing under a structure (e.g. under
+  // an elevated station) is still the sidewalk.
+  if (
+    PEDESTRIAN_WAYS.has(highway) &&
+    typeof tags.tunnel === 'string' &&
+    tags.tunnel !== 'no' &&
+    tags.footway !== 'sidewalk'
+  )
+    return true
+
+  // Parking garages: aisles, any way tagged as part of a parking structure,
+  // and service-road decks above ground that are not tagged as bridges.
+  if (tags.service === 'parking_aisle') return true
+  if (tags.amenity === 'parking' || PARKING_STRUCTURES.has(tags.parking)) return true
+  if (highway === 'service' && layerAboveGround(tags) && !isBridge(tags)) return true
+
+  // Stations: platforms, and bridges that are restricted or enclosed. An
+  // enclosed (`bridge=covered`) footway or stair bridge is a station or
+  // skyway connector, which may sit inside fare control or a building.
+  if (tags.railway === 'platform' || tags.public_transport === 'platform') return true
+  if (isBridge(tags)) {
+    if (typeof tags.access === 'string' && !PUBLIC_ACCESS.has(tags.access)) return true
+    if (tags.bridge === 'covered' || tags.covered === 'yes') return true
+  }
+
+  // Crossings explicitly tagged as not a place to cross.
+  if (tags.footway === 'crossing' && tags.crossing === 'no') return true
+  return false
+}
+
+/**
  * Is this OSM way somewhere a pedestrian on a public sidewalk may walk?
- * Private, no-access, indoor, and motorway-class ways are never walkable.
+ * Private, no-access, indoor, and motorway-class ways are never walkable,
+ * nor are building passages, parking-garage ways, station platforms and
+ * enclosed or restricted bridges (FAT-291).
  * An explicit `foot=yes` rescues an otherwise restricted classification
- * (e.g. a riverside cycleway that formally allows pedestrians).
+ * (e.g. a riverside cycleway that formally allows pedestrians), but not a
+ * way that is inside a structure.
  */
 export function isWalkableWay(way) {
   const tags = way?.tags
@@ -81,7 +177,61 @@ export function isWalkableWay(way) {
   if (!footYes && (tags.access === 'private' || tags.access === 'no')) return false
   if (tags.foot === 'private' || tags.foot === 'no') return false
   if (tags.indoor === 'yes' || highway === 'corridor') return false
+  if (isNonPublicStructure(tags)) return false
   return true
+}
+
+/** Per-metre routing cost multiplier for a walkable way (FAT-291). */
+export function wayCostMultiplier(way) {
+  const tags = way?.tags
+  if (!isPlainObject(tags)) return 1
+  if (tags.highway === 'service') return SERVICE_COST_MULTIPLIER
+  if (hasSeparateSidewalks(tags)) return CARRIAGEWAY_COST_MULTIPLIER
+  return 1
+}
+
+/** A `footway=crossing` way with no marking: `crossing=unmarked` or untagged. */
+export function isUnmarkedCrossing(way) {
+  const tags = way?.tags
+  return (
+    isPlainObject(tags) &&
+    tags.footway === 'crossing' &&
+    (tags.crossing === undefined || tags.crossing === 'unmarked')
+  )
+}
+
+/** Road classes where an unmarked mid-block crossing is a real hazard. */
+const MAIN_ROADS = new Set([
+  'motorway',
+  'motorway_link',
+  'trunk',
+  'trunk_link',
+  'primary',
+  'primary_link',
+  'secondary',
+  'secondary_link',
+  'tertiary',
+  'tertiary_link',
+])
+
+/**
+ * Street classes a walker follows through an intersection. Stepping from one
+ * of these onto a separate-sidewalk carriageway at a junction is an ordinary
+ * intersection crossing, so it is not charged; stepping onto it from an
+ * alley, footway, path or other minor way is a mid-block dash and is.
+ */
+const STREET_CLASSES = new Set([...MAIN_ROADS, 'residential', 'living_street'])
+
+const SIDEWALK_KEYS = ['sidewalk', 'sidewalk:both', 'sidewalk:left', 'sidewalk:right']
+const NOT_A_CARRIAGEWAY = new Set(['footway', 'path', 'pedestrian', 'steps', 'cycleway'])
+
+/** A road whose sidewalks are mapped as separate ways next to it. */
+function hasSeparateSidewalks(tags) {
+  return (
+    typeof tags.highway === 'string' &&
+    !NOT_A_CARRIAGEWAY.has(tags.highway) &&
+    SIDEWALK_KEYS.some((key) => tags[key] === 'separate')
+  )
 }
 
 function nodeKey(coordinate) {
@@ -96,15 +246,24 @@ function keyToCoordinate(key) {
 /**
  * Build an undirected walking graph from Overpass ways (`out body geom`):
  * nodes are coordinates, edges connect consecutive geometry positions, and
- * each edge remembers its way's street name. Deterministic: ways are read in
- * snapshot order and parallel edges keep the shortest distance, breaking ties
- * by street name.
+ * each edge remembers its way's street name, real distance and routing cost.
+ * `nodePenaltyM` holds the carriageway nodes that cost extra to pass through
+ * (FAT-291). Deterministic: ways are read in snapshot order and parallel
+ * edges keep the lowest cost, breaking ties by distance, then street name.
  */
 export function buildWalkGraph(ways) {
   const adjacency = new Map()
   const segments = []
 
-  function addEdge(fromKey, toKey, distanceM, streetName, wayKind) {
+  function addEdge(
+    fromKey,
+    toKey,
+    distanceM,
+    costM,
+    streetName,
+    wayKind,
+    chargesTransition,
+  ) {
     if (fromKey === toKey || !(distanceM > 0)) return
     for (const [u, v] of [
       [fromKey, toKey],
@@ -118,13 +277,62 @@ export function buildWalkGraph(ways) {
       const existing = edges.get(v)
       if (
         existing === undefined ||
-        distanceM < existing.distanceM ||
-        (distanceM === existing.distanceM &&
-          (streetName ?? '') < (existing.streetName ?? ''))
+        costM < existing.costM ||
+        (costM === existing.costM &&
+          (distanceM < existing.distanceM ||
+            (distanceM === existing.distanceM &&
+              (streetName ?? '') < (existing.streetName ?? ''))))
       ) {
-        edges.set(v, { distanceM, streetName: streetName ?? null, wayKind })
+        edges.set(v, {
+          distanceM,
+          costM,
+          streetName: streetName ?? null,
+          wayKind,
+          chargesTransition,
+        })
       }
     }
+  }
+
+  function wayNodeKeys(way) {
+    const geometry = Array.isArray(way?.geometry) ? way.geometry : []
+    return geometry.filter(isPlainObject).map((point) => nodeKey([point.lon, point.lat]))
+  }
+
+  // Nodes where walking through means crossing a carriageway with no crossing
+  // way: nodes of roads with separately mapped sidewalks, minus the nodes a
+  // crossing way meets (which carry their own cost, if unmarked).
+  const carriagewayNodes = new Set()
+  const mainRoadNodes = new Set()
+  const roadNodes = new Set()
+  const crossingNodes = new Set()
+  for (const way of ways) {
+    const tags = way?.tags
+    if (!isPlainObject(tags) || typeof tags.highway !== 'string') continue
+    const keys = wayNodeKeys(way)
+    if (hasSeparateSidewalks(tags)) {
+      for (const key of keys) carriagewayNodes.add(key)
+    }
+    if (MAIN_ROADS.has(tags.highway)) {
+      for (const key of keys) mainRoadNodes.add(key)
+    }
+    if (!NOT_A_CARRIAGEWAY.has(tags.highway)) {
+      for (const key of keys) roadNodes.add(key)
+    }
+    if (tags.footway === 'crossing' && isWalkableWay(way)) {
+      for (const key of keys) crossingNodes.add(key)
+    }
+  }
+  const nodePenaltyM = new Map()
+  for (const key of carriagewayNodes) {
+    if (!crossingNodes.has(key)) nodePenaltyM.set(key, UNMARKED_CROSSING_PENALTY_M)
+  }
+
+  /** Does this unmarked crossing way cross a main or separate-sidewalk road? */
+  function crossesHazardousRoad(way) {
+    const keys = wayNodeKeys(way)
+    if (!keys.some((key) => roadNodes.has(key))) return true
+    return keys.some((key) => mainRoadNodes.has(key) || carriagewayNodes.has(key))
   }
 
   for (const way of ways) {
@@ -132,22 +340,37 @@ export function buildWalkGraph(ways) {
     const geometry = Array.isArray(way.geometry) ? way.geometry : []
     const name = typeof way.tags?.name === 'string' ? way.tags.name : null
     const kind = way.tags?.highway ?? 'footway'
+    const multiplier = wayCostMultiplier(way)
+    const carriageway = hasSeparateSidewalks(way.tags)
+    const chargesTransition = !carriageway && !STREET_CLASSES.has(kind)
+    const pieces = []
     for (let i = 0; i < geometry.length - 1; i++) {
       const from = geometry[i]
       const to = geometry[i + 1]
       if (!isPlainObject(from) || !isPlainObject(to)) continue
-      const fromKey = nodeKey([from.lon, from.lat])
-      const toKey = nodeKey([to.lon, to.lat])
-      addEdge(
-        fromKey,
-        toKey,
-        pointDistanceMeters(
+      pieces.push({
+        from,
+        to,
+        distanceM: pointDistanceMeters(
           { lat: from.lat, lon: from.lon },
           { lat: to.lat, lon: to.lon },
         ),
-        name,
-        kind,
-      )
+      })
+    }
+    // An unmarked crossing costs a fixed penalty for the whole way, spread
+    // over its edges by length so crossing it end to end pays it once.
+    const wayLengthM = pieces.reduce((sum, piece) => sum + piece.distanceM, 0)
+    const crossingPenaltyM =
+      isUnmarkedCrossing(way) && crossesHazardousRoad(way)
+        ? UNMARKED_CROSSING_PENALTY_M
+        : 0
+    for (const { from, to, distanceM } of pieces) {
+      const fromKey = nodeKey([from.lon, from.lat])
+      const toKey = nodeKey([to.lon, to.lat])
+      const costM =
+        distanceM * multiplier +
+        (wayLengthM > 0 ? (crossingPenaltyM * distanceM) / wayLengthM : 0)
+      addEdge(fromKey, toKey, distanceM, costM, name, kind, chargesTransition)
       segments.push([
         { lat: from.lat, lon: from.lon },
         { lat: to.lat, lon: to.lon },
@@ -155,7 +378,7 @@ export function buildWalkGraph(ways) {
     }
   }
 
-  return { adjacency, segments }
+  return { adjacency, segments, nodePenaltyM }
 }
 
 /** Nearest graph node to the point, or null when nothing is within the limit. */
@@ -232,12 +455,31 @@ class MinHeap {
 }
 
 /**
- * Shortest walking path between two graph nodes. Deterministic: equal-cost
+ * Stepping between the carriageway of a separate-sidewalk road and a minor
+ * way (alley, footway, path, steps, pedestrian way, unclassified road) where
+ * no crossing way meets it costs half of UNMARKED_CROSSING_PENALTY_M at each
+ * end. Passing straight across from one minor way to another pays the full
+ * penalty once, however many roadway nodes the walker then passes; streets
+ * meeting at an intersection are not charged (see STREET_CLASSES). A leg's
+ * own endpoints (a snapped viewpoint) are never charged.
+ */
+function makeTransitionPenalty(graph, fromKey, toKey) {
+  const penalties = graph.nodePenaltyM
+  const half = (key) =>
+    key === fromKey || key === toKey ? 0 : (penalties?.get(key) ?? 0) / 2
+  return (u, v, edge) => (edge.chargesTransition ? half(u) + half(v) : 0)
+}
+
+/**
+ * Cheapest walking path between two graph nodes: distance weighted by
+ * `wayCostMultiplier`, plus the unmarked-crossing penalties (FAT-291).
+ * Deterministic: equal-cost
  * candidates tie-break on node key. Returns the node-key path from `fromKey`
  * to `toKey`, or null when no walkable connection exists.
  */
 export function shortestPath(graph, fromKey, toKey) {
   if (fromKey === toKey) return [fromKey]
+  const transitionPenaltyM = makeTransitionPenalty(graph, fromKey, toKey)
   const distances = new Map([[fromKey, 0]])
   const predecessors = new Map()
   const done = new Set()
@@ -254,7 +496,11 @@ export function shortestPath(graph, fromKey, toKey) {
     if (!edges) continue
     for (const [next, edge] of edges) {
       if (done.has(next)) continue
-      const candidate = current.distanceM + edge.distanceM
+      // `distanceM` on heap entries is the accumulated routing cost. Passing
+      // through an unmarked carriageway node costs extra; ending on one
+      // (a snapped viewpoint) does not.
+      const candidate =
+        current.distanceM + edge.costM + transitionPenaltyM(current.key, next, edge)
       if (!distances.has(next) || candidate < distances.get(next)) {
         distances.set(next, candidate)
         predecessors.set(next, current.key)

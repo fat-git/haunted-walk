@@ -53,12 +53,14 @@
           [-87.6263062, 41.8807454],
           [-87.6263065, 41.880767],
           [-87.6263069, 41.8807979],
+          [-87.6263073, 41.8808278],
+          [-87.6263077, 41.8808545],
+          [-87.6263083, 41.8808745],
+          [-87.6270247, 41.8808602],
           [-87.6270215, 41.880784],
           [-87.62691, 41.880708],
           [-87.6270215, 41.880784],
-          [-87.6263069, 41.8807979],
-          [-87.6263073, 41.8808278],
-          [-87.6263077, 41.8808545],
+          [-87.6270247, 41.8808602],
           [-87.6263083, 41.8808745],
           [-87.626337, 41.8817828],
           [-87.6263338, 41.8820036],
@@ -158,14 +160,14 @@
       {
         "from": "auditorium-building",
         "to": "palmer-house",
-        "instruction": "Head north on the sidewalk, then turn right onto East Monroe Street to Palmer House Hilton (766 m).",
-        "distanceM": 766,
-        "durationS": 589
+        "instruction": "Head north on the sidewalk, then turn right onto South Holden Court to Palmer House Hilton (783 m).",
+        "distanceM": 783,
+        "durationS": 602
       },
       {
         "from": "palmer-house",
         "to": "chicago-cultural-center",
-        "instruction": "Head east on East Monroe Street, then turn right onto the sidewalk to Chicago Cultural Center (466 m).",
+        "instruction": "Head north on South Holden Court, then turn left onto the sidewalk to Chicago Cultural Center (466 m).",
         "distanceM": 466,
         "durationS": 358
       },

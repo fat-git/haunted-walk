@@ -59,17 +59,20 @@ function buttons(node: ReactNode): ReactElement<ButtonProps>[] {
 }
 
 describe('CityCards (FAT-214)', () => {
-  it('ships a card for each of the 6 live cities and none for an offline one', () => {
-    expect(CITIES).toHaveLength(6)
-    expect(render().match(/class="city-card( selected)?"/g)).toHaveLength(6)
+  it('ships a card for each owner-approved live city and none for an offline one', () => {
+    // docs/live-cities.json lists every city the owner approved (FAT-282), so
+    // adding a city doesn't mean editing a hard-coded count here.
+    const approved = Object.keys(
+      JSON.parse(
+        readFileSync(new URL('../../docs/live-cities.json', import.meta.url), 'utf8'),
+      ).cities,
+    )
+    expect(CITIES.map((city) => city.id).sort()).toEqual([...approved].sort())
+    expect(render().match(/class="city-card( selected)?"/g)).toHaveLength(approved.length)
     // FAT-240 / FAT-246: offline until their tours are rebuilt.
-    // Salem came back in FAT-241, Charleston in FAT-243.
-    for (const id of [
-      'savannah-ga',
-      'san-antonio',
-      'washington-dc-georgetown',
-      'gettysburg-borough',
-    ]) {
+    // Salem came back in FAT-241, Charleston in FAT-243, Georgetown in FAT-266,
+    // San Antonio in FAT-244, Savannah in FAT-242.
+    for (const id of ['gettysburg-borough']) {
       expect(CITIES.some((city) => city.id === id)).toBe(false)
     }
   })

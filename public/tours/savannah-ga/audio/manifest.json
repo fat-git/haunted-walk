@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "voice": {
+    "id": "am_michael",
+    "engine": "kokoro",
+    "model": "am_michael",
+    "speed": 0.92,
+    "license": "Apache-2.0 (Kokoro-82M)"
+  },
+  "formats": [
+    "webm",
+    "m4a"
+  ],
+  "stops": {
+    "wright-square": {
+      "narration": [
+        "8271a4b3739f9d20",
+        "6be51aa88eeb7b7c",
+        "f596191cd117bfac",
+        "e5654e78a59a7919",
+        "1ed07b064c70289d",
+        "67c75bd9c96a4c10",
+        "c60e74c39290c835",
+        "38fe1beb375c8b9d",
+        "e1fe5aa5e8d23ed8",
+        "b7dd35123d44c69b",
+        "d9e76b406933aaba",
+        "8771c85c10452a30",
+        "e31f3df9e77205e6",
+        "bac4af6f30a38919",
+        "b9445b2ae3aa0279",
+        "b5ed3ebb3438d98c"
+      ]
+    },
+    "owens-thomas-house": {
+      "narration": [
+        "90ef2db91f41593e",
+        "a2c0fdd06d835d1f",
+        "419d420f70b30523",
+        "4506654c39206063",
+        "b13d1ebe48c7ec93",
+        "6e11ea7c90be24d6",
+        "7df82269da0ffb1a",
+        "1625312db7ef216e",
+        "911597d3b80ccd9f",
+        "21d7a2fac81973e7",
+        "cce6903609640134",
+        "669e539c99056f78",
+        "f288ddb91d74e5e7"
+      ]
+    },
+    "colonial-park-cemetery": {
+      "narration": [
+        "167fbb57538c12d2",
+        "d68d0c517ba4ab99",
+        "390c22fc26d81a69",
+        "dba00440bf6c250a",
+        "346dcdf317dd2f44",
+        "d518b4b1ae197308",
+        "04f896844bee06e0",
+        "66efb917a8641f09",
+        "9e7e4a83c685b890",
+        "d32d8d94240892b6",
+        "13cf2910652f9def",
+        "dbe160a0223d41b4",
+        "da609715dbbb9641",
+        "b503aea504f1f16d",
+        "a0714847125e6a1b",
+        "37ba4bc7c6f58a4d",
+        "cf80762d42c71125"
+      ]
+    },
+    "andrew-low-house": {
+      "narration": [
+        "69240e74038430d4",
+        "ebe4afbd02828a89",
+        "f0d29a7b4b15a409",
+        "2b2760168737ff47",
+        "2c94c7b3aa3ef722",
+        "9f366cbbff9211ca",
+        "ac8e30f789a93807",
+        "93a9f4b7e224a343",
+        "f9e50a685e99ce3b",
+        "9c53d2c38dbbfbb5",
+        "80414d00728dddda",
+        "6b8f43236aef91ed",
+        "4d199ae04126d181",
+        "461fc010cf5b2794",
+        "b9eee11f16ac24d6",
+        "5de46f58944fa3be",
+        "bd946dff53d49704",
+        "6ac94e8f0d27c101",
+        "e4f6955334d4ba32"
+      ]
+    },
+    "sorrel-weed-house": {
+      "narration": [
+        "8512afe53236dc71",
+        "5c0eb4bd3cf41f01",
+        "bc1c7913504db758",
+        "2d625bd14892dc0f",
+        "5b896c1f78ab0621",
+        "bcb2f5e4c7a2a843",
+        "d2cc2434a9a5e471",
+        "d1a482639337ab55",
+        "ecc25a3cf2254961",
+        "603a3e6f7003eacc",
+        "701c9021c511de87",
+        "9c1a8963d2a7534f",
+        "6ee2d093d2da15eb",
+        "9fd3c35b56334daa",
+        "96cddcaf34f93f02"
+      ]
+    },
+    "green-meldrim-house": {
+      "narration": [
+        "7a85cc87e14c637d",
+        "c402ee729938b036",
+        "0118d65271ae7789",
+        "7a4e565fa2723485",
+        "1b276d7224e87ba9",
+        "20e689b7fda8666b",
+        "ea3fb8a2f9960efc",
+        "9ebd8e3125708b89",
+        "cc9727fac5df7f84",
+        "433dffb0db0c6435",
+        "f6de441669872fed",
+        "ba223953951b0d6e",
+        "73cae948544aed22",
+        "057ac9f22fe38b0f",
+        "c10067e68d25cea8",
+        "92d763a757850180",
+        "5ce8cb3cf2af602d",
+        "b376db1b088c63b9"
+      ]
+    },
+    "mercer-williams-house": {
+      "narration": [
+        "fd19a385edfba980",
+        "0779ab90c5314bee",
+        "199b1c8917bcd4d3",
+        "254f7ab161e2de44",
+        "36633243d592a5c7",
+        "58a27d80d9a903d8",
+        "4d86e18fbd96cfc5",
+        "4b030a07781a2b5a",
+        "5ca2992fedca5ef6",
+        "a9e801e1cd0d49b1",
+        "6e40005d9fd8909e",
+        "7bd6ab0965e72ff8",
+        "5aa2a7674474292f",
+        "95f602118c08651f",
+        "1517b16787f25bf9",
+        "5f1b27a76183a625",
+        "c5128fd5c5d18088",
+        "ff6a59fa2e16a2de",
+        "612dc68ef85f5d27"
+      ]
+    },
+    "forsyth-park-fountain": {
+      "narration": [
+        "f53bbc8b4bcaa5e7",
+        "e9cefcc35d8d97b9",
+        "10b0979ff1e97488",
+        "c5ec739d373c78b7",
+        "531c5614136f8f05",
+        "6adac88e90ac4298",
+        "b1d9ba7b5f95da73",
+        "7bccc7c2534ceb37",
+        "d49b48a29095428e",
+        "ac27c45f7aa61c82",
+        "27e4f075ac809219",
+        "ce07df1a7cc87478",
+        "8e43e349a0a44a09",
+        "f71414f46ff68048",
+        "40d787cd8271bb7d",
+        "1909cd082c51b9f2",
+        "40fabd1a4a29157f",
+        "c2343767fa7b17fe",
+        "a41961d358530437"
+      ]
+    }
+  }
+}
