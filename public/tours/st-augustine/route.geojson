@@ -107,8 +107,12 @@
           [-81.3120618, 29.8924198],
           [-81.311797, 29.892334],
           [-81.3117953, 29.8923205],
-          [-81.3117868, 29.8922514],
-          [-81.3117286, 29.8922531],
+          [-81.3116906, 29.8923272],
+          [-81.3116894, 29.8923164],
+          [-81.3116829, 29.8922552],
+          [-81.3116767, 29.8922026],
+          [-81.3116752, 29.89219],
+          [-81.3116894, 29.8921895],
           [-81.311718, 29.892188],
           [-81.3116743, 29.891922],
           [-81.31163, 29.89187],
@@ -208,9 +212,9 @@
       {
         "from": "plaza-de-la-constitucion",
         "to": "spanish-military-hospital",
-        "instruction": "Head southeast on the sidewalk, then turn right onto King Street, then turn left onto Aviles Street to Spanish Military Hospital Museum (114 m).",
-        "distanceM": 114,
-        "durationS": 88
+        "instruction": "Head southeast on the sidewalk, then turn left onto Aviles Street to Spanish Military Hospital Museum (123 m).",
+        "distanceM": 123,
+        "durationS": 95
       },
       {
         "from": "spanish-military-hospital",
