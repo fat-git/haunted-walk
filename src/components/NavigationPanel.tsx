@@ -58,6 +58,7 @@ export function NavigationPanel({
 }: NavigationPanelProps) {
   const viewpoint = currentStop.viewpoint
   const isFinalStop = currentStopIndex === tour.stops.length - 1
+  const wakeLockNotice = wakeLockNoticeFor(wakeLock)
 
   return (
     <section className="navigation-panel" role="region" aria-label="Navigation">
@@ -185,28 +186,32 @@ export function NavigationPanel({
         )}
       </div>
 
-      <div className={`wake-lock-pill ${wakeLockPillClass(wakeLock)}`} role="status">
-        {wakeLockCopy(wakeLock)}
-      </div>
+      {wakeLockNotice && (
+        <div className={`wake-lock-pill ${wakeLockNotice.tone}`} role="status">
+          {wakeLockNotice.text}
+        </div>
+      )}
     </section>
   )
 }
 
-function wakeLockPillClass(wakeLock: WakeLockState): string {
-  if (!wakeLock.isSupported) return 'unsupported'
-  if (wakeLock.isActive) return 'active'
-  return 'idle'
-}
+/**
+ * FAT-322: the wake-lock line in plain words. No API or error names: the
+ * walker only needs to know whether the screen will stay on and what to do if
+ * it will not. Nothing is shown while a request is still pending, so the
+ * warning appears only once it is true.
+ */
+export const SCREEN_MAY_SLEEP_COPY =
+  'Your screen may turn off during the walk. Tap it now and then to keep it on: the tour can only follow you while the screen is on.'
 
-function wakeLockCopy(wakeLock: WakeLockState): string {
-  if (!wakeLock.isSupported) {
-    return 'Wake Lock not supported — screen may dim and GPS may pause'
+export const SCREEN_STAYS_ON_COPY = 'Your screen stays on during the walk.'
+
+export function wakeLockNoticeFor(
+  wakeLock: WakeLockState,
+): { tone: 'active' | 'warning'; text: string } | null {
+  if (wakeLock.isActive) return { tone: 'active', text: SCREEN_STAYS_ON_COPY }
+  if (!wakeLock.isSupported || wakeLock.error) {
+    return { tone: 'warning', text: SCREEN_MAY_SLEEP_COPY }
   }
-  if (wakeLock.isActive) {
-    return 'Screen wake lock on — the screen stays awake during the tour'
-  }
-  if (wakeLock.error) {
-    return `Wake lock unavailable (${wakeLock.error}) — screen may dim`
-  }
-  return 'Wake lock not held yet'
+  return null
 }

@@ -15,6 +15,9 @@
  * sample of stop 1 and Start Tour), then a card for every city. Nothing on
  * this screen asks for a permission; the safety notice and GPS explainer
  * come after Start Tour.
+ *
+ * FAT-322: on phones and tablets the hero also carries a swipeable strip of
+ * every city (CityStrip), so all of them are reachable from the first screen.
  */
 
 import { useEffect, useRef, useState } from 'react'
@@ -45,6 +48,7 @@ import {
   type CityNarratorAudio,
 } from '../lib/narratorAudio'
 import { CityCards, PhotoCredit } from './CityCards'
+import { CityStrip } from './CityStrip'
 import { OFFLINE_NOTE, TRUST_POINTS, formatCardStats } from '../lib/cityCard'
 import { SamplePlayer } from './SamplePlayer'
 
@@ -225,11 +229,6 @@ export function StartScreen({
             >
               Start the walk
             </button>
-            {cities.length > 1 && (
-              <a className="hero-more" href="#city-cards-heading">
-                Or pick from {cities.length} cities
-              </a>
-            )}
           </div>
           <ul className="trust-line" aria-label="About this app">
             {TRUST_POINTS.map((point) => (
@@ -237,6 +236,9 @@ export function StartScreen({
             ))}
           </ul>
         </div>
+        {cities.length > 1 && (
+          <CityStrip cities={cities} selectedCityId={city.id} onSelect={handleSelectCity} />
+        )}
       </header>
 
       {fallbackMessage && !offlineCity && (
