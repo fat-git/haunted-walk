@@ -237,7 +237,11 @@ export function StartScreen({
           </ul>
         </div>
         {cities.length > 1 && (
-          <CityStrip cities={cities} selectedCityId={city.id} onSelect={handleSelectCity} />
+          <CityStrip
+            cities={cities}
+            selectedCityId={city.id}
+            onSelect={handleSelectCity}
+          />
         )}
       </header>
 
