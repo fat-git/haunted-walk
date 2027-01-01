@@ -210,11 +210,12 @@ export function drawStopCard(
     )
     ctx.drawImage(photo, sx, sy, sw, sh, 0, 0, w, PHOTO_HEIGHT)
     // Darken the top for the wordmark and fade the bottom into the text panel.
-    const top = ctx.createLinearGradient(0, 0, 0, 260)
-    top.addColorStop(0, 'rgba(11, 11, 15, 0.75)')
+    const top = ctx.createLinearGradient(0, 0, 0, 320)
+    top.addColorStop(0, 'rgba(11, 11, 15, 0.85)')
+    top.addColorStop(0.5, 'rgba(11, 11, 15, 0.55)')
     top.addColorStop(1, 'rgba(11, 11, 15, 0)')
     ctx.fillStyle = top
-    ctx.fillRect(0, 0, w, 260)
+    ctx.fillRect(0, 0, w, 320)
     const fade = ctx.createLinearGradient(0, PHOTO_HEIGHT - 420, 0, PHOTO_HEIGHT)
     fade.addColorStop(0, 'rgba(11, 11, 15, 0)')
     fade.addColorStop(1, 'rgba(11, 11, 15, 1)')
@@ -229,9 +230,13 @@ export function drawStopCard(
   ctx.textBaseline = 'alphabetic'
 
   // Wordmark.
+  ctx.save()
+  ctx.shadowColor = 'rgba(0, 0, 0, 0.8)'
+  ctx.shadowBlur = 12
   ctx.fillStyle = COLORS.accent
   ctx.font = `600 40px ${SERIF}`
   ctx.fillText('HAUNTED SIDEWALKS', left, 140)
+  ctx.restore()
 
   const measureAt = (font: (size: number) => string) => (size: number) => {
     ctx.font = font(size)
@@ -272,16 +277,22 @@ export function drawStopCard(
 
   // Hook.
   if (content.hook) {
-    const hook = fitLines(
-      content.hook,
-      maxWidth,
-      6,
-      { from: 46, to: 34, step: 4 },
-      measureAt((s) => `italic ${s}px ${SERIF}`),
-    )
+    // Keep the hook clear of the footer: fewer lines if the name ran long.
+    y += 30
+    const bottom = h - 240
+    let hook = { size: 0, lines: [] as string[] }
+    for (let maxLines = 6; maxLines >= 1; maxLines--) {
+      hook = fitLines(
+        content.hook,
+        maxWidth,
+        maxLines,
+        { from: 46, to: 34, step: 4 },
+        measureAt((s) => `italic ${s}px ${SERIF}`),
+      )
+      if (y + (hook.lines.length - 1) * hook.size * 1.3 <= bottom) break
+    }
     ctx.fillStyle = COLORS.muted
     ctx.font = `italic ${hook.size}px ${SERIF}`
-    y += 30
     for (const line of hook.lines) {
       ctx.fillText(line, left, y)
       y += hook.size * 1.3
