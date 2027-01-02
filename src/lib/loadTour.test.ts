@@ -16,6 +16,7 @@ import {
   readSelectedCity,
   persistSelectedCity,
   OFFLINE_CITY_MESSAGE,
+  unavailableCityMessage,
   type LoadTourResult,
 } from './loadTour'
 import type { CityCard, CityRegistry, Tour } from '../types/tour'
@@ -293,3 +294,84 @@ function installFetchBody(input: string): Response {
   const body = ROUTES[String(input)]
   return body === undefined ? new Response(null, { status: 404 }) : jsonResponse(body)
 }
+
+describe('loadTour offline, for a city never opened on this device (FAT-293)', () => {
+  /** Like the service worker offline: only `cached` paths answer; the rest reject. */
+  function offlineFetch(cached: string[]) {
+    vi.stubGlobal('fetch', (input: string) => {
+      const path = String(input)
+      if (!cached.includes(path)) return Promise.reject(new TypeError('Failed to fetch'))
+      return Promise.resolve(jsonResponse(ROUTES[path]))
+    })
+  }
+  const [alpha, beta] = REGISTRY.cities
+
+  it('falls back to the first city with a notice instead of failing', async () => {
+    installStorage()
+    offlineFetch(['/tours/index.json', '/tours/alpha-city/tour.json'])
+    const result = await loadTour('beta-city', '/')
+    expect(result.city.id).toBe('alpha-city')
+    expect(result.tour.id).toBe('alpha-tour')
+    expect(result.unavailableCity).toBe(true)
+    expect(result.offlineCity).toBe(false)
+    expect(result.fallbackMessage).toBe(unavailableCityMessage(beta, alpha))
+  })
+
+  it('does not remember a city that failed to load, so later reloads still work', async () => {
+    installStorage()
+    offlineFetch(['/tours/index.json', '/tours/alpha-city/tour.json'])
+    await loadTour('beta-city', '/')
+    expect(readSelectedCity()).toBeNull()
+    const reload = await loadTour(null, '/')
+    expect(reload.city.id).toBe('alpha-city')
+    expect(reload.fallbackMessage).toBeNull()
+  })
+
+  it('falls back to the city the walker had open before the first city', async () => {
+    const THIRD = {
+      ...beta,
+      id: 'gamma-city',
+      name: 'Gamma City',
+      defaultTour: 'gamma-tour',
+    }
+    const registry = { ...REGISTRY, cities: [...REGISTRY.cities, THIRD] }
+    installStorage()
+    persistSelectedCity('beta-city')
+    vi.stubGlobal('fetch', (input: string) => {
+      const path = String(input)
+      if (path === '/tours/index.json') return Promise.resolve(jsonResponse(registry))
+      if (path === '/tours/beta-city/tour.json')
+        return Promise.resolve(jsonResponse(BETA_TOUR))
+      return Promise.reject(new TypeError('Failed to fetch'))
+    })
+    const result = await loadTour('gamma-city', '/')
+    expect(result.city.id).toBe('beta-city')
+    expect(result.unavailableCity).toBe(true)
+    expect(result.fallbackMessage).toBe(unavailableCityMessage(THIRD, beta))
+    expect(readSelectedCity()).toBe('beta-city')
+  })
+
+  it('still loads a city whose data is cached, and remembers it', async () => {
+    installStorage()
+    offlineFetch(['/tours/index.json', '/tours/beta-city/tour.json'])
+    const result = await loadTour('beta-city', '/')
+    expect(result.city.id).toBe('beta-city')
+    expect(result.unavailableCity).toBe(false)
+    expect(readSelectedCity()).toBe('beta-city')
+  })
+
+  it('throws when no city can be loaded at all', async () => {
+    installStorage()
+    offlineFetch(['/tours/index.json'])
+    await expect(loadTour('beta-city', '/')).rejects.toThrow('Failed to fetch')
+  })
+
+  it('does not hide a registry/tour mismatch behind the fallback', async () => {
+    vi.stubGlobal('fetch', (input: string) => {
+      const path = String(input)
+      if (path === '/tours/index.json') return Promise.resolve(jsonResponse(REGISTRY))
+      return Promise.resolve(jsonResponse(ALPHA_TOUR))
+    })
+    await expect(loadTour('beta-city', '/')).rejects.toThrow(/Registry names tour/)
+  })
+})

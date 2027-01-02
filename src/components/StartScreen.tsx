@@ -67,6 +67,11 @@ interface StartScreenProps {
    * right above the city picker, which the app scrolls into view.
    */
   offlineCity?: boolean
+  /**
+   * FAT-293: the fallback says the chosen city could not be loaded (offline,
+   * never opened on this device). Shown in the same place as `offlineCity`.
+   */
+  unavailableCity?: boolean
 }
 
 export function StartScreen({
@@ -80,7 +85,10 @@ export function StartScreen({
   speechSupported,
   fallbackMessage,
   offlineCity = false,
+  unavailableCity = false,
 }: StartScreenProps) {
+  // Both notices sit right above the city picker, which App scrolls into view.
+  const noticeByPicker = offlineCity || unavailableCity
   const [audioCheck, setAudioCheck] = useState<AudioCheckResult | null>(null)
   const [checkingAudio, setCheckingAudio] = useState(false)
   // Voice picker state (FAT-49). Null means "not loaded yet"; an empty list
@@ -138,8 +146,11 @@ export function StartScreen({
   useEffect(() => {
     if (!focusFeaturedOnLoad.current) return
     focusFeaturedOnLoad.current = false
+    // FAT-293: when the chosen city could not load, App brings the notice by
+    // the picker into view instead.
+    if (noticeByPicker) return
     featuredHeadingRef.current?.focus()
-  }, [city.id])
+  }, [city.id, fallbackMessage, noticeByPicker])
 
   const handleSelectCity = (cityId: string) => {
     if (cityId === city.id) {
@@ -245,7 +256,7 @@ export function StartScreen({
         )}
       </header>
 
-      {fallbackMessage && !offlineCity && (
+      {fallbackMessage && !noticeByPicker && (
         <p className="fallback-banner" role="status" aria-live="polite">
           {fallbackMessage}
         </p>
@@ -298,7 +309,7 @@ export function StartScreen({
         </div>
       </section>
 
-      {fallbackMessage && offlineCity && (
+      {fallbackMessage && noticeByPicker && (
         <p
           id="offline-city-notice"
           className="fallback-banner"

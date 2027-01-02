@@ -1803,9 +1803,22 @@ h1 {
   margin-bottom: 0.5rem;
 }
 
-/* FAT-210: End tour sits left of Stops; its confirm prompt takes a full row. */
-.end-tour-toggle {
+/* FAT-210: End tour sits left of Stops; its confirm prompt takes a full row.
+   FAT-293: Change city, when shown, sits right after End tour. */
+.end-tour-toggle,
+.change-city-toggle {
   margin-right: auto;
+}
+
+.end-tour-toggle:has(+ .change-city-toggle) {
+  margin-right: 0;
+}
+
+.stops-bar-actions {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-left: auto;
 }
 
 .end-tour-confirm {

@@ -10,13 +10,13 @@
 import { describe, expect, it, vi } from 'vitest'
 import { isValidElement, type ReactElement, type ReactNode } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
-import { EndTourControl, END_TOUR_PROMPT } from './EndTourControl'
+import { EndTourControl, END_TOUR_PROMPT, CHANGE_CITY_PROMPT } from './EndTourControl'
 
 type Props = Parameters<typeof EndTourControl>[0]
 
 function makeProps(overrides: Partial<Props> = {}): Props {
   return {
-    confirming: false,
+    confirming: null,
     onRequestEnd: vi.fn(),
     onCancel: vi.fn(),
     onConfirm: vi.fn(),
@@ -72,7 +72,7 @@ describe('EndTourControl (FAT-210)', () => {
 
   it('shows an accessible confirmation prompt with cancel and confirm', () => {
     const html = renderToStaticMarkup(
-      <EndTourControl {...makeProps({ confirming: true })} />,
+      <EndTourControl {...makeProps({ confirming: 'end' })} />,
     )
     expect(html).toContain('role="alertdialog"')
     expect(html).toContain('aria-labelledby="end-tour-prompt"')
@@ -83,7 +83,7 @@ describe('EndTourControl (FAT-210)', () => {
   })
 
   it('confirm (second tap) ends the tour', () => {
-    const props = makeProps({ confirming: true })
+    const props = makeProps({ confirming: 'end' })
     const btns = buttons(EndTourControl(props))
 
     btns.get('Yes, end tour')!()
@@ -92,11 +92,44 @@ describe('EndTourControl (FAT-210)', () => {
   })
 
   it('"Keep walking" cancels without ending the tour', () => {
-    const props = makeProps({ confirming: true })
+    const props = makeProps({ confirming: 'end' })
     const btns = buttons(EndTourControl(props))
 
     btns.get('Keep walking')!()
     expect(props.onCancel).toHaveBeenCalledTimes(1)
     expect(props.onConfirm).not.toHaveBeenCalled()
+  })
+})
+
+describe('EndTourControl "Change city" (FAT-293)', () => {
+  it('shows "Change city" next to "End tour" when the app offers it', () => {
+    const props = makeProps({ onRequestChangeCity: vi.fn() })
+    const btns = buttons(EndTourControl(props))
+    expect([...btns.keys()]).toEqual(['End tour', 'Change city'])
+
+    btns.get('Change city')!()
+    expect(props.onRequestChangeCity).toHaveBeenCalledTimes(1)
+    expect(props.onRequestEnd).not.toHaveBeenCalled()
+    expect(props.onConfirm).not.toHaveBeenCalled()
+  })
+
+  it('asks the same confirmation, worded for changing city', () => {
+    const html = renderToStaticMarkup(
+      <EndTourControl {...makeProps({ confirming: 'change-city' })} />,
+    )
+    expect(html).toContain('role="alertdialog"')
+    expect(html).toContain(CHANGE_CITY_PROMPT)
+    expect(html).not.toContain(END_TOUR_PROMPT)
+    expect(html).toContain('Keep walking')
+    expect(html).toContain('Yes, change city')
+  })
+
+  it('confirm ends the tour; "Keep walking" does not', () => {
+    const props = makeProps({ confirming: 'change-city' })
+    const btns = buttons(EndTourControl(props))
+    btns.get('Keep walking')!()
+    expect(props.onConfirm).not.toHaveBeenCalled()
+    btns.get('Yes, change city')!()
+    expect(props.onConfirm).toHaveBeenCalledTimes(1)
   })
 })

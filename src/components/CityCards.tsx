@@ -21,7 +21,7 @@ interface CityCardsProps {
 export function CityCards({ cities, selectedCityId, onSelect }: CityCardsProps) {
   return (
     <section className="city-cards-section" aria-labelledby="city-cards-heading">
-      <h2 id="city-cards-heading" className="section-heading">
+      <h2 id="city-cards-heading" className="section-heading" tabIndex={-1}>
         {cities.length} cities, all free
       </h2>
       <ul className="city-cards">

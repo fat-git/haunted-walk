@@ -9,7 +9,7 @@ import { GpsOnboarding } from './components/GpsOnboarding'
 import { StartScreen } from './components/StartScreen'
 import { CompletedScreen } from './components/CompletedScreen'
 import { StopsSheet } from './components/StopsSheet'
-import { EndTourControl } from './components/EndTourControl'
+import { EndTourControl, type EndTourIntent } from './components/EndTourControl'
 import { ShareButton } from './components/ShareButton'
 import { InstallPrompt } from './components/InstallPrompt'
 import { cityShareUrl, SITE_ORIGIN, stopShareText } from './lib/share'
@@ -172,6 +172,7 @@ function TourApp({
   onCityChange,
   fallbackMessage,
   offlineCity,
+  unavailableCity,
 }: {
   tour: Tour
   city: CityEntry
@@ -179,6 +180,7 @@ function TourApp({
   onCityChange: (cityId: string) => void
   fallbackMessage: string | null
   offlineCity: boolean
+  unavailableCity: boolean
 }) {
   const speechSupported = NarrationEngine.isSupported()
 
@@ -247,7 +249,10 @@ function TourApp({
   })
 
   const [stopsOpen, setStopsOpen] = useState(false)
-  const [endTourConfirming, setEndTourConfirming] = useState(false)
+  const [endTourConfirming, setEndTourConfirming] = useState<EndTourIntent | null>(null)
+  // FAT-293: set by a confirmed "Change city"; once the start screen is back
+  // it brings the city picker into view.
+  const [openCityPicker, setOpenCityPicker] = useState(false)
   // FAT-214: the start screen comes first, with nothing to dismiss. A
   // first-time walker sees the safety notice only after tapping Start Tour
   // (or a stop's "Start here"); this holds which start they asked for while
@@ -259,7 +264,7 @@ function TourApp({
   // Begin onboarding (GPS explainer next) from a real tap. Unlocking audio
   // here keeps narration able to play on geofence entry without a second tap.
   const beginStart = (stopIndex: number | null) => {
-    setEndTourConfirming(false)
+    setEndTourConfirming(null)
     unlockAudio()
     if (stopIndex === null) {
       startTour()
@@ -321,11 +326,27 @@ function TourApp({
   // FAT-210: confirmed "End tour" returns to the city picker mid-walk.
   // stopTour() stops narration and the extra story, clears the GPS watch,
   // releases the wake lock, and sets the phase back to idle.
+  // FAT-293: a confirmed "Change city" ends the tour the same way, then
+  // shows the city picker.
   const handleEndTour = () => {
-    setEndTourConfirming(false)
+    setOpenCityPicker(endTourConfirming === 'change-city')
+    setEndTourConfirming(null)
     setStopsOpen(false)
     stopTour()
   }
+
+  useEffect(() => {
+    if (!openCityPicker || phase !== 'idle') return
+    // Leaving the tour pops its history entry (useTourHistory), and the
+    // browser may restore that entry's scroll position; move after it.
+    const timer = window.setTimeout(() => {
+      setOpenCityPicker(false)
+      const heading = document.getElementById('city-cards-heading')
+      heading?.scrollIntoView?.({ block: 'start' })
+      heading?.focus({ preventScroll: true })
+    }, 50)
+    return () => window.clearTimeout(timer)
+  }, [openCityPicker, phase])
 
   // FAT-271: browser Back during a tour stays in the app. Mid-walk it opens
   // the same "End tour" confirmation; from the GPS explainer or the
@@ -334,11 +355,11 @@ function TourApp({
   useTourHistory(phase, {
     onBackWhileWalking: () => {
       setStopsOpen(false)
-      setEndTourConfirming(true)
+      setEndTourConfirming('end')
       window.scrollTo?.({ top: 0 })
     },
     onBackExit: () => {
-      setEndTourConfirming(false)
+      setEndTourConfirming(null)
       setStopsOpen(false)
       stopTour()
     },
@@ -384,6 +405,7 @@ function TourApp({
             speechSupported={speechSupported}
             fallbackMessage={fallbackMessage}
             offlineCity={offlineCity}
+            unavailableCity={unavailableCity}
           />
         )}
 
@@ -400,36 +422,45 @@ function TourApp({
             <div className="stops-bar">
               <EndTourControl
                 confirming={endTourConfirming}
-                onRequestEnd={() => setEndTourConfirming(true)}
-                onCancel={() => setEndTourConfirming(false)}
+                onRequestEnd={() => setEndTourConfirming('end')}
+                onRequestChangeCity={
+                  cities.length > 1
+                    ? () => setEndTourConfirming('change-city')
+                    : undefined
+                }
+                onCancel={() => setEndTourConfirming(null)}
                 onConfirm={handleEndTour}
               />
-              {currentStop && (
-                <ShareButton
-                  key={currentStop.id}
-                  label="Share this stop"
-                  className="btn btn-secondary share-stop-btn"
-                  payload={{
-                    title: `Haunted Sidewalks: ${city.name}`,
-                    text: stopShareText(
-                      currentStop.name,
-                      currentStopIndex + 1,
-                      tour.stops.length,
-                      tour.name,
-                    ),
-                    url: cityShareUrl(city.id),
-                  }}
-                  getFiles={getStopCardFiles}
-                />
-              )}
-              <button
-                className="btn btn-secondary stops-toggle"
-                onClick={() => setStopsOpen(true)}
-                aria-haspopup="dialog"
-                type="button"
-              >
-                Stops
-              </button>
+              {/* FAT-293: Share and Stops wrap as a pair, so a phone shows
+                  End tour / Change city on one row and these on the next. */}
+              <div className="stops-bar-actions">
+                {currentStop && (
+                  <ShareButton
+                    key={currentStop.id}
+                    label="Share this stop"
+                    className="btn btn-secondary share-stop-btn"
+                    payload={{
+                      title: `Haunted Sidewalks: ${city.name}`,
+                      text: stopShareText(
+                        currentStop.name,
+                        currentStopIndex + 1,
+                        tour.stops.length,
+                        tour.name,
+                      ),
+                      url: cityShareUrl(city.id),
+                    }}
+                    getFiles={getStopCardFiles}
+                  />
+                )}
+                <button
+                  className="btn btn-secondary stops-toggle"
+                  onClick={() => setStopsOpen(true)}
+                  aria-haspopup="dialog"
+                  type="button"
+                >
+                  Stops
+                </button>
+              </div>
             </div>
 
             <Map
@@ -543,6 +574,7 @@ function App() {
   const [loadError, setLoadError] = useState<string | null>(null)
   const [fallbackMessage, setFallbackMessage] = useState<string | null>(null)
   const [offlineCity, setOfflineCity] = useState(false)
+  const [unavailableCity, setUnavailableCity] = useState(false)
   const [offlineNotice, setOfflineNotice] = useState(0)
 
   const setResult = useCallback((result: LoadTourResult) => {
@@ -551,12 +583,18 @@ function App() {
     setRegistry(result.registry)
     setFallbackMessage(result.fallbackMessage)
     setOfflineCity(result.offlineCity)
+    setUnavailableCity(result.unavailableCity)
     setLoadError(null)
     if (result.offlineCity) {
       // FAT-240: an old link (/tours/<id>/ or ?city=<id>) to an offline city
       // must not survive a reload or be shared on; send the walker to the
       // picker at the site root.
       window.history.replaceState(null, '', import.meta.env.BASE_URL)
+    }
+    // FAT-293: a city that could not be loaded (offline, never opened here)
+    // keeps its URL, so a reload once online opens it, and shows its notice
+    // by the picker the same way.
+    if (result.offlineCity || result.unavailableCity) {
       setOfflineNotice((count) => count + 1)
     }
   }, [])
@@ -603,6 +641,7 @@ function App() {
       onCityChange={handleCityChange}
       fallbackMessage={fallbackMessage}
       offlineCity={offlineCity}
+      unavailableCity={unavailableCity}
     />
   )
 }
