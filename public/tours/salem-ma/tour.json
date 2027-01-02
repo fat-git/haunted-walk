@@ -21,7 +21,8 @@
       "narration": "Welcome to Salem. You are on the Washington Square South sidewalk at the southwest corner of Salem Common, the open green behind the iron fence. This walk follows the witch trials of 1692 through downtown Salem: two jails, two judges, a sheriff, a burying ground and a memorial. At every stop the documented history comes first, and any legend is named as a legend. The Common itself is older than the trials. In a 2013 federal law, Congress found that in 1636 the Massachusetts General Court ordered the colony's militia into three regiments, the North, South and East. The East Regiment assembled as a regiment for the first time in 1637, here on the Salem Common. On the strength of that muster, the law, signed on January 10, 2013, designates the City of Salem as the Birthplace of the National Guard of the United States. The same findings note that Salem's Second Corps of Cadets has marked the anniversary of that first muster since 1785. For a long time this was rough ground. The history of the Salem Common Historic District describes it as partly swamp, with no enclosing fence until 1802, so livestock roamed across it. In 1802 Elias Hasket Derby Junior, commanding the Second Corps of Cadets, set them to level the Common, take down its hills, fill its ponds and plant trees, paid for by a subscription of 159 people. The wrought iron fence went up in 1850. The trials' most notorious death is believed to have happened in a field a few minutes' walk west of here, and that is the next stop.",
       "sources": [
         "https://www.govinfo.gov/content/pkg/PLAW-112publ241/html/PLAW-112publ241.htm",
-        "https://en.wikipedia.org/wiki/Salem_Common_Historic_District_(Salem,_Massachusetts)"
+        "https://en.wikipedia.org/wiki/Salem_Common_Historic_District_(Salem,_Massachusetts)",
+        "https://web.archive.org/web/20100208184019/http://scna.green-arrow.net/History.php"
       ],
       "funFacts": [
         {
@@ -147,10 +148,10 @@
         }
       ],
       "extraStory": {
-        "text": "The building beside this sidewalk is not the jail of 1692\u2014that one stood a short walk south. Essex County built this jail in 1813 on an adjacent lot on St. Peter Street, then called Prison Lane, and added a major wing in 1884 designed by architect Gridley J. F. Bryant. Beside it stands a brick Federal-style house of 1813, built as the jailkeeper's residence; Samuel Field McIntire, son of Salem carver Samuel McIntire, has been suggested as its builder, though without conclusive evidence. The jail operated until 1991, by then the oldest active penitentiary in the United States. After a 1984 lawsuit over inadequate conditions, it closed and stood empty under a preservation restriction until a 2009 rehabilitation turned it into 23 apartments, a restaurant, and a small museum."
+        "text": "The building beside this sidewalk is not the jail of 1692\u2014that one stood a short walk south. Essex County built this jail in 1813 on an adjacent lot on St. Peter Street, then called Prison Lane. Beside it stands a brick Federal-style house of 1813, built as the jailkeeper's residence; Samuel Field McIntire, son of Salem carver Samuel McIntire, has been suggested as its builder, though without conclusive evidence. The jail operated until 1991, by then the oldest active penitentiary in the United States. After a 1984 lawsuit over inadequate conditions, it closed and stood empty under a preservation restriction until a 2009 rehabilitation turned it into 23 apartments, a restaurant, and a small museum."
       },
       "challenge": "Count the cupolas on the roof of the Old Salem Jail from the sidewalk on St. Peter Street.",
-      "lookFor": "Look at the large building with cupolas on St. Peter Street\u2014the Old Salem Jail, built in 1813 with an 1884 addition\u2014and the Federal-style jailkeeper's house beside it.",
+      "lookFor": "Look at the large building with cupolas on St. Peter Street\u2014the Old Salem Jail, built in 1813\u2014and the Federal-style jailkeeper's house beside it.",
       "images": [
         {
           "src": "images/old-salem-jail-1.jpg",
