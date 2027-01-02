@@ -28,6 +28,15 @@
         "069026bc12b13eeb",
         "3390a5c544079b81",
         "5127ce240ddbebaf"
+      ],
+      "extraStory": [
+        "567973c1f8259135",
+        "f71b64e134dfc7b7",
+        "e9f05c23ea18d1b3",
+        "da97be81ae7d84ae",
+        "037d1e88d67533ad",
+        "afae75d798859262",
+        "6f67bc49ede7a8cd"
       ]
     },
     "howard-street-cemetery": {
@@ -47,6 +56,14 @@
         "b12729560246f0b6",
         "8d11ee8db48c06fa",
         "3555fc070cea7eff"
+      ],
+      "extraStory": [
+        "f7d6ef10b80644ab",
+        "b3cda0428fc1a780",
+        "8d11ee8db48c06fa",
+        "a020ad5fedf6e7b4",
+        "e05fbe125c546b1d",
+        "fb5baf5c6f9677fc"
       ]
     },
     "old-salem-jail": {
@@ -68,6 +85,13 @@
         "80f9936a8ee5ebda",
         "a7712c90b2834f2a",
         "6e0bbea01cf13a44"
+      ],
+      "extraStory": [
+        "5ad46f3207fe88d8",
+        "b1ac90a470b61eb2",
+        "03a5f7317ce77ad7",
+        "da5a89576446cff5",
+        "a5926779c0d7e296"
       ]
     },
     "site-of-1692-jail": {
@@ -86,6 +110,13 @@
         "64320245c827d5e6",
         "2cf80e275b60a094",
         "d1473e47abee9ff3"
+      ],
+      "extraStory": [
+        "309d9edcba1103ad",
+        "7d2ea78f35b7a0f1",
+        "27e71564f71eaa0d",
+        "786a071417fd91b5",
+        "c804b68e7b0569d2"
       ]
     },
     "witch-house": {
@@ -106,6 +137,15 @@
         "e449479a2d59122c",
         "6d7f909c84bddafe",
         "74de48af96c050ca"
+      ],
+      "extraStory": [
+        "b438e6fe96ae6ad0",
+        "a3ca6a6ca43c94fd",
+        "aac1b1b73a1bcdaf",
+        "7be8c60da4050f67",
+        "d036fb989f079bad",
+        "81a1d909376c162d",
+        "6c95b10192278df0"
       ]
     },
     "joshua-ward-house": {
@@ -126,6 +166,14 @@
         "80676bbd477094c2",
         "345204c0ad2015c3",
         "58229d27c0e2e1d5"
+      ],
+      "extraStory": [
+        "ea4a512187a4535e",
+        "95d7fb6a4712d115",
+        "536c46d4580e9688",
+        "79df9e096dc9a589",
+        "ad372411dfed5d7e",
+        "29a72349025d99e9"
       ]
     },
     "charter-street-cemetery-and-memorial": {
@@ -146,6 +194,13 @@
         "d546b7a65b82fd5e",
         "03e81df48ad1ad2a",
         "9b2a32eeda7889f7"
+      ],
+      "extraStory": [
+        "9471f2e8a81726e4",
+        "b55c2eb4f91b3bff",
+        "a1c720d48f413452",
+        "15d08892a0aaaac4",
+        "58f5fbb42e433c17"
       ]
     },
     "custom-house": {
@@ -165,6 +220,15 @@
         "09c7886f439a0ce7",
         "dd42647d2ea446d7",
         "c771ccabcdd72e8d"
+      ],
+      "extraStory": [
+        "7661e1b3e93f1986",
+        "c816242732d6b53c",
+        "92dc28fcc7e5fded",
+        "16567c6b594a5b8d",
+        "06541748a3610d89",
+        "c60f771107633e0a",
+        "9f341fc41a2c9312"
       ]
     }
   }

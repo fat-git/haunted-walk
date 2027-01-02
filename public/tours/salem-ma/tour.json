@@ -21,7 +21,8 @@
       "narration": "Welcome to Salem. You are on the Washington Square South sidewalk at the southwest corner of Salem Common, the open green behind the iron fence. This walk follows the witch trials of 1692 through downtown Salem: two jails, two judges, a sheriff, a burying ground and a memorial. At every stop the documented history comes first, and any legend is named as a legend. The Common itself is older than the trials. In a 2013 federal law, Congress found that in 1636 the Massachusetts General Court ordered the colony's militia into three regiments, the North, South and East. The East Regiment assembled as a regiment for the first time in 1637, here on the Salem Common. On the strength of that muster, the law, signed on January 10, 2013, designates the City of Salem as the Birthplace of the National Guard of the United States. The same findings note that Salem's Second Corps of Cadets has marked the anniversary of that first muster since 1785. For a long time this was rough ground. The history of the Salem Common Historic District describes it as partly swamp, with no enclosing fence until 1802, so livestock roamed across it. In 1802 Elias Hasket Derby Junior, commanding the Second Corps of Cadets, set them to level the Common, take down its hills, fill its ponds and plant trees, paid for by a subscription of 159 people. The wrought iron fence went up in 1850. The trials' most notorious death is believed to have happened in a field a few minutes' walk west of here, and that is the next stop.",
       "sources": [
         "https://www.govinfo.gov/content/pkg/PLAW-112publ241/html/PLAW-112publ241.htm",
-        "https://en.wikipedia.org/wiki/Salem_Common_Historic_District_(Salem,_Massachusetts)"
+        "https://en.wikipedia.org/wiki/Salem_Common_Historic_District_(Salem,_Massachusetts)",
+        "https://web.archive.org/web/20100208184019/http://scna.green-arrow.net/History.php"
       ],
       "funFacts": [
         {
@@ -41,6 +42,20 @@
           "options": ["The North Regiment", "The South Regiment", "The East Regiment"],
           "answerIndex": 2,
           "explanation": "Public Law 112-241 finds that the East Regiment assembled as a regiment for the first time in 1637 on the Salem Common."
+        }
+      ],
+      "extraStory": {
+        "text": "The Common is older than the witch trials. In 1636 the Massachusetts General Court ordered the colony's militia into three regiments\u2014the North, South and East\u2014and the East Regiment assembled as a regiment for the first time here in 1637. A 2013 federal law names Salem the Birthplace of the National Guard on the strength of that muster. For generations the Common was rough ground\u2014partly swamp, unfenced until 1802, with livestock roaming across it. In 1802 Elias Hasket Derby Junior had the Second Corps of Cadets level the hills, fill the ponds and plant trees, funded by 159 subscribers. The wrought-iron fence went up in 1850. The Second Corps of Cadets has marked the anniversary of the first muster every year since 1785."
+      },
+      "challenge": "Find the 1976 replica arch near the Common's north entrance, designed by Salem carver Samuel McIntire.",
+      "lookFor": "Look across Washington Square South at the open green of Salem Common behind the iron fence, where the East Regiment first mustered in 1637.",
+      "images": [
+        {
+          "src": "images/salem-common-1.jpg",
+          "alt": "The open green of Salem Common behind its wrought-iron fence, seen from the Washington Square South sidewalk.",
+          "credit": "Upstateherd",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salem_Common,_Salem_MA.jpg"
         }
       ]
     },
@@ -89,7 +104,12 @@
           "answerIndex": 1,
           "explanation": "He pleaded not guilty but refused to 'put himself on the country', that is, to allow himself to be put on trial (University of Virginia archive)."
         }
-      ]
+      ],
+      "extraStory": {
+        "text": "The stories around Corey are legend, not record. Retellings give him the last words \u201cmore weight,\u201d which Sewall's diary does not mention. Legend says he cursed the sheriff and the town, and that Essex County's sheriffs suffered heart and blood ailments ever after; the Salem Witch Museum says there is no evidence he spoke such a curse. Local lore holds that his apparition walks this graveyard before disaster strikes Salem, and that it was seen the night before the Great Salem Fire of 1914. Martha Corey was hanged three days after Giles. Why Giles refused to plead is still argued; the explanation that he protected his estate for his heirs has been challenged by historians."
+      },
+      "challenge": "Try to locate the spot in this cemetery where Giles Corey is believed to have been pressed to death.",
+      "lookFor": "Look along the west side of Howard Street at the edge of Howard Street Cemetery, open ground near the town jail where Corey was pressed."
     },
     {
       "id": "old-salem-jail",
@@ -126,6 +146,20 @@
           "answerIndex": 2,
           "explanation": "It was in operation until 1991, when it was considered the oldest active penitentiary in the United States (Buildings of New England)."
         }
+      ],
+      "extraStory": {
+        "text": "The building beside this sidewalk is not the jail of 1692\u2014that one stood a short walk south. Essex County built this jail in 1813 on an adjacent lot on St. Peter Street, then called Prison Lane. Beside it stands a brick Federal-style house of 1813, built as the jailkeeper's residence; Samuel Field McIntire, son of Salem carver Samuel McIntire, has been suggested as its builder, though without conclusive evidence. The jail operated until 1991, by then the oldest active penitentiary in the United States. After a 1984 lawsuit over inadequate conditions, it closed and stood empty under a preservation restriction until a 2009 rehabilitation turned it into 23 apartments, a restaurant, and a small museum."
+      },
+      "challenge": "Count the cupolas on the roof of the Old Salem Jail from the sidewalk on St. Peter Street.",
+      "lookFor": "Look at the large building with cupolas on St. Peter Street\u2014the Old Salem Jail, built in 1813\u2014and the Federal-style jailkeeper's house beside it.",
+      "images": [
+        {
+          "src": "images/old-salem-jail-1.jpg",
+          "alt": "The Old Salem Jail building with cupolas on its roof, seen from the St. Peter Street sidewalk.",
+          "credit": "Author unknown",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salem_Jail_StPeterSt_ca1908_Salem_Massachusetts.png"
+        }
       ]
     },
     {
@@ -159,6 +193,20 @@
           "options": ["The colony", "The prisoner", "The church"],
           "answerIndex": 1,
           "explanation": "Prisoners were charged for room and board, about two shillings and sixpence a week, plus a fee for their chains (Salem Witch Museum)."
+        }
+      ],
+      "extraStory": {
+        "text": "The jail of 1684 stood at the corner of Prison Lane and County Street\u2014today's St. Peter and Federal Streets\u2014and was described as \u201cthirteen feet stud, and twenty feet square, accommodated with a yard.\u201d It was one of four colonial jails, alongside those in Boston, Cambridge and Ipswich, where most of the accused were held. Prisoners were shackled, partly in the belief that irons would stop their specters from flying out to torment the afflicted, and they paid for their own board\u2014about two shillings and sixpence a week, plus a fee for their chains. Martha Corey was excommunicated while held here before her hanging, and Margaret Jacobs, seventeen, wrote to her grandfather George Jacobs asking forgiveness as he awaited execution in this jail. After 1813 the old jail was abandoned; Abner Cheney Goodall built a house on the lot in 1863, reusing some of its timbers, and the New England Telephone Company razed it in 1956 for this office building."
+      },
+      "challenge": "Find the corner of St. Peter and Federal Streets where the 1692 jail once stood, now 10 Federal Street.",
+      "lookFor": "Look at 10 Federal Street, the office building on the corner of St. Peter and Federal Streets where the Salem jail of 1692 once stood.",
+      "images": [
+        {
+          "src": "images/site-of-1692-jail-1.jpg",
+          "alt": "18th and 19th century homes in the Federal Street District of Salem, where the 1692 jail once stood at the corner with St. Peter Street.",
+          "credit": "Fletcher6",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Federal_Street_District.jpg"
         }
       ]
     },
@@ -205,6 +253,20 @@
           "answerIndex": 1,
           "explanation": "Both Salem State University's archives and the Salem Witch Museum say there is no evidence that examinations took place in Corwin's home."
         }
+      ],
+      "extraStory": {
+        "text": "Jonathan Corwin, a Salem-born merchant, bought the house in 1675 while it was still unfinished and lived in it for more than forty years. In 1692 he examined many of the accused alongside John Hathorne and sat on the Court of Oyer and Terminer, which sent nineteen people to the gallows. Afterwards he served on the Superior Court and as a judge of probate. He never showed remorse and died in 1718. The story that the accused were brought into this house and questioned in its rooms is a legend: Salem State University's archivists write that there is no documentation Corwin used his home to interrogate anyone, and recorded examinations took place in meetinghouses and taverns. The legend can be traced to George Farrington, who bought the house in 1856 and renamed it the Witch House. In the 1940s the house was moved about 35 feet back when North Street was widened and opened as a city museum in 1948."
+      },
+      "challenge": "Notice how far the Witch House sits back from North Street\u2014it was moved about 35 feet in the 1940s to widen the street.",
+      "lookFor": "Look at the dark, steep-gabled Witch House on the corner of Essex and North Streets, home of Judge Jonathan Corwin, beside the North Street sidewalk.",
+      "images": [
+        {
+          "src": "images/witch-house-1.jpg",
+          "alt": "The dark, steep-gabled Witch House, home of Judge Jonathan Corwin, at the corner of Essex and North Streets.",
+          "credit": "Ira J. Patch, Salem, Mass.",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JonathanCorwin-house.jpg"
+        }
       ]
     },
     {
@@ -240,6 +302,20 @@
           "options": ["John Adams", "George Washington", "Thomas Jefferson"],
           "answerIndex": 1,
           "explanation": "Joshua Ward hosted George Washington on October 29, 1789, during his tour of New England (Salem State University archives)."
+        }
+      ],
+      "extraStory": {
+        "text": "Before Joshua Ward, this land belonged to George Corwin, High Sheriff of Essex County in 1692 and a nephew of Judge Jonathan Corwin. Corwin was twenty-five, and it was his duty to escort the condemned to the execution site at Proctor's Ledge on Gallows Hill and to oversee the pressing of Giles Corey. The law let him seize a condemned prisoner's belongings, though not their land, and the Salem Witch Museum records that he sold off some of John Proctor's livestock and salted the rest for shipment to the West Indies. Joshua Ward was a ship owner, merchant and rum distiller who hosted President George Washington on October 29, 1789; Reverend William Bentley wrote the arrangement \u201cwas made at the General's particular request.\u201d After Ward's death in 1825 the house became a hotel and tavern named for Washington. Popular tradition calls this the most haunted house in Salem, but those are stories, not record."
+      },
+      "challenge": "Look for the ragged foundation stones said to be all that remains of Sheriff George Corwin's earlier house on this land.",
+      "lookFor": "Look at the brick Federal house on Washington Street, built around 1784 for merchant Joshua Ward and now The Merchant hotel, set back from the sidewalk.",
+      "images": [
+        {
+          "src": "images/joshua-ward-house-1.jpg",
+          "alt": "The brick Federal Joshua Ward House on Washington Street, now The Merchant hotel, seen from the sidewalk.",
+          "credit": "Swampyank at en.wikipedia",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Ward_House_in_Salem_MA.jpg"
         }
       ]
     },
@@ -284,6 +360,20 @@
           "answerIndex": 1,
           "explanation": "Elie Wiesel dedicated the memorial on August 5, 1992. Arthur Miller presented the winning design in November 1991 (Salem Witch Museum)."
         }
+      ],
+      "extraStory": {
+        "text": "Charter Street Cemetery, also called the Old Burying Point, was in use by 1637, making it Salem's oldest burying ground, and its earliest surviving gravestone, for Doraty Cromwell, dates from 1673. Judge John Hathorne, a leading judge of the 1692 trials, is buried here; he died in 1717 at 76 without ever apologizing. Judge Bartholomew Gedney lies in a red sandstone tabletop tomb near the middle, and toward the back is the small stone of Mary Corey, Giles Corey's second wife, who died in 1684. Nathaniel Hawthorne, Hathorne's great-great-grandson, wrote that the judge \u201cmade himself so conspicuous in the martyrdom of the witches,\u201d and placed his bones in the burial-ground. The memorial grew from the Salem Witch Trials Tercentenary Committee, formed in 1986, and was dedicated by Elie Wiesel on August 5, 1992."
+      },
+      "challenge": "Find the small gravestone of Mary Corey, Giles Corey's second wife, who died in 1684, toward the back of the cemetery.",
+      "lookFor": "Look along Liberty Street beside the Salem Witch Trials Memorial and the edge of Charter Street Cemetery, Salem's oldest burying ground, in use by 1637.",
+      "images": [
+        {
+          "src": "images/charter-street-cemetery-and-memorial-1.jpg",
+          "alt": "The Salem Witch Trials Memorial beside Charter Street Cemetery, with granite benches carrying the names of the twenty executed.",
+          "credit": "Willjay at en.wikipedia",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MemorialPark_Salem_Massachusetts.jpg"
+        }
       ]
     },
     {
@@ -321,6 +411,20 @@
           "options": ["A scarlet letter A", "A judge's gavel", "A witch's poppet"],
           "answerIndex": 0,
           "explanation": "In 'The Custom-House', Hawthorne describes finding a worn rag of scarlet cloth shaped like the letter A. The Park Service notes he 'pretends' to find the story."
+        }
+      ],
+      "extraStory": {
+        "text": "Salem has had a custom house since 1649, and before this building the U.S. Customs Service worked out of at least thirteen rented buildings in town. The Treasury bought this lot across from Derby Wharf in 1818, and the Custom House was built in 1819 with a bonded warehouse, the Public Stores, attached. The eagle on the roof is a fiberglass replica installed in 2004; the original, carved by Joseph True in 1826 for fifty dollars, is now displayed inside. In 1846 friends in the Democratic Party, among them Franklin Pierce, secured Nathaniel Hawthorne the post of Surveyor here. When the Whigs came to power he lost the job after a prolonged fight, and the National Park Service says he turned that pain into The Scarlet Letter. The novel opens with a sketch called The Custom-House, in which Hawthorne pretends to find the story among a previous surveyor's papers\u2014fiction, by a man who really did work behind these windows."
+      },
+      "challenge": "Look up at the eagle on the Custom House roof\u2014a fiberglass replica installed in 2004 of Joseph True's 1826 carving.",
+      "lookFor": "Look across Derby Street at the Custom House of Salem Maritime National Historical Park, facing Derby Wharf, with the eagle on its roof.",
+      "images": [
+        {
+          "src": "images/custom-house-1.jpg",
+          "alt": "The Salem Custom House of Salem Maritime National Historical Park, facing Derby Wharf, seen from the Derby Street sidewalk.",
+          "credit": "Kenneth C. Zirkel",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Custom_House_in_Salem,_MA.jpg"
         }
       ]
     }
