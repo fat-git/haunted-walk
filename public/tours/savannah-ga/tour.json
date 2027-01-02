@@ -49,7 +49,28 @@
           "answerIndex": 1,
           "explanation": "Tomochichi was given a public funeral, with Oglethorpe serving as one of the six pallbearers."
         }
-      ]
+      ],
+      "images": [
+        {
+          "src": "images/wright-square-1.jpg",
+          "alt": "Wright Square's live oaks and open lawn on Bull Street, seen from the public sidewalk.",
+          "credit": "S. Matthew English",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wright_square.jpg"
+        },
+        {
+          "src": "images/wright-square-2.jpg",
+          "alt": "The William Washington Gordon monument in the center of Wright Square, with its tall column and base.",
+          "credit": "Jennifer Morrow",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Gordon_monument_in_Wright_Square_(4350251131).jpg"
+        }
+      ],
+      "lookFor": "Look for the Gordon monument at the square's center and the Tomochichi boulder on the Bull Street corner, both visible from the sidewalk.",
+      "extraStory": {
+        "text": "Tomochichi, mico of the Yamacraw, died in October 1739 soon after returning from England with James Oglethorpe. Oglethorpe had him buried with military honors at the center of Wright Square, serving as a pallbearer himself. A stone pyramid marked the grave but has long since disappeared. In 1883 the city erected the monument to William Washington Gordon, founder of the Central of Georgia Railway, in the square's center, and the Gordon family placed the granite Tomochichi boulder at the corner in 1899."
+      },
+      "challenge": "Count the sides of the granite Tomochichi boulder on the Bull Street corner."
     },
     {
       "id": "owens-thomas-house",
@@ -91,7 +112,28 @@
           "answerIndex": 0,
           "explanation": "Telfair Museums says the Marquis addressed a large crowd from the house, once in English and once in French."
         }
-      ]
+      ],
+      "images": [
+        {
+          "src": "images/owens-thomas-house-1.jpg",
+          "alt": "The Owens-Thomas House facade on Abercorn Street, with its cast-iron balcony and side-hall entrance, seen from Oglethorpe Square.",
+          "credit": "Ebyabe",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:GA_Savannah_Owens-Thomas_House01.jpg"
+        },
+        {
+          "src": "images/owens-thomas-house-2.jpg",
+          "alt": "The Owens-Thomas House at 124 Abercorn Street, a National Historic Landmark, viewed from the public sidewalk across the square.",
+          "credit": "Bubba73 (Jud McCranie)",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Owens-Thomas_House,_Savannah,_GA,_US_(01).jpg"
+        }
+      ],
+      "lookFor": "Look for the cast-iron balcony on the house's south side and the two-story slave quarters behind, seen across Abercorn Street.",
+      "extraStory": {
+        "text": "The cast-iron balcony on the house's south side was shipped from England in pieces and is called the first large-scale structural use of cast iron in American architecture. Behind the house stand the two-story slave quarters, among the best-preserved urban slave quarters in the South. Their ceilings still carry traces of haint blue paint, a color in African tradition believed to ward off evil spirits, carried by the enslaved people who lived and worked here. The house opened as a museum in 1954 after Margaret Thomas left it to the Telfair Academy."
+      },
+      "challenge": "Spot the cast-iron balcony on the house's south side from the sidewalk."
     },
     {
       "id": "colonial-park-cemetery",
@@ -141,7 +183,28 @@
           "answerIndex": 1,
           "explanation": "Gwinnett and Lachlan McIntosh exchanged pistol shots at twelve paces; Gwinnett died of his wounds three days later."
         }
-      ]
+      ],
+      "images": [
+        {
+          "src": "images/colonial-park-cemetery-1.jpg",
+          "alt": "Colonial Park Cemetery's tall brick wall and mature trees along Abercorn Street, seen from the public sidewalk beside the wall.",
+          "credit": "Daniel Mayer (Maveric149)",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colonial_Cemetery_in_Savannah,_Georgia.JPG"
+        },
+        {
+          "src": "images/colonial-park-cemetery-2.jpg",
+          "alt": "The corner gate and wall of Colonial Park Cemetery at Oglethorpe Avenue and Abercorn Street, Savannah.",
+          "credit": "Jrozwado",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Savannah,_GA_-_Historic_District_-_Colonial_Park_Cemetery_(1).jpg"
+        }
+      ],
+      "lookFor": "Look for the cemetery's tall brick wall and the corner gate at Oglethorpe Avenue from the Abercorn Street sidewalk.",
+      "extraStory": {
+        "text": "The cemetery began as the burial ground of Christ Church parish and was established in 1750. It covers about six acres and holds over nine thousand graves, and was Savannah's main public burial ground until Laurel Grove replaced it in 1853. It became a city park in 1896. More than seven hundred victims of the 1820 yellow fever epidemic lie here, many in unmarked graves beyond the wall. General Nathanael Greene's remains rested in a vault here from 1786 until 1901, when they were moved to Johnson Square. Button Gwinnett, a signer of the Declaration of Independence, is believed buried here too, though historians disagree whether his monument marks his actual grave."
+      },
+      "challenge": "Find the corner gate at Oglethorpe Avenue along the cemetery wall."
     },
     {
       "id": "andrew-low-house",
@@ -189,7 +252,28 @@
           "answerIndex": 1,
           "explanation": "Thackeray stayed here in 1853 and 1856 during lecture tours, visiting fellow Briton Andrew Low."
         }
-      ]
+      ],
+      "images": [
+        {
+          "src": "images/andrew-low-house-1.jpg",
+          "alt": "The Andrew Low House on Lafayette Square, with its sandstone steps and columned entrance, seen from Abercorn Street.",
+          "credit": "Elisa.rolle",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrew_Low_House.jpg"
+        },
+        {
+          "src": "images/andrew-low-house-2.jpg",
+          "alt": "Historic view of the Andrew Low House, Savannah, from the public sidewalk.",
+          "credit": "Frances Benjamin Johnston",
+          "license": "PD",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrew_Low_House_01.jpg"
+        }
+      ],
+      "lookFor": "Look for the pair of sandstone lions on the front steps and the house's columned facade across Abercorn Street at Lafayette Square.",
+      "extraStory": {
+        "text": "The carriage house behind the Andrew Low House was the first headquarters of the American Girl Guides. On March 12, 1912, Juliette Gordon Low gathered girls there to register the first two troops, soon renamed the Girl Scouts. She had won this Savannah house after a long court battle following her husband William Mackay Low's death in 1905, when he left his property to his British mistress. She died here on January 17, 1927. The Colonial Dames of America in Georgia bought the house a year later and still govern the museum."
+      },
+      "challenge": "Find the two sandstone lions guarding the front steps."
     },
     {
       "id": "sorrel-weed-house",
@@ -234,7 +318,28 @@
           "answerIndex": 1,
           "explanation": "It was one of the first two homes in the State of Georgia to be made a State Landmark in 1954."
         }
-      ]
+      ],
+      "images": [
+        {
+          "src": "images/sorrel-weed-house-1.jpg",
+          "alt": "The Sorrel-Weed House on Madison Square, with its side-hall entrance and piazza, seen from the West Harris Street sidewalk.",
+          "credit": "Jud McCranie",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorrel%E2%80%93Weed_House,_Savannah,_GA,_US_(1).jpg"
+        },
+        {
+          "src": "images/sorrel-weed-house-2.jpg",
+          "alt": "The Sorrel-Weed House facade facing Madison Square, Savannah, viewed from the public sidewalk.",
+          "credit": "Jud McCranie",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorrel%E2%80%93Weed_House,_Savannah,_GA,_US_(2).jpg"
+        }
+      ],
+      "lookFor": "Look for the house's distinctive side-hall plan and piazza facing Madison Square from the West Harris Street sidewalk.",
+      "extraStory": {
+        "text": "Francis Sorrel's son Gilbert Moxley Sorrel became a brigadier general at twenty-six and has been called the best staff officer in the Confederate service. He served as James Longstreet's chief of staff and was wounded at Gettysburg. After the war he became a businessman and wrote recollections of the Confederate high command. Matilda Sorrel died in 1860 after falling from a window, a death records place next door at 12 West Harris Street. The house remained in the Weed family until 1914."
+      },
+      "challenge": "Locate the balcony where Matilda Sorrel is said to have fallen."
     },
     {
       "id": "green-meldrim-house",
@@ -283,7 +388,28 @@
           "answerIndex": 0,
           "explanation": "Sherman's telegram presented 'as a Christmas gift the City of Savannah', with guns, ammunition and about 25,000 bales of cotton."
         }
-      ]
+      ],
+      "images": [
+        {
+          "src": "images/green-meldrim-house-1.jpg",
+          "alt": "The Green-Meldrim House on Madison Square, with its Gothic Revival porch and garden facing Bull Street, seen from the sidewalk.",
+          "credit": "Jud McCranie (Bubba73)",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green-Meldrim_House,_Savannah,_GA,_US.JPG"
+        },
+        {
+          "src": "images/green-meldrim-house-2.jpg",
+          "alt": "The Green-Meldrim House's octagonal-column portico and drawing-room porch, viewed from the public sidewalk.",
+          "credit": "Jud McCranie",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green-Meldrim_House,_angle,_Savannah,_GA,_US.jpg"
+        }
+      ],
+      "lookFor": "Look for the Gothic Revival porch with octagonal columns and the garden facing Bull Street from the Madison Square sidewalk.",
+      "extraStory": {
+        "text": "It was here that General Sherman composed his famous Christmas telegram to President Lincoln, offering the city of Savannah as a gift. On January 12, 1865, Secretary of War Edwin Stanton met Sherman and twenty Black church leaders at the house. The meeting produced Special Field Orders No. 15, promising freed families forty-acre tracts along the coast, a promise President Andrew Johnson later revoked. Charles Green had built the house at a cost of ninety-three thousand dollars, completing it in 1853."
+      },
+      "challenge": "Count the arches on the Gothic Revival portico facing Bull Street."
     },
     {
       "id": "mercer-williams-house",
@@ -330,7 +456,28 @@
           "answerIndex": 0,
           "explanation": "General Mercer sold the unfinished house to John R. Wilder; the museum says no Mercer ever actually lived in it."
         }
-      ]
+      ],
+      "images": [
+        {
+          "src": "images/mercer-williams-house-1.jpg",
+          "alt": "The Mercer-Williams House on Monterey Square, with its columned piazza, seen from the Bull Street sidewalk.",
+          "credit": "Bubba73",
+          "license": "CC-BY-SA-3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercer_House,_Savannah,_GA,_US.jpg"
+        },
+        {
+          "src": "images/mercer-williams-house-2.jpg",
+          "alt": "The Mercer-Williams House facade at 429 Bull Street, Savannah, viewed from the public sidewalk.",
+          "credit": "Elisa.rolle",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercer_House_(Savannah,_Georgia)_01.JPG"
+        }
+      ],
+      "lookFor": "Look for the house's columned piazza and the study window where the 1881 shooting occurred, across Bull Street at Monterey Square.",
+      "extraStory": {
+        "text": "Jim Williams bought the vacant house in 1969 for fifty-five thousand dollars and restored it over two years, becoming one of Savannah's earliest private restorationists. The house had earlier served as the Savannah Shriners' Alee Temple and lay vacant for a decade. After four trials, a record in Georgia, the last moved to Augusta, Williams was acquitted in May 1989. He died in his restored home eight months later. John Berendt's book and Clint Eastwood's film made it famous worldwide."
+      },
+      "challenge": "Find the study window at the front left of the house."
     },
     {
       "id": "forsyth-park-fountain",
@@ -378,7 +525,28 @@
           "answerIndex": 0,
           "explanation": "The City says it was ordered from the Janes, Beebe & Co. catalog as 'Model #5'."
         }
-      ]
+      ],
+      "images": [
+        {
+          "src": "images/forsyth-park-fountain-1.jpg",
+          "alt": "The Forsyth Park fountain's cast-iron basin and tiers, seen from the park's paved walkway.",
+          "credit": "Jennifer Morrow",
+          "license": "CC-BY-2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forsyth_Park_Fountain_(1).jpg"
+        },
+        {
+          "src": "images/forsyth-park-fountain-2.jpg",
+          "alt": "The Forsyth Park fountain in Forsyth Park, Savannah, viewed from the public walkway around the basin.",
+          "credit": "Bubba73 (Jud McCranie)",
+          "license": "CC-BY-SA-4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Savannah_GA_USA_Forsyth_Park_fountain.jpg"
+        }
+      ],
+      "lookFor": "Look for the cast-iron fountain's tiers and the basin at the northeast edge of Forsyth Park from the paved walkway.",
+      "extraStory": {
+        "text": "In June 2025 the fountain was lifted out of its basin for the first time in more than a century and carried to a foundry in Alabama for a full restoration before coming home to Forsyth Park. The cast-iron fountain was modelled on one shown at London's Crystal Palace in 1851, the year the park was named for Governor John Forsyth. Copies of the same design stand in Madison, Indiana, Poughkeepsie, New York, and Cuzco, Peru. Every St. Patrick's Day the water is dyed green."
+      },
+      "challenge": "Count the fountain's tiers from the park walkway."
     }
   ]
 }
